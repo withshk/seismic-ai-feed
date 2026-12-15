@@ -1,10 +1,58 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15T23:17:44Z",
+  "updatedAt": "2026-12-15T23:27:01Z",
   "sourceCount": 17,
   "model": "gemini-3.5-flash-lite",
   "warning": null,
   "events": [
+    {
+      "id": "building-domain-adapted-foundation-robust-tabular",
+      "tier": "A",
+      "magnitude": 7.8,
+      "category": "dev_open_source",
+      "koreanTitle": "IBM 연구진, 표 형태 데이터 파운데이션 모델 RAD-TFM 공개",
+      "originalTitle": "Building Robust and Domain-Adapted Tabular Foundation Models",
+      "oneLineImpact": "정규화된 AUC 최대 10.8% 향상 및 적응형 합성 데이터 생성",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "원래 사전 학습 데이터의 0.1% 미만 사용",
+          "detail": "데이터 수집 및 관리 오버헤드를 대폭 절감"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "정규화된 AUC 최대 10.8% 포인트 상승",
+          "detail": "기존 리딩 예측 모델 대비 우수한 성능 기록"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "모델 블라인드 스팟 타겟팅 학습",
+          "detail": "NVIDIA Kumo 등 프론티어 표 데이터 모델의 승률을 12%에서 92%로 급상승"
+        }
+      ],
+      "comparisonContext": "기존 표 형태 데이터 파운데이션 모델(TFM)은 의료, 금융, 엔지니어링 등 도메인별 복잡한 실제 환경에서 특정 사각지대나 체계적인 약점을 지니고 있었습니다. IBM 연구진이 NeurIPS 2026에서 발표한 RAD-TFM 프레임워크는 원래 사전 학습 데이터의 0.1% 미만 분량만 사용하면서도 정규화된 AUC를 최대 10.8% 포인트 끌어올렸습니다. 특히 NVIDIA의 프론티어 표 모델인 Kumo에 적용했을 때, 이전에는 어려웠던 예측 작업에서 모델의 승률을 12%에서 92%까지 극적으로 끌어올리는 성능을 입증했습니다.",
+      "threeLineSummary": [
+        "IBM 연구진이 NeurIPS 2026에서 RAD-TFM 프레임워크 발표",
+        "원래 프리트레이닝 데이터의 0.1% 미만을 활용해 정규화된 AUC 최대 10.8% 포인트 개선",
+        "NVIDIA Kumo 등 프론티어 표 모델에 적용 시 고난도 예측 태스크 승률을 12%에서 92%로 확대"
+      ],
+      "whyItMatters": "의료, 금융, 엔지니어링 등 전용 데이터 과학자가 부족한 기업 현장에서도 표 형태 파운데이션 모델을 고도화된 맞춤형 성능으로 손쉽게 도입할 수 있는 길이 열렸습니다.",
+      "verificationNote": "Hugging Face 엔터프라이즈 아티클 및 IBM Research 공식 연구 기반 (Official: True)",
+      "hasOfficialSource": true,
+      "sources": [
+        {
+          "name": "Hugging Face",
+          "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+          "authority": "official_lab"
+        }
+      ],
+      "publishedAt": "2026-12-15T15:13:08Z",
+      "discoveredAt": "2026-12-15T23:27:01Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
     {
       "category": "industry_policy",
       "comparisonContext": "기존 유료 글로벌 AI(ChatGPT, Claude 등)와 달리 별도의 구독료 없이 전 국민이 무료로 이용할 수 있으며, 스마트폰 앱뿐만 아니라 전화, 문자, 카카오톡, IPTV 등 기존에 익숙한 통신·메신저 수단을 통해 접근성을 극대화했다. SKT '에이닷올'은 앱 설치 없이 1532-1000 번호로 전화나 문자를 보내 공공 증명서 79종 발급과 대리 전화 걸기 기능을 제공한다. 다만 출시 첫날 접속 오류와 답변 지연 등 초기 인프라 부하 문제가 발생하여 안정성 확보가 과제로 남았다.",
