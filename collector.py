@@ -131,30 +131,36 @@ def iso_z(dt: datetime) -> str:
     return dt.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
 
 
-def parse_iso(s: str) -> datetime:
+def parse_iso(s: str) -> datetime | None:
     if not s:
-        return now_utc()
+        return None
     try:
         s2 = s.strip().replace("Z", "+00:00")
         dt = datetime.fromisoformat(s2)
-        return dt if dt.tzinfo else dt.replace(tzinfo=timezone.utc)
+        return dt.astimezone(timezone.utc) if dt.tzinfo else dt.replace(tzinfo=timezone.utc)
     except Exception:
-        return now_utc()
+        return None
 
 
 def parse_feed_date(s: str) -> datetime:
     s = (s or "").strip()
     if not s:
-        return now_utc()
+        return datetime(1970, 1, 1, tzinfo=timezone.utc)
+    dt = parse_iso(s)
+    if dt is not None:
+        return dt
     try:
-        return parse_iso(s)
+        dt2 = email.utils.parsedate_to_datetime(s)
+        return dt2.astimezone(timezone.utc) if dt2.tzinfo else dt2.replace(tzinfo=timezone.utc)
     except Exception:
         pass
-    try:
-        dt = email.utils.parsedate_to_datetime(s)
-        return dt.astimezone(timezone.utc) if dt.tzinfo else dt.replace(tzinfo=timezone.utc)
-    except Exception:
-        return now_utc()
+    # Handle common Korean/RSS date formats like "2026-12-15 14:30:00"
+    for fmt in ("%Y-%m-%d %H:%M:%S", "%Y-%m-%d", "%a, %d %b %Y %H:%M:%S %Z"):
+        try:
+            return datetime.strptime(s, fmt).replace(tzinfo=timezone.utc)
+        except Exception:
+            continue
+    return datetime(1970, 1, 1, tzinfo=timezone.utc)
 
 
 def normalize_text(s: str) -> str:
@@ -345,10 +351,12 @@ def cluster_items(items: list[dict[str, Any]]) -> list[dict[str, Any]]:
         elif max_pts >= 100:
             score += 1.2
         age_h = max(0.0, (now - primary["publishedAt"]).total_seconds() / 3600.0)
-        if age_h <= 24:
-            score += 2.0
+        if age_h <= 18:
+            score += 5.5
+        elif age_h <= 36:
+            score += 3.5
         elif age_h <= 72:
-            score += 1.0
+            score += 1.5
         if FLAGSHIP_RE.search(normalize_text(primary["title"])):
             score += 4.0
 
@@ -593,7 +601,8 @@ def parse_verdicts(raw_text: str, clusters: list[dict[str, Any]]) -> list[dict[s
 def are_same_story(a: dict[str, Any], b: dict[str, Any]) -> bool:
     if a["id"] == b["id"]:
         return True
-    da, db = parse_iso(a.get("publishedAt", "")), parse_iso(b.get("publishedAt", ""))
+    da = parse_iso(a.get("publishedAt", "")) or now_utc()
+    db = parse_iso(b.get("publishedAt", "")) or now_utc()
     if abs((da - db).total_seconds()) > 5 * 24 * 3600:
         return False
     au = {normalize_url(s["url"]) for s in a.get("sources", [])}
@@ -606,6 +615,33 @@ def are_same_story(a: dict[str, Any], b: dict[str, Any]) -> bool:
         if any(k in at for k in grp) and any(k in bt for k in grp):
             return True
     return jaccard(significant_tokens(at), significant_tokens(bt)) >= 0.30
+
+
+def cluster_already_covered(cluster: dict[str, Any], existing_events: list[dict[str, Any]]) -> bool:
+    c_key = cluster["clusterKey"]
+    c_title = normalize_text(cluster["primary"]["title"]).lower()
+    c_urls = {normalize_url(it["url"]) for it in cluster["related"]}
+    c_tokens = significant_tokens(c_title)
+    c_pub = cluster["primary"]["publishedAt"]
+
+    for ev in existing_events:
+        if ev.get("id") == c_key:
+            return True
+        ev_pub = parse_iso(ev.get("publishedAt", "")) or now_utc()
+        if abs((c_pub - ev_pub).total_seconds()) > 5 * 24 * 3600:
+            continue
+        ev_urls = {normalize_url(s["url"]) for s in ev.get("sources", [])}
+        if c_urls & ev_urls:
+            return True
+        ev_text = normalize_text(f"{ev.get('koreanTitle', '')} {ev.get('originalTitle', '')}").lower()
+        for grp in ENTITY_ANCHORS:
+            if any(k in c_title for k in grp) and any(k in ev_text for k in grp):
+                # Allow genuinely major follow-ups (e.g. DeepSeek Computer Use Agent / 1/33 pricing) if title tokens differ strongly
+                if jaccard(c_tokens, significant_tokens(ev_text)) >= 0.25 or any(k in c_title for k in ("모두의 ai", "모두아이", "에이닷올")):
+                    return True
+        if jaccard(c_tokens, significant_tokens(ev_text)) >= 0.35:
+            return True
+    return False
 
 
 def merge_events(existing: list[dict[str, Any]], incoming: list[dict[str, Any]]) -> list[dict[str, Any]]:
@@ -671,17 +707,17 @@ def main() -> int:
                 all_items.extend(items)
     print(f"Fetched {len(all_items)} items from {len(ok_sources)}/{len(SOURCES)} sources (failed: {list(failed_sources.keys())})")
 
-    # 2. Cluster & select Global + Korea/X candidates (skip exact clusterKeys already judged)
+    # 2. Cluster & select fresh Global + Korea/X candidates (skipping already-covered stories)
     clusters = cluster_items(all_items)
-    new_clusters = [c for c in clusters if c["clusterKey"] not in existing_ids]
+    new_clusters = [c for c in clusters if not cluster_already_covered(c, existing_events)]
 
     korean_ids = {"gnews-kr-ai", "aitimes-kr", "geeknews-kr", "x-korea-ai"}
     korea_bucket = [c for c in new_clusters if c["primary"]["sourceId"] in korean_ids]
     x_global_bucket = [c for c in new_clusters if c["primary"]["sourceId"] == "x-global-ai"]
     global_bucket = [c for c in new_clusters if c["primary"]["sourceId"] not in korean_ids and c["primary"]["sourceId"] != "x-global-ai"]
 
-    global_sel = global_bucket[:8] + x_global_bucket[:3]
-    korea_sel = korea_bucket[:7]
+    global_sel = global_bucket[:10] + x_global_bucket[:4]
+    korea_sel = korea_bucket[:8]
     to_enrich = global_sel + korea_sel
 
     # 3. Enrich article bodies & HN developer comments
