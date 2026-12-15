@@ -463,8 +463,14 @@ def build_prompt(clusters: list[dict[str, Any]], enriched: dict[str, dict[str, s
 
 {track_guide}
 
-[작성 절대 원칙 — 추상적 홍보 문구 금지!]
-- 반드시 한국어로 작성하세요(제목, 요약, 비교, 스펙 모두 한국어).
+[작성 절대 원칙 — 추상적 홍보 문구·어색한 번역 금지!]
+- 반드시 자연스러운 한국어 IT 기사체로 작성하세요(제목, 요약, 비교, 스펙 모두 한국어).
+- 고유명사 표기 규칙:
+  - Gemini → `제미나이` 또는 `Gemini` (절대 `젬니`, `제미니` 금지)
+  - Claude → `클로드` 또는 `Claude`
+  - OpenAI → `OpenAI` (`오픈에이아이` 지양)
+  - Computer Use → `컴퓨터 제어` (`컴퓨터 유사용`, `컴퓨터 유즈` 금지)
+  - 모델/제품 고유명사(GPT-6.3 Astra, Fable 5.2, Skydive, DeepSeek 등)는 원문 영문 그대로 표기
 - 원문 본문과 개발자 댓글에서 구체적 팩트를 뽑아 쓰세요:
   1) 가격·플랜 (API 가격, 무료/유료 플랜, 이전·경쟁 모델 대비 가격 차이)
   2) 성능·벤치마크 (구체적 벤치마크 점수, 속도, 경쟁 모델 대비 개선 폭)
@@ -559,6 +565,37 @@ def dedup_sources(related: list[dict[str, Any]]) -> list[dict[str, str]]:
     return out
 
 
+def sanitize_korean_terms(text: str) -> str:
+    if not text:
+        return text
+    replacements = [
+        ("젬니(Gemini)", "제미나이(Gemini)"),
+        ("제미니(Gemini)", "제미나이(Gemini)"),
+        ("젬니", "제미나이"),
+        ("제미니", "제미나이"),
+        ("오픈에이아이", "OpenAI"),
+        ("컴퓨터 유사용", "컴퓨터 제어"),
+        ("컴퓨터 유즈", "컴퓨터 제어"),
+    ]
+    for old, new in replacements:
+        text = text.replace(old, new)
+    return text
+
+
+def sanitize_event(ev: dict[str, Any]) -> dict[str, Any]:
+    for key in ("koreanTitle", "oneLineImpact", "comparisonContext", "whyItMatters", "verificationNote"):
+        if isinstance(ev.get(key), str):
+            ev[key] = sanitize_korean_terms(ev[key])
+    if isinstance(ev.get("threeLineSummary"), list):
+        ev["threeLineSummary"] = [sanitize_korean_terms(str(x)) for x in ev["threeLineSummary"]]
+    if isinstance(ev.get("keyMetrics"), list):
+        for m in ev["keyMetrics"]:
+            for k in ("label", "value", "detail"):
+                if isinstance(m.get(k), str):
+                    m[k] = sanitize_korean_terms(m[k])
+    return ev
+
+
 def parse_verdicts(raw_text: str, clusters: list[dict[str, Any]]) -> list[dict[str, Any]]:
     valid_cats = {"frontier_model", "scientific_breakthrough", "dev_open_source", "industry_policy", "hardware_robotics"}
     out = []
@@ -585,7 +622,7 @@ def parse_verdicts(raw_text: str, clusters: list[dict[str, Any]]) -> list[dict[s
             if m.get("label") and m.get("value")
         ]
         summary = [str(x) for x in (v.get("threeLineSummary") or [])[:3] if x] or [str(v.get("oneLineImpact", ""))]
-        out.append({
+        out.append(sanitize_event({
             "id": c["clusterKey"],
             "tier": tier,
             "magnitude": round(mag, 1),
@@ -606,7 +643,7 @@ def parse_verdicts(raw_text: str, clusters: list[dict[str, Any]]) -> list[dict[s
             "isHidden": False,
             "isSimulated": False,
             "judgedByLLM": True,
-        })
+        }))
     return out
 
 
@@ -771,7 +808,7 @@ def main() -> int:
             warnings.append(f"국내 트랙 오류: {exc}")
             print(f"Korea/X track warning: {exc}", file=sys.stderr)
 
-    final_events = merge_events(existing_events, new_events)
+    final_events = [sanitize_event(e) for e in merge_events(existing_events, new_events)]
 
     payload = {
         "schemaVersion": 1,
