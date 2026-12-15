@@ -1,10 +1,63 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15T23:28:11Z",
+  "updatedAt": "2026-12-15T23:29:34Z",
   "sourceCount": 16,
   "model": "gemini-3.5-flash-lite",
   "warning": null,
   "events": [
+    {
+      "id": "computer-free-gemini-mac-use",
+      "tier": "A",
+      "magnitude": 8.1,
+      "category": "frontier_model",
+      "koreanTitle": "구글, macOS용 젬니(Gemini) 컴퓨터 제어 기능 무료 전면 개방",
+      "originalTitle": "Gemini’s computer use is now free on Mac",
+      "oneLineImpact": "미국·한국 등 개인 계정 대상 macOS 젬니 앱 컴퓨터 제어 기능 무료 제공 시작",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "무료 전면 개방",
+          "detail": "기존 AI Plus·Pro·Ultra 구독자 전용에서 개인 구글 계정으로 확대"
+        },
+        {
+          "label": "성능 · 비주얼",
+          "value": "실시간 배경 화면 미리보기 지원",
+          "detail": "PDF 스펙 추출, 웹폼 작성, 배치 사진 편집 등 반복 작업 자동 수행"
+        },
+        {
+          "label": "핵심 연동",
+          "value": "애플 기본 앱 연동 추가",
+          "detail": "Mail, Notes, Reminders, Calendar, Messages 앱 직접 연결 지원"
+        }
+      ],
+      "comparisonContext": "기존에는 유료 구독자 전용 기능이었으나 미국, 한국, 인도, 일본 등의 18세 이상 개인 구글 계정 사용자를 대상으로 무료 제공되기 시작했다. 오픈에이아이가 비디오 기반의 macOS 데스크톱 제어 모델 'Skydive'를 발표한 것과 맞물려, 소비자용 데스크톱 에이전트 경쟁이 본격화되고 있다. 윈도우 버전 역시 새로운 연동 기능이 순차 도입 중이다.",
+      "threeLineSummary": [
+        "macOS 젬니 앱 내 컴퓨터 제어(Computer Use) 기능이 무료로 전환됨",
+        "미국, 한국, 인도, 일본 등의 18세 이상 개인 구글 계정 사용자 대상 지원",
+        "Apple Mail, Notes, Calendar 등 기본 앱과의 직접 연동 및 실시간 채팅 프리뷰 제공"
+      ],
+      "whyItMatters": "별도의 유료 구독 없이도 맥(Mac) 환경에서 일상적인 반복 업무를 AI 에이전트에 무료로 오프로드할 수 있게 되어 데스크톱 AI 접근성이 대폭 향상되었습니다.",
+      "verificationNote": "The Verge 및 Global AI Breaking 복수 매체 보도를 통해 공식 확인됨",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+          "authority": "major_tech_press"
+        },
+        {
+          "name": "Global AI Breaking",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWWtRT2JuUzFUYlZvWDh6U2VYUmstbFVYTTBlS0FDb2w1THZ5MWtEdGNma29lMUZNSVNNVjEwcWNTeW1Fb2ROT2NSeWRxVXhQSGZHT1VrYWpmZkRTTE55NDJwMmo2VVJ5NS1uYVpvYkxHcUxHUkVFRHRLYzQ5VUJ2R2kwb3ItSUdiN2RBeEFab1NVRXNrZF8tU3BMUQ?oc=5",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-15T23:20:39Z",
+      "discoveredAt": "2026-12-15T23:29:28Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
     {
       "id": "dynamic-machine-programming-weird",
       "tier": "A",
@@ -249,6 +302,11 @@
           "authority": "community_spike",
           "name": "Hacker News",
           "url": "https://api-docs.deepseek.com/zh-cn/updates/"
+        },
+        {
+          "name": "GeekNews",
+          "url": "https://news.hada.io/topic?id=39052&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "authority": "community_spike"
         }
       ],
       "threeLineSummary": [
