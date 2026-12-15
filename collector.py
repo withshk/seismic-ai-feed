@@ -726,9 +726,15 @@ def main() -> int:
     korean_ids = {"gnews-kr-ai", "aitimes-kr", "geeknews-kr", "x-korea-ai"}
     korea_bucket = [c for c in new_clusters if c["primary"]["sourceId"] in korean_ids]
     x_global_bucket = [c for c in new_clusters if c["primary"]["sourceId"] == "x-global-ai"]
-    global_bucket = [c for c in new_clusters if c["primary"]["sourceId"] not in korean_ids and c["primary"]["sourceId"] != "x-global-ai"]
+    official_bucket = [c for c in new_clusters if c["primary"]["authority"] == "official_lab" and c["primary"]["sourceId"] not in korean_ids]
+    press_hn_bucket = [
+        c for c in new_clusters
+        if c["primary"]["sourceId"] not in korean_ids
+        and c["primary"]["sourceId"] != "x-global-ai"
+        and c["primary"]["authority"] != "official_lab"
+    ]
 
-    global_sel = global_bucket[:12] + x_global_bucket[:5]
+    global_sel = official_bucket[:7] + press_hn_bucket[:6] + x_global_bucket[:4]
     korea_sel = korea_bucket[:8]
     to_enrich = global_sel + korea_sel
 
