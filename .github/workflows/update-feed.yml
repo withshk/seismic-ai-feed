@@ -1,0 +1,46 @@
+name: Update Seismic AI Cloud Feed
+
+on:
+  schedule:
+    # Runs 24/7 every 30 minutes even when the user's MacBook is asleep
+    - cron: "*/30 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: seismic-ai-feed-update
+  cancel-in-progress: false
+
+jobs:
+  update-feed:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout feed repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run Seismic AI Collector & Gemini Judge
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: gemini-3.5-flash-lite
+          FEED_PATH: feed.json
+        run: python3 collector.py
+
+      - name: Commit and push updated feed.json
+        run: |
+          git config user.name "Seismic AI Bot"
+          git config user.email "seismic-ai-bot@users.noreply.github.com"
+          git add feed.json
+          if git diff --cached --quiet; then
+            echo "No changes to feed.json"
+          else
+            git commit -m "chore: update AI seismic feed ($(date -u +'%Y-%m-%d %H:%M UTC'))"
+            git push
+          fi

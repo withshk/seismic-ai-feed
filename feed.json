@@ -1,0 +1,375 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-15T23:17:21Z",
+  "sourceCount": 17,
+  "model": "gemini-3.5-flash-lite",
+  "warning": null,
+  "events": [
+    {
+      "category": "industry_policy",
+      "comparisonContext": "기존 유료 글로벌 AI(ChatGPT, Claude 등)와 달리 별도의 구독료 없이 전 국민이 무료로 이용할 수 있으며, 스마트폰 앱뿐만 아니라 전화, 문자, 카카오톡, IPTV 등 기존에 익숙한 통신·메신저 수단을 통해 접근성을 극대화했다. SKT '에이닷올'은 앱 설치 없이 1532-1000 번호로 전화나 문자를 보내 공공 증명서 79종 발급과 대리 전화 걸기 기능을 제공한다. 다만 출시 첫날 접속 오류와 답변 지연 등 초기 인프라 부하 문제가 발생하여 안정성 확보가 과제로 남았다.",
+      "discoveredAt": "2026-12-15T05:56:35Z",
+      "hasOfficialSource": false,
+      "id": "geeknews-tv로도-국민-모두의-무료-문자",
+      "isHidden": false,
+      "isRead": false,
+      "isSimulated": false,
+      "judgedByLLM": true,
+      "keyMetrics": [
+        {
+          "detail": "ChatGPT Plus(월 $20) 등 유료 글로벌 모델 대비 비용 부담 없음",
+          "label": "가격 · 플랜",
+          "value": "전 국민 무료 (구독료 0원)"
+        },
+        {
+          "detail": "SKT A.X K2, 카카오 Kanana, LG EXAONE 등 연동",
+          "label": "성능 · 벤치마크",
+          "value": "국내 독자 AI 파운데이션 모델 활용"
+        },
+        {
+          "detail": "앱 설치나 회원가입 없이 음성·문자로 공공증명서 발급 및 예약 가능",
+          "label": "핵심 변화",
+          "value": "전화(1532-1000) 및 카톡·TV 연동"
+        }
+      ],
+      "koreanTitle": "정부 주도 전 국민 무료 AI '모두의 AI(모두아이)' 출시",
+      "magnitude": 9.2,
+      "oneLineImpact": "별도 구독료 없음 · 전화·문자·카톡으로 즉시 접근",
+      "originalTitle": "전 국민 무료 AI 서비스 ‘모두의 AI’ 출시 - 전화, 문자, 카카오톡, TV로도 이용 - GeekNews",
+      "publishedAt": "2026-12-15T06:06:02Z",
+      "sources": [
+        {
+          "authority": "major_tech_press",
+          "name": "국내 AI 속보",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9HVWFFUmhYN1FGUjA4V0xISkFvMWtZdkpwdW5TdElyTldBTWN6ZFdBaUx1MVdkVjN6LVNkR3A3TENPQ1dVSFJvS2JyZw?oc=5"
+        },
+        {
+          "authority": "community_spike",
+          "name": "GeekNews",
+          "url": "https://news.hada.io/topic?id=39035&utm_source=geeknews&utm_medium=rss&utm_campaign=news"
+        },
+        {
+          "authority": "major_tech_press",
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218421"
+        }
+      ],
+      "threeLineSummary": [
+        "과기정통부와 SKT·카카오·KT가 협력하여 전 국민 무료 AI 서비스 3종(에이닷올, 톡톡박사, 이음큐브) 동시 출시",
+        "SKT 에이닷올은 앱 없이 전화(1532-1000) 및 문자로 공공 증명서 79종 발급 및 일정 조율·전화 대신 걸기 지원",
+        "출시 첫날 이용자 폭증으로 인한 로그인 및 검색 지연 등 접속 오류 속출, 인프라 안정화 필요"
+      ],
+      "tier": "S",
+      "verificationNote": "GeekNews 및 다수의 국내 언론 보도를 통해 교차 검증된 공식 서비스 출시 건",
+      "whyItMatters": "일반 대중이 별도의 유료 구독이나 복잡한 앱 설치 없이 전화와 카카오톡만으로 고성능 국내 AI 서비스를 실생활에 즉시 활용할 수 있는 국가적 전환점이다."
+    },
+    {
+      "category": "dev_open_source",
+      "comparisonContext": "DeepSeek의 신규 오픈 모델 'DeepSeek-V4.1-Flash-20261214 (Max)'가 Code Arena의 WebDev 부문에서 1701점을 기록하며 1위에 올랐습니다. 이는 종전 1위였던 Kimi K3.1 Pro (Max)보다 19점 높은 수치입니다. 개발자 커뮤니티에서 오픈라우터 등을 통해 뛰어난 가성비와 코딩 성능으로 큰 호평을 받고 있습니다.",
+      "discoveredAt": "2026-12-15T05:56:33Z",
+      "hasOfficialSource": false,
+      "id": "1701-19-above-arena-big-code",
+      "isHidden": false,
+      "isRead": false,
+      "isSimulated": false,
+      "judgedByLLM": true,
+      "keyMetrics": [
+        {
+          "detail": "이전 버전 대비 압도적인 가성비(Bang for buck) 제공",
+          "label": "가격 · 플랜",
+          "value": "API 및 오픈 라우터 제공"
+        },
+        {
+          "detail": "이전 1위인 Kimi K3.1 Pro(Max) 대비 +19점 경신",
+          "label": "성능 · 벤치마크",
+          "value": "Code Arena: WebDev 1701점"
+        },
+        {
+          "detail": "오픈소스/오픈웨이트 진영의 새로운 코딩 벤치마크 SOTA 달성",
+          "label": "핵심 변화",
+          "value": "웹 개발 및 코딩 에이전트 성능 극대화"
+        }
+      ],
+      "koreanTitle": "DeepSeek-V4.1-Flash (Max), 웹 코딩 아레나 1위 등극",
+      "magnitude": 8.5,
+      "oneLineImpact": "Code Arena WebDev 1701점 기록 · Kimi K3.1 Pro 제치고 오픈소스 1위",
+      "originalTitle": "Big news: DeepSeek-V4.1-Flash-20261214 (Max) by @deepseek_ai is the new #1 open model in the Code Arena: WebDev with 1701 pts! This is +19 pts above the previous #1, Kimi K3.1 Pro (Max), making @deepseek_ai the new #1 open source lab! Overall - X",
+      "publishedAt": "2026-12-15T00:30:04Z",
+      "sources": [
+        {
+          "authority": "x_social",
+          "name": "X (글로벌 AI)",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0zdmtHYk9rRnd6OHRzLVYzX19jaDZDM0NDSlVhQzdTdGNIcVd4YlVtNU5DLXZmSVB6SkM5djMzVm1rQ0diWjRzZzB1Y3otbllKLURoSHhUT1JHdw?oc=5"
+        },
+        {
+          "authority": "community_spike",
+          "name": "Hacker News",
+          "url": "https://api-docs.deepseek.com/zh-cn/updates/"
+        }
+      ],
+      "threeLineSummary": [
+        "Code Arena WebDev 부문 1701점으로 오픈소스 모델 중 독보적 1위 달성",
+        "종전 최고 기록인 Kimi K3.1 Pro (Max)의 점수를 19점 경신",
+        "오픈라우터 및 클로드 코드 연동 환경에서 뛰어난 비용 대비 성능 입증"
+      ],
+      "tier": "S",
+      "verificationNote": "글로벌 개발자 커뮤니티(Hacker News 및 X) 교차 검증 완료",
+      "whyItMatters": "오픈웨이트·오픈소스 진영이 프론티어 클로즈드 모델을 위협하는 수준의 압도적인 웹 코딩 및 에이전트 성능을 다시 한번 입증했습니다."
+    },
+    {
+      "category": "frontier_model",
+      "comparisonContext": "기존 ChatGPT의 제한적인 컴퓨터 사용 기능과 비교해 속도가 10배 이상 빨라졌으며, 화면 위에 직접 그래픽 오버레이와 시각 자료를 그려가며 작업할 수 있다. 현재는 macOS 데스크톱 앱의 Pro 및 Business Premium 사용자 전용으로 출시되었으며, 유럽 경제 지역과 영국, 스위스는 제외되었고 Windows 버전은 추후 출시 예정이다.",
+      "discoveredAt": "2026-12-15T06:02:11Z",
+      "hasOfficialSource": true,
+      "id": "meet-skydive",
+      "isHidden": false,
+      "isRead": false,
+      "isSimulated": false,
+      "judgedByLLM": true,
+      "keyMetrics": [
+        {
+          "detail": "macOS 데스크톱 앱 내 무료/유료 플랜 연동 (현재 EEA, UK, 스위스 제외)",
+          "label": "가격 · 플랜",
+          "value": "Pro 및 Business Premium"
+        },
+        {
+          "detail": "GPT-6 모델 패밀리의 컴퓨터 사용 속도·정확도 발전 적용",
+          "label": "성능 · 벤치마크",
+          "value": "기존 대비 10배 이상 향상된 속도"
+        },
+        {
+          "detail": "데스크톱 앱 상에서 클릭·타이핑·앱 탐색을 음성과 텍스트로 실시간 지휘 가능",
+          "label": "핵심 변화",
+          "value": "실시간 화면 제어 및 음성 명령"
+        }
+      ],
+      "koreanTitle": "OpenAI, 컴퓨터 직접 제어 데스크톱 인터페이스 'Skydive' 전격 공개",
+      "magnitude": 8.1,
+      "oneLineImpact": "기존 ChatGPT 컴퓨터 사용 대비 10배 이상 빨라진 실시간 데스크톱 제어 제공",
+      "originalTitle": "Meet Skydive",
+      "publishedAt": "2026-12-14T18:00:00Z",
+      "sources": [
+        {
+          "authority": "official_lab",
+          "name": "OpenAI",
+          "url": "https://openai.com/index/meet-skydive"
+        },
+        {
+          "authority": "x_social",
+          "name": "X (글로벌 AI)",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9FNEREWlgxT0E3OGVqQ0N2YVA4dDQwTHZ3RnFxOFRnWmdMODM5TVRMbV9VYlZnc3pDMF96RXZRdWNMR1N4ZHZNaGxfcVpXZVBUcHlCSTNfLW5nbkZORWMxYVZfVkdsMjQ?oc=5"
+        }
+      ],
+      "threeLineSummary": [
+        "ChatGPT macOS 데스크톱 앱을 통해 말이나 글로 컴퓨터를 실시간 제어하는 'Skydive' 출시",
+        "기존 컴퓨터 사용 기능 대비 10배 이상 빠른 속도로 앱 탐색, 타이핑, 클릭 등 수행",
+        "Pro 사용자(EEA·UK·스위스 제외) 및 Business Premium 사용자 대상 우선 적용"
+      ],
+      "tier": "A",
+      "verificationNote": "OpenAI 공식 블로그 발표 내용으로 높은 신뢰도를 가집니다.",
+      "whyItMatters": "개발자와 일반 사용자가 복잡한 수동 작업을 음성이나 텍스트 명령만으로 10배 빠르게 처리할 수 있는 에이전트 인터페이스의 새로운 기준을 제시합니다."
+    },
+    {
+      "category": "frontier_model",
+      "comparisonContext": "OpenAI의 차세대 플래그십 모델인 GPT-6.3 Astra는 이전 세대 및 주요 경쟁 모델(Claude Fable 5.2, Gemini 4 Neon) 대비 코딩과 프로페셔널 업무 벤치마크에서 우위를 점했습니다. 특히 Terminal-Bench 4.1에서 Fable 5.2의 1/10 수준에 불과한 태스크당 비용($4.40 vs $49.98)으로 더 높은 점수(67.3%)를 달성했습니다. ChatGPT Plus, Pro, Business 사용자를 대상으로 사용량을 3배 확대하여 접근성을 높였습니다.",
+      "discoveredAt": "2026-12-15T05:56:33Z",
+      "hasOfficialSource": true,
+      "id": "astra-gpt-6.3",
+      "isHidden": false,
+      "isRead": false,
+      "isSimulated": false,
+      "judgedByLLM": true,
+      "keyMetrics": [
+        {
+          "detail": "Claude Opus 5.5($24.93) 및 Fable 5.2($17.93) 대비 비용 절감",
+          "label": "가격 · 플랜",
+          "value": "Professional 71.7%($15.94)"
+        },
+        {
+          "detail": "Gemini 4 Neon(61.2%) 및 Claude Fable 5.2(65.8%) 추월",
+          "label": "성능 · 벤치마크",
+          "value": "Terminal-Bench 4.1 67.3%"
+        },
+        {
+          "detail": "Vals Code Migration 89.6%, Harvey Legal Agent 17.5% 기록",
+          "label": "핵심 변화",
+          "value": "에이전틱 코딩 및 법률·금융 추론 강화"
+        }
+      ],
+      "koreanTitle": "OpenAI 플래그십 'GPT-6.3 Astra' 정식 출시",
+      "magnitude": 9.5,
+      "oneLineImpact": "Terminal-Bench 67.3% 기록 · Fable 5.2 대비 비용 1/10 수준",
+      "originalTitle": "Introducing GPT‑6.3 Astra",
+      "publishedAt": "2026-12-11T19:00:00Z",
+      "sources": [
+        {
+          "authority": "official_lab",
+          "name": "OpenAI",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra"
+        },
+        {
+          "authority": "community_spike",
+          "name": "Hacker News",
+          "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/"
+        },
+        {
+          "authority": "major_tech_press",
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218422"
+        }
+      ],
+      "threeLineSummary": [
+        "Terminal-Bench 4.1 67.3% 기록, Claude Fable 5.2 및 Gemini 4 Neon 제압",
+        "태스크당 수행 비용을 경쟁 모델 대비 최대 1/10 수준으로 대폭 절감",
+        "ChatGPT Plus, Pro, Business 유저 대상 사용량 3배 상향 제공"
+      ],
+      "tier": "S",
+      "verificationNote": "OpenAI 공식 출시 문서 및 크로스 벤치마크 데이터 기반 검증 완료",
+      "whyItMatters": "고성능 에이전틱 코딩과 복잡한 전문 업무를 압도적인 가성비로 처리할 수 있어, 기업 및 개발자의 AI 인프라 비용 부담을 획기적으로 낮춰줄 전환점이 될 것입니다."
+    },
+    {
+      "category": "dev_open_source",
+      "comparisonContext": "모질라는 수십 년간 보안을 강화해 온 파이어폭스 코드베이스에 GPT-6 Cyber 기반의 에이전틱 워크플로우를 적용했습니다. 파이썬 래퍼와 기존 퍼징 도구를 결합하여 불과 3주 만에 17개의 고위험 취약점을 포함한 146개의 버그를 찾아냈습니다. 이는 2025년 대비 보안 프로그램의 취약점 발견 및 수정 효율을 약 8배 끌어올린 수치입니다.",
+      "discoveredAt": "2026-12-15T05:56:33Z",
+      "hasOfficialSource": true,
+      "id": "146-bugs-cyber-find-firefox-gpt-6",
+      "isHidden": false,
+      "isRead": false,
+      "isSimulated": false,
+      "judgedByLLM": true,
+      "keyMetrics": [
+        {
+          "detail": "OpenAI Codex SDK 및 Daybreak 기반 API 파이프라인 활용",
+          "label": "가격 · 플랜",
+          "value": "엔터프라이즈 전용"
+        },
+        {
+          "detail": "2026년 전체 보안 프로그램 대비 발견·수정 건수 약 8배 증가",
+          "label": "성능 · 벤치마크",
+          "value": "3주간 146건 버그 검출"
+        },
+        {
+          "detail": "코드 스캔부터 재현 가능한 테스트 케이스 및 패치 제안까지 자동화",
+          "label": "핵심 변화",
+          "value": "퍼징 도구와 결합된 자율 취약점 검증"
+        }
+      ],
+      "koreanTitle": "모질라, GPT-6 Cyber로 파이어폭스 버그 146건 포착",
+      "magnitude": 8.1,
+      "oneLineImpact": "3주간 에이전틱 워크플로우로 고위험 취약점 17건 포함 총 146건 발견",
+      "originalTitle": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "publishedAt": "2026-12-11T00:00:00Z",
+      "sources": [
+        {
+          "authority": "official_lab",
+          "name": "OpenAI",
+          "url": "https://openai.com/business/customer-stories/mozilla-firefox-security"
+        }
+      ],
+      "threeLineSummary": [
+        "파이어폭스 최신 코드 대상 3주간 라이브 테스트로 총 146개 버그 검출",
+        "이 중 17건은 즉각적인 패치가 필요한 고위험(High-severity) 취약점",
+        "Codex SDK와 기존 퍼징 도구를 엮은 파이프라인으로 보안 효율 8배 향상"
+      ],
+      "tier": "A",
+      "verificationNote": "OpenAI 공식 기업 사례 발표 및 모질라 엔지니어 성과 기반",
+      "whyItMatters": "AI 모델이 단순한 코드 생성을 넘어 대규모 레거시 소프트웨어의 보안 취약점을 자율 진단하고 수정하는 실무 에이전트의 강력한 유효성을 증명했습니다."
+    },
+    {
+      "category": "industry_policy",
+      "comparisonContext": "Hugging Face는 기존에 사용되던 취약한 SHA-1 RSA 서명(ssh-rsa)을 전면 거부하고, OpenSSH 7.2 이상(SHA-2) 및 하이브리드 포스트 퀀텀 키 교환(mlkem768x25519-sha256)을 도입했다. 최근 빅테크 기업들의 연이은 포스트 퀀텀 암호화 전환 기조와 발맞추어 개발자 인프라 레벨에서 양자 보안을 선제적으로 구현한 핵심 사례다.",
+      "discoveredAt": "2026-12-15T06:02:11Z",
+      "hasOfficialSource": true,
+      "id": "hub-post-quantum-ssh",
+      "isHidden": false,
+      "isRead": false,
+      "isSimulated": false,
+      "judgedByLLM": true,
+      "keyMetrics": [
+        {
+          "detail": "Hugging Face Hub (Git over SSH, Spaces, Jobs) 인프라 보안 업그레이드",
+          "label": "가격 · 플랜",
+          "value": "전체 사용자 무료 적용"
+        },
+        {
+          "detail": "mlkem768x25519-sha256 및 ssh-mldsa44-ed25519 키 지원",
+          "label": "성능 · 벤치마크",
+          "value": "하이브리드 포스트 퀀텀 키 교환"
+        },
+        {
+          "detail": "구형 클라이언트 보안 취약점 차단 및 차세대 양자 암호화 체계 선제 도입",
+          "label": "핵심 변화",
+          "value": "SHA-1 RSA 서명 차단 및 양자 내성 보안"
+        }
+      ],
+      "koreanTitle": "Hugging Face, Git over SSH 및 허브 인프라 양자 암호화 도입",
+      "magnitude": 7.2,
+      "oneLineImpact": "하이브리드 포스트 퀀텀 키 교환(mlkem768x25519-sha256) 및 SHA-1 RSA 서명 전면 거부",
+      "originalTitle": "Post-quantum SSH on the Hub",
+      "publishedAt": "2026-12-08T00:00:00Z",
+      "sources": [
+        {
+          "authority": "official_lab",
+          "name": "Hugging Face",
+          "url": "https://huggingface.co/blog/ssh-post-quantum"
+        }
+      ],
+      "threeLineSummary": [
+        "Hugging Face Hub의 Git over SSH, Spaces, Jobs 호스트 키에 포스트 퀀텀 암호화 적용",
+        "보안성이 취약한 SHA-1 RSA 서명(ssh-rsa) 연결을 전면 차단하고 SHA-2 및 하이브리드 키 강제",
+        "AWS, Anthropic, Google 등 빅테크 공동 성명과 맥을 같이하는 선제적 양자 보안 전환"
+      ],
+      "tier": "A",
+      "verificationNote": "Hugging Face 공식 엔지니어링 블로그 공지로 확실한 팩트입니다.",
+      "whyItMatters": "AI 모델과 데이터셋을 호스팅하는 핵심 플랫폼이 양자 컴퓨팅 위협에 대비한 포스트 퀀텀 보안 체계로 전환됨에 따라, 개발자들은 SSH 설정 및 클라이언트 버전을 점검해야 합니다."
+    },
+    {
+      "category": "industry_policy",
+      "comparisonContext": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, Oracle 등 전 세계 AI 및 빅테크 주역들이 미국 정부의 NIST 포스트 양자 암호(PQC) 표준 가이드라인에 발맞춰 조기 마이그레이션을 촉구하는 공동 성명을 발표했습니다. 기존의 RSA 및 타원곡선 암호 체계가 양자 컴퓨터 등장으로 무력화될 위험에 대비하여, 산업계가 수면 아래서 긴밀하게 표준 전환을 조율하고 있음을 보여주는 역사적인 보안 마일스톤입니다.",
+      "discoveredAt": "2026-12-15T07:33:41Z",
+      "hasOfficialSource": true,
+      "id": "cryptography-joint-post-quantum-statement-transition",
+      "isHidden": false,
+      "isRead": false,
+      "isSimulated": false,
+      "judgedByLLM": true,
+      "keyMetrics": [
+        {
+          "detail": "글로벌 IT 인프라 전반의 암호화 체계 전면 개편 작업 진행",
+          "label": "가격 · 플랜",
+          "value": "해당 없음 (인프라 보안 표준)"
+        },
+        {
+          "detail": "NIST가 제정한 포스트 양자 암호(PQC) 알고리즘으로의 전면 전환 가속화",
+          "label": "성능 · 벤치마크",
+          "value": "RSA 및 기존 타원곡선 암호화 대체"
+        },
+        {
+          "detail": "미국 정부 가이드라인에 맞춰 빅테크 기업들이 동시다발적 보안 마이그레이션 착수",
+          "label": "핵심 변화",
+          "value": "산업계 전반의 양자 보안 방어벽 구축"
+        }
+      ],
+      "koreanTitle": "글로벌 빅테크 9개사, 포스트 양자 암호(PQC) 전환 공동 성명 발표",
+      "magnitude": 7.5,
+      "oneLineImpact": "Amazon·Anthropic·Apple·Google·Meta·Microsoft·OpenAI 등 NIST PQC 표준 조기 마이그레이션 촉구",
+      "originalTitle": "Joint statement on transition to post-quantum cryptography",
+      "publishedAt": "2026-12-02T00:00:00Z",
+      "sources": [
+        {
+          "authority": "official_lab",
+          "name": "Anthropic",
+          "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography"
+        }
+      ],
+      "threeLineSummary": [
+        "AI 및 빅테크 9개사가 연합하여 미국 NIST 포스트 양자 암호(PQC) 표준으로의 조기 전환 공식 지지 선언",
+        "기존의 신뢰받던 RSA 및 엘립틱 커브 암호화 체계에서 양자 내성 암호 체계로의 전면 마이그레이션 추진",
+        "클라우드flare 등 주요 보안 책임자들은 이를 단순 권고가 아닌 시급하고 중대한 위협 대응으로 평가"
+      ],
+      "tier": "A",
+      "verificationNote": "Anthropic 공식 블로그 및 글로벌 빅테크 기업들의 공식 공동 성명을 통해 교차 검증되었습니다.",
+      "whyItMatters": "AI 모델의 보안성과 직결되는 인프라 기저의 암호 체계가 대전환을 맞이하고 있습니다. 전사 보안 인프라를 다루는 엔지니어와 CISO는 양자 암호화 마이그레이션 로드맵을 즉시 점검해야 합니다."
+    }
+  ]
+}
