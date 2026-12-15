@@ -46,8 +46,8 @@ SOURCES = [
     # 4. Research & Community
     {"id": "arxiv-cs-ai-cl", "name": "arXiv AI/CL", "url": "https://export.arxiv.org/api/query?search_query=cat:cs.AI+OR+cat:cs.CL&start=0&max_results=15&sortBy=submittedDate&sortOrder=descending", "authority": "research_paper", "kind": "rss"},
     {"id": "hn-frontpage", "name": "Hacker News", "url": "https://hn.algolia.com/api/v1/search?tags=front_page&hitsPerPage=40", "authority": "community_spike", "kind": "hn"},
-    # 5. Global Tech Press
-    {"id": "gnews-en-ai", "name": "Global AI Breaking", "url": "https://news.google.com/rss/search?q=(OpenAI+OR+Anthropic+OR+DeepMind+OR+xAI+OR+DeepSeek+OR+Mistral)+(launch+OR+release+OR+model+OR+breakthrough)+when:3d&hl=en-US&gl=US&ceid=US:en", "authority": "major_tech_press", "kind": "rss"},
+    # 5. Global Tech Press & Breakthroughs
+    {"id": "gnews-en-ai", "name": "Global AI Breaking", "url": "https://news.google.com/rss/search?q=(OpenAI+OR+Anthropic+OR+DeepMind+OR+Gemini+OR+Claude+OR+xAI+OR+DeepSeek)+(launch+OR+release+OR+solves+OR+conjecture+OR+breakthrough+OR+free+OR+model)+when:2d&hl=en-US&gl=US&ceid=US:en", "authority": "major_tech_press", "kind": "rss"},
     {"id": "mit-tr-ai", "name": "MIT Tech Review", "url": "https://www.technologyreview.com/topic/artificial-intelligence/feed", "authority": "major_tech_press", "kind": "rss"},
     {"id": "theverge-ai", "name": "The Verge AI", "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml", "authority": "major_tech_press", "kind": "rss"},
     {"id": "techcrunch-ai", "name": "TechCrunch AI", "url": "https://techcrunch.com/category/artificial-intelligence/feed/", "authority": "major_tech_press", "kind": "rss"},
@@ -291,8 +291,20 @@ def fetch_source(source: dict[str, Any]) -> tuple[str, list[dict[str, Any]], str
                     "publishedAt": pub,
                     "communityPoints": None,
                 })
-            items.sort(key=lambda x: x["publishedAt"], reverse=True)
-            items = items[:18]
+            if "news.google.com" in source["url"]:
+                # Preserve Google's relevance-ranked top 25 AND top 10 newest so major breaking news isn't pushed out
+                top_relevant = items[:25]
+                newest = sorted(items, key=lambda x: x["publishedAt"], reverse=True)[:10]
+                seen_ids = set()
+                combined = []
+                for it in top_relevant + newest:
+                    if it["id"] not in seen_ids:
+                        seen_ids.add(it["id"])
+                        combined.append(it)
+                items = combined
+            else:
+                items.sort(key=lambda x: x["publishedAt"], reverse=True)
+                items = items[:18]
         return source["name"], items, None
     except Exception as exc:
         return source["name"], [], str(exc)
@@ -716,7 +728,7 @@ def main() -> int:
     x_global_bucket = [c for c in new_clusters if c["primary"]["sourceId"] == "x-global-ai"]
     global_bucket = [c for c in new_clusters if c["primary"]["sourceId"] not in korean_ids and c["primary"]["sourceId"] != "x-global-ai"]
 
-    global_sel = global_bucket[:10] + x_global_bucket[:4]
+    global_sel = global_bucket[:12] + x_global_bucket[:5]
     korea_sel = korea_bucket[:8]
     to_enrich = global_sel + korea_sel
 
