@@ -1,10 +1,58 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15T23:27:01Z",
-  "sourceCount": 17,
+  "updatedAt": "2026-12-15T23:28:11Z",
+  "sourceCount": 16,
   "model": "gemini-3.5-flash-lite",
   "warning": null,
   "events": [
+    {
+      "id": "dynamic-machine-programming-weird",
+      "tier": "A",
+      "magnitude": 7.8,
+      "category": "dev_open_source",
+      "koreanTitle": "OpenAI, 동적 페이로드 조정 'Dynamic Weird Machine' 공개",
+      "originalTitle": "Dynamic Weird Machine Programming",
+      "oneLineImpact": "GPT-6 Cyber, 기존 실패하던 NGINX HTTP/2 취약점 공격을 모든 시도에서 원격 코드 실행(RCE) 성공",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "OpenAI 내부 연구 보안 도구",
+          "detail": "공격 표면 평가 및 방어 전략 수립을 위한 연구 결과 공유"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "NGINX 취약점 100% 성공",
+          "detail": "기존 수동 익스플로잇이 트래픽 변화 및 힙 레이아웃 문제로 실패하던 환경에서 코드 실행 달성"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "런타임 타겟 상태 동적 맞춤화",
+          "detail": "고정된 익스플로잇 대신 AI가 메모리 노출 상태를 분석해 페이로드를 실시간 변경"
+        }
+      ],
+      "comparisonContext": "기존에는 취약점 하나당 수주에서 수개월 간의 전문가 시간이 소요되었으며, 대상 시스템의 환경 차이로 인해 익스플로잇이 쉽게 무력화되었습니다. 그러나 GPT-6 Cyber 기반의 동적 프로그래밍 기법은 실시간 힙 메모리 상태를 모델이 직접 피드백 받아 페이로드를 재작성하므로 방어 체계의 허점을 완전히 뒤흔듭니다. 보안 팀은 이제 AI 기반의 고도화된 공격 가능성을 전제하고 취약점 우선순위를 재조정해야 합니다.",
+      "threeLineSummary": [
+        "GPT-6 Cyber가 NGINX HTTP/2 취약점에서 100% 코드 실행 성공",
+        "실시간 노출된 힙 메모리를 분석해 페이로드를 동적으로 수정하는 신기법 적용",
+        "과거 수개월이 걸리던 익스플로잇 제작 및 환경 적응 과정을 AI가 실시간 자동화"
+      ],
+      "whyItMatters": "보안 엔지니어들이 기존에 '악용하기 어렵다'고 판단했던 취약점들이 AI로 인해 훨씬 신뢰성 높게 뚫릴 수 있음을 입증했습니다. 방어 측은 패치 우선순위 평가 방식을 전면 수정해야 합니다.",
+      "verificationNote": "OpenAI 공식 리서치 블로그 및 보안 엔지니어 발표로 교차 검증됨.",
+      "hasOfficialSource": true,
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/dynamic-weird-machine-programming",
+          "authority": "official_lab"
+        }
+      ],
+      "publishedAt": "2026-12-15T18:00:00Z",
+      "discoveredAt": "2026-12-15T23:28:10Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
     {
       "id": "building-domain-adapted-foundation-robust-tabular",
       "tier": "A",
@@ -110,6 +158,54 @@
       "tier": "S",
       "verificationNote": "GeekNews 및 다수의 국내 언론 보도를 통해 교차 검증된 공식 서비스 출시 건",
       "whyItMatters": "일반 대중이 별도의 유료 구독이나 복잡한 앱 설치 없이 전화와 카카오톡만으로 고성능 국내 AI 서비스를 실생활에 즉시 활용할 수 있는 국가적 전환점이다."
+    },
+    {
+      "id": "accelerating.-between-companies.-gap-so-use",
+      "tier": "A",
+      "magnitude": 8.1,
+      "category": "industry_policy",
+      "koreanTitle": "오픈에이아이, 2026 기업용 AI 격차 및 에이전트 토큰 급증 발표",
+      "originalTitle": "AI use is accelerating. So is the gap between companies.",
+      "oneLineImpact": "기업 내 에이전트 토큰 비중 76%로 급증, 프론티어 기업은 일반 기업 대비 AI 사용량 8.1배 격차",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "ChatGPT Work 및 Codex",
+          "detail": "기업 고객용 'Sign in with ChatGPT' 벤치마크 비교 기능 신규 제공"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "에이전트 토큰 점유율 76%",
+          "detail": "불과 6개월 전 38%에서 2배 급증 (1년 전은 단 3% 수준)"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "다중 에이전트 협업 일반화",
+          "detail": "Asana 등 선도 기업에서 수년 걸릴 코딩 마이그레이션을 2주 만에 완료"
+        }
+      ],
+      "comparisonContext": "일반 기업(미디언 기준)이 지난 1년간 AI 사용량을 두 배 이상 늘렸음에도 불구하고, 상위 10% 프론티어 기업과의 격차는 5월 4.9배에서 11월 8.1배로 오히려 크게 벌어졌습니다. 특히 제조업(82%), 금융·보험(62%) 등 전 산업에서 웹 탐색 및 소프트웨어 조작이 가능한 에이전트가 전체 출력 토큰의 과반을 차지하며 단순 챗봇 단계를 넘어섰습니다.",
+      "threeLineSummary": [
+        "상위 10% 프론티어 기업과 일반 기업 간 AI 사용량 격차가 8.1배로 심화",
+        "전체 기업 출력 토큰 중 에이전트 기반 제품이 차지하는 비중이 76%로 폭증",
+        "Asana 등은 다중 Codex 에이전트를 동원해 5년짜리 레거시 마이그레이션을 2주 만에 완수"
+      ],
+      "whyItMatters": "기업 내 AI 활용이 단순 코드 제안이나 질의응답을 넘어, 여러 에이전트가 병렬로 복잡한 엔지니어링 작업을 수행하는 본격적인 자동화 단계로 진입했음을 보여줍니다.",
+      "verificationNote": "OpenAI 공식 기업 동향 보고서 데이터를 기반으로 작성됨.",
+      "hasOfficialSource": true,
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/enterprise-ai-in-2027",
+          "authority": "official_lab"
+        }
+      ],
+      "publishedAt": "2026-12-15T06:00:00Z",
+      "discoveredAt": "2026-12-15T23:28:10Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
     },
     {
       "category": "dev_open_source",
