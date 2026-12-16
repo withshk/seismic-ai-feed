@@ -2,8 +2,8 @@ name: Update Seismic AI Cloud Feed
 
 on:
   schedule:
-    # Off-peak minutes (:11, :41) avoid GitHub Actions :00/:30 thundering-herd drops
-    - cron: "11,41 * * * *"
+    # Hourly off-peak minute (:23) for reliable GitHub Actions scheduling
+    - cron: "23 * * * *"
   workflow_dispatch:
 
 permissions:
