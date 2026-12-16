@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T12:20:33Z",
-  "sourceCount": 18,
+  "updatedAt": "2026-12-16T12:48:11Z",
+  "sourceCount": 17,
   "model": "gemini-flash-lite-latest",
-  "warning": "글로벌 트랙 오류: Expecting ',' delimiter: line 65 column 6 (char 2484)",
+  "warning": null,
   "events": [
     {
       "id": "gpt-6-공격-기존-방식-변경-사이버",
@@ -96,6 +96,54 @@
       ],
       "publishedAt": "2026-12-16T16:55:00Z",
       "discoveredAt": "2026-12-16T12:20:33Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "10-81-93-ct-fails-full-radiologists",
+      "tier": "A",
+      "magnitude": 8.0,
+      "category": "frontier_model",
+      "koreanTitle": "의료 AI의 한계: 8개 프론티어 모델, 전체 CT 판독의 81~93% 실패",
+      "originalTitle": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
+      "oneLineImpact": "좁은 체크리스트형 진단은 뛰어나지만 전체 CT 판독 벤치마크(RadAIBench)에서 81~93% 오답률 기록",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "독립 공개 벤치마크 RadAIBench",
+          "detail": "8개 프론티어 및 의료 특화 모델 대상 블라인드 테스트"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "사지 X선 골절 90% 검출, 전체 CT 81~93% 실패",
+          "detail": "단순 Yes/No 체크리스트와 종합 임상 보고서 간의 엄청난 성능 격차 확인"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "의료 AI 환상(Illusion) 실태 폭로",
+          "detail": "비임상 질문이나 국소적 소견에는 강하지만 복잡한 실전 영상 판독에는 여전히 역부족"
+        }
+      ],
+      "comparisonContext": "제프리 힌턴의 '방사선과 의사 양성을 중단하라'는 발언 이후 10년이 흘렀지만, 실전 임상 현장에서 프론티어 AI 모델들은 여전히 복잡한 종합 CT 판독에서 큰 약점을 보이고 있습니다. 사지 골절이나 흉수 같은 국소적 단답형 체크리스트에서는 90%에 달하는 높은 정확도를 보였으나, 70쌍의 흉부 및 복부 CT를 활용한 RadAIBench 테스트에서는 81~93%가 실제 방사선과 전문의의 종합 판독 기준을 충족하지 못했습니다. 이는 미세 조정되지 않은 범용 LLM을 의료 현장에 무작정 도입할 때 발생하는 위험성을 명확히 보여줍니다.",
+      "threeLineSummary": [
+        "방사선 전문의가 구축한 공개 벤치마크 RadAIBench를 통해 8개 프론티어 AI 모델 성능 검증",
+        "X선 골절이나 단순 흉수 등 좁은 범위의 체크리스트형 진단에서는 90% 정확도 기록",
+        "실제 응급실 및 복잡한 전체 CT 판독 보고서 테스트에서는 81~93%의 높은 실패율을 노출"
+      ],
+      "whyItMatters": "언론 헤드라인의 과장된 'AI 의사 우수' 보도와 달리, 실제 임상 현장에서 AI가 지닌 한계와 신중한 접근의 필요성을 구체적인 수치로 증명했습니다.",
+      "verificationNote": "Hacker News 상위 랭크 및 현직 전문의의 독자 벤치마크 결과, 신뢰도 높음",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
+          "authority": "community_spike"
+        }
+      ],
+      "publishedAt": "2026-12-16T11:02:32Z",
+      "discoveredAt": "2026-12-16T12:48:04Z",
       "isRead": false,
       "isHidden": false,
       "isSimulated": false,
@@ -698,6 +746,54 @@
       "judgedByLLM": true
     },
     {
+      "id": "cheap-couldn-until-without-work",
+      "tier": "B",
+      "magnitude": 7.0,
+      "category": "industry_policy",
+      "koreanTitle": "AI 구독료는 그대로인데… 토큰 사용량 제한으로 업무 효율 저하 논란",
+      "originalTitle": "AI was cheap until we couldn't work without it",
+      "oneLineImpact": "동일한 월 20달러 요금제에도 불구하고 사용량 제한이 엄격해져 실제 작업 처리량이 급감",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "월 20달러 기본 / 최고급 설정 분당 최대 20달러",
+          "detail": "고급 AI 어시스턴트 사용 시 추가 비용 및 엄격한 주간/시간별 제한 적용"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "5시간 사용 제한 도달 사례 속출",
+          "detail": "학업과 업무를 병행할 경우 토큰 할당량이 조기에 소진되어 작업 중단 발생"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "숨겨진 사용량 제한(Rate Limit) 강화",
+          "detail": "명목상 구독료는 동일하나 실질적으로 쓸 수 있는 고성능 AI 연산량은 크게 줄어듦"
+        }
+      ],
+      "comparisonContext": "2022년 말 ChatGPT 출시 당시의 무료 체험 및 초기 월 20달러 플러스 플랜에 비해, 2026년 현재의 AI 서비스들은 고도화된 연산량으로 인해 토큰 소비가 극심해졌습니다. 사용자는 월 구독료가 같더라도 이전보다 훨씬 적은 작업량에서 사용 제한에 걸리게 되며, 초고속 최고급 설정은 분당 최대 20달러에 달하는 추가 비용 구조를 형성하고 있습니다. 이는 벤더 종속성(Vendor Lock-in)과 오픈소스 모델로의 전환 필요성을 자극하는 주요 요인으로 작용하고 있습니다.",
+      "threeLineSummary": [
+        "ThePricer 조사 결과 주요 4대 AI 서비스의 구체적인 주간 토큰 할당량이 비공개로 유지됨",
+        "월 20달러 요금제 유지에도 불구하고 고성능 기능 사용 시 5시간 만에 한도 초과 사례 발생",
+        "개발자 커뮤니티에서는 벤더 종속성을 피하기 위한 로컬 오픈소스 모델 활용의 필요성이 급증"
+      ],
+      "whyItMatters": "AI 기술 고도화에 따른 연산 비용 급증이 일반 소비자들의 실질적 체감 효용과 가성비를 어떻게 떨어뜨리고 있는지 보여주는 중요한 경제적 지표입니다.",
+      "verificationNote": "Hacker News 토론 및 가격 조사 리포트 기반, 신뢰도 높음",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
+          "authority": "community_spike"
+        }
+      ],
+      "publishedAt": "2026-12-15T21:57:34Z",
+      "discoveredAt": "2026-12-16T12:48:04Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
       "id": "co-production-evolving-generation-lyria-music",
       "tier": "A",
       "magnitude": 7.7,
@@ -1092,6 +1188,54 @@
       "judgedByLLM": true
     },
     {
+      "id": "clear-lets-low-risk-meesho-pull-requests",
+      "tier": "A",
+      "magnitude": 8.1,
+      "category": "dev_open_source",
+      "koreanTitle": "Meesho, GPT-6.1 Sol 기반 코드 리뷰 시스템으로 풀 리퀘스트 자동 승인",
+      "originalTitle": "How Meesho lets AI clear low-risk pull requests",
+      "oneLineImpact": "GPT-6.1 Sol 및 Codex SDK를 활용해 저위험 코드 리뷰를 완전 자동화하고 복잡한 버그를 사전에 차단",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "OpenAI API 및 Codex SDK 연동",
+          "detail": "이커머스 스타트업 환경에 맞춘 엔터프라이즈 API 비용 효율성 제고"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "전역 서비스 영향도 추적 검증",
+          "detail": "단순 코드 줄바꿈을 넘어 주변 서비스 연계 에러까지 다중 에이전트로 정밀 분석"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "mReview 자동화 도구 도입",
+          "detail": "인간 개발자가 놓치기 쉬운 보안 이슈 및 성능 저하 요인을 선제적으로 탐지 및 차단"
+        }
+      ],
+      "comparisonContext": "기존의 단순 정적 분석 도구나 단일 LLM 코드 검토 방식과 달리, mReview는 여러 에이전트가 협업하여 변경된 코드뿐만 아니라 해당 코드를 호출하는 주변 서비스의 영향도까지 추적합니다. 거짓 경보와 실제 버그를 구분하는 검증 에이전트를 별도로 두어 개발자의 신뢰도를 높였습니다. 다만, 복잡한 비즈니스 로직 변화에 대해서는 여전히 인간 엔지니어의 최종 검토가 필수적입니다.",
+      "threeLineSummary": [
+        "인도 이커머스 Meesho가 GPT-6.1 Sol과 Codex SDK 기반의 mReview 시스템 도입",
+        "복수의 에이전트가 각각 로직 오류, 보안 취약점, 성능 저하 요인을 분할하여 정밀 검사",
+        "개발자들의 실제 코멘트 수용률을 신뢰도 지표로 삼아 저위험 풀 리퀘스트를 안전하게 자동 승인"
+      ],
+      "whyItMatters": "AI가 작성하고 검토하는 코드가 늘어나는 시점에서, 단순 문법 검사를 넘어 서비스 간 의존성까지 고려한 실전 자동 코드 리뷰 시스템의 모범 사례를 제시합니다.",
+      "verificationNote": "OpenAI 공식 블로그 및 개발자 인터뷰 기반, 신뢰도 높음",
+      "hasOfficialSource": true,
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+          "authority": "official_lab"
+        }
+      ],
+      "publishedAt": "2026-12-15T08:00:00Z",
+      "discoveredAt": "2026-12-16T12:48:04Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
       "category": "industry_policy",
       "comparisonContext": "기존 유료 글로벌 AI(ChatGPT, Claude 등)와 달리 별도의 구독료 없이 전 국민이 무료로 이용할 수 있으며, 스마트폰 앱뿐만 아니라 전화, 문자, 카카오톡, IPTV 등 기존에 익숙한 통신·메신저 수단을 통해 접근성을 극대화했다. SKT '에이닷올'은 앱 설치 없이 1532-1000 번호로 전화나 문자를 보내 공공 증명서 79종 발급과 대리 전화 걸기 기능을 제공한다. 다만 출시 첫날 접속 오류와 답변 지연 등 초기 인프라 부하 문제가 발생하여 안정성 확보가 과제로 남았다.",
       "discoveredAt": "2026-12-15T05:56:35Z",
@@ -1254,6 +1398,102 @@
       "tier": "S",
       "verificationNote": "글로벌 개발자 커뮤니티(Hacker News 및 X) 교차 검증 완료",
       "whyItMatters": "오픈웨이트·오픈소스 진영이 프론티어 클로즈드 모델을 위협하는 수준의 압도적인 웹 코딩 및 에이전트 성능을 다시 한번 입증했습니다."
+    },
+    {
+      "id": "claude-deceptive-disrupting-operation-recruitment-russia",
+      "tier": "B",
+      "magnitude": 6.8,
+      "category": "industry_policy",
+      "koreanTitle": "앤트로픽·오픈AI·메타, 러시아의 우크라이나전 용병 위장 모집 작전 차단",
+      "originalTitle": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
+      "oneLineImpact": "소프트웨어 회사로 위장한 모스크바 조직이 Claude 등을 악용해 취약국 구직자를 기만하려던 네트워크 적발",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "플랫폼 악용 방지 보안 시스템 공동 대응",
+          "detail": "앤트로픽, 오픈AI, 메타의 위협 인텔리전스 팀 공조 조사"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "3.5개월간 활동한 계정 12개 이상 및 52인 조직 적발",
+          "detail": "짐바브웨, 콩고민주공화국, 에콰도르 등 저소득국 구직자 타겟팅"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "AI 기반 글로벌 기만적 채용 작전 무력화",
+          "detail": "비전투 요원(운전기사, 배관공 등)으로 위장해 러시아군 입대를 유도하던 수법 차단"
+        }
+      ],
+      "comparisonContext": "이번 사건은 단일 플랫폼의 보안 탐지를 넘어 앤트로픽, OpenAI, 메타 등 주요 AI 및 소셜 플랫폼 기업들이 합동으로 위협 인텔리전스를 공유하여 글로벌 기만 작전을 분쇄한 모범 사례입니다. 모스크바에 등록된 위장 소프트웨어 회사가 52명의 인력을 동원해 경제적으로 취약한 개발도상국 구직자들을 대상으로 Claude 등 프론티어 AI를 활용해 정교한 스피어 피싱 및 채용 사기를 벌였습니다. 각사는 유사 사기 패턴을 조기에 감지하고 차단하기 위해 세부 운영 데이터를 전격 공개했습니다.",
+      "threeLineSummary": [
+        "앤트로픽 자동 시스템이 사용 정책을 위반한 계정을 포착한 후 심층 조사 착수",
+        "러시아군 용병 모집을 위한 위장 법인이 아프리카 및 남미의 저소득국 구직자 대상 공작 수행",
+        "앤트로픽, OpenAI, 메타가 긴밀히 공조하여 악성 계정 네트워크를 동시에 차단하고 리포트 공개"
+      ],
+      "whyItMatters": "프론티어 AI 모델이 지정학적 분쟁 속에서 사이버 심리전이나 기만적 인력 채용 수단으로 악용될 위험을 방지하기 위한 빅테크 간 공조의 중요성을 보여줍니다.",
+      "verificationNote": "Anthropic 공식 보안 블로그 발표 내용, 신뢰도 높음",
+      "hasOfficialSource": true,
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+          "authority": "official_lab"
+        }
+      ],
+      "publishedAt": "2026-12-15T00:00:00Z",
+      "discoveredAt": "2026-12-16T12:48:04Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "companies-embedding-evaluators-frontier-independent-policy",
+      "tier": "B",
+      "magnitude": 6.5,
+      "category": "industry_policy",
+      "koreanTitle": "앤트로픽, 프론티어 AI 기업 내 독립 외부 평가자(IVO) 의무화 정책 제안",
+      "originalTitle": "Policy principles for embedding independent evaluators in frontier AI companies",
+      "oneLineImpact": "기업 자체 검증을 넘어 내부 보안 직원 수준의 접근권을 가진 독립 평가 기관의 법제화 촉구",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "프론티어 AI 안전성 검증을 위한 7대 원칙 발표",
+          "detail": "정부와 독립 기구의 상시 현장 접근성 보장 추진"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "METR 팀의 앤트로픽 내부 임베디드 평가 적용 중",
+          "detail": "극단적 위험(Catastrophic Risks) 사전 차단을 위한 실증적 데이터 확보"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "기업 독점적 안전 검증 체계의 한계 돌파",
+          "detail": "정부와 규제 기관이 투명하게 검증할 수 있는 법적 가드라인 마련 요구"
+        }
+      ],
+      "comparisonContext": "현재 전 세계에서 소수의 프론티어 AI 모델 개발사만이 존재하며, 정부는 이들이 위험을 제대로 통제하고 있는지 외부에서 직접 관측하기 어려운 한계가 있습니다. 앤트로픽은 지난 6월과 9월의 정책 프레임워크 제안에 이어, 실제 METR 같은 독립 평가 조직(IVO) 소속 전문가들이 기업 내부 사원과 유사한 수준의 권한으로 모델을 상시 검증하는 '임베디드 평가(Embedded Evaluation)' 원칙 7가지를 발표했습니다. 영업 비밀과 보안을 유지하면서도 사회적 신뢰를 확보하기 위한 2027년 입법 추진을 목표로 하고 있습니다.",
+      "threeLineSummary": [
+        "앤트로픽이 프론티어 모델의 치명적 위험을 감시하기 위한 7대 독립 평가 정책 원칙 공개",
+        "개발사의 자체 주장에만 의존하지 않고 독립된 외부 검증 조직(IVO)의 사내 밀착 평가 의무화",
+        "정부의 가시성 확보와 투명성 제고를 위해 2027년 관련 법제화 통과 강력 촉구"
+      ],
+      "whyItMatters": "초거대 AI 모델의 안전성 검증을 민간 기업의 자율에만 맡기지 않고, 제도권 내의 독립된 외부 감시망과 결합하려는 중요한 정책적 전환점입니다.",
+      "verificationNote": "Anthropic 공식 정책 블로그 발표 내용, 신뢰도 높음",
+      "hasOfficialSource": true,
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+          "authority": "official_lab"
+        }
+      ],
+      "publishedAt": "2026-12-15T00:00:00Z",
+      "discoveredAt": "2026-12-16T12:48:04Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
     },
     {
       "category": "frontier_model",
