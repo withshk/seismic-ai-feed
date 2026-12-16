@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T16:49:19Z",
+  "updatedAt": "2026-12-16T17:19:39Z",
   "sourceCount": 18,
   "model": "gemini-flash-lite-latest",
-  "warning": null,
+  "warning": "글로벌 트랙 오류: Expecting ',' delimiter: line 99 column 6 (char 3680)",
   "events": [
     {
       "id": "구글-맥용-무료-유즈-제공...한국도-제미나이",
