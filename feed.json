@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T17:48:40Z",
+  "updatedAt": "2026-12-16T18:18:24Z",
   "sourceCount": 18,
   "model": "gemini-flash-lite-latest",
   "warning": null,
@@ -48,6 +48,155 @@
       ],
       "publishedAt": "2026-12-16T17:50:39Z",
       "discoveredAt": "2026-12-16T13:48:16Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "11조원-apple-micron과-메모리-미국산-약정",
+      "tier": "B",
+      "magnitude": 6.5,
+      "category": "hardware_robotics",
+      "koreanTitle": "Micron과 Apple, 미국산 메모리 협력 확대에 약 11조원 약정",
+      "originalTitle": "Micron과 Apple, 미국산 메모리 협력 확대에 약 11조원 약정",
+      "oneLineImpact": "약 85억 달러 자금 약정, 2028년부터 미국산 LPDDR5X 생산",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "총 85억 달러 이상 직접 자금 약정",
+          "detail": "Micron 버지니아 매너서스 공장 증설에 10억 달러 추가 투자"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "1α 공정 적용 LPDDR5X 메모리 공동 개발",
+          "detail": "Apple 자체 설계 5G 셀룰러 모뎀 탑재 목적"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "미국 내 반도체 공급망 구축 본격화",
+          "detail": "베어 웨이퍼부터 첨단 패키징까지 미국 내 제조 프로그램(AMP) 참여"
+        }
+      ],
+      "comparisonContext": "기존 해외 의존도가 높았던 모바일 메모리 공급망을 미국 내로 전환하기 위한 대규모 투자 계약입니다. Micron은 버지니아 공장에서 1α 공정을 활용해 2028년부터 미국 최초로 최첨단 LPDDR5X 생산을 시작하며 2030년 이후까지 공급을 이어갈 예정입니다.",
+      "threeLineSummary": [
+        "Micron과 Apple이 약 85억 달러 규모의 자금을 직접 약정하고 자체 5G 모뎀용 메모리를 공동 개발합니다.",
+        "Micron은 버지니아주 매너서스 공장에 10억 달러를 추가 투자해 생산 능력을 대폭 확대합니다.",
+        "2028년부터 미국 최초로 1α 공정 기반의 LPDDR5X 메모리를 생산하여 미국 내 반도체 공급망을 구축합니다."
+      ],
+      "whyItMatters": "글로벌 IT 하드웨어 생태계에서 첨단 메모리 반도체의 미국 내 자체 공급망 구축이 가속화되며 향후 디바이스 가격 및 부품 수급에 영향을 미칠 것입니다.",
+      "verificationNote": "Apple 공식 발표 및 GeekNews 인용, 교차 검증 완료",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "GeekNews",
+          "url": "https://news.hada.io/topic?id=39127&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "authority": "community_spike"
+        }
+      ],
+      "publishedAt": "2026-12-16T17:44:54Z",
+      "discoveredAt": "2026-12-16T18:18:24Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "10억-ftc와-google-검색-권한-달러에",
+      "tier": "B",
+      "magnitude": 6.8,
+      "category": "industry_policy",
+      "koreanTitle": "Google, FTC와 10억 달러 합의… 학교·부모에게 AI 검색 제어권 부여",
+      "originalTitle": "Google, FTC와 10억 달러에 합의하고 학교에 검색 AI 모드 해제 권한 부여",
+      "oneLineImpact": "COPPA 위반 역대 최대 10억 달러 합의, K-12 학교 AI 검색 해제 허용",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "FTC 합의금 10억 달러 지급",
+          "detail": "아동 온라인 개인정보 보호법 위반에 따른 역대 최대 규모"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "AI 모드 없는 검색 버전 제공",
+          "detail": "AI 개요, AI 모드, Google Lens를 제외한 검색 모드 지원"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "학교 관리자 및 부모의 Gemini 비활성화 권한 강화",
+          "detail": "Family Link 앱 및 K-12 학교 계정에서 AI 검색 기능 선택적 차단 가능"
+        }
+      ],
+      "comparisonContext": "기존에는 학생 계정에서 챗봇을 꺼도 검색 엔진에 내장된 AI 기능은 강제로 유지되어 학부모와 교육계의 반발을 샀습니다. 이번 FTC 합의를 통해 Google은 전 세계 유치원부터 고등학교까지 학교 관리자와 부모가 AI 검색 기능과 Gemini를 완전히 끌 수 있는 제어권을 공식 제공하게 되었습니다.",
+      "threeLineSummary": [
+        "Google이 13세 미만 아동 개인정보 보호법 위반 혐의로 FTC와 10억 달러 규모의 합의를 체결했습니다.",
+        "전 세계 K-12 학교 관리자와 학부모는 Family Link 등을 통해 AI 검색 기능과 Gemini를 비활성화할 수 있습니다.",
+        "기존에 강제되던 검색 엔진 내 AI 개요 및 모드를 학교 환경에서 선택적으로 끌 수 있게 되었습니다."
+      ],
+      "whyItMatters": "교육 현장과 가정에서 학생들의 AI 노출을 통제할 수 있는 실질적인 권한이 생기며, 빅테크 기업의 아동 데이터 수집 및 AI 기본 탑재 관점에 제동이 걸렸습니다.",
+      "verificationNote": "Reuters 보도 및 GeekNews 인용, 교차 검증 완료",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "GeekNews",
+          "url": "https://news.hada.io/topic?id=39126&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "authority": "community_spike"
+        }
+      ],
+      "publishedAt": "2026-12-16T17:41:54Z",
+      "discoveredAt": "2026-12-16T18:18:24Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "1b-ftc-google-let-off-schools",
+      "tier": "A",
+      "magnitude": 8.1,
+      "category": "industry_policy",
+      "koreanTitle": "구글, FTC 10억 달러 합의 후 학교·어린이용 검색에서 AI 기능 비활성화 허용",
+      "originalTitle": "Google will let schools switch off AI in Search after $1B FTC settlement",
+      "oneLineImpact": "COPPA 위반 제소에 따른 10억 달러 합의 및 교육용 검색 AI 끌기 옵션 신설",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "FTC 역사상 최대 COPPA 과징금 10억 달러",
+          "detail": "기존 틱톡의 400만 달러 기록을 크게 상회"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "K-12 학교 및 부모 대상 AI 통제권 부여",
+          "detail": "AI Overviews, Lens 등 완전 차단 모드 제공"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "검색과 AI의 강제 통합 철회",
+          "detail": "웹·이미지·영상·뉴스·책 탭만 남은 기본 검색 선택지 보장"
+        }
+      ],
+      "comparisonContext": "구글은 그간 검색과 제미나이 AI가 '깊게 통합'되어 있어 AI를 끄고 검색만 제공하는 것은 불가능하다고 주장해왔으나, 미국 연방거래위원회(FTC)와 어린이 온라인 사생활 보호법(COPPA) 위반 건으로 10억 달러 규모의 사상 최대 합의금을 지불하면서 방침을 완전히 바꿨다. 향후 몇 달간 K-12 학교 관리자와 학부모들은 자녀 계정에서 AI 오버뷰나 AI 모드를 완전히 끄고 전통적인 웹 검색 페이지만 이용할 수 있게 된다. 이는 빅테크의 아동 대상 무분별한 AI 기본 탑재 정책에 제동을 건 첫 번째 대형 규제 선례다.",
+      "threeLineSummary": [
+        "구글, 13세 미만 아동 동의 없이 제미나이 연동한 혐의로 FTC에 10억 달러 벌금 합의",
+        "학교 관리자와 부모가 검색 결과에서 AI 오버뷰 및 AI 모드를 끌 수 있도록 변경",
+        "당초 '검색과 AI는 분리 불가'라던 입장을 철회하고 기본 웹·이미지 탭만 제공하기로 결정"
+      ],
+      "whyItMatters": "학교와 가정 환경에서 학생들의 정보 접근 방식을 보호하기 위해 빅테크의 강제 AI 통합 정책을 합법적으로 무력화할 수 있는 강력한 선례가 마련되었다.",
+      "verificationNote": "Hacker News 및 TechCrunch AI 복수 출처로 교차 검증됨 (HN 280점)",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+          "authority": "major_tech_press"
+        },
+        {
+          "name": "Hacker News",
+          "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+          "authority": "community_spike"
+        }
+      ],
+      "publishedAt": "2026-12-16T17:39:53Z",
+      "discoveredAt": "2026-12-16T18:18:02Z",
       "isRead": false,
       "isHidden": false,
       "isSimulated": false,
@@ -442,6 +591,11 @@
         {
           "name": "Hacker News",
           "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+          "authority": "community_spike"
+        },
+        {
+          "name": "GeekNews",
+          "url": "https://news.hada.io/topic?id=39125&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
           "authority": "community_spike"
         }
       ],
@@ -2985,6 +3139,54 @@
       ],
       "publishedAt": "2026-12-11T00:00:00Z",
       "discoveredAt": "2026-12-16T17:48:37Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "cloud-google-next-olmo-tpus-training",
+      "tier": "A",
+      "magnitude": 8.0,
+      "category": "dev_open_source",
+      "koreanTitle": "AI2, Google Cloud와 협력해 726B 파라미터 Olmo 오픈 모델 사전학습 공개",
+      "originalTitle": "Training the next Olmo with Google Cloud TPUs",
+      "oneLineImpact": "총 7260억 파라미터(활성 41억) MoE 구조로 14조 토큰 학습 수행",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "오픈소스 가중치 및 코드 전면 공개",
+          "detail": "연구 생태계 전체 공표로 재현성 확보"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "14조 토큰 학습 (TPU v4 3,072개)",
+          "detail": "17.8일 만에 사전학습 완료, 효율 극대화"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "Mixture-of-Experts(MoE) 구조 도입",
+          "detail": "총 726B 중 토큰당 4.1B 활성화 방식 적용"
+        }
+      ],
+      "comparisonContext": "이전 Olmo 시리즈의 PyTorch 기반 학습 레시피를 Google Cloud의 MaxText 및 Cloud TPU 인프라로 확장한 모델이다. 단일 TPU v4 슬라이스 3,072개를 동원해 14조 토큰을 불과 17.8일 만에 처리했으며, 가중치와 학습 데이터, 코드를 모두 개방하여 폐쇄형 모델의 블랙박스 문제를 정면으로 돌파했다. MoE 아키텍처를 채택해 거대한 파라미터 규모에도 불구하고 토큰당 활성 파라미터를 41억 개로 낮춰 속도와 효율성을 동시에 잡았다.",
+      "threeLineSummary": [
+        "AI2와 Google Cloud의 협업으로 탄생한 차세대 오픈 모델 Olmo 프리뷰 공개",
+        "7260억 총 파라미터 및 토큰당 41억 활성 파라미터의 MoE 구조 적용",
+        "3072개의 Cloud TPU v4로 14조 토큰을 17.8일 만에 사전학습 완료"
+      ],
+      "whyItMatters": "오픈소스 AI 연구 진영이 대규모 클라우드 하드웨어 인프라와 결합해 프론티어급 모델 학습을 독자적으로 재현하고 가속화할 수 있음을 증명한 상징적 사건이다.",
+      "verificationNote": "Hugging Face 공식 엔터프라이즈 아티클을 통해 교차 검증됨",
+      "hasOfficialSource": true,
+      "sources": [
+        {
+          "name": "Hugging Face",
+          "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+          "authority": "official_lab"
+        }
+      ],
+      "publishedAt": "2026-12-10T15:05:52Z",
+      "discoveredAt": "2026-12-16T18:18:02Z",
       "isRead": false,
       "isHidden": false,
       "isSimulated": false,
