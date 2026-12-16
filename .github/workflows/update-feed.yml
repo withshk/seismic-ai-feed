@@ -29,7 +29,7 @@ jobs:
       - name: Run Seismic AI Collector & Gemini Judge
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          GEMINI_MODEL: gemini-3.5-flash-lite
+          GEMINI_MODEL: gemini-flash-lite-latest
           FEED_PATH: feed.json
         run: python3 collector.py
 

@@ -25,7 +25,7 @@ from datetime import datetime, timedelta, timezone
 from typing import Any
 
 USER_AGENT = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Safari/605.1.15"
-GEMINI_MODEL = os.environ.get("GEMINI_MODEL", "gemini-3.5-flash-lite").strip() or "gemini-3.5-flash-lite"
+GEMINI_MODEL = os.environ.get("GEMINI_MODEL", "gemini-flash-lite-latest").strip() or "gemini-flash-lite-latest"
 FEED_PATH = os.environ.get("FEED_PATH", "feed.json")
 
 SOURCES = [
@@ -520,8 +520,9 @@ def build_prompt(clusters: list[dict[str, Any]], enriched: dict[str, dict[str, s
 
 GEMINI_FALLBACK_MODELS = [
     GEMINI_MODEL,
-    "gemini-3.1-flash-lite",
-    "gemini-3-flash-preview",
+    "gemini-3.6-flash",
+    "gemini-3.5-flash",
+    "gemini-3.5-flash-lite",
 ]
 
 
