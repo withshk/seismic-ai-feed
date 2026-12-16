@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T22:18:01Z",
-  "sourceCount": 18,
+  "updatedAt": "2026-12-16T22:47:57Z",
+  "sourceCount": 17,
   "model": "gemini-flash-lite-latest",
   "warning": null,
   "events": [
@@ -101,6 +101,54 @@
       ],
       "publishedAt": "2026-12-17T05:48:04Z",
       "discoveredAt": "2026-12-16T21:18:02Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "1위-8개-공개-구글-벤치마크-보안",
+      "tier": "B",
+      "magnitude": 6.8,
+      "category": "frontier_model",
+      "koreanTitle": "구글, 보안 특화 AI '제미나이 티타늄' 공개",
+      "originalTitle": "구글, 보안 특화 AI '제미나이 티타늄' 공개…벤치마크 8개 부문 1위 - 전자신문",
+      "oneLineImpact": "구글이 글로벌 보안 벤치마크 8개 부문에서 1위를 차지한 최첨단 보안 특화 AI 모델을 전격 공개",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "기업용 엔터프라이즈",
+          "detail": "기존 제미나이 기업용 플랜 연동 및 보안 특화 API 제공"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "보안 벤치마크 8개 부문 1위",
+          "detail": "취약점 탐지 및 사이버 위협 대응 능력을 대폭 강화"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "AI 기반 사이버 방어 자동화",
+          "detail": "복잡한 시스템 취약점과 악성코드 분석 속도 및 정확도 향상"
+        }
+      ],
+      "comparisonContext": "기존 범용 모델 대비 사이버 보안 및 위협 분석에 특화되어 있어, 주요 보안 벤치마크 8개 부문에서 최고 성적을 기록했습니다. 기업 인프라의 실시간 방어와 취약점 탐지에서 기존 모델들보다 월등한 성능을 보여줍니다.",
+      "threeLineSummary": [
+        "구글이 사이버 보안 및 위협 분석에 특화된 신규 AI 모델 '제미나이 티타늄' 공개",
+        "주요 글로벌 보안 벤치마크 8개 부문에서 1위 달성",
+        "기업용 인프라의 취약점 자동 발굴 및 방어 체계 고도화"
+      ],
+      "whyItMatters": "사이버 보안 위협이 고도화되는 상황에서 기업들이 AI를 활용해 실시간으로 방어 체계를 구축할 수 있는 실질적인 대안을 제시합니다.",
+      "verificationNote": "국내 IT 미디어 보도 기반, 공식 상세 스펙 추가 확인 필요",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "국내 AI 속보",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1XcEdtSXF2NkZQV1FpaU5oUzRGWEJfU3RxOWNzWmQ3Y3hZZEtQbFN1WDg0OXZtNkZNWXF0QTJ4UXBPSFMzMlRwT0stNGFldw?oc=5",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-16T22:27:46Z",
+      "discoveredAt": "2026-12-16T22:47:57Z",
       "isRead": false,
       "isHidden": false,
       "isSimulated": false,
@@ -1352,6 +1400,59 @@
       "judgedByLLM": true
     },
     {
+      "id": "alternative-open-source-openai-opensky-skydive",
+      "tier": "A",
+      "magnitude": 8.1,
+      "category": "dev_open_source",
+      "koreanTitle": "오픈소스 데스크톱 제어 에이전트 'Opensky' 공개",
+      "originalTitle": "Opensky – Open-source alternative to OpenAI Skydive",
+      "oneLineImpact": "OpenAI Skydive의 강력한 오픈소스 대안으로 macOS·Windows·Linux를 음성과 텍스트로 제어",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "오프라인 무료 (MIT 라이선스)",
+          "detail": "Ollama 및 Whisper 활용 시 로컬 무료 구동 가능"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "단 이틀 만에 356개 커밋 달성",
+          "detail": "다수 기여자가 참여하여 2.7k Star를 기록한 고속 개발"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "멀티 OS 음성·텍스트 제어",
+          "detail": "ChatGPT, 제미나이 Live 및 로컬 모델 연동 지원"
+        }
+      ],
+      "comparisonContext": "OpenAI의 Skydive나 상용 데스크톱 제어 툴과 달리, Opensky는 완전히 오픈소스(MIT 라이선스)로 제공되어 macOS, Windows, Linux 전 운영체제를 아우른다. Ollama와 Whisper를 통해 클라우드 연결 없이 로컬에서 오프라인 구동이 가능하며, 챗GPT나 제미나이 Live API뿐만 아니라 오픈소스 모델까지 유연하게 선택할 수 있다. 다만 초기 버전인 만큼 실제 구동 속도와 복잡한 UI 제어 안정성 측면에서는 추가적인 검증이 필요하다.",
+      "threeLineSummary": [
+        "OpenAI Skydive의 대안으로 깃허브에 공개된 크로스플랫폼 데스크톱 제어 오픈소스 에이전트",
+        "macOS, Windows, Linux 지원하며 Ollama와 Whisper 결합 시 완전한 로컬 오프라인 구동 가능",
+        "공개 직후 단 이틀 만에 356개의 커밋과 2,700개 이상의 스타를 받으며 개발 생태계 주목 집중"
+      ],
+      "whyItMatters": "개발자와 파워 유저들이 프라이버시 침해 우려 없이 로컬 환경에서 음성과 텍스트로 PC를 완벽히 자동 제어할 수 있는 실질적인 오픈소스 기반을 제공한다.",
+      "verificationNote": "Hacker News 375pts 및 GitHub 공식 오픈소스 저장소 활동 내역 확인 완료",
+      "hasOfficialSource": true,
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://github.com/saadkamal/opensky",
+          "authority": "community_spike"
+        },
+        {
+          "name": "Google DeepMind",
+          "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+          "authority": "official_lab"
+        }
+      ],
+      "publishedAt": "2026-12-16T15:19:06Z",
+      "discoveredAt": "2026-12-16T22:17:57Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
       "id": "000-50-across-agent-agents-blocking",
       "tier": "B",
       "magnitude": 6.8,
@@ -1945,7 +2046,7 @@
     {
       "id": "kr-chatgpt-beats-insurance-lawyer-488",
       "tier": "A",
-      "magnitude": 7.9,
+      "magnitude": 8.0,
       "category": "industry_policy",
       "koreanTitle": "변호사 없이 ChatGPT로 '나 홀로 소송', 대형 보험사 상대로 1심 승소",
       "originalTitle": "[D리포트] AI가 '진짜 변호사' 상대로 '승'…\"돈 아까워서 써본 건데\" 충격 - SBS 뉴스",
@@ -1980,6 +2081,11 @@
         {
           "name": "SBS 뉴스 (YouTube)",
           "url": "https://youtu.be/qotBMRwyosg",
+          "authority": "major_tech_press"
+        },
+        {
+          "name": "국내 AI 실전·화제",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA3RmJXMld6aHZTUWlJRGYyd0JmT05wel9DQXhYQkEzUXNmQ1JhZ0dKTHZxTUZ3YnoyaUpwMnZlWDhoWW16b0NLLWlhdWd4eWJUUEtTR2VoRjllMGZSbDNORTEyZkxqejI2TzFzcEx4U3g4U2hyVTJyTTlyONIBe0FVX3lxTE90cFB0T3ZTUGEtS2Vzc2dFUlpneFpJNWZSRFNvMTd2dDRsR3Z0R054M0xpSHR3YVlHeGs5SmlxRjR5TU5vS1o2Q0E4RkhfeVdPUTBNdnE1dkRUMDlWNWZMckQ2TVZFYk5BYUFRNGFaLTVLbjFlemswZzRGSQ?oc=5",
           "authority": "major_tech_press"
         }
       ],
@@ -3018,54 +3124,6 @@
       ],
       "publishedAt": "2026-12-15T14:00:00Z",
       "discoveredAt": "2026-12-16T14:48:44Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "decision-frontier-gemini",
-      "tier": "B",
-      "magnitude": 6.5,
-      "category": "dev_open_source",
-      "koreanTitle": "오픈소스 데스크톱 제어 에이전트 'Opensky' 공개",
-      "originalTitle": "Gemini Decision 2: A frontier decision model",
-      "oneLineImpact": "OpenAI Skydive 등의 오픈소스 대안으로 macOS·Windows·Linux 지원",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "MIT 라이선스 무료 오픈소스",
-          "detail": "Ollama 및 Whisper 연동 시 완전 무료 오프라인 구동 가능"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "GitHub 스타 2,700개 돌파",
-          "detail": "수일 만에 356개 이상의 커밋 기록, 활발한 커뮤니티 개발 진행"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "음성과 텍스트로 데스크톱 제어",
-          "detail": "ChatGPT, Gemini Live 연동 또는 로컬 모델 기반 컴퓨터 제어 수행"
-        }
-      ],
-      "comparisonContext": "OpenAI Skydive의 독점적 구조에 대응하는 강력한 오픈소스 대안으로 주목받고 있다. macOS, Windows, Linux 전 운영체제를 아우르며, Ollama나 Whisper를 통해 클라우드 의존 없이 로컬 환경에서도 음성 및 텍스트 기반 데스크톱 자동화 작업을 수행할 수 있는 것이 가장 큰 차별점이다. 다만 초기 버전인 만큼 데모 영상 가속 여부나 복잡한 시스템 제어 안정성에 대해서는 지속적인 검증이 필요하다.",
-      "threeLineSummary": [
-        "OpenAI Skydive의 주요 오픈소스 대안으로 GitHub 스타 2,700개 기록",
-        "ChatGPT 및 Gemini Live 연동뿐만 아니라 Ollama와 Whisper를 통한 오프라인 구동 지원",
-        "macOS, Windows, Linux를 모두 지원하며 음성·텍스트 기반 데스크톱 자동화 구현"
-      ],
-      "whyItMatters": "비싼 클라우드 API나 독점 프로그램 없이도 로컬 환경에서 오픈소스 기반의 강력한 데스크톱 제어 에이전트를 구축할 수 있는 실질적인 대안을 제시합니다.",
-      "verificationNote": "GitHub 저장소(saadkamal/opensky) 및 Hacker News 개발자 커뮤니티 반응 교차 확인 완료",
-      "hasOfficialSource": true,
-      "sources": [
-        {
-          "name": "Google DeepMind",
-          "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
-          "authority": "official_lab"
-        }
-      ],
-      "publishedAt": "2026-12-15T09:55:26Z",
-      "discoveredAt": "2026-12-16T22:17:57Z",
       "isRead": false,
       "isHidden": false,
       "isSimulated": false,
