@@ -43,6 +43,7 @@ SOURCES = [
     {"id": "aitimes-kr", "name": "AI타임스", "url": "https://www.aitimes.com/rss/allArticle.xml", "authority": "major_tech_press", "kind": "rss"},
     {"id": "geeknews-kr", "name": "GeekNews", "url": "https://feeds.feedburner.com/geeknews-feed", "authority": "community_spike", "kind": "rss"},
     {"id": "gnews-kr-ai", "name": "국내 AI 속보", "url": "https://news.google.com/rss/search?q=(AI+OR+%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5)+(%EC%B6%9C%EC%8B%9C+OR+%EA%B3%B5%EA%B0%9C+OR+%EC%97%90%EC%9D%B4%EB%8B%B7%EC%98%AC+OR+%EB%AA%A8%EB%91%90%EC%9D%98+AI+OR+%ED%95%98%EC%9D%B4%ED%8D%BC%ED%81%B4%EB%A1%9C%EB%B0%94+OR+%EC%97%91%EC%82%AC%EC%9B%90+OR+%EC%B9%B4%EB%82%98%EB%82%98+OR+%EC%97%85%EC%8A%A4%ED%85%8C%EC%9D%B4%EC%A7%80)+when:3d&hl=ko&gl=KR&ceid=KR:ko", "authority": "major_tech_press", "kind": "rss"},
+    {"id": "gnews-kr-impact", "name": "국내 AI 실전·화제", "url": "https://news.google.com/rss/search?q=(AI+OR+%EC%B1%97GPT+OR+%ED%81%B4%EB%A1%9C%EB%93%9C+OR+%EC%A0%9C%EB%AF%B8%EB%82%98%EC%9D%B4)+(%EC%8A%B9%EC%86%8C+OR+%EB%B3%80%ED%98%B8%EC%82%AC+OR+%EC%9D%98%EC%82%AC+OR+%EC%B5%9C%EC%B4%88+OR+%EC%A6%9D%EB%AA%85+OR+%EB%82%9C%EC%A0%9C+OR+%EB%8C%80%EC%B2%B4+OR+%EC%8B%A4%EC%A0%84)+when:3d&hl=ko&gl=KR&ceid=KR:ko", "authority": "major_tech_press", "kind": "rss"},
     # 4. Research & Community
     {"id": "arxiv-cs-ai-cl", "name": "arXiv AI/CL", "url": "https://export.arxiv.org/api/query?search_query=cat:cs.AI+OR+cat:cs.CL&start=0&max_results=15&sortBy=submittedDate&sortOrder=descending", "authority": "research_paper", "kind": "rss"},
     {"id": "hn-frontpage", "name": "Hacker News", "url": "https://hn.algolia.com/api/v1/search?tags=front_page&hitsPerPage=40", "authority": "community_spike", "kind": "hn"},
@@ -434,10 +435,11 @@ def build_prompt(clusters: list[dict[str, Any]], enriched: dict[str, dict[str, s
 글로벌 프론티어 모델 출시, 과학·수학 난제 해결(예: 리만 가설, 빌의 추측 등), 오픈소스/코딩 에이전트 게임체인저, 대형 보안·연구 성과를 선별하세요."""
     else:
         track_guide = """[트랙: 국내 AI & X(한국) 심층 분석]
-한국의 주요 AI 모델·서비스 출시 및 대형 이슈(예: SKT 에이닷올, KT 이음큐브, 카카오 톡톡박사, 정부 '모두의 AI / 모두아이', 네이버 HyperCLOVA X, LG EXAONE, 업스테이지 Solar, 국산 AI 반도체·규제 등)를 포착하세요.
+한국의 주요 AI 모델·서비스 출시 및 대형 이슈(예: SKT 에이닷올, KT 이음큐브, 카카오 톡톡박사, 정부 '모두의 AI / 모두아이', 네이버 HyperCLOVA X, LG EXAONE, 업스테이지 Solar, 국산 AI 반도체·규제)뿐 아니라,
+**현실 세계에서 AI가 인간 전문직을 이기거나 사회적 충격을 준 실전 돌파구 사건**(예: 변호사 없이 ChatGPT로 대형 보험사 상대 소송 승소, AI 의료 진단/법률/금융 실전 최초 사례 등)도 적극 선별하세요.
 - 같은 사건에 대한 기사·X 포스트가 여러 개 있으면 가장 정보가 풍부한 대표 1건만 출력하고 중복은 DROP하세요.
-- 기존 유료 글로벌 AI(ChatGPT, Claude 등) 대비 가격(무료 등), 접근성(전화·문자·카톡 등), 성능·초기 반응·한계를 구체적으로 비교 설명하세요.
-- 일반인 X 밈/욕설/감상평 트윗과 주식/관련주 기사는 반드시 DROP하세요."""
+- 기존 유료 글로벌 AI(ChatGPT, Claude 등)나 기존 인간 전문가/비용 대비 어떤 실질적 차이가 났는지 구체적 수치로 비교 설명하세요.
+- 일반인 X 밈/욕설/단순 감상평 트윗과 주식/관련주 기사는 반드시 DROP하세요."""
 
     existing_note = ""
     if existing_titles:
@@ -480,7 +482,7 @@ def build_prompt(clusters: list[dict[str, Any]], enriched: dict[str, dict[str, s
 [등급 판정 기준]
 - S (진도 8.5~10.0): 차세대 플래그십 모델 정식 출시, 역사적 과학·수학 난제 해결(검증됨), AGI급 돌파구, 전국민/국가급 대형 AI 출시.
   *루머 방어*: Official=false 이고 UniqueSources=1 이며 HN 600점 미만인 단일 미확인 루머/개인 X 트윗은 절대 S급 금지(잡담/밈/주식 기사는 DROP).
-- A (진도 6.5~8.4): 주요 모델 메이저 업데이트, SOTA 오픈웨이트 모델, 게임체인저 에이전트/개발 도구, 대규모 보안·연구 성과, 국내 주요 AI 출시.
+- A (진도 6.5~8.4): 주요 모델 메이저 업데이트, SOTA 오픈웨이트 모델, 게임체인저 에이전트/개발 도구, 대규모 보안·연구 성과, 국내 주요 AI 출시, 그리고 **현실 세계에서 AI가 인간 전문가(변호사·의사 등)를 이기거나 사회적 충격을 준 검증된 실전 사건**.
 - DROP (진도 6.4 이하): 일반인 X 밈/욕설, 주식/특징주 기사, 튜토리얼, 홍보성 고객사례, 마이너 패치, AI 무관 기사.
 {existing_note}
 [후보 뉴스 + 원문 본문]
@@ -760,7 +762,7 @@ def main() -> int:
     clusters = cluster_items(all_items)
     new_clusters = [c for c in clusters if not cluster_already_covered(c, existing_events)]
 
-    korean_ids = {"gnews-kr-ai", "aitimes-kr", "geeknews-kr", "x-korea-ai"}
+    korean_ids = {"gnews-kr-ai", "gnews-kr-impact", "aitimes-kr", "geeknews-kr", "x-korea-ai"}
     korea_bucket = [c for c in new_clusters if c["primary"]["sourceId"] in korean_ids]
     x_global_bucket = [c for c in new_clusters if c["primary"]["sourceId"] == "x-global-ai"]
     official_bucket = [c for c in new_clusters if c["primary"]["authority"] == "official_lab" and c["primary"]["sourceId"] not in korean_ids]
