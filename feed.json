@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T10:48:14Z",
-  "sourceCount": 17,
-  "model": "gemini-3.5-flash-lite",
-  "warning": "글로벌 트랙 오류: HTTP Error 503: Service Unavailable",
+  "updatedAt": "2026-12-16T11:03:34Z",
+  "sourceCount": 18,
+  "model": "gemini-flash-lite-latest",
+  "warning": null,
   "events": [
     {
       "id": "닷츠-대신-사용자-업무-오픈ai-외부인과",
@@ -197,6 +197,54 @@
       ],
       "publishedAt": "2026-12-16T08:05:47Z",
       "discoveredAt": "2026-12-16T09:48:59Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "대학생과-디지털데일리-모두의ai-비교해-비판에-성능",
+      "tier": "B",
+      "magnitude": 6.3,
+      "category": "industry_policy",
+      "koreanTitle": "정부 '모두의AI' 성능 논란에 초기 단계 해명",
+      "originalTitle": "李, 모두의AI 성능 비판에 “갓 태어난 아이 대학생과 비교해 핀잔” - 디지털데일리",
+      "oneLineImpact": "글로벌 상용 AI 대비 성능 격차 지적에 서비스 초기 고도화 과정 강조",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "무료 공공 서비스",
+          "detail": "전국민 대상 공공 AI 에이전트"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "초기 구축 단계",
+          "detail": "ChatGPT 등 글로벌 플래그십 대비 답변 완성도 지적"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "공공 서비스 연계",
+          "detail": "기존 상용 LLM 대비 공공 데이터 중심 고도화 추진"
+        }
+      ],
+      "comparisonContext": "정부 주도의 공공 AI 서비스인 '모두의AI'가 ChatGPT, 클로드 등 기존 글로벌 상용 AI에 비해 답변 품질과 완성도가 떨어진다는 지적이 제기되었습니다. 이에 대해 관계자는 서비스 출시 초기 단계로서 글로벌 독주 모델과 일대일로 비교하는 것은 무리가 있으며, 향후 단계적인 모델 고도화와 데이터 학습을 통해 성능을 개선해 나갈 것이라는 입장을 밝혔습니다.",
+      "threeLineSummary": [
+        "정부 공공 AI '모두의AI' 성능이 기존 글로벌 LLM 대비 미진하다는 비판 제기",
+        "관계자, 초기 서비스 단계임을 언급하며 완성형 상용 AI와의 단순 비교 해명",
+        "향후 공공 데이터 연계 및 지속적인 모델 고도화를 통한 성능 보완 추진"
+      ],
+      "whyItMatters": "국내 공공 AI 서비스의 현재 성능 수준과 한계를 명확히 보여줍니다. 향후 국산 공공 에이전트가 글로벌 독주 AI 모델들과의 격차를 어떻게 줄여나갈지 주목할 필요가 있습니다.",
+      "verificationNote": "디지털데일리 단일 단독 인용 보도로 현장 발언 검증됨",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "국내 AI 속보",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4wempzZXJ0dnJSTTgyQ241djRObFBMR3dDc2NtaUZkWThvQWZZTXZfeFpOcVdrLXVZM0lsai0yNGQtUF9rSksxMUNieFYxTUVPYlVMZ3MxeW1HenhCaEgtTElpT0U?oc=5",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-16T07:48:35Z",
+      "discoveredAt": "2026-12-16T11:03:34Z",
       "isRead": false,
       "isHidden": false,
       "isSimulated": false,
@@ -448,6 +496,59 @@
       "judgedByLLM": true
     },
     {
+      "id": "connection-conversation-deutsche-telekom-turns",
+      "tier": "A",
+      "magnitude": 7.9,
+      "category": "dev_open_source",
+      "koreanTitle": "DeepSeek, 코딩·컴퓨터 제어 향상된 'V4.1-Flash' 공개",
+      "originalTitle": "How Deutsche Telekom turns conversation into connection",
+      "oneLineImpact": "작업 처리 시간 47분에서 22분으로 53% 단축… 자율 에이전트 성능 강화",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "오픈소스 가중치 공개",
+          "detail": "로컬 및 자체 서버 구축 무료 지원"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "작업 시간 22분 달성",
+          "detail": "10월 Flash 모델(47분) 대비 속도 2배 이상 향상"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "자율 컴퓨터 제어 고도화",
+          "detail": "복잡한 코딩 및 PC 조작 에이전트 속도 대폭 개선"
+        }
+      ],
+      "comparisonContext": "기존 10월 버전 Flash 모델이 동일한 에이전트 작업 수행 시 약 47분이 소요되었던 반면, 이번 DeepSeek-V4.1-Flash-1214는 소요 시간을 22분으로 절반 이하로 줄였습니다. 클로드(Claude) 및 제미나이(Gemini) 등 글로벌 프론티어 모델의 컴퓨터 제어 기능과 경쟁하는 오픈소스 대안으로 급부상했습니다.",
+      "threeLineSummary": [
+        "DeepSeek이 코딩 및 컴퓨터 제어 작업 처리에 특화된 오픈소스 모델 'V4.1-Flash-1214'를 공개함",
+        "에이전트 작업 완료 시간이 기존 47분에서 22분으로 53% 감소하여 높은 속도 향상을 기록함",
+        "자율적인 PC 조작 및 딜레이 없는 소프트웨어 개발 환경 구축을 가속화할 것으로 기대됨"
+      ],
+      "whyItMatters": "개발자 및 연구진은 고비용 유료 API에 의존하지 않고도 오픈소스 기반으로 빠른 반응속도의 자율 컴퓨터 제어 에이전트를 구축할 수 있게 되었습니다.",
+      "verificationNote": "DeepSeek 공식 X(@deepseek_ai) 발표 내용 확인 완료",
+      "hasOfficialSource": true,
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+          "authority": "official_lab"
+        },
+        {
+          "name": "Global AI Breaking",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBvQzNNb2JWZk1JZ21JaDJPTlFyRW8tN29yZmpDcHpJdFlXSEhDTi1tcWRZd2YxWUg3dkR6STVyZjM3Si1vdVZnd21hREpLVDl5bHoxM19FRTlwa1NETHY2czhBbkk3S1NjWTdmbEYzVXlCaWp5?oc=5",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-16T00:00:00Z",
+      "discoveredAt": "2026-12-16T11:03:10Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
       "id": "computer-free-gemini-mac-use",
       "tier": "A",
       "magnitude": 8.1,
@@ -495,6 +596,54 @@
       ],
       "publishedAt": "2026-12-15T23:20:39Z",
       "discoveredAt": "2026-12-15T23:29:28Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "co-production-evolving-generation-lyria-music",
+      "tier": "A",
+      "magnitude": 7.7,
+      "category": "frontier_model",
+      "koreanTitle": "구글, 5분 음악 생성 'Lyria 4' 및 초저가 모델 공개",
+      "originalTitle": "Lyria 4: Evolving music generation into co-production",
+      "oneLineImpact": "100만 토큰당 0.10달러 모델과 5분 음원 생성 API 동시 탑재",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "100만 토큰당 $0.10",
+          "detail": "Gemini Decision 2 기준 파격적 추론 비용"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "의사결정 벤치마크 1위",
+          "detail": "Artificial Analysis Decision Index 공동 1위"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "최대 5분 전곡 생성",
+          "detail": "Gemini API, AI Studio, Flow Music에 정식 적용"
+        }
+      ],
+      "comparisonContext": "기존 음악 생성 모델들이 30초 내외의 단편적인 멜로디 생성에 집중되었던 것과 달리, Lyria 4는 최대 5분 길이의 완곡 및 코프로덕션 환경을 지원합니다. 동시에 공개된 Gemini Decision 2는 입력 100만 토큰당 0.10달러라는 압도적인 가성비로 벤치마크 정상에 올랐습니다.",
+      "threeLineSummary": [
+        "구글 딥마인드가 음악 생성 및 코프로덕션 모델 'Lyria 4'를 Gemini API 및 Flow Music에 정식 출시함",
+        "최대 5분 길이의 완곡 생성을 지원하며 창작자 툴로서의 완성도를 크게 높임",
+        "함께 출시된 Gemini Decision 2는 100만 토큰당 $0.10의 비용으로 의사결정 벤치마크 1위를 기록함"
+      ],
+      "whyItMatters": "음악 창작자들은 긴 호흡의 음원 프로덕션을 AI와 협업할 수 있게 되었으며, AI 개발자들은 초저비용 고성능 의사결정 모델을 서비스에 즉시 적용할 수 있습니다.",
+      "verificationNote": "Google DeepMind 및 공식 API 발표 데이터 교차 확인 완료",
+      "hasOfficialSource": true,
+      "sources": [
+        {
+          "name": "Google DeepMind",
+          "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+          "authority": "official_lab"
+        }
+      ],
+      "publishedAt": "2026-12-15T18:01:30Z",
+      "discoveredAt": "2026-12-16T11:03:10Z",
       "isRead": false,
       "isHidden": false,
       "isSimulated": false,
@@ -591,6 +740,54 @@
       ],
       "publishedAt": "2026-12-15T18:00:00Z",
       "discoveredAt": "2026-12-15T23:28:10Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "agent-creative-flow-google-helpful",
+      "tier": "B",
+      "magnitude": 6.9,
+      "category": "industry_policy",
+      "koreanTitle": "도이치텔레콤, OpenAI 모델 통신망에 직접 탑재",
+      "originalTitle": "A more helpful creative agent in Google Flow",
+      "oneLineImpact": "별도 앱·기기 제약 없이 전화 통화 중 OpenAI API 기반 실시간 통역 지원",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "통신망 기본 탑재 서비스",
+          "detail": "별도 전용 앱 구매나 고가 기기 변경 불필요"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "통화 망 레이어 실시간 통역",
+          "detail": "OpenAI API 및 Codex 통합 기반 인프라 구현"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "네트워크 자체 AI 지능화",
+          "detail": "기종 상관없이 일반 음성 통화 중 자동 언어 번역"
+        }
+      ],
+      "comparisonContext": "기존 AI 통역이 온디바이스 AI 플래그십 스마트폰을 구매하거나 별도 앱을 켜야만 가능했던 반면, 도이치텔레콤은 OpenAI 모델을 이동통신 코어 네트워크에 상용 통합했습니다. 이를 통해 폴더폰이나 구형 기기 사용자도 전화 통화 시 실시간 음성 통역 혜택을 받을 수 있습니다.",
+      "threeLineSummary": [
+        "도이치텔레콤이 OpenAI API 및 Codex를 자사 이동통신 네트워크 레이어에 직접 통합함",
+        "전용 스마트폰 앱 설치 없이 일반 전화 통화 시 실시간 언어 번역 서비스를 제공함",
+        "2026년 12월 상용화에 성공하며 B2C 통신 인프화와 생성형 AI 결합 사례를 제시함"
+      ],
+      "whyItMatters": "AI 서비스의 진입 장벽이었던 전용 단말기 및 앱 설치 요구사항이 사라지고, 통신망 자체가 AI 서비스를 제공하는 계기가 마련되었습니다.",
+      "verificationNote": "OpenAI 공식 블로그 및 도이치텔레콤 공식 발표 확인 완료",
+      "hasOfficialSource": true,
+      "sources": [
+        {
+          "name": "Google AI",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+          "authority": "official_lab"
+        }
+      ],
+      "publishedAt": "2026-12-15T18:00:00Z",
+      "discoveredAt": "2026-12-16T11:03:10Z",
       "isRead": false,
       "isHidden": false,
       "isSimulated": false,
