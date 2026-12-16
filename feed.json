@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T13:48:16Z",
+  "updatedAt": "2026-12-16T14:19:06Z",
   "sourceCount": 18,
   "model": "gemini-flash-lite-latest",
   "warning": null,
@@ -192,6 +192,54 @@
       ],
       "publishedAt": "2026-12-16T16:11:24Z",
       "discoveredAt": "2026-12-16T13:48:16Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "adobe-generative-let-lightroom-off-photoshop",
+      "tier": "B",
+      "magnitude": 6.7,
+      "category": "industry_policy",
+      "koreanTitle": "아도비, 포토샵·라이트룸 내 생성형 AI 기능 비활성화 옵션 도입",
+      "originalTitle": "Adobe will let Photoshop and Lightroom users turn off generative AI",
+      "oneLineImpact": "창작자 반발 수용해 Generative Fill 등 생성형 도구 끄기 토글 추가",
+      "keyMetrics": [
+        {
+          "label": "적용 버전",
+          "value": "포토샵 28.1 / 라이트룸 16.1",
+          "detail": "데스크톱 및 웹 버전 크리에이티브 클라우드에 우선 배포"
+        },
+        {
+          "label": "비활성화 대상",
+          "value": "Generative Fill 등 3종",
+          "detail": "생성 채우기·제거·확장 기능 일괄 끄기 설정"
+        },
+        {
+          "label": "유지 기능",
+          "value": "비생성형 AI 마스킹",
+          "detail": "피사체 자동 선택 등 기존 픽셀 분석 AI는 유지"
+        }
+      ],
+      "comparisonContext": "기존 소프트웨어 버전에서는 생성형 AI 기능이 일률적으로 강제 설정되어 프리랜서 작가나 뉴스 사진가들이 작품의 무결성 및 라이선스 증명에 어려움을 겪었습니다. 이번 업데이트는 설정 메뉴의 클릭 한 번으로 Generative Fill 등의 도구를 완벽히 꺼둘 수 있게 하며, 픽셀 생성과 무관한 피사체 선택 AI 기능은 유지하여 원본 작업 환경을 보장합니다.",
+      "threeLineSummary": [
+        "아도비, 포토샵 28.1 및 라이트룸 16.1 설정에 '생성형 AI 비활성화' 토글 옵션 공식 탑재",
+        "생성 채우기, 생성 확장, 생성 제거 등 픽셀을 임의로 만드는 도구를 일괄 비활성화 가능",
+        "사진 작가 및 크리에이터의 AI 무단 편집 오인 및 상업적 라이선스 우려에 대한 정밀 대응"
+      ],
+      "whyItMatters": "AI 도입 무한 경쟁 속에서 무결성과 저작권 검증이 필수적인 전문 편집자들에게 선택권을 제공한 실질적 정책 변화입니다.",
+      "verificationNote": "TechCrunch 보도 및 Adobe 공식 릴리스 데이터 확인",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-16T14:00:00Z",
+      "discoveredAt": "2026-12-16T14:19:05Z",
       "isRead": false,
       "isHidden": false,
       "isSimulated": false,
@@ -1640,6 +1688,54 @@
       "whyItMatters": "오픈웨이트·오픈소스 진영이 프론티어 클로즈드 모델을 위협하는 수준의 압도적인 웹 코딩 및 에이전트 성능을 다시 한번 입증했습니다."
     },
     {
+      "id": "browser-diffusers.js-generation-image-local-music",
+      "tier": "B",
+      "magnitude": 7.1,
+      "category": "dev_open_source",
+      "koreanTitle": "허깅페이스, 브라우저 온디바이스 생성 AI 'Diffusers.js' 공개",
+      "originalTitle": "Introducing Diffusers.js: local image, video and music generation in your browser",
+      "oneLineImpact": "서버 비용 없이 웹브라우저에서 이미지·음악·비디오 직접 로컬 생성",
+      "keyMetrics": [
+        {
+          "label": "구동 환경",
+          "value": "클라이언트 웹브라우저",
+          "detail": "서버 비용 0원 및 프라이버시 완벽 보호"
+        },
+        {
+          "label": "지원 모델",
+          "value": "ACE-Music 등 4B 파라미터",
+          "detail": "40억 매개변수 음악 생성 모델 라이브러리 포함"
+        },
+        {
+          "label": "기술 기반",
+          "value": "WebGPU 연산 최적화",
+          "detail": "기존 백엔드 API 호출 방식 대비 인프라 부담 완화"
+        }
+      ],
+      "comparisonContext": "기존에는 웹 애플리케이션에서 이미지나 음악을 생성하려면 고가의 GPU 클라우드 서버 API를 호출해야 했으나, Diffusers.js는 WebGPU를 활용해 사용자의 브라우저 내에서 직접 모델을 구동합니다. 4B 규모의 음악 생성 모델(ACE-Music Turbo) 등을 웹 서비스에 바로 이식할 수 있어 서버 호출 비용을 획기적으로 줄여줍니다.",
+      "threeLineSummary": [
+        "허깅페이스, 브라우저 단에서 온디바이스 AI 생성을 지원하는 'Diffusers.js' 라이브러리 발표",
+        "WebGPU 기술을 기반으로 별도 서버 호출 없이 4B 규모의 음악 및 이미지 생성 모델 동작",
+        "웹 개발자가 클라우드 인프라 구축 없이 고품질 생성형 AI 기능을 서비스에 내장 가능"
+      ],
+      "whyItMatters": "고비용 API 서버 인프라 없이도 웹 서비스 사용자 기기의 연산 자원만으로 실시간 AI 생성을 구현할 수 있어 개별 개발자의 서비스 구축 비용이 획기적으로 낮아집니다.",
+      "verificationNote": "Hugging Face 공식 발표 및 오픈소스 리포지토리 확인",
+      "hasOfficialSource": true,
+      "sources": [
+        {
+          "name": "Hugging Face",
+          "url": "https://huggingface.co/blog/diffusersjs",
+          "authority": "official_lab"
+        }
+      ],
+      "publishedAt": "2026-12-15T00:00:00Z",
+      "discoveredAt": "2026-12-16T14:19:05Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
       "id": "claude-deceptive-disrupting-operation-recruitment-russia",
       "tier": "B",
       "magnitude": 6.8,
@@ -1884,6 +1980,54 @@
       ],
       "publishedAt": "2026-12-14T17:00:41Z",
       "discoveredAt": "2026-12-16T13:18:08Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "across-build-codex-mixi-software-teams",
+      "tier": "B",
+      "magnitude": 6.4,
+      "category": "dev_open_source",
+      "koreanTitle": "일본 MIXI, OpenAI Codex로 비개발자 프로토타입 1주일 만에 제작",
+      "originalTitle": "How teams across MIXI build software with Codex",
+      "oneLineImpact": "Codex 기반 업무 자동화로 비개발 부서의 자가 소프트웨어 제작 현실화",
+      "keyMetrics": [
+        {
+          "label": "도입 도구",
+          "value": "OpenAI Codex 연동",
+          "detail": "ChatGPT Enterprise 전사 확대 적용 후 Codex 내재화"
+        },
+        {
+          "label": "소요 시간",
+          "value": "센서 제어 1주일 완성",
+          "detail": "코딩 경험이 없던 일반 직원이 로봇 프로토타입 완수"
+        },
+        {
+          "label": "적용 분야",
+          "value": "게임 검수 및 사내 도구",
+          "detail": "법무·HR·경영진 전반의 자율 툴 구축 사례 확장"
+        }
+      ],
+      "comparisonContext": "기존에는 비개발 부서가 내부 도구를 만들기 위해 엔지니어링팀의 우선순위 배정을 기다려야 했으나, Codex 도입 이후 모바일 게임 자동 플레이 테스트부터 대화형 로봇 Romi의 센서 제어까지 비전문가가 직접 코드를 작성·테스트하고 있습니다. 단순 대화형 AI 질문을 넘어 업무용 파트너로서 코딩 에이전트의 활용도를 입증했습니다.",
+      "threeLineSummary": [
+        "일본 IT 기업 MIXI, OpenAI Codex를 활용한 사내 소프트웨어 개발 프로세스 전환 사례 발표",
+        "개발 경험이 전혀 없던 직원이 상용 로봇 Romi의 센서 테스트 프로그램을 단 1주일 만에 구축",
+        "법무·HR 등 비엔지니어링 팀이 업무 자동화용 자체 소프트웨어를 구축하고 전사에 공유"
+      ],
+      "whyItMatters": "코딩 에이전트가 현업 개발자의 생산성 보조를 넘어 비개발자의 소프트웨어 제작 주도권을 실질적으로 현실화하고 있음을 보여줍니다.",
+      "verificationNote": "OpenAI Official 고객 사례(Case Study) 발표 데이터 확인",
+      "hasOfficialSource": true,
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/business/customer-stories/mixi-codex",
+          "authority": "official_lab"
+        }
+      ],
+      "publishedAt": "2026-12-14T00:00:00Z",
+      "discoveredAt": "2026-12-16T14:19:05Z",
       "isRead": false,
       "isHidden": false,
       "isSimulated": false,
