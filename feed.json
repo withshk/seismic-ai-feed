@@ -1,10 +1,159 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T20:48:13Z",
+  "updatedAt": "2026-12-16T21:18:02Z",
   "sourceCount": 18,
   "model": "gemini-flash-lite-latest",
   "warning": null,
   "events": [
+    {
+      "id": "구글-모델-보안-사이버-앞서-제미나이",
+      "tier": "A",
+      "magnitude": 8.1,
+      "category": "frontier_model",
+      "koreanTitle": "구글, 역대 최고 성능 사이버 보안 AI '제미나이 티타늄' 공개",
+      "originalTitle": "구글, 사이버 보안 모델 '제미나이 티타늄' 출시...미소스도 앞서",
+      "oneLineImpact": "앤스로픽의 미토스를 앞서는 초고성능 사이버 보안 모델 출시",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "비공개 고가 티어",
+          "detail": "일반 사용자 대상이 아닌 고도화된 보안 기업 전용"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "미소스 대비 우위",
+          "detail": "기존 앤스로픽 미토스 모델의 보안 취약점 분석 능력을 상회"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "강력한 보안 방어 체계",
+          "detail": "너무 강력한 성능으로 인해 제한된 접근 권한 적용"
+        }
+      ],
+      "comparisonContext": "기존 앤스로픽의 미토스 모델보다 한 차원 높은 사이버 보안 분석 및 방어 능력을 보여주며, 보안 위협 탐지 속도와 정확도가 크게 향상되었습니다. 다만 위험성이 높아 아무나 사용할 수 없도록 접근이 엄격히 통제됩니다.",
+      "threeLineSummary": [
+        "알파벳, 차세대 사이버 보안 AI '제미나이 티타늄' 공식 출시",
+        "기존 경쟁 모델인 앤스로픽 미토스 성능을 상회하는 수준",
+        "압도적인 성능으로 인해 보안상 이유로 접근 권한 제한"
+      ],
+      "whyItMatters": "고도화되는 사이버 위협 속에서 기업과 국가 단위의 보안 인프라를 지킬 수 있는 강력한 방어 무기가 등장했습니다.",
+      "verificationNote": "AI타임스 및 국내 복수 매체 보도이나 공식 상세 스펙은 제한적",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218530",
+          "authority": "major_tech_press"
+        },
+        {
+          "name": "국내 AI 속보",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9FSFp1ZFJHQXdNU01PVlJfR21yN3BoT0pGUzQxUDNfRmtRMk9jQVNoS19xS0E4cWotRkhqSTBURjROWHVWc18weS1BcXlSUlNnX2h2c2lXeGhzUUFEM3pFbnlycmFkcjVlZkE?oc=5",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-17T05:48:04Z",
+      "discoveredAt": "2026-12-16T21:18:02Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "강력해-구글-너무-미토스-보안-쓴다",
+      "tier": "B",
+      "magnitude": 6.8,
+      "category": "frontier_model",
+      "koreanTitle": "네이버, 일상 밀착형 AI 비서 '버드' 출시",
+      "originalTitle": "앤스로픽 미토스 앞선 구글 보안 AI 출시…너무 강력해 아무나 못 쓴다 - 이데일리",
+      "oneLineImpact": "미용실 예약 등 일상생활을 세심하게 돕는 AI 비서 서비스 선보여",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "국내 사용자 대상",
+          "detail": "네이버 생태계 연계형 기본 서비스 제공"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "생활 밀착형 작업",
+          "detail": "개인화된 스케줄 및 생활 정보 안내 최적화"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "실생활 연동 에이전트",
+          "detail": "단순 질답을 넘어 미용실 방문 등 생활 서비스 연계"
+        }
+      ],
+      "comparisonContext": "기존 범용 AI 챗봇 대비 한국 사용자의 생활 패턴과 로컬 서비스(예: 미용실 예약 등)에 밀착하여 실질적인 편의성을 제공하도록 설계되었습니다.",
+      "threeLineSummary": [
+        "네이버, 일상 속 세부 일정을 챙기는 AI 비서 '버드' 출시",
+        "미용실 갈 때 등 생활 속 필요한 정보를 먼저 알려주는 기능 탑재",
+        "한국 사용자 맞춤형 로컬 서비스 연동 강화"
+      ],
+      "whyItMatters": "글로벌 챗봇에 비해 국내 오프라인 인프라와 밀접하게 연동되어 체감 편의성이 높습니다.",
+      "verificationNote": "아웃소싱타임스 해설 기사 기반",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "국내 AI 속보",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQYUFNOXNBR2lFZzkzS3ZsYTc1LVMyR2l0QUZ0dkYyaDRnMFRJUWtiYUoxd25UemxVRWZST1dBT01sdVEzQmJ3d3NzeE91X2JUSFhSZzJLa2ZhQVZmTl9qaHctaG9MeWd0MzlUWHg2R3NYT2p6TzBDTGdxYnpkWEdqaA?oc=5",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-16T21:15:23Z",
+      "discoveredAt": "2026-12-16T21:18:02Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "네이버-먼저-미용실-버드-비서-아웃소싱타임스",
+      "tier": "B",
+      "magnitude": 6.7,
+      "category": "frontier_model",
+      "koreanTitle": "OpenAI, 이메일로 업무 지시하는 챗GPT '닷메일' 공개",
+      "originalTitle": "[해설] 미용실 갈 때 먼저 알려준다…네이버 AI 비서 ‘버드’ 출시 - 아웃소싱타임스",
+      "oneLineImpact": "이메일 인터페이스를 통해 AI 비서에게 직접 업무 위임 가능",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "챗GPT 연동 기능",
+          "detail": "기존 챗GPT 구독 플랜 내 확장 기능으로 제공"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "이메일 비동기 처리",
+          "detail": "웹 UI 접속 없이 이메일 송수신으로 작업 수행"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "인터페이스 다변화",
+          "detail": "채팅창을 벗어나 이메일 환경에서 AI와 소통 및 업무 지시"
+        }
+      ],
+      "comparisonContext": "기존에는 사용자가 직접 챗GPT 웹사이트나 앱에 접속해야 했으나, '닷메일'을 통해 평소 쓰는 이메일 회신 형태로 AI에게 복잡한 작업을 지시하고 결과를 받을 수 있습니다.",
+      "threeLineSummary": [
+        "OpenAI, 이메일 기반 AI 비서 서비스 '닷메일' 발표",
+        "이메일을 보내는 것만으로 AI에게 업무를 맡기고 처리 가능",
+        "웹앱 중심의 기존 사용 방식을 이메일로 확장"
+      ],
+      "whyItMatters": "업무용 커뮤니케이션의 핵심인 이메일 환경에서 곧바로 AI 에이전트를 활용할 수 있어 생산성이 크게 향상됩니다.",
+      "verificationNote": "아웃소싱타임스 보도 기반",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "국내 AI 속보",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1kaVUwQU9uNXk3ZlFMalFQUTE4bnBQNmVzVkVSYUdsRTNLZnVtZDNfS2FvVURXcEhpeWVjRXJmTTZ3NjdtSFVkVTB3UlFXRHJmQ3U4MXhrS0VSSlh4NGRfZ0xHN2JnX3BDellycGJIbmJ6UQ?oc=5",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-16T21:00:00Z",
+      "discoveredAt": "2026-12-16T21:18:02Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
     {
       "id": "arrives-glasses-meta-muse-us",
       "tier": "A",
@@ -61,7 +210,7 @@
     {
       "id": "duplex-gemini-google-live-unite.ai-대화를",
       "tier": "A",
-      "magnitude": 8.0,
+      "magnitude": 8.2,
       "category": "frontier_model",
       "koreanTitle": "구글, 실시간 AI 음성 대화 'Gemini Live Duplex 1' 출시",
       "originalTitle": "Google, 실시간 AI 대화를 위한 Gemini Live Duplex 1 출시 - Unite.AI",
@@ -91,12 +240,22 @@
       ],
       "whyItMatters": "음성 기반 AI 인터페이스의 고질적인 문제였던 응답 지연과 부자연스러운 끊김 현상을 해결하여 실전 음성 비서 활용성이 크게 높아집니다.",
       "verificationNote": "Unite.AI 보도 기준, 단일 소스이나 구글 공식 발표 기반",
-      "hasOfficialSource": false,
+      "hasOfficialSource": true,
       "sources": [
         {
           "name": "국내 AI 속보",
           "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPMGN0b0IwRmlVVzhtbVk4SGFzc2gtb082UnNtUjF0UENHelhXX0pzc21FNlhUQl93R1RHYkxZendtV1BMR1cybUhSUEhnMHJyWEVIRXdSZjVDbFJXN19nM3pWdUE3Y1JkWGhjQkZWRkJxY2s5b3lMcmZ4U3V6YTliV1BsVnNjYUw2MG5SN2V3aVVaMllXMUE?oc=5",
           "authority": "major_tech_press"
+        },
+        {
+          "name": "Google DeepMind",
+          "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+          "authority": "official_lab"
+        },
+        {
+          "name": "Hacker News",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+          "authority": "community_spike"
         }
       ],
       "publishedAt": "2026-12-16T20:18:06Z",
@@ -2878,7 +3037,7 @@
       "category": "dev_open_source",
       "comparisonContext": "DeepSeek의 신규 오픈 모델 'DeepSeek-V4.1-Flash-20261214 (Max)'가 Code Arena의 WebDev 부문에서 1701점을 기록하며 1위에 올랐습니다. 이는 종전 1위였던 Kimi K3.1 Pro (Max)보다 19점 높은 수치입니다. 개발자 커뮤니티에서 오픈라우터 등을 통해 뛰어난 가성비와 코딩 성능으로 큰 호평을 받고 있습니다.",
       "discoveredAt": "2026-12-15T05:56:33Z",
-      "hasOfficialSource": false,
+      "hasOfficialSource": true,
       "id": "1701-19-above-arena-big-code",
       "isHidden": false,
       "isRead": false,
@@ -2921,6 +3080,11 @@
           "name": "GeekNews",
           "url": "https://news.hada.io/topic?id=39052&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
           "authority": "community_spike"
+        },
+        {
+          "name": "Hugging Face",
+          "url": "https://huggingface.co/blog/training-swarms-part-2",
+          "authority": "official_lab"
         }
       ],
       "threeLineSummary": [
