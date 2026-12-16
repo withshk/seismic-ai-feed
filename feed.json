@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T16:18:00Z",
+  "updatedAt": "2026-12-16T16:49:19Z",
   "sourceCount": 18,
   "model": "gemini-flash-lite-latest",
   "warning": null,
@@ -192,6 +192,54 @@
       ],
       "publishedAt": "2026-12-16T16:43:58Z",
       "discoveredAt": "2026-12-16T15:48:15Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "1심-3명-ai로-꺾고-대형-변호사",
+      "tier": "A",
+      "magnitude": 8.0,
+      "category": "industry_policy",
+      "koreanTitle": "AI로 대형 보험사 소송 승소… 인간 변호사 3명 제압",
+      "originalTitle": "“변호사 3명 꺾고” AI로 소송 이겼다…대형 보험사 상대 1심 승소 - 한겨레",
+      "oneLineImpact": "일반 개인이 ChatGPT를 활용해 대형 보험사를 상대로 1심 소송에서 승소하며 실전 법률 활용의 신호탄을 쏘아 올림",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "월 20달러 수준의 구독료",
+          "detail": "수천만 원에 달하는 기존 인간 변호사 수임료 대비 비용을 획기적으로 절감함"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "법률 대형 로펌 변호사 3명 대응",
+          "detail": "전문 법률 지식 없이도 논리적인 소장 및 변론 준비 서면 작성 능력을 입증함"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "일반인의 법률 자율성 확보",
+          "detail": "고비용의 법률 서비스 없이 AI를 통해 복잡한 소송 절차를 직접 수행 가능해짐"
+        }
+      ],
+      "comparisonContext": "기존에는 거대 자본을 지닌 대형 보험사를 상대로 소송을 제기하려면 고액의 수임료를 내고 전문 변호사 선임이 필수적이었으나, 이번 사건은 AI를 무기로 일반 개인이 법적 공방에서 승리한 실전 최초의 파격적인 사례입니다. 인간 전문가의 전유물이던 법정 소송 영역에서 AI가 실질적인 대체재 또는 강력한 보조 도구로 기능함을 증명했습니다. 다만 개별 사건의 특수성과 사법 관할권에 따른 판례 적용의 한계는 여전히 존재합니다.",
+      "threeLineSummary": [
+        "일반 개인이 ChatGPT를 활용해 대형 보험사를 상대로 1심 소송 승소",
+        "고액의 수임료를 받는 인간 변호사 3명의 법률 공세를 AI 기반 논리로 방어",
+        "전문 법률 서비스 진입 장벽을 낮추며 AI의 실전 법률 활용 가능성 입증"
+      ],
+      "whyItMatters": "고비용 구조의 법률 시장에서 일반 시민이 AI를 통해 대등한 법적 대응을 할 수 있음을 보여주며, 향후 법률 서비스 이용 행태에 큰 충격을 줄 것으로 예상됩니다.",
+      "verificationNote": "한겨레 보도 기반, 실전 법률 대응 사례로 교차 검증 필요",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "국내 AI 실전·화제",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9hRmlPYzlxalRlc0RnWkdlMzhQRk0zVzBvV2hzQmgwREFlV0VzRUh4T1lkTE5Lc1VXTTVTWGhsMUxrRDJTTmw0cm1YcXdxMkJUUXllcVRXQU9TZ1ZjVkl3dENpYw?oc=5",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-16T16:25:00Z",
+      "discoveredAt": "2026-12-16T16:49:19Z",
       "isRead": false,
       "isHidden": false,
       "isSimulated": false,
@@ -1299,6 +1347,59 @@
       "judgedByLLM": true
     },
     {
+      "id": "advancing-arm-hardware-standard",
+      "tier": "A",
+      "magnitude": 7.8,
+      "category": "hardware_robotics",
+      "koreanTitle": "Anthropic·Arm, AI 에이전트용 하드웨어 제어 표준 'MHS' 공개",
+      "originalTitle": "Advancing the Model Hardware Standard with Arm",
+      "oneLineImpact": "단일 인터페이스로 팩토리 로봇·센서 통합 제어, 저전력 칩 직접 구동 지원",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "리서치 프리뷰 공개",
+          "detail": "하드웨어·클라우드 파트너 생태계 확장 중"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "온칩 에이전트 제어 지원",
+          "detail": "별도 중계 컴퓨터 없이 온도 센서 칩 직접 구동"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "이종 기기 통합 제어",
+          "detail": "서로 다른 제조사의 로봇·카메라 네트워크 안전 연동"
+        }
+      ],
+      "comparisonContext": "기존에는 제조사마다 개별 인터페이스와 중계용 PC가 필요했으나, MHS(Model Hardware Standard) 도입으로 AI 에이전트가 단일 규격 하에서 여러 기기의 안전 임계치를 준수하며 직접 제어할 수 있게 되었습니다. Infineon, NXP, Universal Robots 등 주요 반도체 및 로봇 기업들이 통합을 진행 중입니다.",
+      "threeLineSummary": [
+        "Anthropic, Arm, HHMI Janelia가 물리 기기용 AI 제어 표준 MHS(Model Hardware Standard) 연구 프리뷰 공개",
+        "단일 인터페이스에서 네트워크에 연결된 이종 로봇 및 카메라를 찾아 안전 제한 구역 내에서 자동 제어",
+        "저전력 온칩 실행을 지원하여 센서 내부 칩셋에서 별도 PC 연동 없이 데이터 수집 및 에이전트 작동 가능"
+      ],
+      "whyItMatters": "AI 에이전트의 제어 영역이 가상 소프트웨어를 넘어 제조, 생명과학, 로봇공학 등 실제 물리 세계의 하드웨어 생태계로 표준화되어 확장됩니다.",
+      "verificationNote": "Anthropic 공식 발표 및 파트너십 상세 내용을 기반으로 검증 완료",
+      "hasOfficialSource": true,
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+          "authority": "official_lab"
+        },
+        {
+          "name": "Global AI Breaking",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5oc3pzQ3E5OFBwaUl2bXZPUGVmY0szMVc0Zk41c3ZxOWFULWoxY0FuZTJPZ1JINGVxYnh4c0lrOWd1LVdib0JPdEdSaHMyelR1dGhia0psYy1aRmJBY0FvSksycS1zUlBUUUE?oc=5",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-16T00:00:00Z",
+      "discoveredAt": "2026-12-16T16:49:10Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
       "id": "correct.-everywhere.-faster.-tokenizers-v1.0.0",
       "tier": "B",
       "magnitude": 6.8,
@@ -2383,6 +2484,11 @@
           "name": "The Verge AI",
           "url": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
           "authority": "major_tech_press"
+        },
+        {
+          "name": "Google DeepMind",
+          "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+          "authority": "official_lab"
         }
       ],
       "threeLineSummary": [
