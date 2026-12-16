@@ -1,10 +1,58 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T19:18:17Z",
+  "updatedAt": "2026-12-16T19:48:11Z",
   "sourceCount": 18,
   "model": "gemini-flash-lite-latest",
   "warning": null,
   "events": [
+    {
+      "id": "admin-against-already-app.-approval-approve",
+      "tier": "B",
+      "magnitude": 6.5,
+      "category": "dev_open_source",
+      "koreanTitle": "OpenAI Codex 데스크톱 앱, 기본 승인 설정 '자동 승인'으로 변경",
+      "originalTitle": "Starting today, “Approve for me” is the default approval setting in the Codex desktop app. If you or your ChatGPT Business or Enterprise admin already chose an approval setting, it won’t change. Auto-review doesn’t count against your usage limits when you si - X",
+      "oneLineImpact": "사용자 편의성 강화를 위해 '내 대신 승인(Approve for me)'을 기본값으로 지정하고 자동 검토 용량 면제",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "ChatGPT 비즈니스 및 엔터프라이즈 적용",
+          "detail": "자동 검토 기능은 사용자 사용량 제한(Usage Limits)에서 차감되지 않음"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "데스크톱 앱 상호작용 단계 단축",
+          "detail": "반복적인 수동 승인 절차를 제거하여 코딩 작업 흐름 가속화"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "기본 승인 설정이 '내 대신 승인'으로 전환",
+          "detail": "기존에 관리자나 사용자가 별도 설정을 지정한 경우는 유지됨"
+        }
+      ],
+      "comparisonContext": "OpenAI는 코딩 데스크톱 애플리케이션의 사용자 경험을 개선하기 위해 기본 승인 설정을 '내 대신 승인(Approve for me)'으로 전면 변경했습니다. 이에 따라 개발자는 반복적인 팝업 승인 없이 에이전트의 작업을 물 흐르듯 이어갈 수 있으며, 자동 검토로 소모되는 토큰이나 요청은 사용량 한도에 포함되지 않아 부담을 줄였습니다. 단, 기업 관리자가 이미 보안 정책상 다른 승인 옵션을 선택한 경우 기존 설정이 유지됩니다.",
+      "threeLineSummary": [
+        "Codex 데스크톱 앱의 기본 승인 설정이 금일부터 '내 대신 승인' 모드로 자동 전환됨",
+        "관리자가 이미 수동 승인 등을 설정한 조직은 기존 세팅이 그대로 유지됨",
+        "자동 검토 과정에 소요되는 연산은 개별 사용자의 요금제 사용량 한도에서 차감되지 않음"
+      ],
+      "whyItMatters": "AI 코딩 에이전트와의 상호작용에서 매번 발생하는 병목 구간을 제거하여 개발 생산성을 극대화하려는 OpenAI의 전략적 조치입니다.",
+      "verificationNote": "X(글로벌 AI) 공식 발표 채널 및 데스크톱 앱 패치 노트 기반.",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "X (글로벌 AI)",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1TYTROTlBUTnVwT21kMi1rNkZuLUJkaHNLVHJiMHI2QTduRjF6VnlWZWdGem5xaG5DeTNwM2Jjc0c5YUUzMktlT0lVWThyNHlfUzdQU0FyM0NUSDNYQzQ4dQ?oc=5",
+          "authority": "x_social"
+        }
+      ],
+      "publishedAt": "2026-12-16T18:29:15Z",
+      "discoveredAt": "2026-12-16T19:48:00Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
     {
       "id": "구글-맥용-무료-유즈-제공...한국도-제미나이",
       "tier": "A",
@@ -533,6 +581,54 @@
       ],
       "publishedAt": "2026-12-16T16:24:50Z",
       "discoveredAt": "2026-12-16T19:09:09Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "decades-effective-problem-research-solving-undermines",
+      "tier": "B",
+      "magnitude": 6.8,
+      "category": "industry_policy",
+      "koreanTitle": "NeurIPS 2026: AI 중심 문제 해결 방식이 연구 체계 위협",
+      "originalTitle": "AI undermines decades of research on effective problem solving",
+      "oneLineImpact": "AI가 정형화된 정답 도출에만 치우쳐 수십 년간 축적된 인류의 '문제 발견' 연구를 저해한다는 지적 제기",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "해당 없음 (학술 논평)",
+          "detail": "NeurIPS 교육 트랙 기조연설 기반 심층 분석"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "문제 해결 이전 단계의 중요성 강조",
+          "detail": "문제를 '푸는 것'보다 '올바른 문제를 정의하는 것'의 가치 조명"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "AI 활용 방법론에 대한 철학적 비판",
+          "detail": "브레인스토밍과 탐색 과정이 생략된 일방적 AI 의존 경고"
+        }
+      ],
+      "comparisonContext": "NeurIPS 교육 트랙 2026 기조연설에서 제기된 화두로, 현재의 AI 모델들이 명확한 제약 조건 아래에서 정답을 빠르게 출력하는 데만 최적화되어 있음을 비판합니다. 1960년대 예술 학교의 실험 사례를 들어 문제 해결의 핵심은 해결책 도출이 아니라 50분 이상 고민하고 실험하는 '문제 발견' 과정에 있음을 역설했습니다. AI의 전면적 도입이 인간의 창의적 탐색 능력을 퇴화시킬 수 있다는 점에서 기술 업계에 시사하는 바가 큽니다.",
+      "threeLineSummary": [
+        "NeurIPS 2026 교육 트랙에서 현행 AI의 문제 해결 방식이 기존 연구 성과를 저해할 수 있다고 경고",
+        "실제 문제 해결보다 '어떤 문제를 풀 것인가'를 정의하는 탐색 과정의 중요성이 AI 구조상 간과됨",
+        "AI 의존도가 높아질수록 인간 고유의 브레인스토밍 및 실험적 사고 능력이 약화될 우려 제기"
+      ],
+      "whyItMatters": "맹목적인 AI 도구 도입이 가져올 장기적 부작용을 경고하며, 교육 및 실무 현장에서 AI를 보조 도구로 올바르게 활용하는 방법에 대한 성찰을 촉구합니다.",
+      "verificationNote": "Hacker News 토론 및 NeurIPS 2026 기조연설 내용 기반 정리.",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+          "authority": "community_spike"
+        }
+      ],
+      "publishedAt": "2026-12-16T16:23:17Z",
+      "discoveredAt": "2026-12-16T19:48:00Z",
       "isRead": false,
       "isHidden": false,
       "isSimulated": false,
