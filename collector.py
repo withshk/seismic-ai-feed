@@ -479,25 +479,23 @@ def build_prompt(clusters: list[dict[str, Any]], enriched: dict[str, dict[str, s
   3) 핵심 기능·체감 변화 및 현실적 제약/한계
 - 원문에 없는 수치는 지어내지 말고, 확인된 구체적 사실만 정리하세요.
 
-[등급 판정 기준 — S급은 엄격하게, A급은 알짜 AI 뉴스 적극 선별!]
-- S (진도 8.5~10.0): 판을 바꾸는 초대형 사건. 차세대 플래그십 모델 정식 출시(예: GPT-6.3 Astra, Gemini Decision 2급 프론티어), 역사적 과학·수학 난제 해결(예: 33년 난제 '빌의 추측' 증명, 리만 가설), AGI급 돌파구, 전국민/국가급 대형 AI 출시.
-  *루머 방어*: Official=false 이고 UniqueSources=1 이며 HN 600점 미만인 단일 미확인 루머/개인 X 잡담은 S급 금지(단, 공식 발표이거나 복수 매체·커뮤니티가 동시 보도한 대형 돌파구는 S급 가능).
-- A (진도 6.5~8.4): AI에 관심 있는 사람이 오늘 꼭 알아야 할 주요 뉴스 — **지나치게 보수적으로 버리지 말고 아래 해당 시 적극 선별하세요!**
-  1) 주요 글로벌/국내 AI 모델·에이전트·기능 출시 (예: Gemini Decision 2, 네이버 '버드', 카카오 '카나나 비즈니스 커넥트', Google Flow, DeepSeek 업데이트 등)
-  2) 주요 연구소·빅테크의 의미 있는 AI 과학 연구, 보안/버그 이슈(예: 안티그래비티 SSD 버그 수정), 정책·규제 제안(예: OpenAI 국제 AI 감독기구 제안, 오픈소스 AI 보호 법안)
-  3) 현실 세계에서 AI가 인간 전문가(변호사·의사 등)를 이기거나 사회적 충격을 준 검증된 실전 사건
-- DROP (진도 6.4 이하): 주식/주가/특징주 기사, 일반인 X 밈/욕설/단순 감상평, 오프라인 팝업스토어/이벤트 홍보, 단순 초보자 튜토리얼, AI와 무관한 기사.
-- **중요**: 후보 목록에 A급 이상 가치 있는 뉴스가 있다면 절대 빈 배열(`[]`)로 뭉개지 말고, 각 트랙에서 가치 있는 새 사건을 **최소 2~5건** 성실히 선별해 구체적 비교 브리핑을 작성하세요!
+[등급 판정 기준 — S·A는 엄격하게, 일반 주요 소식은 B티어로 통과!]
+- S (진도 8.5~10.0 · 극소수 초대형): 판을 바꾸는 초대형 사건. 차세대 글로벌 플래그십 모델 정식 출시(예: GPT-6.3 Astra), 역사적 과학·수학 난제 해결(예: 33년 난제 '빌의 추측' 증명, 리만 가설), AGI급 돌파구, 전국민/국가급 대형 AI 출시.
+  *루머 방어*: Official=false 이고 UniqueSources=1 이며 HN 600점 미만인 단일 미확인 루머/개인 X 잡담은 절대 S급 금지.
+- A (진도 7.5~8.4 · 핵심 빅뉴스): 주요 글로벌/국내 모델·에이전트 정식 출시(예: 제미나이 Mac 컴퓨터 제어 무료화, OpenAI Skydive, DeepSeek SOTA 등극, 네이버 '버드' 출시), 대중적 충격이 큰 실전 사건(예: 변호사 없이 ChatGPT로 승소, 대규모 취약점 146건 자동 발굴).
+- B (진도 6.0~7.4 · 알아두면 좋은 AI 동향): B2B/특화 에이전트 출시(예: 카카오 비즈니스 커넥트), 학술/특화 모델 논문(예: IBM RAD-TFM), 개발 생태계 가이드·도구 변화(예: Go LLM 기여 가이드), 정책·청원·보안/인프라 동향(예: 미 의회 오픈소스 청원, SSH 양자 암호화, AI 침투 테스트 동향).
+- DROP (진도 5.9 이하 · 폐기): 주식/주가/특징주 기사, 일반인 X 밈/욕설/단순 감상평, 오프라인 팝업스토어/이벤트 홍보, 단순 초보자 튜토리얼, AI와 무관한 기사.
+- **중요**: A급 기준은 엄격히 지키되, 가치 있는 일반 AI 뉴스는 버리지 말고 **B급(`6.0~7.4`)**으로 적극 통과시키세요! (트랙당 S/A/B 합쳐 2~5건 수준이 이상적)
 {existing_note}
 [후보 뉴스 + 원문 본문]
 {"\n\n".join(items_blocks)}
 
 [출력 형식]
-반드시 유효한 JSON 배열만 출력하세요(설명·마크다운 금지). S급 또는 A급만 포함(없으면 []).
+반드시 유효한 JSON 배열만 출력하세요(설명·마크다운 금지). S급, A급, B급만 포함(없으면 []).
 각 원소 스키마:
 {{
   "index": 0,
-  "tier": "S" | "A",
+  "tier": "S" | "A" | "B",
   "magnitude": 9.2,
   "category": "frontier_model" | "scientific_breakthrough" | "dev_open_source" | "industry_policy" | "hardware_robotics",
   "koreanTitle": "핵심이 바로 보이는 한국어 제목 (40자 이내)",
@@ -613,14 +611,18 @@ def parse_verdicts(raw_text: str, clusters: list[dict[str, Any]]) -> list[dict[s
         if v.get("isRumorOrHype") is True:
             continue
         tier = str(v.get("tier", "")).upper()
-        if tier not in ("S", "A"):
+        if tier not in ("S", "A", "B"):
             continue
         c = clusters[idx]
-        mag = min(10.0, max(6.5, float(v.get("magnitude", 7.0))))
+        mag = min(10.0, max(6.0, float(v.get("magnitude", 7.0))))
         corroborated = c["hasOfficial"] or c["uniqueSourceCount"] >= 2 or c["maxPoints"] >= 600
-        if tier == "S" and not corroborated:
-            tier = "A"
+        if tier == "S" and (not corroborated or mag < 8.5):
+            tier = "A" if mag >= 7.5 else "B"
             mag = min(mag, 8.2)
+        elif tier == "A" and mag < 7.5:
+            tier = "B"
+        elif tier == "B" and mag >= 7.5:
+            mag = 7.4
         cat = v.get("category") if v.get("category") in valid_cats else "frontier_model"
         metrics = [
             {"label": str(m.get("label", "")), "value": str(m.get("value", "")), "detail": m.get("detail")}
@@ -711,7 +713,8 @@ def merge_events(existing: list[dict[str, Any]], incoming: list[dict[str, Any]])
             )
             base = dict(inc if prefer_inc else ex)
             other = ex if prefer_inc else inc
-            base["tier"] = "S" if ("S" in (ex.get("tier"), inc.get("tier"))) else "A"
+            tier_rank = {"S": 3, "A": 2, "B": 1}
+            base["tier"] = ex.get("tier", "B") if tier_rank.get(ex.get("tier", "B"), 1) >= tier_rank.get(inc.get("tier", "B"), 1) else inc.get("tier", "B")
             base["magnitude"] = max(float(ex.get("magnitude", 0)), float(inc.get("magnitude", 0)))
             base["hasOfficialSource"] = bool(ex.get("hasOfficialSource") or inc.get("hasOfficialSource"))
             base["discoveredAt"] = min(ex.get("discoveredAt", inc["discoveredAt"]), inc.get("discoveredAt", ex["discoveredAt"]))
