@@ -143,7 +143,10 @@ def parse_iso(s: str) -> datetime | None:
         return None
 
 
-def parse_feed_date(s: str) -> datetime:
+KST = timezone(timedelta(hours=9))
+
+
+def parse_feed_date(s: str, default_tz: timezone = timezone.utc) -> datetime:
     s = (s or "").strip()
     if not s:
         return datetime(1970, 1, 1, tzinfo=timezone.utc)
@@ -152,13 +155,13 @@ def parse_feed_date(s: str) -> datetime:
         return dt
     try:
         dt2 = email.utils.parsedate_to_datetime(s)
-        return dt2.astimezone(timezone.utc) if dt2.tzinfo else dt2.replace(tzinfo=timezone.utc)
+        return dt2.astimezone(timezone.utc) if dt2.tzinfo else dt2.replace(tzinfo=default_tz).astimezone(timezone.utc)
     except Exception:
         pass
-    # Handle common Korean/RSS date formats like "2026-12-15 14:30:00"
+    # Handle timezone-less Korean RSS dates (e.g. AI타임스 "2026-12-16 14:46:00") using default_tz
     for fmt in ("%Y-%m-%d %H:%M:%S", "%Y-%m-%d", "%a, %d %b %Y %H:%M:%S %Z"):
         try:
-            return datetime.strptime(s, fmt).replace(tzinfo=timezone.utc)
+            return datetime.strptime(s, fmt).replace(tzinfo=default_tz).astimezone(timezone.utc)
         except Exception:
             continue
     return datetime(1970, 1, 1, tzinfo=timezone.utc)
@@ -279,7 +282,8 @@ def fetch_source(source: dict[str, Any]) -> tuple[str, list[dict[str, Any]], str
                         guid = text
                 if not title or not link:
                     continue
-                pub = parse_feed_date(date_str)
+                tz_default = KST if ("-kr" in source["id"] or "korea" in source["id"]) else timezone.utc
+                pub = parse_feed_date(date_str, default_tz=tz_default)
                 item_id = f"{source['id']}-{guid or link}"
                 items.append({
                     "id": item_id,
