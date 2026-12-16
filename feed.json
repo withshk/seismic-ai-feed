@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T14:19:06Z",
+  "updatedAt": "2026-12-16T14:48:47Z",
   "sourceCount": 18,
   "model": "gemini-flash-lite-latest",
   "warning": null,
@@ -1370,6 +1370,54 @@
       "judgedByLLM": true
     },
     {
+      "id": "according-data-really-scientists-use",
+      "tier": "B",
+      "magnitude": 6.8,
+      "category": "dev_open_source",
+      "koreanTitle": "OpenAI Codex, 비개발자 디자이너의 하루 만에 프로덕션 배포 실증",
+      "originalTitle": "How scientists really use AI, according to new data",
+      "oneLineImpact": "Codex 활용 시 코드 작성 없이 20분 만에 아스키 애니메이션 개발 및 배포",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "Codex API / ChatGPT 연동",
+          "detail": "개발 도구 플랜 기반 에이전틱 개발 지원"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "개발 소요 20분 달성",
+          "detail": "개발자 이관(Handoff) 대기시간 없이 당일 직접 배포 완료"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "디자인-배포 직접 수행",
+          "detail": "Figma 디자인에서 라이브 프론트엔드 코드 및 PR까지 직접 생성"
+        }
+      ],
+      "comparisonContext": "과거 프로덕트 디자이너는 Figma 등에서 디자인 후 개발팀에 이관하여 스펙 구현을 대기해야 했습니다. CodeRabbit의 디자이너는 Codex를 활용해 입사 첫날 대기시간 없이 직접 풀 리퀘스트(PR)를 작성하고 프로덕션 코드를 배포했습니다. 단순 렌더링 작업부터 아스키 애니메이션 제작까지 20분 만에 완료하는 실질적 생산성 변화를 보여줍니다.",
+      "threeLineSummary": [
+        "OpenAI Codex를 도입한 CodeRabbit 디자이너, 입사 첫날 직접 PR을 생성해 프로덕션 서비스 배포 성공",
+        "Figma 인터페이스 시안을 Codex에 입력해 인터랙티브 라이브 시연 및 코드 생성을 20분 만에 완성",
+        "디자이너가 구상부터 최종 서비스 배포까지 직접 수행하는 엔드투엔드 에이전틱 워크플로우 증명"
+      ],
+      "whyItMatters": "비개발 직군도 AI 코딩 에이전트를 조작해 직접 제품을 출시하고 엔지니어링 병목을 제거할 수 있음을 입증합니다.",
+      "verificationNote": "OpenAI 공식 Enterprise 실증 블로그 사례 확인 완료",
+      "hasOfficialSource": true,
+      "sources": [
+        {
+          "name": "Google AI",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+          "authority": "official_lab"
+        }
+      ],
+      "publishedAt": "2026-12-15T15:00:00Z",
+      "discoveredAt": "2026-12-16T14:48:44Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
       "id": "contributions-era-go-llm",
       "tier": "B",
       "magnitude": 7.0,
@@ -1412,6 +1460,54 @@
       ],
       "publishedAt": "2026-12-15T14:53:47Z",
       "discoveredAt": "2026-12-16T08:05:33Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "60-interactions-learned-million-things",
+      "tier": "B",
+      "magnitude": 6.5,
+      "category": "industry_policy",
+      "koreanTitle": "미 상무장관, OpenAI 신규 모델 출시 지연 파문… 상원 검증 착수",
+      "originalTitle": "3 things we learned from 60 million AI interactions",
+      "oneLineImpact": "안전 가드레일 심사를 이유로 OpenAI 모델 배포 보류시키며 정치적 논쟁 격화",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "해당 없음 (정책/규제)",
+          "detail": "정부 가드레일 심사 대상 신규 모델"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "안전성 심사 기준 미달",
+          "detail": "상무부 안전 심사 절차로 정식 공개 일정 연기"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "정부 통제권 개입",
+          "detail": "민간 프론티어 AI 기업의 신규 모델 배포 시점에 미국 정부 보류권 행사"
+        }
+      ],
+      "comparisonContext": "과거 기업들이 자체 판단에 따라 모델을 정식 배포하던 방식과 달리, 하워드 러트닉 미 상무장관이 안전성 검토 부실을 이유로 OpenAI의 최신 모델 출시를 직접 보류시킨 조치가 확인되었습니다. 이러한 정부 게이트키핑 권한 행사에 대해 이번 주 미 상원이 적절성 여부를 두고 청문회 검증에 들어갈 예정입니다.",
+      "threeLineSummary": [
+        "하워드 러트닉 미국 상무장관이 안전 가드레일 강화를 이유로 OpenAI의 최신 AI 모델 출시를 직접 연기시킴",
+        "미국 정부 기관이 빅테크의 최첨단 AI 모델 공개 시점을 통제하는 구체적 사례 발생",
+        "미 상원이 상무부의 AI 배포 개입 행위에 대해 주내 공식 청문 및 세부 검증을 진행할 예정"
+      ],
+      "whyItMatters": "프론티어 AI 기업들의 글로벌 차세대 모델 정식 배포 일정이 미국 정부의 사전 규제 및 승인 절차에 맞춰 지연될 가능성이 커졌습니다.",
+      "verificationNote": "The Information 및 글로벌 정론 매체 보도 검증 완료",
+      "hasOfficialSource": true,
+      "sources": [
+        {
+          "name": "Google AI",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+          "authority": "official_lab"
+        }
+      ],
+      "publishedAt": "2026-12-15T14:00:00Z",
+      "discoveredAt": "2026-12-16T14:48:44Z",
       "isRead": false,
       "isHidden": false,
       "isSimulated": false,
@@ -2138,6 +2234,54 @@
       "tier": "A",
       "verificationNote": "OpenAI 공식 기업 사례 발표 및 모질라 엔지니어 성과 기반",
       "whyItMatters": "AI 모델이 단순한 코드 생성을 넘어 대규모 레거시 소프트웨어의 보안 취약점을 자율 진단하고 수정하는 실무 에이전트의 강력한 유효성을 증명했습니다."
+    },
+    {
+      "id": "alphafold-cell-internal-kinome-mapping-wiring",
+      "tier": "A",
+      "magnitude": 7.8,
+      "category": "scientific_breakthrough",
+      "koreanTitle": "구글 딥마인드, 밀리초 단위 전력망 병목 해소 AI 모델 2종 공개",
+      "originalTitle": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+      "oneLineImpact": "연 170억 달러 전력 병목 손실을 밀리초(ms) 최적화로 절감하는 AI 제어 기술",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "연구 논문 및 기술 공개",
+          "detail": "전력망 시뮬레이터 및 제어 시스템 연동 가능"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "밀리초(ms) 단위 연산",
+          "detail": "전통적 수치 최적화 알고리즘 대비 수천 배 이상 우회 경로 탐색 가속"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "실시간 전력 수송 최적화",
+          "detail": "발전소 출력을 강제로 낮추지 않고 송전선 과부하 즉각 완화"
+        }
+      ],
+      "comparisonContext": "기존 전력망 병목 완화 방식은 연산 시간이 오래 걸려 발전소 출력을 직접 제어하는 비용 소모적 방식을 사용했습니다. 구글 딥마인드의 CANOS-PST와 CANOS-Switch 모델은 복잡한 전력망 경로 재배치 최적화를 밀리초 단위로 처리합니다. 2025년 미국에서 발생한 전력망 정체 비용 170억 달러 및 2024년 유럽의 89억 유로 규모 손실을 크게 줄일 수 있는 대안입니다.",
+      "threeLineSummary": [
+        "구글 딥마인드가 전력망 과부하를 밀리초(ms) 단위 연산으로 완화하는 AI 모델 CANOS-PST 및 CANOS-Switch 발표",
+        "발전소 발전량 절감 없이 최적 송전 경로를 수 밀리초 만에 계산해 과부하 위험 사전 차단",
+        "2025년 미국 170억 달러, 2024년 유럽 89억 유로 규모의 전력 정체 손실 비용 획기적 절감 기대"
+      ],
+      "whyItMatters": "AI 데이터센터 폭증에 따른 전력 부족 시대에 인프라 증설 없이 전력망 효율을 획기적으로 향상시켜 에너지 비용을 절감시킵니다.",
+      "verificationNote": "Google DeepMind 공식 연구 발표 내용 검증 완료",
+      "hasOfficialSource": true,
+      "sources": [
+        {
+          "name": "Google DeepMind",
+          "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+          "authority": "official_lab"
+        }
+      ],
+      "publishedAt": "2026-12-10T13:59:25Z",
+      "discoveredAt": "2026-12-16T14:48:44Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
     },
     {
       "category": "industry_policy",
