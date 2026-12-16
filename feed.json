@@ -1,10 +1,58 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T21:52:35Z",
+  "updatedAt": "2026-12-16T22:18:01Z",
   "sourceCount": 18,
   "model": "gemini-flash-lite-latest",
   "warning": null,
   "events": [
+    {
+      "id": "12월16일-나오는-등장했다는-마침내-말이-이유",
+      "tier": "B",
+      "magnitude": 7.0,
+      "category": "dev_open_source",
+      "koreanTitle": "형식 검증 마친 TLS 구현, 오픈소스 생태계에 딜레마 제기",
+      "originalTitle": "[12월16일] 마침내 '자비스'가 등장했다는 말이 나오는 이유",
+      "oneLineImpact": "수학적으로 정확성이 증명된 코드이나, 소스 코드 빌드와 재생성에 막대한 자원 필요",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "무한한 자원 필요",
+          "detail": "증명을 갱신하고 어셈블리 코드를 다시 생성하는 데 막대한 비용 소모"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "영구적 보안 취약점 방지",
+          "detail": "정확성을 형식적으로 증명한 암호화 라이브러리 구현"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "기계 생성 코드가 소스 코드가 되는 시대",
+          "detail": "사람이 직접 작성하거나 이해하기 어려운 어셈블리 및 증명 산출물 의존"
+        }
+      ],
+      "comparisonContext": "정확성이 형식적으로 증명된 암호화 및 TLS 구현체들은 보안 취약점을 원천 차단한다는 점에서 매력적이지만, 사람이 직접 코드를 읽고 수정할 수 없으며 명세 변경 시 재생성에 거대한 자원이 필요합니다. 자유 소프트웨어 진영은 LLM 등으로 세탁되거나 기계가 자동 생성한 코드를 소스 코드로 인정해야 하는지, 그리고 재현 가능한 빌드와 독립성이라는 핵심 가치가 흔들리는 딜레마에 직면했습니다.",
+      "threeLineSummary": [
+        "정형 검증을 마친 TLS 구현체가 자유 소프트웨어 배포판에 도입될 유혹과 딜레마 야기",
+        "어셈블리 코드와 증명이 사람이 아닌 기계에 의해 생성되어 직접 수정 및 이해 불가능",
+        "명세 변경 시 재빌드에 막대한 자원이 필요해 소수의 거대 주체 의존성 우려 증대"
+      ],
+      "whyItMatters": "AI와 정형 검증 도구 덕분에 버그 없는 소프트웨어 제작이 가능해졌으나, 오픈소스의 핵심인 '소스 코드의 자율적 수정과 재생산' 가치와 충돌하는 구조적 문제를 던집니다.",
+      "verificationNote": "GeekNews 및 기술 커뮤니티 논의 기반 (Official: False)",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218500",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-17T07:00:00Z",
+      "discoveredAt": "2026-12-16T22:18:01Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
     {
       "id": "구글-모델-보안-사이버-앞서-제미나이",
       "tier": "A",
@@ -197,6 +245,54 @@
       ],
       "publishedAt": "2026-12-16T21:00:00Z",
       "discoveredAt": "2026-12-16T21:18:02Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "5.5-astra와-deepseek-flash-gpt-6-requesty",
+      "tier": "A",
+      "magnitude": 8.2,
+      "category": "dev_open_source",
+      "koreanTitle": "신형 DeepSeek Flash, 코딩 벤치마크서 Sonnet·GPT와 동률",
+      "originalTitle": "신형 DeepSeek Flash, Requesty 코딩 벤치마크에서 Sonnet 5.5, GPT-6 Astra와 동률, 비용 효율은 앞서",
+      "oneLineImpact": "Go 백엔드 작업 87.6% 해결, 해결 비용은 경쟁사 대비 최대 30배 저렴",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "작업당 0.13달러",
+          "detail": "Claude Sonnet 5.5(0.59달러) 및 GPT-6 Astra(2.40달러) 대비 압도적 저렴"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "전체 해결률 87.6%",
+          "detail": "Requesty 코딩 벤치마크 36개 모델 중 Claude Sonnet 5.5, GPT-6 Astra와 공동 4위"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "xhard 난이도 해결률 83.3%로 급등",
+          "detail": "이전 버전(46.7%) 대비 대폭 개선, 명령어 실행 효율 43% 향상"
+        }
+      ],
+      "comparisonContext": "신형 DeepSeek V4.1 Flash 1214 모델은 Requesty의 실제 Go 백엔드 코딩 벤치마크에서 Claude Sonnet 5.5 및 GPT-6 Astra와 동일한 87.6%의 전체 해결률을 기록했습니다. 특히 가장 어려운 'xhard' 난이도에서 83.3%를 기록해 상위 모델들을 앞섰으며, 작업당 비용은 0.13달러에 불과해 최상위 모델들(0.59~2.40달러)보다 7.7배에서 최대 30배까지 저렴한 비용 효율성을 입증했습니다. 다만 파일 읽기와 계획 수립을 줄이고 명령어를 직접 실행하는 방식으로 턴 수를 줄인 점이 특징입니다.",
+      "threeLineSummary": [
+        "DeepSeek V4.1 Flash 1214, Go 백엔드 코딩 벤치마크에서 전체 해결률 87.6% 기록",
+        "Claude Sonnet 5.5 및 GPT-6 Astra와 동률을 이루며 상위권 진입",
+        "작업당 비용 0.13달러로 주요 경쟁 모델 대비 7.7배~30배 뛰어난 비용 효율성 증명"
+      ],
+      "whyItMatters": "개발자들이 실무 백엔드 코딩 작업에서 최상위 모델과 대등한 성능을 내면서도 비용은 획기적으로 아낄 수 있는 강력한 대안이 생겼습니다.",
+      "verificationNote": "Requesty Coding Benchmark 기반 실측 결과, 단일 출처 (Official: False)",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "GeekNews",
+          "url": "https://news.hada.io/topic?id=39135&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "authority": "community_spike"
+        }
+      ],
+      "publishedAt": "2026-12-16T20:48:03Z",
+      "discoveredAt": "2026-12-16T22:18:01Z",
       "isRead": false,
       "isHidden": false,
       "isSimulated": false,
@@ -2922,6 +3018,54 @@
       ],
       "publishedAt": "2026-12-15T14:00:00Z",
       "discoveredAt": "2026-12-16T14:48:44Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "decision-frontier-gemini",
+      "tier": "B",
+      "magnitude": 6.5,
+      "category": "dev_open_source",
+      "koreanTitle": "오픈소스 데스크톱 제어 에이전트 'Opensky' 공개",
+      "originalTitle": "Gemini Decision 2: A frontier decision model",
+      "oneLineImpact": "OpenAI Skydive 등의 오픈소스 대안으로 macOS·Windows·Linux 지원",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "MIT 라이선스 무료 오픈소스",
+          "detail": "Ollama 및 Whisper 연동 시 완전 무료 오프라인 구동 가능"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "GitHub 스타 2,700개 돌파",
+          "detail": "수일 만에 356개 이상의 커밋 기록, 활발한 커뮤니티 개발 진행"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "음성과 텍스트로 데스크톱 제어",
+          "detail": "ChatGPT, Gemini Live 연동 또는 로컬 모델 기반 컴퓨터 제어 수행"
+        }
+      ],
+      "comparisonContext": "OpenAI Skydive의 독점적 구조에 대응하는 강력한 오픈소스 대안으로 주목받고 있다. macOS, Windows, Linux 전 운영체제를 아우르며, Ollama나 Whisper를 통해 클라우드 의존 없이 로컬 환경에서도 음성 및 텍스트 기반 데스크톱 자동화 작업을 수행할 수 있는 것이 가장 큰 차별점이다. 다만 초기 버전인 만큼 데모 영상 가속 여부나 복잡한 시스템 제어 안정성에 대해서는 지속적인 검증이 필요하다.",
+      "threeLineSummary": [
+        "OpenAI Skydive의 주요 오픈소스 대안으로 GitHub 스타 2,700개 기록",
+        "ChatGPT 및 Gemini Live 연동뿐만 아니라 Ollama와 Whisper를 통한 오프라인 구동 지원",
+        "macOS, Windows, Linux를 모두 지원하며 음성·텍스트 기반 데스크톱 자동화 구현"
+      ],
+      "whyItMatters": "비싼 클라우드 API나 독점 프로그램 없이도 로컬 환경에서 오픈소스 기반의 강력한 데스크톱 제어 에이전트를 구축할 수 있는 실질적인 대안을 제시합니다.",
+      "verificationNote": "GitHub 저장소(saadkamal/opensky) 및 Hacker News 개발자 커뮤니티 반응 교차 확인 완료",
+      "hasOfficialSource": true,
+      "sources": [
+        {
+          "name": "Google DeepMind",
+          "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+          "authority": "official_lab"
+        }
+      ],
+      "publishedAt": "2026-12-15T09:55:26Z",
+      "discoveredAt": "2026-12-16T22:17:57Z",
       "isRead": false,
       "isHidden": false,
       "isSimulated": false,
