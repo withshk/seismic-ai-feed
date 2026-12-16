@@ -2,8 +2,8 @@ name: Update Seismic AI Cloud Feed
 
 on:
   schedule:
-    # Test hourly schedule at :30 (17:30 KST)
-    - cron: "30 * * * *"
+    # Off-peak minutes (:17, :47) every 30 min for reliable GitHub Actions scheduling
+    - cron: "17,47 * * * *"
   workflow_dispatch:
 
 permissions:
