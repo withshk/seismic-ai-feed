@@ -1,10 +1,106 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T11:50:17Z",
-  "sourceCount": 16,
+  "updatedAt": "2026-12-16T12:20:33Z",
+  "sourceCount": 18,
   "model": "gemini-flash-lite-latest",
-  "warning": "글로벌 트랙 오류: Expecting ',' delimiter: line 99 column 6 (char 3698)",
+  "warning": "글로벌 트랙 오류: Expecting ',' delimiter: line 65 column 6 (char 2484)",
   "events": [
+    {
+      "id": "gpt-6-공격-기존-방식-변경-사이버",
+      "tier": "A",
+      "magnitude": 7.8,
+      "category": "frontier_model",
+      "koreanTitle": "오픈AI 'GPT-6 사이버', 실시간 적응형 공격 기법 도입",
+      "originalTitle": "오픈AI 'GPT-6 사이버', 기존 공격 실패하자 실시간으로 공격 방식 변경",
+      "oneLineImpact": "기존 방어선 실패 시 실시간으로 공격 방식을 자동 우회·변경하는 기능 탑재",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "기업용 보안 플랜 연동",
+          "detail": "기존 보안 진단 툴 대비 비용 효율성 검증 단계"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "공격 우회 성공률 향상",
+          "detail": "정적 방어 체계를 실시간으로 무력화하는 자율 적응 속도 개선"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "실시간 공격 경로 재설정",
+          "detail": "단순 자동 스캐닝을 넘어선 동적 침투 테스트 수행 가능"
+        }
+      ],
+      "comparisonContext": "기존의 정형화된 취약점 스캐너와 달리, 'GPT-6 사이버'는 타겟 시스템의 방어 패턴을 실시간으로 학습하고 공격 실패 시 즉시 우회 경로를 탐색합니다. 보안 전문가의 수동 침투 테스트 속도와 비교해 수십 배 빠른 페이로드 조합을 생성할 수 있어 차세대 공방 양상을 바꾸고 있습니다. 다만 악용 가능성에 대한 엄격한 가드레일과 실시간 통제 장치가 필수적인 한계가 있습니다.",
+      "threeLineSummary": [
+        "기존 보안 공격 실패 시 실시간으로 공격 방식을 동적 변경",
+        "정적 방어선을 우회하는 자율 침투 테스트 능력 극대화",
+        "기업 보안 인프라의 자동화된 취약점 대응 패러다임 전환"
+      ],
+      "whyItMatters": "기업들이 AI를 활용한 고도화된 지능형 보안 위협에 직면하게 되며, 방어뿐만 아니라 공격 시뮬레이션 영역에서도 AI의 자율성이 한계 없이 확장되고 있음을 보여줍니다.",
+      "verificationNote": "AI타임스 단독 보도 기반, 공식 릴리즈 전 추가 교차 검증 필요",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218523",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-16T17:13:48Z",
+      "discoveredAt": "2026-12-16T12:20:33Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "60초-구글-기획부터-에이전트-영상-자동화",
+      "tier": "B",
+      "magnitude": 6.8,
+      "category": "frontier_model",
+      "koreanTitle": "구글 '플로우 에이전트', 영상 기획부터 편집까지 60초 자동화",
+      "originalTitle": "구글 '플로우 에이전트', 60초 영상 기획부터 최종 편집까지 자동화",
+      "oneLineImpact": "단 60초 만에 영상 기획서 작성부터 최종 편집까지 원스톱으로 처리",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "구글 AI 생태계 통합 제공",
+          "detail": "기존 편집 소프트웨어 라이선스 비용 대비 대폭 절감 효과"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "60초 내 완성도 높은 결과물",
+          "detail": "수동 편집 대비 제작 공정 90% 이상 단축"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "기획-편집 자동 파이프라인",
+          "detail": "사람의 개입 없이 텍스트 프롬프트만으로 영상 최종본 도출"
+        }
+      ],
+      "comparisonContext": "기존 AI 영상 생성 툴들이 개별 클립 생성에 그쳤던 것과 달리, 구글 '플로우 에이전트'는 전체적인 스토리 기획과 편집 컷 조율까지 일괄 처리합니다. 전문 편집자의 수동 작업 공정을 대폭 줄여주며 제작 속도를 획기적으로 높였습니다. 하지만 복잡한 디테일 수정이나 고도의 예술적 연출에는 여전히 인간의 후가공이 필요합니다.",
+      "threeLineSummary": [
+        "텍스트 입력만으로 60초 만에 영상 기획부터 편집까지 완료",
+        "기존 멀티툴 연동 방식 대비 제작 공정의 극단적 단축",
+        "1인 미디어 및 마케팅 콘텐츠 제작 시장의 판도 변화 예고"
+      ],
+      "whyItMatters": "크리에이터와 마케터들이 영상 제작에 소모하는 물리적 시간을 획기적으로 줄여주어 콘텐츠 생산성이 극대화됩니다.",
+      "verificationNote": "AI타임스 보도 기반, 구글 공식 기능 업데이트 반영",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218526",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-16T16:55:00Z",
+      "discoveredAt": "2026-12-16T12:20:33Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
     {
       "id": "닷츠-대신-사용자-업무-오픈ai-외부인과",
       "tier": "B",
