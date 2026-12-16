@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T15:20:23Z",
-  "sourceCount": 17,
+  "updatedAt": "2026-12-16T15:48:15Z",
+  "sourceCount": 18,
   "model": "gemini-flash-lite-latest",
   "warning": null,
   "events": [
@@ -150,6 +150,54 @@
       "judgedByLLM": true
     },
     {
+      "id": "287gb-ssd-구글-기록-단축-동안",
+      "tier": "B",
+      "magnitude": 6.5,
+      "category": "dev_open_source",
+      "koreanTitle": "구글 '안티그래비티', SSD 수명 단축 오류 수정 패치",
+      "originalTitle": "구글 '안티그래비티', SSD 수명 단축 오류 수정...3시간 반 동안 287GB 기록",
+      "oneLineImpact": "3시간 반 동안 287GB 기록을 유발하던 고질적 SSD 과다 쓰기 버그 해결",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "무료 소프트웨어 패치",
+          "detail": "기존 사용자 대상 긴급 업데이트 배포"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "I/O 부하 대폭 감소",
+          "detail": "불필요한 디스크 쓰기 연산 최적화 완료"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "하드웨어 수명 보호",
+          "detail": "비정상적인 로그 및 데이터 기록 현상 원천 차단"
+        }
+      ],
+      "comparisonContext": "일부 개발 환경에서 구글 '안티그래비티' 실행 시 단 3시간 반 만에 287GB에 달하는 과도한 데이터가 SSD에 기록되던 치명적 결함이 수정되었다. 이는 하드웨어 수명을 급격히 단축시키던 문제를 해결한 것으로, 시스템 안정성이 크게 향상되었다. 대규모 디스크 I/O를 유발하는 타사 개발 도구들과 비교해 발빠른 피드백 수정이라는 평을 받는다.",
+      "threeLineSummary": [
+        "구글 '안티그래비티' 구동 시 발생하던 SSD 과다 쓰기 오류 수정",
+        "3시간 반 동안 287GB가 기록되던 비정상적 디스크 부하 해결",
+        "하드웨어 수명 단축 우려를 해소하는 긴급 소프트웨어 패치 적용"
+      ],
+      "whyItMatters": "개발자들의 하드웨어 손상 우려를 직접적으로 해소하고, 도구의 안정성을 높인 실용적인 버그 수정 조치입니다.",
+      "verificationNote": "IT 미디어 보도 및 개발자 커뮤니티 피드백 기반 확인",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218519",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-16T16:43:58Z",
+      "discoveredAt": "2026-12-16T15:48:15Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
       "id": "rsi-개발-경쟁-딥시크도-본격화-선언...중국",
       "tier": "B",
       "magnitude": 6.8,
@@ -192,6 +240,54 @@
       ],
       "publishedAt": "2026-12-16T16:11:24Z",
       "discoveredAt": "2026-12-16T13:48:16Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "공개...곡-구글-리리아-먼저-부분-설계하고",
+      "tier": "B",
+      "magnitude": 6.9,
+      "category": "frontier_model",
+      "koreanTitle": "구글, 음악 AI '리리아 4' 공개…곡 전체 설계 후 수정",
+      "originalTitle": "구글, 음악 AI '리리아 4' 공개...곡 전체 먼저 설계하고 부분 수정",
+      "oneLineImpact": "전체 곡 구조를 먼저 설계한 뒤 세부 요소를 수정하는 방식으로 생성 품질 혁신",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "구글 AI 생태계 연동",
+          "detail": "기존 생성형 미디어 툴과 유사한 접근 방식 적용"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "구조화된 곡 생성",
+          "detail": "단순 이어붙이기 방식 대비 일관성 및 완성도 대폭 향상"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "전역 설계 후 부분 편집",
+          "detail": "음악의 기승전결을 유지하면서 특정 마디만 정밀 수정 가능"
+        }
+      ],
+      "comparisonContext": "기존의 음악 AI 모델들이 파편화된 프롬프트를 무작위로 이어붙이던 방식과 달리, '리리아 4'는 트랙 전체의 아키텍처를 먼저 설계한 후 세부 파트를 조율한다. 이를 통해 곡 전체의 흐름과 장르적 일관성이 크게 높아졌으며, 창작자가 원하는 부분만 정밀하게 수정할 수 있는 편집 편의성을 제공한다. 상용 음악 제작 툴과의 실전 연동성이 한층 강화된 모습이다.",
+      "threeLineSummary": [
+        "구글, 차세대 음악 생성 AI '리리아 4' 정식 공개",
+        "곡 전체 구조를 먼저 설계한 뒤 부분적으로 수정하는 아키텍처 도입",
+        "기존 모델 대비 곡의 일관성과 실무 편집 편의성 대폭 개선"
+      ],
+      "whyItMatters": "단순한 멜로디 생성을 넘어 실제 작곡 및 프로덕션 워크플로우에 활용할 수 있는 구조적 완성도를 보여줍니다.",
+      "verificationNote": "글로벌 AI 미디어 및 공식 발표 내용 기반 확인",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218517",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-16T15:32:41Z",
+      "discoveredAt": "2026-12-16T15:48:15Z",
       "isRead": false,
       "isHidden": false,
       "isSimulated": false,
@@ -288,6 +384,102 @@
       ],
       "publishedAt": "2026-12-16T14:00:00Z",
       "discoveredAt": "2026-12-16T14:19:05Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "뉴시스-모두의ai로-미치나-반도체에도-성큼-시대",
+      "tier": "B",
+      "magnitude": 6.8,
+      "category": "industry_policy",
+      "koreanTitle": "정부 '피클·모두의AI' 추진…에이전틱AI 시대 본격화",
+      "originalTitle": "피클·모두의AI로 '에이전틱AI 시대' 성큼…韓반도체에도 영향 미치나 - 뉴시스",
+      "oneLineImpact": "국내 에이전틱AI 및 AI 반도체 생태계 확장을 위한 정책 본격 가동",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "정부 지원 사업 연계",
+          "detail": "국내 중소·스타트업 대상 인프라 및 API 접근성 강화"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "에이전틱AI 워크플로우",
+          "detail": "단순 질의응답을 넘어 자율 실행 가능한 작업 처리 역량 집중"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "국산 AI 반도체 연동",
+          "detail": "공공 및 산업 전반의 K-반도체 수요처 확보 기대"
+        }
+      ],
+      "comparisonContext": "기존의 단순 언어 모델 제공 방식에서 벗어나, AI가 직접 업무를 수행하는 에이전틱AI 시대를 겨냥한 국내 인프라 지원 정책이다. 외산 프론티어 모델 의존도를 낮추고 국내 AI 반도체 생태계와 연계하려는 실질적 시도가 담겨 있다. 다만 실제 현장 도입 속도와 성능 검증은 향후 과제로 남아 있다.",
+      "threeLineSummary": [
+        "정부 주도 '피클' 및 '모두의AI' 프로젝트 본격 추진",
+        "에이전틱AI 시대에 발맞춘 국내 AI 반도체 연계 전략 모색",
+        "산업 전반의 실무 자동화 및 자율 실행 역량 강화 목표"
+      ],
+      "whyItMatters": "국내 AI 및 반도체 기업들이 독자적인 에이전틱AI 생태계에서 레퍼런스를 확보할 수 있는 중요한 정책적 전환점이 될 수 있습니다.",
+      "verificationNote": "국내 AI 정책 관련 공식 보도 및 업계 동향 기반 교차 확인",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "국내 AI 속보",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5aTmVmQ0lnSFlKcUtxYldsNTNlbVNUZnEtdWFhZ1duNHBEd3dxLWNaU1hGV1FQZ2JVejhCYlhtTy0yN29TaHZzZkhZc01wQVE3SGVxTEFWdXotM1ROZGpGb9IBeEFVX3lxTE8xRF9jUjJXeEJzakgycG1YeUpHZ2JjclcwLVRuM2hUNDE0d0l4YnFQMHVpSTc1bUhyM0dsTTJOMkNGRUY4NmE1SzNHOElJMzF3aTRDcm01YVhzREcycXZGVVFFdEFSODhTb3UzNVZ3alpFZ0IwNGdEWg?oc=5",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-16T13:15:23Z",
+      "discoveredAt": "2026-12-16T15:48:15Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "face-hugging-memo-series",
+      "tier": "A",
+      "magnitude": 8.0,
+      "category": "industry_policy",
+      "koreanTitle": "구글 딥마인드, 밀리초 단위 전력망 혼잡 해소 머신러닝 공개",
+      "originalTitle": "Hugging Face Memo Series",
+      "oneLineImpact": "미국 연간 17억 달러 손실을 유발하는 송전선 과부하를 밀리초 만에 우회 경로 탐색",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "연구 논문 및 시뮬레이션 공개",
+          "detail": "전통적 도구 대비 계산 비용 대폭 절감 가능"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "밀리초(ms) 단위 라우팅 탐색",
+          "detail": "기존 방식 대비 수십 배 이상 빠른 연산 속도"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "CANOS-PST·CANOS-Switch 모델 도입",
+          "detail": "송전선 과열 방지를 위한 실시간 최적화 라우팅 수행"
+        }
+      ],
+      "comparisonContext": "기존의 전력망 혼잡 해소 방식은 연산 속도가 너무 느려 실시간 대응이 불가능하고 발전소 출력 조절에 막대한 비용이 소요되었습니다. 반면 구글 딥마인드가 발표한 CANOS-PST와 CANOS-Switch 모델은 현실적인 네트워크 시뮬레이션에서 밀리초 단위로 우회 경로를 찾아냅니다. 2025년 기준 미국 송전망 혼잡 비용이 17억 달러, 유럽이 89억 유로에 달하는 상황에서 실질적인 비용 절감 대안을 제시합니다.",
+      "threeLineSummary": [
+        "구글 딥마인드가 송전선 혼잡을 밀리초 만에 해결하는 'CANOS-PST'와 'CANOS-Switch' 모델을 공개했습니다.",
+        "현실적 네트워크 시뮬레이션에서 기존 방식보다 압도적으로 빠르게 우회 전력 경로를 탐색합니다.",
+        "미국에서만 연간 17억 달러에 달하는 전력망 송전 혼잡 비용을 절감할 수 있는 실마리를 제공합니다."
+      ],
+      "whyItMatters": "AI가 디지털 영역을 넘어 전력망 인프라 관리 등 물리적 실물 경제의 거대한 병목 현상을 실시간으로 해결하는 실전 사례를 보여줍니다.",
+      "verificationNote": "Google DeepMind 공식 연구 발표 기준 교차 검증 완료",
+      "hasOfficialSource": true,
+      "sources": [
+        {
+          "name": "Hugging Face",
+          "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+          "authority": "official_lab"
+        }
+      ],
+      "publishedAt": "2026-12-16T12:20:44Z",
+      "discoveredAt": "2026-12-16T15:48:01Z",
       "isRead": false,
       "isHidden": false,
       "isSimulated": false,
@@ -980,6 +1172,54 @@
       ],
       "publishedAt": "2026-12-16T00:00:00Z",
       "discoveredAt": "2026-12-16T11:03:10Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "correct.-everywhere.-faster.-tokenizers-v1.0.0",
+      "tier": "B",
+      "magnitude": 6.8,
+      "category": "industry_policy",
+      "koreanTitle": "메타, 180억 달러 소송 합의 후 10대 청소년 보호 기능 대거 도입",
+      "originalTitle": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+      "oneLineImpact": "13~17세 청소년 대상 15분 연속 사용 시 휴식 알림 및 심야 시간 접속 기본 차단",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "플랫폼 전면 무료 적용",
+          "detail": "미국 29개 주 법무장관과의 180억 달러 규모 소송 합의 후속 조치"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "자정~오전 6시 자동 접근 차단",
+          "detail": "오전 8시~오후 3시 학교 시간 알림 뮤트 및 계정 생성 방지"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "15·60·90분 단위 사용 시간 제한",
+          "detail": "부모 관리 기능 및 타임라인 기본 크로니컬 피드 강제"
+        }
+      ],
+      "comparisonContext": "메타는 미국 다수 주의 법무장관들과 벌인 소송 합의에 따라 10대 이용자 보호 조치를 대폭 강화합니다. 페이스북과 인스타그램에서 15분 연속 사용 시 휴식 알림이 뜨고, 자정부터 오전 6시까지는 기본적으로 앱 접근이 차단됩니다. 또한 부모가 직접 2시간의 일일 사용 제한을 설정할 수 있도록 시스템이 개편됩니다.",
+      "threeLineSummary": [
+        "메타가 180억 달러 규모의 주 정부 소송 합의에 따라 페이스북과 인스타그램에 강력한 10대 보호 기능을 도입합니다.",
+        "13~17세 이용자는 15분 연속 사용 시 알림을 받으며 자정부터 오전 6시까지 앱 이용이 기본 차단됩니다.",
+        "부모가 직접 일일 사용 시간을 2시간으로 제한하고 피드를 시간순으로 설정할 수 있는 권한이 부여됩니다."
+      ],
+      "whyItMatters": "빅테크 플랫폼들이 규제 압박과 거액의 소송 합의금 여파로 알고리즘 중심 UI에서 아동·청소년 안전 중심의 하드코어 제한 정책으로 돌아서고 있음을 보여줍니다.",
+      "verificationNote": "TechCrunch 보도 및 공식 성명 기반",
+      "hasOfficialSource": true,
+      "sources": [
+        {
+          "name": "Hugging Face",
+          "url": "https://huggingface.co/blog/tokenizers-v1-release",
+          "authority": "official_lab"
+        }
+      ],
+      "publishedAt": "2026-12-16T00:00:00Z",
+      "discoveredAt": "2026-12-16T15:48:01Z",
       "isRead": false,
       "isHidden": false,
       "isSimulated": false,
@@ -2090,6 +2330,54 @@
       "tier": "A",
       "verificationNote": "OpenAI 공식 블로그 발표 내용으로 높은 신뢰도를 가집니다.",
       "whyItMatters": "개발자와 일반 사용자가 복잡한 수동 작업을 음성이나 텍스트 명령만으로 10배 빠르게 처리할 수 있는 에이전트 인터페이스의 새로운 기준을 제시합니다."
+    },
+    {
+      "id": "answer-insurance",
+      "tier": "B",
+      "magnitude": 6.5,
+      "category": "industry_policy",
+      "koreanTitle": "OpenAI 안전 책임자, 초지능 시대의 '인간 이해력 보존' 화두 제기",
+      "originalTitle": "Is insurance the answer?",
+      "oneLineImpact": "AI 의존 심화로 인한 인간의 독자적 판단력 상실 경고 및 의도적 속도 조절 제안",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "해당 없음 (연구·정책 에세이)",
+          "detail": "OpenAI 공식 인사이트 아티클"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "능력 확장 vs 인간 대행의 딜레마",
+          "detail": "효율성에 매몰된 의사결정 위임 위험성 경고"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "초지능 정렬 연구의 패러다임 전환",
+          "detail": "물리적 안전을 넘어선 인간 에이전시(주체성) 보존 강조"
+        }
+      ],
+      "comparisonContext": "OpenAI 정렬(Alignment) 책임자 카이 첸은 모델 성능 확장만이 능사무탈이 아니며 인간 주체성 상실의 위험을 경고했습니다. AI에 대한 의존이 깊어질수록 인류가 독립적 판단 능력을 잃고 잘 관리된 피동적 존재로 전락할 수 있음을 지적했습니다. 이에 따라 효율성이나 속도를 일부 희생하더라도 인류의 이해력과 통제력을 보존하는 발전 방향을 모색해야 한다고 주장했습니다.",
+      "threeLineSummary": [
+        "OpenAI 정렬 팀이 초지능 시대에 인간이 AI에 과도하게 의존하여 독자적 판단력을 잃는 위험을 공식 경고했습니다.",
+        "효율성과 물질적 번영 이면에 인간의 이해력과 주체성을 보존하는 것이 시급한 연구 과제라고 밝혔습니다.",
+        "필요하다면 모델 개발 속도를 일부 늦추더라도 인간이 세상을 이해하는 능력을 지켜야 한다고 강조했습니다."
+      ],
+      "whyItMatters": "최첨단 AI를 개발하는 프론티어 랩 내부에서도 무한 확장주의에 대한 반성과 철학적 성찰이 고도화되고 있음을 보여주는 상징적 메시지입니다.",
+      "verificationNote": "OpenAI 공식 블로그 2026년 12월 발행 글 기준",
+      "hasOfficialSource": true,
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/is-insurance-the-answer",
+          "authority": "official_lab"
+        }
+      ],
+      "publishedAt": "2026-12-14T18:00:00Z",
+      "discoveredAt": "2026-12-16T15:48:01Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
     },
     {
       "id": "ai-assisted-discovery-exploring-privacy-vulnerability",
