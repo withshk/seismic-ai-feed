@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T21:18:02Z",
+  "updatedAt": "2026-12-16T21:52:35Z",
   "sourceCount": 18,
   "model": "gemini-flash-lite-latest",
   "warning": null,
@@ -53,6 +53,54 @@
       ],
       "publishedAt": "2026-12-17T05:48:04Z",
       "discoveredAt": "2026-12-16T21:18:02Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "게임-게임메카-공개-사람-아닌-엔진",
+      "tier": "B",
+      "magnitude": 6.6,
+      "category": "dev_open_source",
+      "koreanTitle": "LLM이 생성한 정형 검증 TLS 코드, 오픈소스 재현성에 딜레마 던져",
+      "originalTitle": "사람 아닌 AI 위한 게임 제작 엔진 '탈로스' 공개 - 게임메카",
+      "oneLineImpact": "사람이 해석·빌드하기 어려운 기계 작성 정형 검증 코드가 자유 소프트웨어 생태계를 위협하고 있습니다.",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "무한한 컴퓨팅 필요",
+          "detail": "코드 재생성 및 증명 갱신에 거대 컴퓨팅 자원 요구"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "수학적 형식 증명 완료",
+          "detail": "보안 취약점 방지는 확실하나 사람이 분석 불가능"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "바이브 코딩 세탁 이슈",
+          "detail": "LLM으로 출처 세탁된 코드의 라이선스 침해 문제 대두"
+        }
+      ],
+      "comparisonContext": "수학적으로 정확성이 형식 증명된 TLS 라이브러리(verified-garbage)가 등장했지만, 어셈블리 코드와 증명을 사람이 아닌 LLM과 자동화 도구가 생성하여 일반 개발자의 재현 가능한 빌드가 불가능해지는 딜레마가 발생했습니다. 기존 개발자가 작성하던 TLS 구현체들이 유지보수 중단 후 LLM을 활용한 '바이브 코딩' 및 어셈블리 복사 세탁 코드로 대체되는 경향이 늘고 있습니다. 높은 보안성을 제공하지만 명세 수정 시 극소수 대기업의 거대 인프라에 의존해야 하므로 오픈소스 철학적 한계가 존재합니다.",
+      "threeLineSummary": [
+        "형식 검증을 마친 TLS 라이브러리가 사람의 해석 없이 LLM과 기계 도구에 의해 작성·생성됨",
+        "명세 수정 시 코드 재생성 및 증명 갱신에 막대한 컴퓨터 자원이 필요해 오픈소스 재현성 침해",
+        "LLM을 통한 코드 세탁과 라이선스 우회 문제로 개발 생태계의 소스 코드 신뢰성 검증 이슈 대두"
+      ],
+      "whyItMatters": "개발자와 배포판 관리자는 완벽한 보안성을 얻는 대신 직접 해석하거나 재빌드할 수 없는 기계 작성 코드를 수용해야 하는 선택에 직면합니다. 오픈소스 생태계가 기계 산출물을 소스 코드로 인정할 것인지에 대한 논의가 본격화될 것입니다.",
+      "verificationNote": "GeekNews 및 오픈소스 기술 커뮤니티 분석 내용 기반 검증",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "국내 AI 속보",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBIempHZjJZeVBsY0ZMOGRMaXNkWmcyUjdvbWN1aEFHTU9na3lrSGkwTGh6bno3UnZHZ0dGUUtLSDNwQlZ4MUtlMll2eDRpYUJ5WVBwanV6QUbSAVtBVV95cUxPM2tXLXVGQzdzNWFlYnJhOHpNb2FnT0xtczZqakxEWHIxVFdrRmZHbjAtRkVhclFPSE9FVzFKV3JsYVFobkJvcGdmTXFlMUdSUk82SnNkQ016Y2FF?oc=5",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-16T21:26:10Z",
+      "discoveredAt": "2026-12-16T21:52:35Z",
       "isRead": false,
       "isHidden": false,
       "isSimulated": false,
