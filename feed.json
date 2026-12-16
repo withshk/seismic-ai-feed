@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T14:48:47Z",
-  "sourceCount": 18,
+  "updatedAt": "2026-12-16T15:20:23Z",
+  "sourceCount": 17,
   "model": "gemini-flash-lite-latest",
   "warning": null,
   "events": [
@@ -192,6 +192,54 @@
       ],
       "publishedAt": "2026-12-16T16:11:24Z",
       "discoveredAt": "2026-12-16T13:48:16Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "000-50-across-agent-agents-blocking",
+      "tier": "B",
+      "magnitude": 6.8,
+      "category": "industry_policy",
+      "koreanTitle": "OpenAI, 전 세계 상위 1,000개 웹사이트 에이전트 차단율 50% 절감",
+      "originalTitle": "OPENAI CUTS WEBSITE BLOCKING OF CHATGPT AI AGENTS BY MORE THAN HALF OpenAI says it reduced AI agent blocking rates by more than 50% across the world's top 1,000 websites in just a few weeks in November, Bloomberg reports. The compan - X",
+      "oneLineImpact": "웹 에이전트 차단율을 절반으로 낮추며 자동 브라우징 성공률 급증",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "ChatGPT 서비스 전반",
+          "detail": "에이전트 웹 브라우징 기능 공통 적용"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "차단율 50%+ 감소",
+          "detail": "글로벌 상위 1,000개 웹사이트 대상"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "웹 탐색 성공률 대폭 향상",
+          "detail": "웹사이트들의 AI 봇 차단 장벽 우회 개선"
+        }
+      ],
+      "comparisonContext": "기존에는 많은 대형 웹사이트가 AI 봇과 에이전트의 데이터 수집 및 자동화를 차단(Bot Block)하여 외부 웹 작업에 한계가 있었습니다. OpenAI는 11월 수주간 기술적 개선을 통해 전 세계 상위 1,000개 웹사이트에서의 ChatGPT AI 에이전트 차단 비율을 50% 이상 감축시키는 데 성공했습니다. 웹 브라우징 에이전트의 실전 성공률과 유용성이 크게 향상되었습니다.",
+      "threeLineSummary": [
+        "OpenAI가 지난 11월 수주간 전 세계 상위 1,000개 웹사이트 대상 에이전트 차단율 50% 이상 개선",
+        "기존 웹사이트들의 AI 자동화 봇 차단 정책 우회 및 접근성 강화",
+        "ChatGPT 기반 AI 에이전트의 웹 탐색 및 업무 대행 성공률 급증"
+      ],
+      "whyItMatters": "웹사이트 탐색 에이전트의 동작 차단 문제가 개선됨에 따라 사용자 대신 이메일 작성, 결제, 웹 예약 등을 수행하는 AI 에이전트의 실질적 성공률이 크게 높아집니다.",
+      "verificationNote": "Bloomberg 보도 인용 X 글로벌 AI 뉴스 기반 확인",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "X (글로벌 AI)",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1hZVRzSkN6MlhIcmpMUVBWclN3ZURJUmMtM3Y5Qng4TXpjTUEzeWpCZGtoM3IxakQtdFBNbld3bFFjRVZOM3hveDh2X2s0R01QMWx2aGxtQ2RwZmUzWlE?oc=5",
+          "authority": "x_social"
+        }
+      ],
+      "publishedAt": "2026-12-16T14:54:51Z",
+      "discoveredAt": "2026-12-16T15:19:02Z",
       "isRead": false,
       "isHidden": false,
       "isSimulated": false,
@@ -822,6 +870,11 @@
           "name": "Global AI Breaking",
           "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5yMEZaR0dZUDZjTkF3RDdXYkdaSWlzcWxOeTVVR2FTRnFsNDFFdFdfaEhJTlRYd3d5OW1kRldOZnN0RnlEby1JVVlIb0dmdndTbGJF?oc=5",
           "authority": "major_tech_press"
+        },
+        {
+          "name": "X (글로벌 AI)",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5BN0lEenpFNFZvT1dwME53QlN4amRrOHEzMEJqbE9DaWRFcnhyY3I2OWl0ZWhIWGpsWE1BTlg5Zk96cWdDZVBHTmFneEZlTUJqazJGeEtUcXR5SVRxNU5qZHBR?oc=5",
+          "authority": "x_social"
         }
       ],
       "publishedAt": "2026-12-16T01:10:39Z",
@@ -2003,7 +2056,7 @@
         }
       ],
       "koreanTitle": "OpenAI, 컴퓨터 직접 제어 데스크톱 인터페이스 'Skydive' 전격 공개",
-      "magnitude": 8.1,
+      "magnitude": 8.2,
       "oneLineImpact": "기존 ChatGPT 컴퓨터 사용 대비 10배 이상 빨라진 실시간 데스크톱 제어 제공",
       "originalTitle": "Meet Skydive",
       "publishedAt": "2026-12-14T18:00:00Z",
@@ -2022,6 +2075,11 @@
           "name": "Google AI",
           "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
           "authority": "official_lab"
+        },
+        {
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
+          "authority": "major_tech_press"
         }
       ],
       "threeLineSummary": [
@@ -2076,6 +2134,54 @@
       ],
       "publishedAt": "2026-12-14T17:00:41Z",
       "discoveredAt": "2026-12-16T13:18:08Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "coderabbit-codex-designer-ideas-software-turns",
+      "tier": "B",
+      "magnitude": 7.1,
+      "category": "dev_open_source",
+      "koreanTitle": "OpenAI Codex, 디자이너 1일 만에 제품 코드 배포 성공",
+      "originalTitle": "At CodeRabbit, a designer turns ideas into software with Codex",
+      "oneLineImpact": "Figma 디자인을 Codex로 20분 만에 애니메이션 구현 및 직배포",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "OpenAI Codex API 기반",
+          "detail": "개발자/기업용 API 플랜 연동"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "20분 애니메이션 완성",
+          "detail": "첫날 1일 만에 프로덕션 PR 배포 성공"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "개발자 핸드오프 절차 제거",
+          "detail": "디자이너가 직접 Live Preview 및 PR 생성"
+        }
+      ],
+      "comparisonContext": "기존에는 프론트엔드 디자이너가 Figma 작업 후 개발자에게 구현을 이관해야 해 소규모 수정에도 작업 병목이 발생했습니다. CodeRabbit의 디자이너는 Codex를 도입해 20분 만에 최종 ASCII 애니메이션을 완성하고, 입사 첫날 Codex 도작 안내를 통해 1일 만에 직접 풀 리퀘스트(PR)를 작성하여 프로덕션에 배포했습니다. 개발자 의존성을 획기적으로 줄인 노코드·low-code 실전 구현 사례입니다.",
+      "threeLineSummary": [
+        "CodeRabbit 프로덕트 디자이너가 OpenAI Codex를 활용해 직접 프로덕션 코드를 배포한 사례 공개",
+        "Figma 디자인에서 Live Preview 생성 후 Codex 도움으로 20분 만에 애니메이션 완성",
+        "개발자 이관 없이 디자이너가 직접 PR을 작성해 배포 주기 대폭 단축"
+      ],
+      "whyItMatters": "디자인 영역과 소프트웨어 엔지니어링 영역의 경계가 허물어지면서, 비개발 직군도 AI 도구를 활용해 직접 프로덕션 서비스를 개발·배포할 수 있게 됩니다.",
+      "verificationNote": "OpenAI 공식 사례 연구 공식 발표 기반 확인",
+      "hasOfficialSource": true,
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+          "authority": "official_lab"
+        }
+      ],
+      "publishedAt": "2026-12-14T00:00:00Z",
+      "discoveredAt": "2026-12-16T15:19:02Z",
       "isRead": false,
       "isHidden": false,
       "isSimulated": false,
