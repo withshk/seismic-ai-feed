@@ -2,8 +2,8 @@ name: Update Seismic AI Cloud Feed
 
 on:
   schedule:
-    # Runs 24/7 every 30 minutes even when the user's MacBook is asleep
-    - cron: "*/30 * * * *"
+    # Off-peak minutes (:11, :41) avoid GitHub Actions :00/:30 thundering-herd drops
+    - cron: "11,41 * * * *"
   workflow_dispatch:
 
 permissions:
