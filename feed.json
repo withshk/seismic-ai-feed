@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T18:48:53Z",
+  "updatedAt": "2026-12-16T19:09:14Z",
   "sourceCount": 17,
   "model": "gemini-flash-lite-latest",
   "warning": null,
@@ -485,6 +485,54 @@
       ],
       "publishedAt": "2026-12-16T16:25:00Z",
       "discoveredAt": "2026-12-16T16:49:19Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "4090s-799-a-month-heat-heater-rtx-run",
+      "tier": "B",
+      "magnitude": 6.8,
+      "category": "hardware_robotics",
+      "koreanTitle": "지포스 RTX 4090 두 장 품은 799달러 AI 온수기 등장",
+      "originalTitle": "$799-a-month water heater uses two RTX 4090s to heat your shower and run AI",
+      "oneLineImpact": "그래픽카드 발열로 온수를 데우고 연산력 대여로 월 600달러 채굴 수익 창출",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "월 구독료 799달러 (렌탈 수익 시 199달러)",
+          "detail": "장비 장착 RTX 4090 대여 수익으로 월 최대 600달러 감면 가능"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "RTX 4090 2기 + 라이젠 9 9950X3D",
+          "detail": "128GB DDR5 메모리 및 6.5TB NVMe 스토리지 탑재"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "가정용 온수 가동과 AI 연산 채굴의 결합",
+          "detail": "GPU 발열을 50갤런 수조의 물(최대 60도)로 전달해 샤워 온수 공급"
+        }
+      ],
+      "comparisonContext": "스타트업 수히트(Superheat)가 공개한 'Superheat I2C' 온수기는 2개의 RTX 4090과 고성능 라이젠 프로세서를 탑재하여 가정용 온수를 데우는 동시에 AI 워크로드 연산을 수행합니다. 사용자는 자체 AI 모델을 로컬 구동하거나 회사의 마켓플레이스를 통해 GPU 연산력을 대여해 수익을 거둘 수 있습니다. 회사는 연산력 대여로 월 최대 600달러를 벌어 실질적인 월 비용을 199달러까지 낮출 수 있다고 주장합니다.",
+      "threeLineSummary": [
+        "RTX 4090 2기와 라이젠 9 9950X3D를 탑재한 가정용 AI 온수기 프로토타입이 공개되었습니다.",
+        "GPU 구동 시 발생하는 열을 액체 쿨러로 회수해 50갤런 규모의 온수를 최대 60도까지 데웁니다.",
+        "유저가 GPU 연산력을 임대 시장에 제공하면 월 최대 600달러의 수익을 거둘 수 있다고 홍보합니다."
+      ],
+      "whyItMatters": "일반 가정에서도 고성능 AI 하드웨어를 설치하고 난방 및 온수 비용을 상쇄하는 독특한 엣지 컴퓨팅 및 홈 마이닝 모델을 제시합니다.",
+      "verificationNote": "TechSpot 및 Hacker News 커뮤니티 논의 반영 (HN 110pts)",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html",
+          "authority": "community_spike"
+        }
+      ],
+      "publishedAt": "2026-12-16T16:24:50Z",
+      "discoveredAt": "2026-12-16T19:09:09Z",
       "isRead": false,
       "isHidden": false,
       "isSimulated": false,
