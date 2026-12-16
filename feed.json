@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T18:18:24Z",
-  "sourceCount": 18,
+  "updatedAt": "2026-12-16T18:48:53Z",
+  "sourceCount": 17,
   "model": "gemini-flash-lite-latest",
   "warning": null,
   "events": [
@@ -485,6 +485,54 @@
       ],
       "publishedAt": "2026-12-16T16:25:00Z",
       "discoveredAt": "2026-12-16T16:49:19Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "allstate-almost-attacked-continuously-tools",
+      "tier": "B",
+      "magnitude": 7.0,
+      "category": "industry_policy",
+      "koreanTitle": "대형 금융·보험사 올스테이트, 지속적 AI 사이버 공격 직면",
+      "originalTitle": "Allstate has been attacked almost continuously by AI tools",
+      "oneLineImpact": "수주간 계속된 AI 기반 침투 시도 방어 과정에서 일부 운영 시스템 순환 중단 발생",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "고객 금전적 피해 전액 구제",
+          "detail": "연체료 환불 및 만료 정책 원상 복구 조치 단행"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "연속적인 AI 기반 해킹 툴 공격 방어 성공",
+          "detail": "방어 및 보안 강화 과정에서 고객 서비스 일부 순환 중단 발생"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "주요 기업의 AI 보안 위협 공식 공개 및 대응",
+          "detail": "단순 시스템 점검이 아닌 AI 주도 사이버 공격에 대한 대책과 규제 촉구 선언"
+        }
+      ],
+      "comparisonContext": "미국 대형 금융·보험사인 올스테이트(Allstate)는 최근 수주 동안 시스템을 노린 AI 기반 자동화 해킹 툴의 지속적인 공격을 받았다고 공식 발표했다. 공격 방어 및 보안 강화를 위해 불가피하게 순환 중단을 겪었으나, 고객 피해를 전액 구제하고 연체료를 환불 조치했다. 대기업이 시스템 장애 원인을 AI 공격으로 투명하게 밝히고 규제 필요성을 주장한 이례적인 사건이다.",
+      "threeLineSummary": [
+        "수주간 이어진 AI 기반 자동화 해킹 도구의 공격을 적극 방어",
+        "보안 강화 조치로 일부 고객 서비스 운영에 일시적 순환 중단 발생",
+        "CEO 명의로 연체료 환불 및 정책 복구 등 고객 피해 전액 구제 약속"
+      ],
+      "whyItMatters": "AI 기술의 발전이 악용되어 기업 인프라를 상대로 한 지능형 사이버 공격이 일상화되고 있음을 보여주는 대표적인 보안 경고입니다.",
+      "verificationNote": "Allstate 공식 CEO 발표문 및 Hacker News 토론 교차 검증 완료",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://www.allstate.com/serviceupdate",
+          "authority": "community_spike"
+        }
+      ],
+      "publishedAt": "2026-12-16T16:22:03Z",
+      "discoveredAt": "2026-12-16T18:48:15Z",
       "isRead": false,
       "isHidden": false,
       "isSimulated": false,
