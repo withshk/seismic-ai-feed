@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T15:48:15Z",
+  "updatedAt": "2026-12-16T16:18:00Z",
   "sourceCount": 18,
   "model": "gemini-flash-lite-latest",
   "warning": null,
@@ -246,6 +246,69 @@
       "judgedByLLM": true
     },
     {
+      "id": "advancing-cyber-defense-frontier-gemini-titanium",
+      "tier": "A",
+      "magnitude": 8.2,
+      "category": "frontier_model",
+      "koreanTitle": "구글, 사이버 보안 특화 모델 'Gemini Titanium' 공개",
+      "originalTitle": "Advancing frontier cyber defense with Gemini Titanium",
+      "oneLineImpact": "보안 전문가 검증을 거친 고도화된 방어용 AI 모델 출시",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "엄격한 승인 기반의 제한적 티어",
+          "detail": "일반 사용자 대상이 아닌 검증된 방어 전용 인프라 제공"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "프론티어 사이버 방어 역량",
+          "detail": "복잡하고 대규모의 침해 사고 대응 속도 대폭 개선"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "사이버 위협 선제 탐지 및 격리",
+          "detail": "기존 제미나이 모델 대비 전문 보안 분석 및 실시간 대응력 강화"
+        }
+      ],
+      "comparisonContext": "구글은 일반용 제미나이 라인업과 차별화하여, 철저히 검증된 보안 인력만을 위한 'Gemini Titanium' 모델을 새롭게 선보였습니다. CNBC와 ZDNET 등 외신 보도에 따르면 별도의 엄격한 접근 제한 티어를 적용해 악용 가능성을 최소화하면서도 고도화된 사이버 방어 능력을 발휘하도록 설계되었습니다. 일반 대중용 모델이 아닌 엔터프라이즈 및 보안 관제 특화 모델로서 차별화된 입지를 다질 것으로 보입니다.",
+      "threeLineSummary": [
+        "구글이 사이버 보안 방어에 특화된 프론티어 모델 'Gemini Titanium' 공개",
+        "일반 이용자가 아닌 승인된 검증된 보안 전문가(Vetted defenders) 전용으로 운영",
+        "엄격한 액세스 티어를 적용하여 고도화된 위협 분석 및 대응 속도 향상"
+      ],
+      "whyItMatters": "AI를 악용한 고도화된 사이버 공격이 늘어나는 가운데, 방어 측에서도 프론티어 모델 수준의 AI를 활용해 실시간으로 위협을 차단하는 보안 패러다임의 전환점이 될 것입니다.",
+      "verificationNote": "Google 공식 발표 및 주요 외신(CNBC, ZDNET) 복수 교차 검증 완료",
+      "hasOfficialSource": true,
+      "sources": [
+        {
+          "name": "Google DeepMind",
+          "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+          "authority": "official_lab"
+        },
+        {
+          "name": "Google AI",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+          "authority": "official_lab"
+        },
+        {
+          "name": "Global AI Breaking",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZmhyV1dhYW4wa2RHLWwxUnZJNDUwT1N6bzBRbi1fOUpFcTNYcEFDdWk0enVOdjVMd0E5MmVFQml0NDVwZmhmRTJyR19HN1h3WmJlc201aWhMZVktaHAya1JuREpJX3pvMFktVTNHdmU1UUQ3OVB5SVRYZjNiUl9yeGd0ZEcxWkt5dzNVZWZwV2xBT2JuQWhIQW5DMzRGcFhCejZzQjlwcjA5ZnVFSUVSVA?oc=5",
+          "authority": "major_tech_press"
+        },
+        {
+          "name": "Hacker News",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+          "authority": "community_spike"
+        }
+      ],
+      "publishedAt": "2026-12-16T16:00:35Z",
+      "discoveredAt": "2026-12-16T08:05:33Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
       "id": "공개...곡-구글-리리아-먼저-부분-설계하고",
       "tier": "B",
       "magnitude": 6.9,
@@ -438,6 +501,59 @@
       "judgedByLLM": true
     },
     {
+      "id": "10년-81-93-ai가-ct-geeknews",
+      "tier": "A",
+      "magnitude": 8.1,
+      "category": "scientific_breakthrough",
+      "koreanTitle": "의료 AI 8종 검증 결과, CT 종합 판독문 81~93%에서 중대 오류 발견",
+      "originalTitle": "“영상의학과 의사 양성을 중단하라”는 발언 10년 후, 범용 AI가 작성한 CT 종합 판독문의 81~93%에서 중대 오류 발견 - GeekNews",
+      "oneLineImpact": "최고 성능 모델 GPT-6.3 Astra도 복부·흉부 CT 70건 중 57건에서 임상적 중대 오류 발생",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "범용 프론티어 AI API 기준",
+          "detail": "기존 의료 전용 소프트웨어 및 인력 비용 대비 토큰 비용 수준으로 판독 보조 가능"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "중대 오류율 81.4% ~ 95.7%",
+          "detail": "팔다리 골절 등 단순 체크리스트(AUC 약 0.90)와 달리 3D CT 종합 판독은 한계 뚜렷"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "독립 블라인드 벤치마크(RadAIBench)",
+          "detail": "최신 범용 AI 및 3D 전문 모델(NV-Reason-CT 등)의 실제 임상 판독 능력 객관적 검증"
+        }
+      ],
+      "comparisonContext": "RadAIBench가 최신 프론티어 AI 모델 8종과 NVIDIA의 3D 특화 모델(NV-Reason-CT)을 의료 영상 356건으로 평가한 결과, 특정 질환 체크리스트(골절 탐지율 약 90%)에서는 뛰어난 성능을 보였습니다. 그러나 흉부와 복부 CT 종합 판독문 작성에서는 최고 성능 모델인 GPT-6.3 Astra조차 81.4%에서 중대 오류가 발견되었으며, NV-Reason-CT는 95.7%의 중대 오류율을 기록했습니다. 추론 강도를 높여도 임상적 조치가 필요한 소견을 놓치거나 허위 소견을 만드는 한계가 드러나며, 독립적 안전 판독보다는 보조 수단으로 활용해야 함이 입증되었습니다.",
+      "threeLineSummary": [
+        "GPT-6.3 Astra 및 NVIDIA 3D 특화 모델 등 8종을 356건의 의료 영상으로 엄격 검증",
+        "골절 등 단순 체크리스트 탐지율은 약 90%로 우수하나 3D CT 종합 판독문은 오류율 81~93% 기록",
+        "임상적 조치 소견 누락 및 허위 이상 소견 생성 문제로 인해 현재는 독립 판독이 불가능함"
+      ],
+      "whyItMatters": "AI가 인간 의사를 완전히 대체할 수 있다는 환상을 깨고, 실제 임상 현장에서 범용 AI 모델이 지닌 한계와 안전성 문제를 명확히 규명했습니다.",
+      "verificationNote": "RadAIBench 공식 벤치마크 결과 및 GeekNews 교차 검증 완료",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "국내 AI 실전·화제",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9aUHQ0TzlqQWJlWWM0S0I0SDFyWWtONUhYNkZuTC1XSjNtUnJ0NUFHMmJqeXZXX2toLWZZTjNpTmtkbTdfSzRCbkxTaw?oc=5",
+          "authority": "major_tech_press"
+        },
+        {
+          "name": "GeekNews",
+          "url": "https://news.hada.io/topic?id=39112&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "authority": "community_spike"
+        }
+      ],
+      "publishedAt": "2026-12-16T12:33:56Z",
+      "discoveredAt": "2026-12-16T16:18:00Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
       "id": "face-hugging-memo-series",
       "tier": "A",
       "magnitude": 8.0,
@@ -475,6 +591,11 @@
         {
           "name": "Hugging Face",
           "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+          "authority": "official_lab"
+        },
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/preserving-human-understanding",
           "authority": "official_lab"
         }
       ],
@@ -1801,64 +1922,6 @@
       ],
       "publishedAt": "2026-12-15T14:00:00Z",
       "discoveredAt": "2026-12-16T14:48:44Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "decision-frontier-gemini",
-      "tier": "A",
-      "magnitude": 7.8,
-      "category": "frontier_model",
-      "koreanTitle": "구글, 프론티어 의사결정 모델 'Gemini Decision 2' 공식 공개",
-      "originalTitle": "Gemini Decision 2: A frontier decision model",
-      "oneLineImpact": "더 낮은 비용으로 신뢰도 높은 결정 지원을 제공하는 새로운 프론티어 모델",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "소형화 모델 기반 저비용",
-          "detail": "기존 대형 프론티어 대비 운영 단가 대폭 인하"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "Hacker News 379pts 획득",
-          "detail": "조기 사용자 테스트에서 높은 결정력과 신뢰도 입증"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "추론 중심 의사결정 특화",
-          "detail": "단순 텍스트 생성을 넘어 비즈니스 및 복잡한 판단에 최적화"
-        }
-      ],
-      "comparisonContext": "기존 소형 LLM(Qwen4-35b, Inkling 2 Mini 등)에서 한계로 지적되던 신뢰성과 결정력을 크게 보완한 모델이다. 비용은 낮추면서도 복잡한 판단 업무에 적용할 수 있어, 비싼 Anthropic이나 OpenAI 모델의 대안으로 주목받고 있다. 다만 전문적인 결론 도출 후 세부 의견 작성을 위해 추가 에이전트 연동이 필요할 수 있다.",
-      "threeLineSummary": [
-        "구글 딥마인드가 프론티어 의사결정 모델 'Gemini Decision 2'를 공개함",
-        "낮은 비용으로도 엔터프라이즈 및 복잡한 판단 업무에서 높은 신뢰도를 발휘함",
-        "기존 소형 모델들의 한계였던 추론 및 신뢰성 문제를 대폭 개선함"
-      ],
-      "whyItMatters": "고비용의 대형 프론티어 모델 없이도 신뢰성 있는 의사결정 자동화가 가능해져 실무 도입 장벽이 크게 낮아집니다.",
-      "verificationNote": "Google DeepMind 공식 발표 및 Hacker News 379pts 기록으로 교차 검증됨",
-      "hasOfficialSource": true,
-      "sources": [
-        {
-          "name": "Google DeepMind",
-          "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
-          "authority": "official_lab"
-        },
-        {
-          "name": "Global AI Breaking",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQYkdEWEtyQzVGLTFKMHkwZTlMWk1IZDRSUzlEMUtzaG10eXFFazd5VVNEd3pZbVR0VmI3QTRCVlNUQWxaemZvemQ5MXk3bDJaNDNNOUdTNjhvS0ZtaFdMd3lQNWFHWWllcWpxd3FpNmdzeXZkTGtvNWxvbXNNcXUzVWpEWkFyalRRcklSYXJjME40bjUt?oc=5",
-          "authority": "major_tech_press"
-        },
-        {
-          "name": "Hacker News",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
-          "authority": "community_spike"
-        }
-      ],
-      "publishedAt": "2026-12-15T09:55:26Z",
-      "discoveredAt": "2026-12-16T08:05:33Z",
       "isRead": false,
       "isHidden": false,
       "isSimulated": false,
