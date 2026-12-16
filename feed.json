@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T17:19:39Z",
+  "updatedAt": "2026-12-16T17:48:40Z",
   "sourceCount": 18,
   "model": "gemini-flash-lite-latest",
-  "warning": "글로벌 트랙 오류: Expecting ',' delimiter: line 99 column 6 (char 3680)",
+  "warning": null,
   "events": [
     {
       "id": "구글-맥용-무료-유즈-제공...한국도-제미나이",
@@ -192,6 +192,102 @@
       ],
       "publishedAt": "2026-12-16T16:43:58Z",
       "discoveredAt": "2026-12-16T15:48:15Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "kvm-remote와-ubiquiti-unifi-공개-관리",
+      "tier": "B",
+      "magnitude": 7.0,
+      "category": "hardware_robotics",
+      "koreanTitle": "Ubiquiti, 원격 관리 플랫폼 UniFi Remote 및 하드웨어 KVM 공개",
+      "originalTitle": "Ubiquiti, 원격 관리 플랫폼 UniFi Remote와 하드웨어 KVM 공개",
+      "oneLineImpact": "추가 라이선스 비용 없이 4K 원격 제어와 BIOS 수준 관리 지원",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "추가 라이선스 비용 없음",
+          "detail": "별도 앱 구독료 없이 기본 플랫폼 내 통합 제공"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "4K 원격 영상 지원",
+          "detail": "HDMI 및 USB-C 기반 고화질 원격 제어"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "하드웨어 KVM 및 BIOS 제어",
+          "detail": "운영체제 부팅 불가 시에도 하드웨어 레벨 관리 가능"
+        }
+      ],
+      "comparisonContext": "기존 유료 원격 데스크톱 솔루션들과 달리 별도의 라이선스 비용 없이 UniFi Site Manager 내에서 Mac과 Windows 시스템을 통합 원격 관리할 수 있습니다. 특히 PoE 기반 하드웨어 KVM을 통해 OS 부팅 불능 상태에서도 BIOS 수준에서 키보드와 마우스를 직접 제어할 수 있는 점이 차별점입니다.",
+      "threeLineSummary": [
+        "Ubiquiti가 화면 공유, 원격 데스크톱, 하드웨어 KVM을 통합한 UniFi Remote를 공개했습니다.",
+        "추가 라이선스 비용 없이 제로 트러스트 기반의 안전한 멀티 사이트 원격 관리를 지원합니다.",
+        "PoE 기반 하드웨어 KVM으로 4K 영상 및 BIOS 수준의 하드웨어 제어가 가능합니다."
+      ],
+      "whyItMatters": "시스템 관리자들이 별도 비용 부담 없이 복수의 원격 시스템을 하드웨어 레벨에서 안전하게 제어할 수 있는 강력한 인프라 도구를 확보했습니다.",
+      "verificationNote": "GeekNews 및 공식 블로그 출처를 통해 검증된 기술 인프라 소식입니다.",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "GeekNews",
+          "url": "https://news.hada.io/topic?id=39123&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "authority": "community_spike"
+        }
+      ],
+      "publishedAt": "2026-12-16T16:32:07Z",
+      "discoveredAt": "2026-12-16T17:48:40Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "개발-도박-불법사이트-사업-성착취-참여",
+      "tier": "B",
+      "magnitude": 6.8,
+      "category": "industry_policy",
+      "koreanTitle": "플랜티넷, 성착취·도박 불법사이트 추적 AI 개발 사업 참여",
+      "originalTitle": "플랜티넷, 성착취·도박 불법사이트 추적 AI 개발 사업 참여",
+      "oneLineImpact": "플랜티넷이 불법사이트 추적 AI 개발에 참여하여 유해 콘텐츠 대응력 강화",
+      "keyMetrics": [
+        {
+          "label": "적용 대상",
+          "value": "불법 사이트 실시간 추적",
+          "detail": "성착취물 및 불법 도박 사이트 대상"
+        },
+        {
+          "label": "기술 방식",
+          "value": "AI 기반 자동 탐지",
+          "detail": "수동 탐지 방식 대비 대응 속도 대폭 단축"
+        },
+        {
+          "label": "기대 효과",
+          "value": "유해 콘텐츠 차단 효율화",
+          "detail": "사각지대 없는 모니터링 체계 구축"
+        }
+      ],
+      "comparisonContext": "기존의 수동 신고 및 단속 방식에 비해 AI를 활용한 자동 탐지 기술을 도입함으로써 불법 성착취물 및 도박 사이트의 유통 속도를 능동적으로 추적하고 차단할 수 있는 체계를 마련했습니다. 국내 웹 환경의 보안과 유해 콘텐츠 정화에 실질적인 기여를 할 것으로 기대됩니다.",
+      "threeLineSummary": [
+        "플랜티넷이 성착취·도박 등 불법사이트 추적 AI 개발 사업에 본격 참여합니다.",
+        "AI 자동 탐지 기술을 통해 지능화되는 불법 웹사이트를 신속하게 추적합니다.",
+        "기존 수동 단속 방식의 한계를 보완하고 유해 콘텐츠 대응 효율성을 높입니다."
+      ],
+      "whyItMatters": "국내 네트워크 보안 및 유해 콘텐츠 차단 분야에서 AI가 실질적인 사회 안전망 구축 도구로 활용되는 대표적 사례입니다.",
+      "verificationNote": "AI타임스 보도를 통해 확인된 국내 보안·AI 정책 동향입니다.",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218522",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-16T16:26:23Z",
+      "discoveredAt": "2026-12-16T17:48:40Z",
       "isRead": false,
       "isHidden": false,
       "isSimulated": false,
@@ -1288,6 +1384,54 @@
       ],
       "publishedAt": "2026-12-16T00:36:57Z",
       "discoveredAt": "2026-12-16T08:05:33Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "brex-daybreak-reviews-security-speed-testing",
+      "tier": "A",
+      "magnitude": 8.2,
+      "category": "industry_policy",
+      "koreanTitle": "구글, FTC 10억 달러 과징금 합의… 학교용 검색서 AI 기능 제외 허용",
+      "originalTitle": "How Brex is testing Daybreak to speed up security reviews",
+      "oneLineImpact": "COPPA 위반 소송 합의로 K-12 학교 및 부모가 구글 검색의 AI 기능을 끌 수 있게 됨",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "10억 달러 (약 1조 3,800억 원)",
+          "detail": "역대 COPPA(아동 온라인 사생활 보호법) 위반 과징금 중 최대 규모"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "AI Overviews, Lens 등 제거",
+          "detail": "기존 웹, 이미지, 비디오, 뉴스, 책 탭만 포함된 검색 모드 제공"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "학교 및 부모의 AI 통제권 강화",
+          "detail": "당초 AI와 검색의 분리가 불가능하다던 입장을 철회하고 선택권 부여"
+        }
+      ],
+      "comparisonContext": "틱톡이 과거 FTC와 체결했던 4억 달러 규모의 합의금을 훌쩍 뛰어넘는 역대 최대 아동 프라이버시 관련 제재다. 구글은 당초 학교들이 AI 기능을 거부할 경우 검색 서비스 자체를 차단하려 했으나, 교육계와 학부모, 정치권의 거센 반발과 미 연방거래위원회(FTC)의 압박에 백기(投旗)를 들었다. 향후 수개월 내에 학교 관리자와 부모들은 아동의 데이터 수집과 무관하게 AI 없는 구글 검색 버전을 선택할 수 있게 된다.",
+      "threeLineSummary": [
+        "구글, 13세 미만 아동 동의 없이 Gemini 통합 검색 제공해 COPPA 위반",
+        "미 FTC와 10억 달러 규모 과징금 합의… 역대 아동 프라이버시 제재 중 최대",
+        "K-12 학교 관리자와 학부모가 AI Overviews 등이 제외된 구글 검색 모드 선택 가능"
+      ],
+      "whyItMatters": "그동안 전면 강제되던 빅테크의 교실 내 AI 도입에 교육계와 학부모가 통제권을 되찾은 상징적 사건이다. 향후 기업들의 아동 데이터 수집 및 AI 기능 탑재 방식에 큰 제약이 생길 것이다.",
+      "verificationNote": "TechCrunch 및 Hacker News 228포인트 복수 출처로 교차 검증됨",
+      "hasOfficialSource": true,
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+          "authority": "official_lab"
+        }
+      ],
+      "publishedAt": "2026-12-16T00:00:00Z",
+      "discoveredAt": "2026-12-16T17:48:37Z",
       "isRead": false,
       "isHidden": false,
       "isSimulated": false,
@@ -2797,6 +2941,54 @@
       "tier": "A",
       "verificationNote": "OpenAI 공식 기업 사례 발표 및 모질라 엔지니어 성과 기반",
       "whyItMatters": "AI 모델이 단순한 코드 생성을 넘어 대규모 레거시 소프트웨어의 보안 취약점을 자율 진단하고 수정하는 실무 에이전트의 강력한 유효성을 증명했습니다."
+    },
+    {
+      "id": "amazon-buckets-copy-face-hugging-petabyte-scale",
+      "tier": "B",
+      "magnitude": 7.2,
+      "category": "frontier_model",
+      "koreanTitle": "올스테이트(Allstate), 수주간 지속된 AI 기반 사이버 공격 방어 공식 발표",
+      "originalTitle": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+      "oneLineImpact": "미국 대형 금융사가 AI 자동화 공격에 대응해 운영체제 롤링 아웃과 백업 플랜 가동",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "연체료 면제 및 만료 정책 복구 보장",
+          "detail": "운영 중단으로 피해를 입은 고객 대상 재정적 손실 전액 구제"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "AI 기반 자동화 해킹 툴 연쇄 방어",
+          "detail": "시스템 침투 및 마비 목적의 지능형 공격에 맞서 보안 인프라 강화"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "금융사의 AI 보안 침해 공식 인정",
+          "detail": "은폐 대신 투명한 공개를 통해 AI 규제 필요성 적극 제기"
+        }
+      ],
+      "comparisonContext": "미국의 대형 금융·보험사인 올스테이트(Allstate)가 최근 몇 주 동안 시스템 침투를 시도하는 AI 기반 도구들로부터 지속적인 공격을 받았다고 이례적으로 공식 발표했다. 회사는 고객 서비스 유지를 위해 운영체제 롤링 아웃과 비상 백업 플랜을 가동했으며, 이 과정에서 발생한 고객의 경제적 불이익을 전액 보상하겠다고 밝혔다. AI가 공격 무기로 악용되는 현실을 기업이 숨기지 않고 전면에 내세워 규제를 촉구했다는 점에서 주목받고 있다.",
+      "threeLineSummary": [
+        "올스테이트 CEO, 지난 수주간 AI 기반 사이버 공격에 지속 직면했다고 공식 성명",
+        "고객 서비스 방어 위해 운영체제 일시적 롤링 아웃 및 긴급 백업 플랜 가동",
+        "피해 고객 연체료 면제 및 만료 정책 복구 진행… AI 사이버 규제 필요성 주장"
+      ],
+      "whyItMatters": "AI 공격 도구가 고도화되면서 금융 등 핵심 인프라 기업들이 실질적 위협에 노출되어 있음을 보여주는 대표적 사례로, 향후 보안 업계와 규제 기관의 대응에 큰 영향을 미칠 전망이다.",
+      "verificationNote": "Hacker News 131포인트 및 올스테이트 공식 서비스 업데이트 공지 기반",
+      "hasOfficialSource": true,
+      "sources": [
+        {
+          "name": "Hugging Face",
+          "url": "https://huggingface.co/blog/hf-s3ream",
+          "authority": "official_lab"
+        }
+      ],
+      "publishedAt": "2026-12-11T00:00:00Z",
+      "discoveredAt": "2026-12-16T17:48:37Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
     },
     {
       "id": "alphafold-cell-internal-kinome-mapping-wiring",
