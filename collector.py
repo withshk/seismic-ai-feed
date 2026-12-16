@@ -518,8 +518,14 @@ def build_prompt(clusters: list[dict[str, Any]], enriched: dict[str, dict[str, s
 """
 
 
+GEMINI_FALLBACK_MODELS = [
+    GEMINI_MODEL,
+    "gemini-3.1-flash-lite",
+    "gemini-3-flash-preview",
+]
+
+
 def call_gemini(prompt: str, api_key: str) -> str:
-    url = f"https://generativelanguage.googleapis.com/v1beta/models/{GEMINI_MODEL}:generateContent?key={api_key}"
     payload = json.dumps({
         "contents": [{"parts": [{"text": prompt}]}],
         "generationConfig": {
@@ -529,27 +535,36 @@ def call_gemini(prompt: str, api_key: str) -> str:
         },
     }).encode("utf-8")
 
+    # Deduplicate model failover chain while preserving order
+    models: list[str] = []
+    for m in GEMINI_FALLBACK_MODELS:
+        if m and m not in models:
+            models.append(m)
+
     last_err: Exception | None = None
-    for attempt in range(3):
-        try:
-            req = urllib.request.Request(url, data=payload, headers={"Content-Type": "application/json"}, method="POST")
-            with urllib.request.urlopen(req, timeout=75) as resp:
-                data = json.loads(resp.read().decode("utf-8"))
-            parts = (data.get("candidates") or [{}])[0].get("content", {}).get("parts", [])
-            return "".join(p.get("text", "") for p in parts if not p.get("thought"))
-        except urllib.error.HTTPError as e:
-            last_err = e
-            if e.code in (429, 500, 503) and attempt < 2:
-                time.sleep(2.5 * (attempt + 1))
+    for model_name in models:
+        url = f"https://generativelanguage.googleapis.com/v1beta/models/{model_name}:generateContent?key={api_key}"
+        for attempt in range(2):
+            try:
+                req = urllib.request.Request(url, data=payload, headers={"Content-Type": "application/json"}, method="POST")
+                with urllib.request.urlopen(req, timeout=75) as resp:
+                    data = json.loads(resp.read().decode("utf-8"))
+                parts = (data.get("candidates") or [{}])[0].get("content", {}).get("parts", [])
+                text = "".join(p.get("text", "") for p in parts if not p.get("thought"))
+                if model_name != GEMINI_MODEL:
+                    print(f"Failover succeeded using {model_name}")
+                return text
+            except urllib.error.HTTPError as e:
+                last_err = e
+                if e.code in (429, 500, 503):
+                    time.sleep(2.5 * (attempt + 1))
+                    continue
+                break
+            except Exception as e:
+                last_err = e
+                time.sleep(2.0)
                 continue
-            raise
-        except Exception as e:
-            last_err = e
-            if attempt < 2:
-                time.sleep(2.5)
-                continue
-            raise
-    raise last_err or RuntimeError("Gemini call failed")
+    raise last_err or RuntimeError("All Gemini models failed")
 
 
 def extract_json_array(text: str) -> list[dict[str, Any]]:
