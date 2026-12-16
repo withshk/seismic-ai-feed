@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T10:18:16Z",
-  "sourceCount": 18,
+  "updatedAt": "2026-12-16T10:48:14Z",
+  "sourceCount": 17,
   "model": "gemini-3.5-flash-lite",
-  "warning": "글로벌 트랙 오류: HTTP Error 503: Service Unavailable / 국내 트랙 오류: HTTP Error 503: Service Unavailable",
+  "warning": "글로벌 트랙 오류: HTTP Error 503: Service Unavailable",
   "events": [
     {
       "id": "닷츠-대신-사용자-업무-오픈ai-외부인과",
