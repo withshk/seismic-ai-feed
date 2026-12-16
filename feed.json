@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T11:03:34Z",
-  "sourceCount": 18,
+  "updatedAt": "2026-12-16T11:18:18Z",
+  "sourceCount": 13,
   "model": "gemini-flash-lite-latest",
-  "warning": null,
+  "warning": "글로벌 트랙 오류: Expecting property name enclosed in double quotes: line 43 column 5 (char 1537)",
   "events": [
     {
       "id": "닷츠-대신-사용자-업무-오픈ai-외부인과",
