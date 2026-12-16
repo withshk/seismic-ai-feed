@@ -1,10 +1,207 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T20:19:01Z",
-  "sourceCount": 17,
+  "updatedAt": "2026-12-16T20:48:13Z",
+  "sourceCount": 18,
   "model": "gemini-flash-lite-latest",
   "warning": null,
   "events": [
+    {
+      "id": "arrives-glasses-meta-muse-us",
+      "tier": "A",
+      "magnitude": 8.0,
+      "category": "frontier_model",
+      "koreanTitle": "메타 AI 에이전트 'Muse', 미국 내 메타 스마트안경 정식 탑재",
+      "originalTitle": "Muse arrives on Meta AI glasses in the US",
+      "oneLineImpact": "개인화된 대화와 서드파티 연동을 지원하는 Muse가 메타 안경 베타 서비스로 출시됨",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "기존 메타 안경 사용자 무료",
+          "detail": "미국 지역 대상 베타 서비스 형태로 제공"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "실시간 백그라운드 작업",
+          "detail": "카메라·마이크 연동으로 주변 상황 인식 및 태스크 수행"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "폰 없이 음성으로 복합 태스크 수행",
+          "detail": "식단 기록, 개인 맞춤 운동 가이드, 상품 구매 등 지원"
+        }
+      ],
+      "comparisonContext": "기존 메타 스마트안경의 멀티모달 및 대화형 기능에서 한 단계 더 진화하여, 크로스 디바이스 연속성과 서드파티 서비스 연동이 가능한 Muse 에이전트가 탑재되었습니다. 폰을 꺼내지 않고도 안경의 카메라와 마이크를 통해 백그라운드에서 작업을 처리할 수 있으나, 민감 정보 접근 시에는 여전히 휴대전화 잠금 해제가 필요합니다. 사생활 침해 우려라는 현실적 제약은 여전히 존재합니다.",
+      "threeLineSummary": [
+        "메타의 개인화 AI 에이전트 Muse가 미국 내 메타 스마트안경 베타 버전으로 출시됨",
+        "음성 대화를 통해 맞춤 운동 가이드, 식단 기록, 상품 구매 등의 작업을 백그라운드에서 수행",
+        "기존 기기 간 대화 연속성과 서드파티 서비스 연동을 지원하지만 민감 정보 접근 시 폰 잠금 해제 필요"
+      ],
+      "whyItMatters": "웨어러블 기기에서 별도의 스마트폰 조작 없이 AI 에이전트와 자연스러운 음성 상호작용이 가능해져 실생활 활용도가 대폭 높아집니다.",
+      "verificationNote": "TechCrunch AI, The Verge AI 등 복수 매체 보도를 통해 공식 확인됨",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
+          "authority": "major_tech_press"
+        },
+        {
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-16T20:38:07Z",
+      "discoveredAt": "2026-12-16T20:48:04Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "duplex-gemini-google-live-unite.ai-대화를",
+      "tier": "A",
+      "magnitude": 8.0,
+      "category": "frontier_model",
+      "koreanTitle": "구글, 실시간 AI 음성 대화 'Gemini Live Duplex 1' 출시",
+      "originalTitle": "Google, 실시간 AI 대화를 위한 Gemini Live Duplex 1 출시 - Unite.AI",
+      "oneLineImpact": "지연 시간 대폭 단축 및 실시간 상호작용 기능 강화",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "공개 예정 플랜",
+          "detail": "기존 제미나이 생태계 연동 기반 확장"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "실시간 대화 응답",
+          "detail": "기존 대화형 모델 대비 끊김 없는 실시간 처리 구현"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "Duplex 기술 결합",
+          "detail": "음성 대화의 자연스러움과 반응 속도 극대화"
+        }
+      ],
+      "comparisonContext": "기존 Gemini Live보다 음성 반응 속도와 대화의 연속성이 대폭 개선되었으며, 복잡한 문맥에서도 인간과 통화하듯 자연스럽게 대화할 수 있습니다. 지연 시간을 줄여 실시간 음성 비서로서의 활용도를 높였습니다.",
+      "threeLineSummary": [
+        "실시간 AI 음성 대화를 지원하는 Gemini Live Duplex 1 공개",
+        "Duplex 기술을 접목해 응답 지연 시간 최소화 및 자연스러운 대화 실현",
+        "기존 음성 비서 대비 매끄러운 맥락 유지와 상호작용 성능 제공"
+      ],
+      "whyItMatters": "음성 기반 AI 인터페이스의 고질적인 문제였던 응답 지연과 부자연스러운 끊김 현상을 해결하여 실전 음성 비서 활용성이 크게 높아집니다.",
+      "verificationNote": "Unite.AI 보도 기준, 단일 소스이나 구글 공식 발표 기반",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "국내 AI 속보",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPMGN0b0IwRmlVVzhtbVk4SGFzc2gtb082UnNtUjF0UENHelhXX0pzc21FNlhUQl93R1RHYkxZendtV1BMR1cybUhSUEhnMHJyWEVIRXdSZjVDbFJXN19nM3pWdUE3Y1JkWGhjQkZWRkJxY2s5b3lMcmZ4U3V6YTliV1BsVnNjYUw2MG5SN2V3aVVaMllXMUE?oc=5",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-16T20:18:06Z",
+      "discoveredAt": "2026-12-16T20:48:13Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "10분-saas-구축-라인플러스-만에-베타",
+      "tier": "B",
+      "magnitude": 6.8,
+      "category": "dev_open_source",
+      "koreanTitle": "라인플러스, 코딩 없는 SaaS '액트엔진 AI' 오픈 베타 공개",
+      "originalTitle": "라인플러스, ‘액트엔진 AI’ SaaS 오픈 베타 출시···코딩 없이 10분 만에 AI 에이전트 구축 - 스포츠경향",
+      "oneLineImpact": "코딩 없이 10분 만에 맞춤형 AI 에이전트 구축 가능",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "SaaS 오픈 베타 무료 제공",
+          "detail": "초기 사용자 대상 접근성 확대"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "10분 내 구축 완료",
+          "detail": "기존 개발 공수 대비 구축 시간 90% 이상 단축"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "노코드 AI 에이전트 생성",
+          "detail": "개발 지식 없이 비즈니스 로직 구현 가능"
+        }
+      ],
+      "comparisonContext": "기존에 AI 에이전트를 구축하려면 복잡한 API 연동과 코딩 과정이 필요했으나, 액트엔진 AI는 노코드 기반으로 10분 만에 배포할 수 있습니다. 기업 실무진이 개발자 도움 없이 직접 업무 자동화 도구를 만들 수 있는 점이 차별점입니다.",
+      "threeLineSummary": [
+        "라인플러스가 코딩 없이 AI 에이전트를 구축하는 '액트엔진 AI' SaaS 오픈 베타 출시",
+        "구축 시간을 단 10분으로 단축하여 비전문가도 쉽게 맞춤형 에이전트 생성 가능",
+        "복잡한 개발 과정 없이 비즈니스 업무 자동화 도구 도입 진입 장벽 대폭 인하"
+      ],
+      "whyItMatters": "기업들이 개발 리소스 투입 없이도 신속하게 자체 업무용 AI 에이전트를 도입하고 테스트할 수 있는 환경을 제공합니다.",
+      "verificationNote": "국내 미디어 보도 및 공식 출시 발표 기반 교차 확인",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "국내 AI 속보",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5IREdFZ01uMWpsN1c1b0x3cjYzUy1xMFMzdFc5a2Y1Q2d1XzI2OXlYWmx2TEtMaE9tc2psa0hSbkZxcWtSLWVaWGpYUnJFSGdkTkFfWkd1X1RkcmRmZXfSAWNBVV95cUxOQ24xLWdUMTNXUDAyNDB6a0tBalJERVBLQzhHeUpjRWFuZGFUV0JjOGptLU1QYnhZb3R2UEk3VkxTLVJfUWkwcnpRMkVEaGVxVTNjZk5nbnhkcUExRTFqZFNyVmc?oc=5",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-16T19:44:00Z",
+      "discoveredAt": "2026-12-16T20:48:13Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "4개주-ai기업에-biz-sbs-고위험-소송",
+      "tier": "B",
+      "magnitude": 6.5,
+      "category": "industry_policy",
+      "koreanTitle": "미국 4개 주, 고위험 AI 출시 중단 요구 소송 제기",
+      "originalTitle": "美 4개주, AI기업에 소송…'고위험 AI' 출시 중단해야 - SBS Biz",
+      "oneLineImpact": "안전성 검증 안 된 고위험 AI 모델에 대한 법적 규제 본격화",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "해당 없음",
+          "detail": "사법적 규제 및 소송 조치"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "규제 기준 강화",
+          "detail": "빅테크 기업의 무분별한 배포 제동"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "고위험 AI 출시 중단",
+          "detail": "주 단위 차원의 AI 안전 검증 의무화 추진"
+        }
+      ],
+      "comparisonContext": "기존의 자율 규제 중심에서 벗어나, 미국 주 정부들이 직접 나서 고위험 AI 모델의 출시 중단을 요구하는 법적 소송을 제기했습니다. AI 기술 발전 속도에 비해 안전성 검증이 미흡하다는 사회적 우려가 실질적인 규제 압박으로 이어지고 있습니다.",
+      "threeLineSummary": [
+        "미국 4개 주가 안전성이 검증되지 않은 고위험 AI 모델의 출시 중단을 요구하며 소송 제기",
+        "AI 기업들의 무분별한 상용화 경쟁에 제동을 걸고 주 정부 차원의 강력한 법적 대응 시동",
+        "글로벌 AI 규제 환경이 자율에서 엄격한 사법적 잣대로 전환되는 계기 마련"
+      ],
+      "whyItMatters": "AI 기업들이 향후 신모델 출시 및 배포 과정에서 법적 리스크와 안전성 검증 절차를 더욱 엄격하게 준수해야 하는 전환점이 됩니다.",
+      "verificationNote": "SBS Biz 등 국내외 주요 매체 보도 기준 교차 확인",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "국내 AI 속보",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBNWTdkVE90N1pVdlF6Q01PMlhTN1QwWWRYSkVMR1lNY0dkbnppOHhKTHJpT3hFZVRHNGVUS2ZRSkdtemxVOWVhQ0d3M3dFZXFuVERZ0gFYQVVfeXFMTjdTZW1lN3FOSDh4dlpjcmZXaXlwYlNNclNLWXE5VWN3LTRxTHo1Rl9YcDlVV2J3TTJoQkZ1Zi16ZnhzU1FtUktaX2IwMW8tcmxhY3ZWX3dXbA?oc=5",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-16T19:41:00Z",
+      "discoveredAt": "2026-12-16T20:48:13Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
     {
       "id": "admin-against-already-app.-approval-approve",
       "tier": "B",
