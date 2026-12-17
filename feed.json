@@ -1,10 +1,106 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T04:18:07Z",
+  "updatedAt": "2026-12-17T04:48:07Z",
   "sourceCount": 17,
   "model": "gemini-flash-lite-latest",
   "warning": null,
   "events": [
+    {
+      "id": "국방-군은-네이버클라우드-모델로-민간은-세종",
+      "tier": "B",
+      "magnitude": 6.8,
+      "category": "industry_policy",
+      "koreanTitle": "네이버클라우드, 국방 AI 인프라 모델로 ‘각 세종’ 소개",
+      "originalTitle": "\"군은 통제·민간은 운영”…네이버클라우드, 국방 AI 인프라 모델로 ‘각 세종’ 소개",
+      "oneLineImpact": "네이버클라우드가 국방 AI 인프라 구축을 위한 ‘각 세종’ 데이터센터 모델을 제시하며 공공·국방 시장 공략 강화",
+      "keyMetrics": [
+        {
+          "label": "인프라 모델",
+          "value": "각 세종 데이터센터",
+          "detail": "대규모 하이퍼스케일 공공·국방 AI 인프라 수용"
+        },
+        {
+          "label": "운영 체계",
+          "value": "군은 통제, 민간은 운영",
+          "detail": "보안성과 효율성을 분리한 하이브리드 국방 AI 전략"
+        },
+        {
+          "label": "적용 대상",
+          "value": "국방 AI 및 공공 클라우드",
+          "detail": "국내 독자 AI 인프라 자립화 추진"
+        }
+      ],
+      "comparisonContext": "기존의 폐쇄적인 자체 구축 방식이나 해외 클라우드 의존 구조와 달리, 민간의 고성능 데이터센터 운영 노하우를 활용하면서도 군이 직접 통제권을 갖는 구조를 제시했다. 이를 통해 보안 리스크를 최소화하고 공공 인프라 효율성을 극대화한다.",
+      "threeLineSummary": [
+        "네이버클라우드가 국방 AI 인프라 모델로 ‘각 세종’ 데이터센터를 소개함",
+        "‘군은 통제, 민간은 운영’이라는 분리 원칙을 통해 보안과 효율성을 동시에 확보",
+        "국내 독자 AI 인프라의 공공 및 국방 부문 도입 가속화 기대"
+      ],
+      "whyItMatters": "국방 및 보안이 중요한 공공 부문에서 국내 클라우드와 데이터센터가 안전한 AI 인프라 표준으로 자리 잡는 계기가 됩니다.",
+      "verificationNote": "AI타임스 단독 보도 기반, 교차 검증 필요",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218556",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-17T13:34:39Z",
+      "discoveredAt": "2026-12-17T04:48:07Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "20여-lgu-대한항공-에이전트-카뱅-포피",
+      "tier": "B",
+      "magnitude": 7.0,
+      "category": "frontier_model",
+      "koreanTitle": "대한항공·카카오뱅크 등 20여 곳, AI 에이전트 표준 ‘포피’ 합류",
+      "originalTitle": "대한항공·LGU+·카뱅 등 20여 곳, AI 에이전트 표준 ‘포피’ 합류",
+      "oneLineImpact": "국내 주요 대기업 및 금융사 20여 곳이 AI 에이전트 표준 연합인 ‘포피’에 전격 합류",
+      "keyMetrics": [
+        {
+          "label": "참여 기업",
+          "value": "20여 개사",
+          "detail": "대한항공, LGU+, 카카오뱅크 등 대거 참여"
+        },
+        {
+          "label": "핵심 목표",
+          "value": "AI 에이전트 표준화",
+          "detail": "산업 간 연계 및 호환성 확보"
+        },
+        {
+          "label": "생태계 영향",
+          "value": "B2B 에이전트 연동",
+          "detail": "개별 구축 방식에서 표준화된 연동으로 전환"
+        }
+      ],
+      "comparisonContext": "기존에는 기업마다 각기 다른 AI 에이전트를 도입하여 상호 연동과 확장성에 한계가 있었으나, ‘포피’ 표준화를 통해 산업 간 데이터 교류와 에이전트 간 협업이 원활해질 전망이다. 국내 금융 및 항공 서비스의 AI 전환 속도가 한층 빨라질 것으로 보인다.",
+      "threeLineSummary": [
+        "대한항공, LG유플러스, 카카오뱅크 등 20여 개 주요 기업이 AI 에이전트 표준 ‘포피’에 합류함",
+        "기업 간 분절된 AI 에이전트 생태계를 통합하고 상호 호환성을 높이는 것이 목표",
+        "국내 산업계 전반의 실무형 AI 에이전트 도입 및 연동 표준 확립 기대"
+      ],
+      "whyItMatters": "다양한 산업군의 기업들이 단일 표준을 기반으로 AI 에이전트를 연동함에 따라 실무 활용도가 급격히 높아질 것입니다.",
+      "verificationNote": "AI타임스 단독 보도 기반, 교차 검증 필요",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218554",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-17T13:21:28Z",
+      "discoveredAt": "2026-12-17T04:48:07Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
     {
       "id": "가전-과제-데이터-수주-정부-크라우드웍스",
       "tier": "B",
@@ -1466,6 +1562,11 @@
           "name": "GeekNews",
           "url": "https://news.hada.io/topic?id=39142&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
           "authority": "community_spike"
+        },
+        {
+          "name": "Global AI Breaking",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUFdSc2JIUjNZeHpuTXhtRk9WVmpuM2RibXl1T3BuZTBRRzNnQ3dPaXhlNnRrTFNPUHM1cWtUc3F2aXowaHZsa3FvQVpaMHVoalh4MzV4VnhGbE90dFl6NjIyWm9MZlN1YllZaElqT1RybzM4MFZRR0s0NG9ld0V6TThpLTE2R1IwSGQ1YUJOb2RjSzZfUW5MZFNSVkpveUJG?oc=5",
+          "authority": "major_tech_press"
         }
       ],
       "publishedAt": "2026-12-16T20:18:06Z",
@@ -5690,6 +5791,54 @@
       ],
       "publishedAt": "2026-12-10T00:00:00Z",
       "discoveredAt": "2026-12-17T02:17:56Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "accelerating-beta-color-development-open",
+      "tier": "B",
+      "magnitude": 6.8,
+      "category": "dev_open_source",
+      "koreanTitle": "오픈 모델 기반 실시간 음성 대화 에이전트 'Color' 베타 공개",
+      "originalTitle": "Accelerating Color’s beta development with open models",
+      "oneLineImpact": "Hugging Face S2S 프레임워크 기반의 감성 지능형 실시간 음성 에이전트",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "오픈 모델 기반 구축",
+          "detail": "Hugging Face 음성-대-음성(S2S) 프레임워크 활용"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "실시간 턴 감지 최적화",
+          "detail": "전체 문맥과 감정 상태를 파악하는 고도화된 음성 대화 파이프라인"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "모듈식 컴포넌트 교체",
+          "detail": "STT, TTS, 턴 감지(endpointing) 엔진을 자유롭게 스와프 가능"
+        }
+      ],
+      "comparisonContext": "기존의 대화형 AI들이 단편적인 키워드나 문장 끝맺음에만 반응하던 한계를 극복하기 위해, Color는 사용자의 복잡하고 자연스러운 대화 패턴 전체를 이해하도록 설계되었다. Hugging Face의 음성-대-음성 프레임워크와 LiveKit을 결합하여 개발자가 음성 파이프라인의 각 구성요소를 직접 커스텀할 수 있는 유연성을 제공한다.",
+      "threeLineSummary": [
+        "Color 팀이 오픈 모델과 Hugging Face S2S 프레임워크를 기반으로 한 실시간 음성 에이전트를 공개함",
+        "단순 키워드 반응이 아닌 인간의 자연스럽고 잡음 많은 대화 패턴 전체를 이해하는 데 초점을 맞춤",
+        "STT 및 TTS 엔진을 유연하게 교체할 수 있는 모듈식 구조를 채택함"
+      ],
+      "whyItMatters": "개발자들이 고품질의 실시간 음성 에이전트를 오픈 소스 기반으로 직접 구축하고 커스터마이징할 수 있는 실용적인 레퍼런스를 제공합니다.",
+      "verificationNote": "Hugging Face 공식 아티클 및 개발 팀 발표 내용을 통해 교차 검증됨.",
+      "hasOfficialSource": true,
+      "sources": [
+        {
+          "name": "Hugging Face",
+          "url": "https://huggingface.co/blog/color-speech",
+          "authority": "official_lab"
+        }
+      ],
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "discoveredAt": "2026-12-17T04:48:04Z",
       "isRead": false,
       "isHidden": false,
       "isSimulated": false,
