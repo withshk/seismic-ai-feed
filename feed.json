@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T07:14:35Z",
-  "sourceCount": 18,
+  "updatedAt": "2026-12-17T07:17:59Z",
+  "sourceCount": 17,
   "model": "gemini-flash-lite-latest",
   "warning": null,
   "events": [
@@ -6420,6 +6420,54 @@
       ],
       "publishedAt": "2026-12-07T17:00:57Z",
       "discoveredAt": "2026-12-17T06:17:58Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "advances-anthropic-cryptography-joint-openai-recent",
+      "tier": "A",
+      "magnitude": 8.1,
+      "category": "industry_policy",
+      "koreanTitle": "앤트로픽·OpenAI, 인터넷 암호화 취약점 공동 발견 및 마이그레이션 앞당겨",
+      "originalTitle": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "oneLineImpact": "미 출시 모델 테스트 중 인터넷 보안 수학적 취약점 발견, 2027년 상반기로 전환 가속화",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "해당 없음",
+          "detail": "보안 인프라 전환 비용 발생 예상"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "암호화 수학적 약점 포착",
+          "detail": "NIST 양자 후 암호화 표준에는 영향 없음"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "양자 후 암호화(PQC) 전환 시기 앞당김",
+          "detail": "핵심 시스템 마이그레이션을 2027년 상반기로 대폭 단축"
+        }
+      ],
+      "comparisonContext": "앤트로픽과 OpenAI의 연구원들이 미출시 모델을 테스트하던 중 인터넷을 보호하는 기존 암호화 체계의 수학적 기저에 존재하는 오랜 취약점을 각각 발견했습니다. 이는 대중에게 즉각적인 위협은 아니며 NIST의 포스트 퀀텀 표준에도 영향을 주지 않지만, 미 정부의 발표와 맞물려 양자 후 암호화(PQC)로의 전환 속도를 2027년 상반기로 대거 앞당기는 계기가 되었습니다. AI 모델의 발전이 보안 위협 진단과 방어 체계 구축 모두에 기여하고 있음을 보여주는 중요 사례입니다.",
+      "threeLineSummary": [
+        "앤트로픽과 OpenAI 연구진이 미출시 모델 테스트 중 인터넷 보안 암호화의 수학적 취약점을 독립적으로 발견",
+        "미 정부의 권고에 발맞춰 자체 시스템의 포스트 퀀텀 암호화(PQC) 마이그레이션을 2027년 상반기로 전면 앞당김",
+        "NIST의 기존 포스트 퀀텀 표준에는 영향을 주지 않으며 대중에게 즉각적인 위협은 없는 상태임"
+      ],
+      "whyItMatters": "프론티어 AI 모델이 기존 암호화 시스템의 잠재적 취약점을 사전 진단하는 능력을 입증했으며, 전 세계 보안 인프라의 양자 보안 전환 속도가 예상보다 훨씬 빨라질 것입니다.",
+      "verificationNote": "Anthropic 공식 발표 및 공동 성명 기반 (Official: True)",
+      "hasOfficialSource": true,
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+          "authority": "official_lab"
+        }
+      ],
+      "publishedAt": "2026-12-05T00:00:00Z",
+      "discoveredAt": "2026-12-17T07:17:58Z",
       "isRead": false,
       "isHidden": false,
       "isSimulated": false,
