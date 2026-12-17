@@ -1,10 +1,159 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T06:47:56Z",
+  "updatedAt": "2026-12-17T07:14:35Z",
   "sourceCount": 18,
   "model": "gemini-flash-lite-latest",
   "warning": null,
   "events": [
+    {
+      "id": "arm-개발...로봇-공장-설비로-앤트로픽-연결",
+      "tier": "B",
+      "magnitude": 7.2,
+      "category": "hardware_robotics",
+      "koreanTitle": "앤트로픽·Arm, AI 하드웨어 연결 표준 개발",
+      "originalTitle": "앤트로픽·Arm, AI 하드웨어 연결 표준 개발...로봇·공장 설비로 확대",
+      "oneLineImpact": "로봇 및 공장 설비까지 확장되는 AI 하드웨어 연동 표준 공동 개발 추진",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "표준화에 따른 비용 절감",
+          "detail": "이기종 하드웨어 간 연동 비용 및 개발 리소스 감소 기대"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "하드웨어 호환성 대폭 확장",
+          "detail": "클라우드 AI와 엣지 디바이스 간 지연 시간 최소화 및 통신 효율 개선"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "로봇 및 공장 설비 연동",
+          "detail": "소프트웨어 중심의 AI를 물리적 하드웨어 및 산업용 설비로 직접 확장"
+        }
+      ],
+      "comparisonContext": "앤트로픽과 Arm의 협업은 기존의 소프트웨어 중심 AI 에코시스템을 물리적인 로봇 및 공장 자동화 설비 영역으로 확장하는 중요한 전환점입니다. 개별 하드웨어 제조사마다 달랐던 연결 규격을 표준화함으로써, 개발자들이 AI 모델을 다양한 산업용 장치에 더 빠르고 안정적으로 통합할 수 있게 됩니다. 실제 현장 도입 시 초기 인프라 구축에 따른 제약은 존재하나 장기적으로 산업용 AI 생태계 표준에 큰 영향을 미칠 전망입니다.",
+      "threeLineSummary": [
+        "앤트로픽과 Arm이 AI 하드웨어 연결 표준 개발을 위한 협력 추진",
+        "로봇 및 공장 자동화 설비 등 물리적 산업 현장으로 AI 적용 범위 확대",
+        "이기종 장치 간 호환성을 높여 개발 복잡성과 연동 비용 대폭 절감"
+      ],
+      "whyItMatters": "제조업 및 로보틱스 분야에서 AI 에이전트와 물리적 하드웨어의 결합이 더욱 가속화되며 산업용 자동화의 기준을 바꿀 수 있습니다.",
+      "verificationNote": "AI타임스 단독 보도 (Official: False, UniqueSources: 1)",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218571",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-17T16:02:27Z",
+      "discoveredAt": "2026-12-17T07:14:35Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "가격-공개...성능-구글-높이고-디시전-유지",
+      "tier": "A",
+      "magnitude": 7.8,
+      "category": "frontier_model",
+      "koreanTitle": "구글, 판단 전용 AI '제미나이 디시전 2' 공개",
+      "originalTitle": "구글, 판단 전용 AI '제미나이 디시전 2' 공개...성능 높이고 가격 유지",
+      "oneLineImpact": "성능을 대폭 높이면서도 기존 가격을 유지한 판단 특화 AI 모델 출시",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "기존 가격 동결 유지",
+          "detail": "이전 세대 모델과 동일한 가격 정책 적용으로 비용 부담 최소화"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "판단 및 추론 성능 향상",
+          "detail": "복잡한 논리 연산과 의사결정 태스크에서 기존 모델 대비 정확도 개선"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "판단 전용 아키텍처 도입",
+          "detail": "단순 생성 및 요약을 넘어 복잡한 기업용 의사결정 프로세스 지원 강화"
+        }
+      ],
+      "comparisonContext": "구글이 공개한 '제미나이 디시전 2'는 복잡한 추론과 의사결정 영역에 특화된 모델로, 성능이 대폭 향상되었음에도 불구하고 이전 세대와 동일한 가격을 유지해 비용 효율성을 극대화했습니다. 단순 텍스트 생성을 넘어 고도의 논리적 판단이 필요한 비즈니스 환경에서 기존 경쟁 모델 대비 뛰어난 가성비를 제공합니다. 다만, 실시간 데이터 연동 및 특화된 도메인 적용 시의 세부 제약 사항은 지속적인 검증이 필요합니다.",
+      "threeLineSummary": [
+        "구글이 판단 및 추론에 특화된 신규 모델 '제미나이 디시전 2' 공개",
+        "성능이 크게 향상되었음에도 이전 모델과 동일한 가격으로 제공",
+        "복잡한 비즈니스 의사결정과 논리 연산 태스크에서 효율성 대폭 개선"
+      ],
+      "whyItMatters": "기업들이 추가 비용 부담 없이 더 정확한 AI 기반 의사결정 시스템을 구축할 수 있게 되며, 실무 생산성 향상에 직접적인 영향을 미칩니다.",
+      "verificationNote": "AI타임스 보도 기반 (Official: False, UniqueSources: 2)",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218570",
+          "authority": "major_tech_press"
+        },
+        {
+          "name": "국내 AI 속보",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBJNkpuM3kzVWpGdzhrZ1RZWmdOZG9JRG1yanU3ZHNfaU43RjBZbk9leWgtSFB5Z0FoejNkSkE3LVlJTHdidGN1UW9rLTVLT0lyS2NjUVlYVHV0V3NKeHhWbmxxMTJmbF9JTVE?oc=5",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-17T15:57:28Z",
+      "discoveredAt": "2026-12-17T07:14:35Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "메타...내년부터-반영하던-예산제-인사고과에-직원별-토큰",
+      "tier": "B",
+      "magnitude": 6.8,
+      "category": "industry_policy",
+      "koreanTitle": "메타, 내년부터 직원별 '토큰 예산제' 도입",
+      "originalTitle": "AI 활용도 인사고과에 반영하던 메타...내년부터 직원별 '토큰 예산제'",
+      "oneLineImpact": "AI 활용도를 인사고과에 반영하던 메타, 자원 배분형 토큰 예산제 시행",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "부서·직원별 토큰 할당",
+          "detail": "무제한 사용에서 벗어나 컴퓨팅 자원 및 API 호출량 한도 관리"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "AI 활용 효율성 극대화",
+          "detail": "불필요한 연산을 줄이고 업무 생산성 중심의 AI 리소스 배분 유도"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "사내 AI 자원 할당 체계 개편",
+          "detail": "단순 활용도 평가를 넘어 구체적인 컴퓨팅 비용 관리 체계로 전환"
+        }
+      ],
+      "comparisonContext": "메타가 기존의 단순 AI 활용도 인사고과 반영 방식에서 한 단계 나아가, 직원별로 사용할 수 있는 AI 토큰 예산을 한정하는 '토큰 예산제'를 도입합니다. 이는 급증하는 AI 연산 비용을 통제하고, 임직원들이 꼭 필요한 고부가가치 업무에만 AI 자원을 효율적으로 사용하도록 유도하기 위한 조치입니다. 무제한에 가까운 자원 사용 환경과 비교해 효율성을 엄격하게 따지는 새로운 사내 기준이 될 것입니다.",
+      "threeLineSummary": [
+        "메타, 내년부터 임직원 대상 사내 AI '토큰 예산제' 공식 도입",
+        "기존의 단순 활용도 평가에서 벗어나 컴퓨팅 자원 사용량 직접 관리",
+        "증가하는 AI 인프라 비용을 통제하고 효율적 업무 활용 유도"
+      ],
+      "whyItMatters": "글로벌 빅테크 기업들이 AI 도입기에서 본격적인 비용 효율화 및 ROI(투자 대비 수익) 검증 단계로 넘어갔음을 보여주는 대표적 사례입니다.",
+      "verificationNote": "AI타임스 보도 기반 (Official: False, UniqueSources: 1)",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218568",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-17T15:09:44Z",
+      "discoveredAt": "2026-12-17T07:14:35Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
     {
       "id": "국방-군은-네이버클라우드-모델로-민간은-세종",
       "tier": "B",
