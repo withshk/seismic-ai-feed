@@ -1,10 +1,106 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T20:18:20Z",
-  "sourceCount": 18,
+  "updatedAt": "2026-12-17T20:48:31Z",
+  "sourceCount": 17,
   "model": "gemini-flash-lite-latest",
   "warning": null,
   "events": [
+    {
+      "id": "biomedicine-embeddinggemma-google-open-pasquale-pillitteri",
+      "tier": "B",
+      "magnitude": 7.2,
+      "category": "industry_policy",
+      "koreanTitle": "미 상무부, 불법 유입 중국산 AI 칩 '벽돌화' 추진",
+      "originalTitle": "Google launches EmbeddingGemma for Biomedicine, an open model - Pasquale Pillitteri",
+      "oneLineImpact": "수출 통제 위반 시 원격으로 GPU 작동 중단하는 소프트웨어 규칙 예고",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "칩 제조사 대상 추가 소프트웨어 탑재 의무화",
+          "detail": "엔비디아 등 하드웨어 기업에 GPS 유사 추적 및 차단 기능 요구"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "밀수 방지 원격 차단 시스템 도입",
+          "detail": "한 달 내 관련 규정 발표 예정"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "물리적 수출 통제를 소프트웨어적 강제 차단으로 전환",
+          "detail": "중국으로 유입된 AI 칩의 원격 비활성화 추진"
+        }
+      ],
+      "comparisonContext": "하워드 루트닉 미 상무부 장관이 상원 청문회에서 엔비디아 등 AI 칩 제조사들에게 수출 통제 칩이 중국으로 밀수될 경우 원격으로 기능을 정지시키는 '벽돌화(brick)' 소프트웨어 탑재를 의무화하는 규칙을 한 달 내에 추진하겠다고 밝혔다. 이는 기존의 클라우드 사업자 감시 방식에서 나아가 칩 자체에 물리적·소프트웨어적 위치 추적 및 자폭 기능을 내장하려는 강력한 조치다.",
+      "threeLineSummary": [
+        "미 상무부, 중국으로 밀수되는 AI 칩을 원격으로 차단하는 규정 추진",
+        "엔비디아 등 칩 제조사에 소프트웨어 기반 위치 추적 및 비활성화 요구",
+        "향후 한 달 내 구체적인 법안 및 규칙 발표 예고"
+      ],
+      "whyItMatters": "AI 하드웨어 공급망 통제가 물리적 국경을 넘어 소프트웨어 레벨의 원격 강제 제어 단계로 진입하고 있음을 보여줍니다.",
+      "verificationNote": "TechCrunch AI 보도 기반 교차 확인",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "Global AI Breaking",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZFNzZ3dzSUtzT29zQWxZOFJ4WlRabzFCbDYwcTBHV0dQbVljbzRwajQ0WTJjLUZhUVQ4cXEwRVJ2Z0ZjZG4tX09vb3YtWDVtUDBSU0xJUnAtdEV0bF94SlBuUFM0WnpMOEZ2TzhRV3pXRHdHbHBwOHpJeV9QT19HY3YxS2s2bTZ5ZlZFMWFkZUdNX3JxVFB2OU94Z3BxcDFvYUw0R3lMYw?oc=5",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-17T20:42:41Z",
+      "discoveredAt": "2026-12-17T20:48:21Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "flash-mistral-nano와-공개-모델-실행할",
+      "tier": "A",
+      "magnitude": 7.8,
+      "category": "frontier_model",
+      "koreanTitle": "미스트랄, 오픈웨이트 신모델 'Mistral 5 Nano·Flash' 공개",
+      "originalTitle": "Mistral 5 Nano와 Flash - 자체 인프라에서 실행할 수 있는 오픈 웨이트 AI 모델 프리뷰 공개",
+      "oneLineImpact": "엔비디아 GPU 1대로 구동 가능한 MoE 오픈웨이트 모델로 상위 5위 진입",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "수정 MIT 라이선스 공개",
+          "detail": "대규모 상업적 이용에는 무료 사용 제한 존재, API 이용 가능"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "Flash 지능지수 40.4점",
+          "detail": "Artificial Analysis 지능 지수 오픈 웨이트 상위 5위 진입"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "NemoChonks 제품군 프리뷰",
+          "detail": "Nano는 활성 70억 개, Flash는 활성 240억 개로 효율 극대화"
+        }
+      ],
+      "comparisonContext": "Mistral이 NVIDIA, Nemotron Coalition과 공동 개발한 Mistral 5 Nano와 Flash는 기존 최상위 오픈 모델보다 적은 매개변수로도 최고 수준의 성능을 낸다. Nano는 950억 중 70억 활성 매개변수로 Hopper GPU 1대에서 실행되며, Flash는 4,220억 중 240억 활성 매개변수로 대형 모델과 동등한 성능을 발휘한다. Artificial Analysis Cyber Index 방어 과제에서 Nano는 28배 큰 모델과 오픈 모델 공동 1위를 기록했다.",
+      "threeLineSummary": [
+        "전체 950억 중 70억 활성 매개변수의 Nano, Hopper GPU 1대에서 실행 가능",
+        "전체 4,220억 중 240억 활성 매개변수의 Flash, 대형 모델과 동등한 성능 및 코딩/에이전트 최적화",
+        "Artificial Analysis 오픈 웨이트 상위 5위 진입 및 악성 사이버 요청 거부율 97.7~100% 기록"
+      ],
+      "whyItMatters": "자체 인프라나 가상 사설 클라우드(VPC)에서 고성능 오픈웨이트 모델을 직접 운영하려는 기업들에게 비용 효율적인 강력한 대안을 제시한다.",
+      "verificationNote": "Mistral AI 공식 발표 기반, 신뢰도 높음",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "GeekNews",
+          "url": "https://news.hada.io/topic?id=39191&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "authority": "community_spike"
+        }
+      ],
+      "publishedAt": "2026-12-17T20:32:36Z",
+      "discoveredAt": "2026-12-17T20:48:31Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
     {
       "id": "1시간에-500달러-뉴스n연합-대거-도입-복제본",
       "tier": "B",
@@ -54,6 +150,54 @@
       "judgedByLLM": true
     },
     {
+      "id": "claude-claude와-conjectures-건을-공개-과학자들이",
+      "tier": "A",
+      "magnitude": 8.1,
+      "category": "scientific_breakthrough",
+      "koreanTitle": "앤트로픽, Claude로 발굴한 생물학 가설 캣알로그 공개",
+      "originalTitle": "Claude Conjectures - Claude와 과학자들이 함께 발굴한 생물학 연구 아이디어 수백 건을 담은 공개 카...",
+      "oneLineImpact": "Claude 에이전트가 탐색한 수만 건 중 유망한 생물학 연구 아이디어 수백 건 공개 및 1억 달러 연구 지원",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "선정 과제당 12만 달러 지원",
+          "detail": "초기 연구비 12만 달러 및 Claude 크레딧 10만 달러 지급"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "예비 증거 4건 자체 확보",
+          "detail": "새로운 효소 계열, 산호 DNA 절단 효소 등 1년 치 성과를 단기간에 달성"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "Claude Conjectures 공개",
+          "detail": "공개 유전체 데이터를 수천 개 에이전트가 자율 탐색하여 가설 후보 도출"
+        }
+      ],
+      "comparisonContext": "기존 생물학 연구에서는 연간 몇 건의 가설을 얻는 것도 운이 좋았으나, 수천 개의 Claude 에이전트를 팀 단위로 구성해 유전체 데이터를 탐색함으로써 수만 건의 잠재적 발견을 도출했다. Anthropic은 이 중 엄선된 수백 건을 'Claude Conjectures' 카탈로그로 공개하고 외부 과학자들의 실험 검증에 최대 1억 달러의 연구 기금을 지원한다. 자체 실험을 통해 새로운 효소 계열 존재 가능성 등 4건의 가설에 대한 예비 증거를 이미 확보했다.",
+      "threeLineSummary": [
+        "Claude 에이전트와 공개 유전체 데이터로 생물학 연구 아이디어 수백 건 발굴",
+        "자체 실험을 통해 새로운 효소 계열 및 자가 스플라이싱 단백질 등 4건의 예비 증거 확보",
+        "외부 과학자 실험 검증에 최대 1억 달러 지원, 선정 과제당 연구비 12만 달러 및 크레딧 10만 달러 지급"
+      ],
+      "whyItMatters": "AI가 단순 텍스트 처리를 넘어 분자생물학 분야에서 인간 연구자들을 보조해 미지의 과학적 난제를 해결하는 실전 연구 파트너로 자리 잡았음을 보여주는 중요한 이벤니다.",
+      "verificationNote": "Anthropic 공식 발표 및 기술 논문 기반, 신뢰도 높음",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "GeekNews",
+          "url": "https://news.hada.io/topic?id=39190&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "authority": "community_spike"
+        }
+      ],
+      "publishedAt": "2026-12-17T19:41:25Z",
+      "discoveredAt": "2026-12-17T20:48:31Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
       "id": "ai-found-anthropic-around-biology-claude-conjectures",
       "tier": "B",
       "magnitude": 7.3,
@@ -96,6 +240,54 @@
       ],
       "publishedAt": "2026-12-17T19:40:46Z",
       "discoveredAt": "2026-12-17T20:18:05Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "gcp-gemini-google-약관-우리-위반이",
+      "tier": "B",
+      "magnitude": 6.8,
+      "category": "industry_policy",
+      "koreanTitle": "구글, 약관 의심으로 소규모 스타트업 GCP 프로젝트 강제 정지",
+      "originalTitle": "Google, Gemini 약관 위반이 의심된다며 우리 GCP 프로젝트 전체 정지",
+      "oneLineImpact": "구체적 사유 없이 GCP 프로젝트가 정지되며 음성 에이전트 서비스가 수 시간 동안 마비",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "클라우드 서비스 이용 중단",
+          "detail": "API가 CONSUMER_SUSPENDED 오류 반환 및 모든 주요 서비스 중단"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "72분 만에 긴급 복구",
+          "detail": "Azure 및 에뮬레이터 활용해 통신 트래픽 전환 완료"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "클라우드 제공자 종속의 위험성 노출",
+          "detail": "단일 클라우드 의존 시 계정 차단에 대응하기 어려운 실전 제약 확인"
+        }
+      ],
+      "comparisonContext": "발트 3국의 소규모 사업자를 위한 음성 에이전트를 운영하는 Canarics는 구글로부터 AI/ML 서비스 사용 제한 위반 의심 통보를 받고 GCP 프로젝트 전체가 정지됐다. 이로 인해 주차장 차단기를 제어하는 AI 음성 서비스가 수 시간 동안 멈춰 운전자들이 불편을 겪었다. Hacker News 게시 후 구글 담당자의 연락으로 72분 만에 복구되었으나, 정확한 위반 사유는 고지되지 않아 클라우드 의존 시스템의 취약성을 여실히 드러냈다.",
+      "threeLineSummary": [
+        "구글의 AI/ML 서비스 약관 위반 의심 조치로 GCP 프로젝트 전체 및 관련 API 접근 차단",
+        "주차장 차단기 제어 등 실전 음성 에이전트 서비스가 수 시간 동안 마비되는 장애 발생",
+        "멀티 클라우드 백업과 비상 체계를 구축했던 덕분에 72분 만에 Azure로 트래픽을 전환하여 복구"
+      ],
+      "whyItMatters": "클라우드 기반 AI 인프라를 운영하는 개발자들에게 단일 클라우드 의존의 위험성과 자동 차단 조치에 대비한 실전적인 비상 복구 대책의 중요성을 일깨워준다.",
+      "verificationNote": "Hacker News 및 당사자 블로그 기반 교차 검증 완료",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "GeekNews",
+          "url": "https://news.hada.io/topic?id=39189&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "authority": "community_spike"
+        }
+      ],
+      "publishedAt": "2026-12-17T19:38:25Z",
+      "discoveredAt": "2026-12-17T20:48:31Z",
       "isRead": false,
       "isHidden": false,
       "isSimulated": false,
@@ -3757,6 +3949,11 @@
           "name": "Hugging Face",
           "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
           "authority": "official_lab"
+        },
+        {
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+          "authority": "major_tech_press"
         }
       ],
       "publishedAt": "2026-12-16T20:48:03Z",
@@ -7101,6 +7298,11 @@
           "name": "Hugging Face",
           "url": "https://huggingface.co/blog/training-swarms-part-2",
           "authority": "official_lab"
+        },
+        {
+          "name": "Global AI Breaking",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdnJOX19rVERHYnlsWW4zNFQzRWxyN3RMOENnVDdyZTF6d2hNUTJ6UDY5NWIyUzI3dVhFTkN3cktiS2hWVGhFMmlMY1RkeXhVZEpXTUpadGhDWWVkMlJPRkoyM3Y3ZURPRlJSZVNKOUZNNEVkbl9QNWl1c09nWlNqU3RkY3VtRk0?oc=5",
+          "authority": "major_tech_press"
         }
       ],
       "threeLineSummary": [
