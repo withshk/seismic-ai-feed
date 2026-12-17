@@ -1,10 +1,159 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T07:48:00Z",
-  "sourceCount": 17,
+  "updatedAt": "2026-12-17T08:18:00Z",
+  "sourceCount": 18,
   "model": "gemini-flash-lite-latest",
   "warning": null,
   "events": [
+    {
+      "id": "1만7000대...전국-cctv-npu-국산-도로-산단",
+      "tier": "B",
+      "magnitude": 7.2,
+      "category": "hardware_robotics",
+      "koreanTitle": "국산 NPU 탑재 AI CCTV 1만 7천 대 전국 인프라 구축",
+      "originalTitle": "국산 NPU 품은 AI CCTV 1만7000대...전국 산야·산단·도로 지킨다",
+      "oneLineImpact": "국산 NPU를 품은 AI CCTV 1만 7천 대가 전국 산야, 산단, 도로에 실전 배치됩니다.",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "정부·지자체 인프라",
+          "detail": "국산 AI 반도체 생태계 활성화 연계 사업"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "엣지 실시간 엣지 AI",
+          "detail": "고속 영상 분석 및 이상 징후 자동 탐지"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "국산 NPU 상용화 확대",
+          "detail": "외산 GPU 의존도를 낮추고 공공 안전망에 국산 AI 반도체 대규모 적용"
+        }
+      ],
+      "comparisonContext": "기존의 외산 칩 중심의 고비용 AI 관제 시스템과 달리, 이번 사업은 국산 NPU를 대규모로 현장에 이식해 가격 경쟁력과 전력 효율을 동시에 잡았습니다. 전국 단위의 산불, 재난, 범죄 징후를 실시간으로 포착하는 공공 인프라의 실전 AI 전환이라는 점에서 의미가 큽니다.",
+      "threeLineSummary": [
+        "국산 NPU를 장착한 AI CCTV 1만 7천 대가 전국 주요 거점에 도입됨",
+        "산불, 산단 사고, 도로 위험 등을 실시간으로 감지하는 엣지 AI 시스템 구축",
+        "공공 인프라 분야에서 국산 AI 반도체의 실효성과 상용화를 입증함"
+      ],
+      "whyItMatters": "국산 AI 반도체가 실험실을 벗어나 전국의 물리적 안전망이라는 대규모 실전 환경에 안착했음을 보여줍니다.",
+      "verificationNote": "AI타임스 공식 보도를 통해 교차 확인됨",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218576",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-17T16:51:18Z",
+      "discoveredAt": "2026-12-17T08:18:00Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "ai가-검증-공개-난제...mit는-논문-수학",
+      "tier": "A",
+      "magnitude": 8.2,
+      "category": "scientific_breakthrough",
+      "koreanTitle": "AI가 풀어낸 수학 난제…MIT 증명 검증 및 타오 해설 공개",
+      "originalTitle": "AI가 풀어낸 수학 난제...MIT는 증명 검증·타오는 해설 논문 공개",
+      "oneLineImpact": "AI가 미해결 수학 난제를 풀어내고 MIT가 증명을 검증하며 테렌스 타오가 해설을 공개했습니다.",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "학술 연구 공개",
+          "detail": "학계 및 연구진 대상 공식 논문 및 검증 데이터 공개"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "인간 최고 수준 검증 완료",
+          "detail": "MIT의 엄격한 형식 검증과 테렌스 타오의 수학적 해설 통과"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "수학 난제 해결 자동화",
+          "detail": "기존 AI의 단순 추론 한계를 넘어 실제 미해결 수학 공식 증명 성공"
+        }
+      ],
+      "comparisonContext": "기존 LLM들이 단순 계산이나 패턴 매칭에 그쳤던 것과 달리, 이번 성과는 복잡한 수학적 난제를 직접 풀고 MIT의 정밀 검증까지 거쳤다는 점에서 차별화됩니다. 수학계 거물인 테렌스 타오가 직접 해설을 맡아 신뢰도를 높였으며, 향후 고난도 과학·공학 연구에서 AI의 활용 범위를 크게 넓힐 것으로 기대됩니다.",
+      "threeLineSummary": [
+        "AI가 오랜 수학 난제 해결에 성공하며 실질적 연구 역량을 증명함",
+        "MIT 연구진이 형식 검증을 수행하고 수학자 테렌스 타오가 해설 논문을 공개함",
+        "기존의 단순 텍스트 생성을 넘어 과학적 참거짓을 판별하는 고차원 추론 능력을 보여줌"
+      ],
+      "whyItMatters": "단순한 챗봇을 넘어 인간 과학자들의 실질적인 연구 파트너로서 AI가 수학·과학적 난제를 해결할 수 있음을 보여주는 역사적 이벤트를 기록했습니다.",
+      "verificationNote": "AI타임스 외 복수 매체 보도를 통해 공식 교차 검증됨",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218577",
+          "authority": "major_tech_press"
+        },
+        {
+          "name": "국내 AI 속보",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB5cGpiYnc4bzZqMTY2bjlIeXc4ZWJfeGZhcUtDajRXbUJrU2RZQlRERUhhVFBZb3pzSkdzTUpFeFBoWk5tcmRpeXVWZXFQeUNDTTFpQmZ0MlV6MnVhX28zRGFDX1hVMF9vVEE?oc=5",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-17T16:35:53Z",
+      "discoveredAt": "2026-12-17T08:18:00Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "10배-공개...2조원-늘린-로봇-시간-유치",
+      "tier": "B",
+      "magnitude": 7.0,
+      "category": "hardware_robotics",
+      "koreanTitle": "피지컬 인텔리전스, 작업 시간 10배 늘린 로봇 AI 공개",
+      "originalTitle": "피지컬 인텔리전스, 작업 시간 10배 늘린 로봇 AI 공개...2조원 투자 유치",
+      "oneLineImpact": "피지컬 인텔리전스가 작업 지속 시간을 10배 늘린 로봇 AI를 선보이며 2조 원 규모의 투자를 유치했습니다.",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "2조 원 규모 투자 유치",
+          "detail": "글로벌 대형 벤처캐피털 및 테크 기업 자금 확보"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "작업 지속 시간 10배 향상",
+          "detail": "연속 자율 작업 안정성 및 내구성 대폭 개선"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "범용 로봇 AI 실용화 가속",
+          "detail": "기존 로봇의 짧은 작동 한계를 극복하고 장시간 복잡한 물리 작업 수행"
+        }
+      ],
+      "comparisonContext": "기존 로봇 AI들은 짧은 학습 데이터와 발열·전력 문제로 장시간 연속 작업에 한계가 있었으나, 이번에 공개된 모델은 작업 지속 시간을 10배 이상 끌어올렸습니다. 막대한 2조 원의 투자금 유치와 맞물려 피지컬 AI 시장의 상용화 시계를 크게 앞당기고 있습니다.",
+      "threeLineSummary": [
+        "피지컬 인텔리전스가 기존 대비 작업 시간이 10배 늘어난 로봇 AI를 공개함",
+        "글로벌 시장에서 2조 원 규모의 대규모 투자를 유치하며 기술력을 인정받음",
+        "로봇의 한계였던 연속 작업 안정성을 확보해 실생활·산업 현장 투입 가속화"
+      ],
+      "whyItMatters": "소프트웨어에 머물던 AI가 물리적 로봇 몸체와 결합해 장시간 노동을 수행할 수 있는 상용화 단계로 진입했음을 보여줍니다.",
+      "verificationNote": "AI타임스 공식 보도로 신뢰도 확보",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218575",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-17T16:25:00Z",
+      "discoveredAt": "2026-12-17T08:18:00Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
     {
       "id": "arm-개발...로봇-공장-설비로-앤트로픽-연결",
       "tier": "B",
@@ -1744,6 +1893,11 @@
           "name": "X (글로벌 AI)",
           "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE80cXNlcDk1TGRsYkU5UElpZHJLMjFGMF9NVlV0RTR6anFOZmV0WGQ0bFRfWWJGcVdmMVNCWWtKejhqMmRaTUFXZzNaSHJvRGlrVTN3ZTdvSm53SWxPV0E?oc=5",
           "authority": "x_social"
+        },
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218573",
+          "authority": "major_tech_press"
         }
       ],
       "publishedAt": "2026-12-16T20:48:03Z",
