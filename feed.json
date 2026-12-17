@@ -1,10 +1,58 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T01:47:57Z",
-  "sourceCount": 18,
+  "updatedAt": "2026-12-17T02:18:00Z",
+  "sourceCount": 17,
   "model": "gemini-flash-lite-latest",
   "warning": null,
   "events": [
+    {
+      "id": "60종-ax-공무원이-만든-본격화-전남광주",
+      "tier": "B",
+      "magnitude": 6.8,
+      "category": "industry_policy",
+      "koreanTitle": "전남광주, 공무원이 직접 개발한 행정 AI 프로그램 60종 도입",
+      "originalTitle": "공무원이 직접 만든 AI 프로그램 60종…전남광주, 행정 AX 본격화",
+      "oneLineImpact": "지자체 공무원들이 직접 AI 행정 프로그램을 60종 구축해 업무 효율 극대화",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "자체 개발 및 실증",
+          "detail": "외부 고비용 솔루션 도입 대신 내부 역량 활용"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "행정 AX 업무 적용",
+          "detail": "단순 반복 행정 업무 자동화 처리"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "맞춤형 행정 AI 60종",
+          "detail": "현업 실무자가 직접 기획·구축한 실전 AI 도입"
+        }
+      ],
+      "comparisonContext": "기존의 일괄 도입형 상용 소프트웨어와 달리, 지자체 공무원들이 행정 현장의 특수성을 반영해 직접 AI 프로그램을 제작·적용했다는 점에서 차별화된다. 비용 절감과 함께 현업 밀착형 업무 혁신이 가능하다는 장점이 있으나, 지속적인 유지보수 및 보안 검증 체계는 과제로 남는다.",
+      "threeLineSummary": [
+        "전남광주 지역에서 공무원이 직접 제작한 AI 프로그램 60종 공개",
+        "행정 영역의 AX(AI 전환) 가속화 및 맞춤형 업무 자동화 추진",
+        "외부 솔루션 의존도를 낮추고 실무 중심의 실증 과제 확대"
+      ],
+      "whyItMatters": "지자체 차원에서 AI를 단순 도입하는 것을 넘어 실무자가 직접 행정 AX를 주도하는 모범 사례가 될 수 있습니다.",
+      "verificationNote": "AI타임스 보도 기준 단일 소스이나 지자체 공식 행정 AX 추진 사항임.",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218531",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-17T11:05:48Z",
+      "discoveredAt": "2026-12-17T02:18:00Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
     {
       "id": "ai리더의-개발자가-구성-배포-서가-시대에",
       "tier": "B",
@@ -149,6 +197,102 @@
       ],
       "publishedAt": "2026-12-17T05:48:04Z",
       "discoveredAt": "2026-12-16T21:18:02Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "3종-4배-급증-디일렉-매출-시놀로지",
+      "tier": "B",
+      "magnitude": 6.5,
+      "category": "hardware_robotics",
+      "koreanTitle": "시놀로지, 한국 영상보안 매출 4배 급증에 AI 카메라 3종 추가 출시",
+      "originalTitle": "시놀로지, 한국 영상보안 매출 4배 급증…AI 카메라 3종 추가 출시 - 디일렉",
+      "oneLineImpact": "한국 시장 매출 4배 급증에 힘입어 신규 AI 카메라 3종 전격 투입",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "하드웨어+소프트웨어",
+          "detail": "기존 스토리지 연계형 AI 보안 패키지 강화"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "매출 4배 성장",
+          "detail": "한국 영상보안 시장 내 가파른 점유율 확대"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "AI 카메라 3종 추가",
+          "detail": "지능형 영상 분석 및 보안 감시 기능 고도화"
+        }
+      ],
+      "comparisonContext": "기존 범용 보안 카메라 대비 온프레미스 스토리지(NAS)와 완벽히 결합된 AI 분석 기능을 제공하며, 한국 시장의 폭발적인 수요에 맞춰 라인업을 확장했다. 고가의 클라우드 구독형 보안 솔루션 대비 데이터 유출 우려가 적고 비용 효율적이다.",
+      "threeLineSummary": [
+        "시놀로지 한국 영상보안 매출 전년 대비 4배 급증 기록",
+        "현장 감시 및 분석 성능이 강화된 AI 카메라 3종 신규 출시",
+        "스토리지 기반 지능형 보안 인프라 구축 수요 적극 공략"
+      ],
+      "whyItMatters": "국내 영상보안 시장에서 AI 기반 엣지 컴퓨팅 및 온프레미스 보안 솔루션의 실질적 수요 증가를 보여주는 지표입니다.",
+      "verificationNote": "디일렉 보도 기준 시놀로지코리아 공식 출시 및 실적 발표 내용 반영.",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "국내 AI 속보",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9UX0RaYmwtMnY2Uzk0WUdiSmR6SklYcHpXbVZsOEk1YzBaRjVxUmxNRVkwME5oTDItOG5jUmh2RXpOTXpiR2d1ekZkR0cxdU9sS0lQOWNaVnJaUVlqQXF3MlFCOEROZw?oc=5",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-17T02:07:39Z",
+      "discoveredAt": "2026-12-17T02:18:00Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "개발-돌봄-보급-복지-윤리-최초",
+      "tier": "B",
+      "magnitude": 6.2,
+      "category": "industry_policy",
+      "koreanTitle": "한국보건복지인재원, 국내 최초 '복지·돌봄 AI 윤리 표준교재' 보급",
+      "originalTitle": "한국보건복지인재원, '복지·돌봄 AI 윤리 표준교재' 최초 개발·보급 - 톱뉴스",
+      "oneLineImpact": "복지 및 돌봄 현장의 AI 도입을 위한 최초의 윤리 표준 지침 마련",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "공공 무료 보급",
+          "detail": "전국 복지·돌봄 현장 교육용 표준 교재"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "최초 제정",
+          "detail": "취약계층 대상 AI 서비스 윤리 기준 확립"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "실무형 윤리 가이드",
+          "detail": "돌봄 로봇 및 AI 상담 적용 시 준수사항 규정"
+        }
+      ],
+      "comparisonContext": "기존 범용 AI 윤리 가이드라인의 추상적 한계를 넘어, 복지 및 돌봄이라는 특수 현장에서 발생할 수 있는 프라이버시 침해, 차별, 알고리즘 편향 등을 구체적으로 다룬 최초의 표준 교재다. 현업 종사자들의 AI 리터러시 제고에 기여할 것으로 기대된다.",
+      "threeLineSummary": [
+        "한국보건복지인재원, 복지·돌봄 분야 AI 윤리 표준교재 최초 개발",
+        "취약계층 대상 AI 서비스 활용 시 지켜야 할 윤리적 기준 제시",
+        "전국 복지 시설 및 교육 기관에 배포하여 실무 적용 유도"
+      ],
+      "whyItMatters": "AI가 공공 복지 및 돌봄 현장에 빠르게 파고드는 시점에서 인간 중심의 안전망과 윤리 기준을 다지는 제도적 기반이 됩니다.",
+      "verificationNote": "톱뉴스 보도 기준 한국보건복지인재원의 공식 교재 개발 및 보급 사실 확인.",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "국내 AI 실전·화제",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1QalRRTmRkZ2hwaFZaaFpicklBb25NVDZrTWN0S0duM2V1WXplbFZnOEV5MHZxQnQtbTlrYlpLR1F0blFTS0tyckE2NGhVdkhyWE1xUzF1a3J4d1E5MV8yV1Y4T0tMREgxVmJxRGpYdw?oc=5",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-17T02:03:36Z",
+      "discoveredAt": "2026-12-17T02:18:00Z",
       "isRead": false,
       "isHidden": false,
       "isSimulated": false,
@@ -581,6 +725,54 @@
       ],
       "publishedAt": "2026-12-16T23:04:27Z",
       "discoveredAt": "2026-12-16T23:47:55Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "80-built-hn-playground-show-wisdom",
+      "tier": "B",
+      "magnitude": 6.8,
+      "category": "dev_open_source",
+      "koreanTitle": "80세 개발자가 AI로 구축한 역사적 석학 대화 플랫폼",
+      "originalTitle": "Show HN: I'm 80 and built a wisdom playground with AI",
+      "oneLineImpact": "역사 속 위대한 사상가들과 실시간 대화하는 'The Wisdom Table' 커뮤니티 호응",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "무료 웹 서비스",
+          "detail": "개인 개발 오픈 플레이그라운드 형태"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "인물별 맞춤 응답",
+          "detail": "철학자 및 사상가 페르소나 구현 정확도 호평"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "다중 사상가 토론",
+          "detail": "철학, 삶의 질문을 인류 역사상 지혜로운 멘토들과 논의"
+        }
+      ],
+      "comparisonContext": "80세의 고령 개발자가 직접 구축한 AI 플레이그라운드 프로젝트로, 알란 왓츠, 붓다, 노자 등 역사적 인물들의 페르소나를 활용해 삶의 고민을 상담할 수 있는 웹 서비스입니다. 단순한 챗봇을 넘어 각 인물의 고유한 사상적 관점을 반영한 답변 구조로 Hacker News에서 110점 이상의 긍정적 반응을 얻었습니다. 상용 프론티어 모델의 API를 활용한 창의적 개인 개발 생태계의 모범 사례를 보여줍니다.",
+      "threeLineSummary": [
+        "80세 개발자가 역사 속 지혜로운 사상가들과 대화하는 AI 플랫폼 공개",
+        "알란 왓츠, 붓다, 노자 등 선택한 인물들의 철학적 관점에 기반한 정교한 응답 제공",
+        "Hacker News 커뮤니티에서 독창적인 아이디어와 높은 사용자 만족도로 주목받음"
+      ],
+      "whyItMatters": "나이에 구애받지 않고 최신 AI 기술을 활용해 실질적인 가치를 지닌 창의적 서비스를 직접 구현해 낸 개발 생태계의 다양성을 보여줍니다.",
+      "verificationNote": "Hacker News 커뮤니티 크라우드 소스 데이터, 110점 획득",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://wisdomtable.ai/",
+          "authority": "community_spike"
+        }
+      ],
+      "publishedAt": "2026-12-16T23:02:25Z",
+      "discoveredAt": "2026-12-17T02:17:56Z",
       "isRead": false,
       "isHidden": false,
       "isSimulated": false,
@@ -4965,6 +5157,54 @@
       ],
       "publishedAt": "2026-12-10T13:59:25Z",
       "discoveredAt": "2026-12-16T14:48:44Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "alignment-assessments-august-report-risk-updating",
+      "tier": "A",
+      "magnitude": 8.0,
+      "category": "industry_policy",
+      "koreanTitle": "Anthropic, 최신 모델 기준 AI 잠재적 위험 평가 갱신",
+      "originalTitle": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+      "oneLineImpact": "차세대 모델 등장으로 정렬 위험 '낮음(상승)' 및 자동화 R&D 위험 '불확실'로 상향 조정",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "해당 없음",
+          "detail": "리스크 보고서 업데이트 공지 기준"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "Model 7 도입",
+          "detail": "이전 모델 대비 기능 대폭 향상"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "위험도 평가 체계 갱신",
+          "detail": "정렬 및 자동화 AI R&D 부문 위험 수준 재평가"
+        }
+      ],
+      "comparisonContext": "Anthropic은 지난 8월 발표한 리스크 보고서 이후, 최신 내부 프론티어 모델인 'Model 7'의 성능 향상에 따라 AI 정렬(Alignment) 위험을 기존 '매우 낮음'에서 '낮음'으로 소폭 상향했습니다. 또한 AI 모델이 스스로 후속 모델을 훈련하는 자동화 R&D 부문의 위험은 더 이상 확실하게 낮다고 보기 어렵다며 '불확실' 등급으로 조정했습니다. 이는 뛰어난 모델 성능이 역설적으로 통제 및 예측의 난이도를 높이고 있음을 보여주는 객관적 평가입니다.",
+      "threeLineSummary": [
+        "Anthropic, 최신 내부 프론티어 모델 'Model 7' 반영한 리스크 보고서 업데이트",
+        "정렬 위험도는 기능 향상으로 인해 '낮음' 상태이나 이전보다 통제 난이도 상승",
+        "자동화 AI R&D 부문 리스크는 명확한 저위험을 단정하기 어려워 '불확실'로 변경"
+      ],
+      "whyItMatters": "선도적인 AI 기업들이 자체 프론티어 모델의 비약적인 능력 발전 속도에 발맞추어 안전성 평가 기준을 어떻게 조정하고 있는지 보여주는 중요한 내부 지표입니다.",
+      "verificationNote": "Anthropic 공식 블로그 발표, Official=True",
+      "hasOfficialSource": true,
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://www.anthropic.com/news/risk-report-updates",
+          "authority": "official_lab"
+        }
+      ],
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "discoveredAt": "2026-12-17T02:17:56Z",
       "isRead": false,
       "isHidden": false,
       "isSimulated": false,
