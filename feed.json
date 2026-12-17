@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T19:20:38Z",
-  "sourceCount": 13,
+  "updatedAt": "2026-12-17T19:48:16Z",
+  "sourceCount": 18,
   "model": "gemini-flash-lite-latest",
   "warning": null,
   "events": [
@@ -198,6 +198,54 @@
       "judgedByLLM": true
     },
     {
+      "id": "3배로-동시-동영상-메타-모델-생성",
+      "tier": "B",
+      "magnitude": 6.8,
+      "category": "frontier_model",
+      "koreanTitle": "메타, 이미지·동영상 생성 모델 동시 공개...속도 3배 향상",
+      "originalTitle": "메타, 이미지·동영상 생성 모델 동시 출시...영상 생성 시간 3배로",
+      "oneLineImpact": "멀티모달 생성 모델 동시 출시로 기존 대비 동영상 생성 속도 3배 개선",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "추후 공개 예정",
+          "detail": "기존 메타 생성 모델 플랫폼 연동 정책 유지 예상"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "생성 속도 3배 향상",
+          "detail": "이전 모델 및 동종 업계 경쟁 모델 대비 대폭 단축된 렌더링 시간"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "이미지·동영상 동시 생성",
+          "detail": "두 가지 모달리티를 통합 처리하여 작업 효율 극대화"
+        }
+      ],
+      "comparisonContext": "메타가 새롭게 선보인 이미지 및 동영상 동시 생성 모델은 기존 모델에 비해 비디오 렌더링 및 생성 속도를 약 3배까지 끌어올렸다. 단일 파이프라인에서 이미지와 영상을 동시에 처리할 수 있어 콘텐츠 크리에이터들의 작업 지연을 대폭 줄인 것이 특징이다.",
+      "threeLineSummary": [
+        "메타, 이미지와 동영상을 동시에 생성하는 신규 멀티모달 모델 전격 공개",
+        "영상 생성 시간을 기존 대비 3배 단축하여 실시간 작업 효율성 강화",
+        "크리에이터 생태계를 겨냥한 고성능 멀티모달 미디어 생성 기능 탑재"
+      ],
+      "whyItMatters": "영상 콘텐츠 제작 시 가장 큰 병목 현상이었던 렌더링 속도가 3배 빨라지면서, 실무에서 AI 미디어 생성 도구의 활용도가 한층 높아질 것으로 기대됩니다.",
+      "verificationNote": "AI타임스 보도 기반 (Official: False, 단일 소스이나 공식 발표 내용)",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218551",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-17T18:08:27Z",
+      "discoveredAt": "2026-12-17T19:48:16Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
       "id": "claude-emails-let-tasks-techcrunch-trigger",
       "tier": "A",
       "magnitude": 8.0,
@@ -352,6 +400,54 @@
       "judgedByLLM": true
     },
     {
+      "id": "3분-공개...1초-만에-모델-변경-생성하는",
+      "tier": "B",
+      "magnitude": 6.7,
+      "category": "frontier_model",
+      "koreanTitle": "알리바바, 3분 이상 실시간 영상 생성 월드 모델 공개",
+      "originalTitle": "알리바바, 3분 이상 실시간 영상 생성하는 월드 모델 공개...1초 만에 장면 변경",
+      "oneLineImpact": "1초 만에 장면 변경이 가능한 3분 장기 일관성 실시간 영상 월드 모델",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "기업용 API 및 클라우드 연동",
+          "detail": "알리바바 클라우드 생태계 내 제공 예상"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "3분 이상 장기 영상 생성",
+          "detail": "기존 수초 단위 영상 생성의 한계를 넘어선 연속성 확보"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "1초 만에 실시간 장면 전환",
+          "detail": "월드 모델 기반 물리 법칙 및 공간 일관성 유지 강화"
+        }
+      ],
+      "comparisonContext": "기존 AI 동영상 생성 모델들이 수초 안팎의 짧은 클립 생성에 그쳤던 반면, 알리바바의 새 월드 모델은 3분 이상의 긴 영상을 일관성 있게 생성한다. 특히 1초 만에 장르나 배경 장면을 급격히 변경할 수 있어 물리 시뮬레이션 및 메타버스 콘텐츠 제작 능력을 대폭 끌어올렸다.",
+      "threeLineSummary": [
+        "알리바바, 3분 이상의 긴 러닝타임과 공간 일관성을 유지하는 월드 모델 발표",
+        "단 1초 만에 장면과 배경을 실시간으로 전환하는 고속 생성 기능 제공",
+        "물리적 법칙을 이해하고 시뮬레이션하는 월드 모델의 상용화 가능성 타진"
+      ],
+      "whyItMatters": "단편적인 영상 생성을 넘어 장편 영상과 실시간 인터랙티브 환경을 구축할 수 있는 월드 모델의 기술적 진보를 보여줍니다.",
+      "verificationNote": "AI타임스 보도 기반 (Official: False)",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218578",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-17T17:49:17Z",
+      "discoveredAt": "2026-12-17T19:48:16Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
       "id": "2.6-3d-공개...8k-모델-모델도-바이트댄스",
       "tier": "B",
       "magnitude": 7.0,
@@ -394,6 +490,102 @@
       ],
       "publishedAt": "2026-12-17T17:42:18Z",
       "discoveredAt": "2026-12-17T19:18:16Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "2700억원-2대에-도난-미국서-상당-실린",
+      "tier": "B",
+      "magnitude": 6.5,
+      "category": "hardware_robotics",
+      "koreanTitle": "미국서 도난당한 2,700억 원 상당 엔비디아 AI 칩 전량 회수",
+      "originalTitle": "미국서 도난 트럭 2대에 실린 2700억원 상당 엔비디아 칩 회수",
+      "oneLineImpact": "대규모 트럭 탈취 사건으로 유출된 고가 엔비디아 AI 가속기 전량 압수",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "시가 약 2,700억 원",
+          "detail": "최신 엔비디아 고성능 AI 칩 대량 물량 보안 사고"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "최첨단 AI 인프라 자산",
+          "detail": "글로벌 AI 데이터센터 핵심 반도체 공급망 타격 방지"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "AI 물리적 보안 이슈 대두",
+          "detail": "고가 하드웨어 운송 및 물류 보안 시스템 강화 계기"
+        }
+      ],
+      "comparisonContext": "AI 인프라의 핵심인 엔비디아 가속기 칩이 실내 물류 과정에서 트럭 채로 도난당하는 사상 초유의 사건이 발생했으나, 미국 수사 당국의 공조로 2,700억 원어치에 달하는 물량이 전량 회수되었다. 공급망 차원의 물리적 보안 리스크를 여실히 드러낸 사건이다.",
+      "threeLineSummary": [
+        "도난 트럭 2대에 실려 유출되었던 2,700억 원 상당의 엔비디아 AI 칩 회수 완료",
+        "첨단 AI 반도체 공급망을 노린 대규모 물리적 범죄 조직 소탕",
+        "글로벌 AI 하드웨어 자산 운송 및 보안 관리 체계의 중요성 환기"
+      ],
+      "whyItMatters": "소프트웨어 성능 경쟁을 넘어 AI 하드웨어 인프라 자체의 물리적 보안과 공급망 안정성이 얼마나 중요한지 보여주는 대표적 사건입니다.",
+      "verificationNote": "AI타임스 보도 기반 (Official: False)",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218581",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-17T17:34:09Z",
+      "discoveredAt": "2026-12-17T19:48:16Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "1심-488만-jtbc-맞섰다-명령-변호사",
+      "tier": "A",
+      "magnitude": 8.0,
+      "category": "industry_policy",
+      "koreanTitle": "변호사 쓴 대형 보험사 상대로 ChatGPT로 맞서 소송 승소",
+      "originalTitle": "변호사 선임한 보험사에 챗GPT로 맞섰다…1심, 488만 원 지급 명령 - JTBC",
+      "oneLineImpact": "법률 대리인 없이 ChatGPT를 활용해 보험사를 상대로 1심 승소 이끌어내",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "ChatGPT 이용 비용",
+          "detail": "고액의 변호사 선임 비용 대비 압도적인 비용 절감 효과 실현"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "실전 법률 대응",
+          "detail": "전문 법률 대리인의 서면 공세에 맞서 논리적 반박 서면 작성 성공"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "일반인의 법적 접근성",
+          "detail": "AI를 통한 전문적 법률 문서 작성 및 논리 구성 능력 입증"
+        }
+      ],
+      "comparisonContext": "기존에는 수백만 원에서 수천만 원의 수수료를 내고 변호사를 선임해야 했던 보험 소송에서, 개인이 ChatGPT를 적극 활용해 전문 변호사 집단의 법적 공방에 대응하고 1심 승소(488만 원 지급 명령)를 이끌어냈다. 일반 인프라만으로도 전문직 영역의 실전 장벽을 낮출 수 있음을 보여준 대표적 사건이다.",
+      "threeLineSummary": [
+        "변호사를 선임한 대형 보험사를 상대로 개인이 ChatGPT를 활용해 소송 제기",
+        "법률 대리인의 공세에 맞서는 반박 논리와 문서를 AI로 직접 작성",
+        "법원 1심에서 원고 일부 승소 및 488만 원 지급 명령 판결 획득"
+      ],
+      "whyItMatters": "법률 비용 부담 때문에 소송을 포기했던 일반인들이 AI를 무기로 삼아 대형 기업의 법무팀이나 전문 변호사에 맞설 수 있는 실전적 가능성을 보여준 역사적인 판결입니다.",
+      "verificationNote": "국내 주요 언론 보도를 통해 1심 판결 결과가 공식 확인됨.",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "국내 AI 실전·화제",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE83cC10U3kycW45bVMzTzM5UEY0Ulc0aWIxREZtVzVndGw5VlIwcFFxbzVzMXQya1BQZEM5Z3VtUkhvYm1xQ0JaeWtYMDZtTUdJQ3c?oc=5",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-17T17:01:41Z",
+      "discoveredAt": "2026-12-17T19:48:16Z",
       "isRead": false,
       "isHidden": false,
       "isSimulated": false,
