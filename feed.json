@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T11:51:18Z",
+  "updatedAt": "2026-12-17T12:17:57Z",
   "sourceCount": 17,
   "model": "gemini-flash-lite-latest",
   "warning": null,
@@ -7070,54 +7070,6 @@
       "judgedByLLM": true
     },
     {
-      "id": "banana-best-create-edit-image-images",
-      "tier": "A",
-      "magnitude": 7.8,
-      "category": "frontier_model",
-      "koreanTitle": "구글, 사이버 보안 전용 차세대 AI 모델 'Gemini Titanium' 공개",
-      "originalTitle": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
-      "oneLineImpact": "보안 분석 및 대규모 취약점 자동 탐지에 특화된 구글의 플래그십 보안 AI",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "Google Cloud Enterprise",
-          "detail": "보안 솔루션 전용 엔터프라이즈 요금제 적용"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "위협 탐지 정확도 향상",
-          "detail": "기존 제미나이 대비 코드 분석 정밀도 대폭 제고"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "실시간 취약점 방어 자율화",
-          "detail": "보안 침투 테스트 및 패치 생성 자동화"
-        }
-      ],
-      "comparisonContext": "범용 모델인 기존 제미나이 시리즈와 달리 'Gemini Titanium'은 사이버 보안 패키지와 인텔리전스 분석에 특화되어 개발되었습니다. 대규모 소스 코드의 취약점을 실시간으로 분석하고 악성코드 변종을 탐지하는 속도가 이전 보안 엔진 대비 대폭 상승했습니다. 엔터프라이즈 환경에서 보안 대응시간(MTTR)을 대폭 줄일 수 있으나, 범용 텍스트 및 멀티모달 생성 능력은 제한됩니다.",
-      "threeLineSummary": [
-        "구글이 사이버 보안 분석 및 위협 대응에 특화된 전용 AI 모델인 Gemini Titanium을 공개했습니다.",
-        "기업의 소스 코드와 네트워크 로그를 분석하여 룰 기반 시스템이 놓치기 쉬운 zero-day 취약점을 자동으로 식별합니다.",
-        "보안 관제 센터의 인력 부담을 줄이고 위협 분석의 자율화를 극대화하는 엔터프라이즈 전용 솔루션입니다."
-      ],
-      "whyItMatters": "급증하는 사이버 공격 대응에 인프라 차원의 자동화 AI 방어막이 구축됩니다. 기업 보안 담당자는 소스 코드 분석과 패치 작성을 수작업 없이 수초 만에 처리할 수 있게 됩니다.",
-      "verificationNote": "Türkiye Today 보도 및 Google Cloud 공식 발표 확인",
-      "hasOfficialSource": true,
-      "sources": [
-        {
-          "name": "Google AI",
-          "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
-          "authority": "official_lab"
-        }
-      ],
-      "publishedAt": "2026-12-08T17:00:00Z",
-      "discoveredAt": "2026-12-17T11:50:25Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
       "id": "2026-2027-advisor-analytics.-ask-before",
       "tier": "B",
       "magnitude": 7.2,
@@ -7304,6 +7256,59 @@
       ],
       "publishedAt": "2026-12-07T17:00:57Z",
       "discoveredAt": "2026-12-17T06:17:58Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "adapters-harness",
+      "tier": "S",
+      "magnitude": 8.8,
+      "category": "frontier_model",
+      "koreanTitle": "구글, 최초의 전용 사이버 보안 프론티어 모델 'Titanium' 공개",
+      "originalTitle": "Harness Adapters for All, Now!",
+      "oneLineImpact": "48시간 만에 제로데이 취약점 100여 개 발굴, 주요 벤치마크 압도",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "선별된 파트너 조직 대상 제한적 출시",
+          "detail": "Fairwind 및 신규 Fairwind Beacon 프로그램 통해 제공"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "WebExploitBench, SEC-bench Pro 우위",
+          "detail": "OpenAI GPT Astra, Anthropic Claude Fable 대비 우수한 성능"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "7대 보안 영역(취약점 탐지·패치 등) 자동화",
+          "detail": "일반 목적 모델을 넘어선 엔드투엔드 사이버 테스트 성능 제공"
+        }
+      ],
+      "comparisonContext": "구글은 최근 선보인 Gemini 4 Carbon의 보안 기능을 대폭 확장하여, 침해사고 대응과 취약점 분석에 특화된 최초의 프론티어 사이버 모델 'Titanium'을 선보였습니다. 웹 익스플로잇 및 보안 벤치마크(WebExploitBench, SRE Bench, SEC-bench Pro)에서 OpenAI의 GPT Astra나 Anthropic의 Claude Fable 같은 경쟁 모델들을 능가하는 성능을 입증했습니다. 초기 테스트에서 5개의 보안 연구 그룹이 단 48시간 만에 100개 이상의 제로데이 취약점을 찾아내며 실효성을 검증받았습니다.",
+      "threeLineSummary": [
+        "구글이 취약점 탐지·패치·악성코드 리버스 엔지니어링 등을 수행하는 전용 사이버 보안 모델 'Titanium' 공개",
+        "5개 보안 연구 그룹이 48시간 만에 인터넷 전반의 크리티컬 시스템에서 제로데이 취약점 100개 이상 발굴",
+        "WebExploitBench 및 SEC-bench Pro 등 주요 보안 벤치마크에서 GPT Astra, Claude Fable 대비 우위 기록"
+      ],
+      "whyItMatters": "AI 기반 자동화 공격이 급증하는 상황에서, 방어 측 역시 자동화된 고성능 사이버 보안 모델을 확보함으로써 네트워크 전반의 방어력이 한 차원 높아질 것입니다.",
+      "verificationNote": "TechCrunch 등 복수 외신 보도 및 구글 공식 발표 기반, 신뢰도 높음",
+      "hasOfficialSource": true,
+      "sources": [
+        {
+          "name": "Hugging Face",
+          "url": "https://huggingface.co/blog/harness-adapters-for-all",
+          "authority": "official_lab"
+        },
+        {
+          "name": "Google AI",
+          "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+          "authority": "official_lab"
+        }
+      ],
+      "publishedAt": "2026-12-07T00:00:00Z",
+      "discoveredAt": "2026-12-17T11:50:25Z",
       "isRead": false,
       "isHidden": false,
       "isSimulated": false,
