@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T23:05:03Z",
-  "sourceCount": 17,
+  "updatedAt": "2026-12-17T23:18:05Z",
+  "sourceCount": 18,
   "model": "gemini-flash-lite-latest",
   "warning": null,
   "events": [
@@ -48,6 +48,54 @@
       ],
       "publishedAt": "2026-12-18T06:09:19Z",
       "discoveredAt": "2026-12-17T22:48:03Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "31번째-google-검색-결과부터-데스크톱-로그인",
+      "tier": "B",
+      "magnitude": 7.0,
+      "category": "industry_policy",
+      "koreanTitle": "Google 데스크톱 검색, 31위부터 로그인 필수",
+      "originalTitle": "Google 데스크톱 검색, 이제 31번째 결과부터 로그인 필수",
+      "oneLineImpact": "로그아웃 상태 검색 시 4페이지부터봇 및 스크래퍼 차단 강화",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "무료/유료 SEO 툴 영향",
+          "detail": "AccuRanker, Keyword.com 등 수집 방식 변경 불가피"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "상위 30개 결과까지만 기본 제공",
+          "detail": "모바일 검색에는 이번 제한 미적용"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "로그인 사용자 인증 화면 도입",
+          "detail": "자동화 스크래퍼 및 31위 이후 순위 추적 일시 차질"
+        }
+      ],
+      "comparisonContext": "Google이 데스크톱 검색에서 로그아웃 상태로 4페이지(31번째 결과) 이상 접근 시 인간 확인을 위한 로그인을 요구하기 시작했다. 이로 인해 상위 30개 순위까지만 매일 수집 가능한 AccuRanker와 Keyword.com 등은 31위 이하 데이터 유지를 위해 대체 로직을 적용 중이다. 반면 Semrush 유료 요금제 등 일부 서비스는 정상 작동하며 모바일 환경에는 제한이 없다.",
+      "threeLineSummary": [
+        "12월 16일부터 데스크톱 검색 결과 4페이지부터 로그인 강제",
+        "AccuRanker, Keyword.com 등 주요 SEO 순위 추적 도구의 31위 이후 데이터 수집 차질",
+        "모바일 검색은 제외되며 스크래퍼 차단 및 봇 방어 목적 강화"
+      ],
+      "whyItMatters": "웹 데이터 수집 및 SEO 마케팅 도구 운영 방식에 직접적인 타격을 주며, AI 및 검색 데이터 크롤링 생태계 전반의 보안·접근 정책 변화를 시사합니다.",
+      "verificationNote": "GeekNews 소스 기반 확인, Official=false",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "GeekNews",
+          "url": "https://news.hada.io/topic?id=39193&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "authority": "community_spike"
+        }
+      ],
+      "publishedAt": "2026-12-17T22:38:33Z",
+      "discoveredAt": "2026-12-17T23:18:05Z",
       "isRead": false,
       "isHidden": false,
       "isSimulated": false,
@@ -4527,7 +4575,7 @@
     {
       "id": "5.5-astra와-deepseek-flash-gpt-6-requesty",
       "tier": "A",
-      "magnitude": 8.2,
+      "magnitude": 8.5,
       "category": "dev_open_source",
       "koreanTitle": "신형 DeepSeek Flash, 코딩 벤치마크서 Sonnet·GPT와 동률",
       "originalTitle": "신형 DeepSeek Flash, Requesty 코딩 벤치마크에서 Sonnet 5.5, GPT-6 Astra와 동률, 비용 효율은 앞서",
@@ -9807,54 +9855,6 @@
       ],
       "publishedAt": "2026-12-04T18:56:54Z",
       "discoveredAt": "2026-12-17T07:48:00Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "api-gemini-instructions-mid-conversation",
-      "tier": "B",
-      "magnitude": 7.0,
-      "category": "dev_open_source",
-      "koreanTitle": "제미나이 API, 대화 중간 시스템 지시어 지원 추가",
-      "originalTitle": "Introducing mid-conversation instructions in the Gemini API",
-      "oneLineImpact": "API 호출 도중 실시간으로 시스템 지시어를 수정·반영 가능",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "기존 API 가격 유지",
-          "detail": "추가 과금 없이 제미나이 API 개발자 전용 기능으로 제공"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "컨텍스트 유지력 향상",
-          "detail": "대화를 초기화하지 않고 중간에 프롬프트 규칙 실시간 변경"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "대화 제어 유연성 극대화",
-          "detail": "멀티턴 세션 도중 프롬프트 오버라이드 및 규칙 주입 가능"
-        }
-      ],
-      "comparisonContext": "기존에는 대화 세션이 시작되면 시스템 프롬프트를 바꾸기 위해 세션을 새로 생성해야 했으나, 이번 업데이트로 대화 중간에도 지시어(Mid-conversation system instructions)를 동적으로 변경할 수 있게 되었습니다. 에이전트 개발 시 복잡한 대화 흐름 제어가 훨씬 수월해집니다.",
-      "threeLineSummary": [
-        "제미나이 API에 대화 중간 시스템 지시어 적용 기능 도입",
-        "세션 재시작 없이 실시간으로 모델의 제어 규칙과 페르소나 수정 가능",
-        "복잡한 멀티턴 에이전트 애플리케이션 개발 효율성 대폭 향상"
-      ],
-      "whyItMatters": "개발자들이 대화형 에이전트를 구축할 때 유연한 상태 관리와 실시간 프롬프트 조율이 가능해져 사용자 경험을 크게 개선할 수 있습니다.",
-      "verificationNote": "Google AI 공식 개발자 블로그 업데이트 공지 확인.",
-      "hasOfficialSource": true,
-      "sources": [
-        {
-          "name": "Google AI",
-          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-          "authority": "official_lab"
-        }
-      ],
-      "publishedAt": "2026-12-03T18:00:00Z",
-      "discoveredAt": "2026-12-17T10:48:04Z",
       "isRead": false,
       "isHidden": false,
       "isSimulated": false,
