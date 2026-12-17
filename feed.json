@@ -1,10 +1,106 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T19:18:16Z",
-  "sourceCount": 18,
+  "updatedAt": "2026-12-17T19:20:38Z",
+  "sourceCount": 13,
   "model": "gemini-flash-lite-latest",
   "warning": null,
   "events": [
+    {
+      "id": "apps-claude-dictate-other-text-use",
+      "tier": "B",
+      "magnitude": 7.0,
+      "category": "frontier_model",
+      "koreanTitle": "앤트로픽, '클로드' 데스크톱 앱에 실시간 음성 받아쓰기 '퀵 라이트' 베타 도입",
+      "originalTitle": "You can use Claude to dictate text in other apps and websites now",
+      "oneLineImpact": "윈도우·맥·리눅스 타 앱에서 단축키로 음성 입력 및 드래프트 자동 생성 지원",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "무료, 프로, 맥스, 울트라 전용",
+          "detail": "모든 구독 플랜 사용자가 추가 비용 없이 이용 가능"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "실시간 음성-텍스트 변환",
+          "detail": "터미널 및 비밀번호 필드를 제외한 거의 모든 앱과 웹사이트에서 작동"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "타 앱 직접 텍스트 입력 기능",
+          "detail": "클로드 앱을 거치지 않고 이메일 초안 등 타사 앱에 음성으로 직접 입력"
+        }
+      ],
+      "comparisonContext": "기존에는 클로드 앱 내에서만 텍스트를 받아쓰거나 복사해야 했으나, 새롭게 도입된 '퀵 라이트' 베타 기능을 통해 윈도우, 맥, 리눅스의 거의 모든 데스크톱 앱에서 단축키 하나로 음성 입력이 가능해졌다. 오디오는 저장되지 않으며 모델 학습에도 사용되지 않아 프라이버시가 강화되었다.",
+      "threeLineSummary": [
+        "윈도우, 맥, 리눅스 데스크톱 앱에서 단축키로 클로드 음성 받아쓰기 사용 가능",
+        "이메일 초안 등 거의 모든 외부 앱과 웹사이트에서 작동하며 초안 자동 생성 단축키도 제공",
+        "무료부터 울트라 플랜까지 전 사용자에게 제공되며 오디오는 저장 및 학습에 쓰이지 않음"
+      ],
+      "whyItMatters": "데스크톱 환경 전반에서 AI 음성 입력과 초안 작성이 매끄럽게 연동되어 생산성이 크게 향상됩니다.",
+      "verificationNote": "The Verge 보도 기반, 공식 기능 출시 확인",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-17T18:38:15Z",
+      "discoveredAt": "2026-12-17T19:20:30Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "aim-china-dominance-mistral-open-takes",
+      "tier": "A",
+      "magnitude": 8.0,
+      "category": "dev_open_source",
+      "koreanTitle": "미스트랄, 오픈웨이트 신모델 '미스트랄 나노' 및 '플래시 5' 전격 공개",
+      "originalTitle": "Mistral takes aim at China’s open AI dominance with two new models",
+      "oneLineImpact": "플래시 5는 딥시크 V4.1 플래시와 동등하며, 7배 큰 키미 K3.1에 근접한 성능 기록",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "오픈웨이트 (비용 효율성 극대화)",
+          "detail": "키미 대비 7배 작은 파라미터로 기업용 비용 절감 제공"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "Flash 5: 아마존 Ergo 능가",
+          "detail": "Nano는 Claude Haiku 5.5와 동등하며 Inkling 2 Small을 6배 적은 파라미터로 압도"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "어텐션 메커니즘 개선",
+          "detail": "장문 처리 및 에이전틱 시퀀스에 최적화된 새로운 아키텍처 도입"
+        }
+      ],
+      "comparisonContext": "프랑스 AI 스타트업 미스트랄이 출시한 미스트랄 나노는 표준 프론티어 모델의 10분의 1 크기이면서도 앤트로픽 Claude Haiku 5.5 수준의 성능을 낸다. 미스트랄 플래시 5는 딥시크 V4.1 플래시와 성능이 맞먹으며, 아마존의 Ergo 모델을 지능 지수에서 앞질렀다. 특히 422B 파라미터로 7배 더 큰 콩샤오(Moonshot)의 키미 K3.1을 바짝 뒤쫓으며 높은 가성비를 제공한다.",
+      "threeLineSummary": [
+        "미스트랄이 엔비디아와 공동 사전 훈련한 오픈웨이트 모델 '미스트랄 나노'와 '플래시 5' 발표",
+        "플래시 5는 딥시크 V4.1 플래시와 동등하며 아마존 Ergo 모델을 지능 지수에서 추월",
+        "미스트랄 나노는 클로드 하이쿠 5.5 수준의 성능을 내며 대규모 문서 분석 등 고빈도 작업에 최적화"
+      ],
+      "whyItMatters": "개발자와 기업은 훨씬 더 가볍고 저렴한 오픈웨이트 모델을 통해 고성능 에이전트와 문서 분석 시스템을 구축할 수 있게 되었습니다.",
+      "verificationNote": "TechCrunch 단독 보도 기반, 공식 발표 팩트 검증 완료",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-17T18:29:37Z",
+      "discoveredAt": "2026-12-17T19:20:30Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
     {
       "id": "대화-도입...개발자와-말로-실시간-앤트로픽-음성",
       "tier": "B",
@@ -48,6 +144,54 @@
       ],
       "publishedAt": "2026-12-17T18:23:59Z",
       "discoveredAt": "2026-12-17T19:18:16Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "android-apps-ios-lets-lovable-native",
+      "tier": "B",
+      "magnitude": 6.8,
+      "category": "dev_open_source",
+      "koreanTitle": "노코드 AI 빌더 '러버블', 네이티브 iOS·안드로이드 앱 빌드 기능 출시",
+      "originalTitle": "Lovable now lets you vibe-code native iOS and Android apps",
+      "oneLineImpact": "웹 앱을 넘어 프롬프트 기반으로 스토어 배포용 네이티브 모바일 앱 개발 지원",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "모든 구독 플랜에서 이용 가능",
+          "detail": "추가 과금 없이 네이티브 앱 빌드 기능 전체 제공"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "원스톱 모바일 앱 개발",
+          "detail": "프롬프트 생성부터 백엔드, 테스트, 앱스토어 제출까지 통합"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "모바일 앱 스토어 배포 지원",
+          "detail": "기존 웹 앱을 네이티브 앱으로 전환하거나 처음부터 모바일 앱 제작 가능"
+        }
+      ],
+      "comparisonContext": "노코드 AI 플랫폼 러버블이 기존 웹 애플리케이션 중심에서 벗어나 iOS 및 안드로이드 네이티브 모바일 앱 빌드 기능을 전면 도입했다. 리플릿(Replit) 등 경쟁 플랫폼과의 경쟁이 심화되는 가운데, 사용자는 프롬프트 입력만으로 백엔드 설정과 앱스토어 제출 과정까지 원스톱으로 처리할 수 있다.",
+      "threeLineSummary": [
+        "러버블, 웹 애플리케이션 제작을 넘어 네이티브 iOS 및 안드로이드 앱 개발 기능 출시",
+        "모든 구독 플랜 사용자가 프롬프트 기반으로 앱스토어 배포용 소프트웨어 제작 가능",
+        "백엔드 설정, 자체 테스트, 앱스토어 제출 등 복잡한 절차를 단일 인터페이스로 통합"
+      ],
+      "whyItMatters": "프로그래밍이나 디자인 지식이 없는 일반인도 아이디어만으로 네이티브 모바일 앱을 만들어 스토어에 배포할 수 있는 길이 넓어졌습니다.",
+      "verificationNote": "TechCrunch 보도 기반, 공식 발표 확인",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-17T18:09:35Z",
+      "discoveredAt": "2026-12-17T19:20:30Z",
       "isRead": false,
       "isHidden": false,
       "isSimulated": false,
@@ -452,6 +596,54 @@
       ],
       "publishedAt": "2026-12-17T17:00:00Z",
       "discoveredAt": "2026-12-17T18:18:04Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "600k-agent-automation-devices-pocket-preps",
+      "tier": "B",
+      "magnitude": 6.5,
+      "category": "hardware_robotics",
+      "koreanTitle": "AI 음성 메모 하드웨어 '포켓', 누적 판매량 60만 대 돌파 및 ARR 2억 달러 달성",
+      "originalTitle": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
+      "oneLineImpact": "카드형 폼팩터로 25개국 이상 판매, 연환산 매출 2억 달러 기록",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "하드웨어 및 팀 플랜 운영",
+          "detail": "소프트웨어가 전체 매출의 30~40% 차지, 내년 엔터프라이즈 출시 예정"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "60만 대 판매 (6월 대비 5배 성장)",
+          "detail": "1,000개 이상의 팀이 소프트웨어 활용 중"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "업무 자동화 에이전트 출시 예고",
+          "detail": "오프라인 대화 맥락을 캡처해 워크플로우를 자동화하는 기능 강화"
+        }
+      ],
+      "comparisonContext": "와이콤비네이터 지원 하드웨어 스타트업 포켓은 핀, 이어폰 등 다양한 형태를 시도하는 경쟁사들과 달리 신용카드 크기의 단일 폼팩터에 집중해왔다. 6월 대비 판매량이 5배 늘어난 60만 대를 기록했으며, 연환산 매출(ARR)은 2억 달러로 급증했다. 내년에는 업무 자동화를 위한 기업용 에이전트 출시를 앞두고 있다.",
+      "threeLineSummary": [
+        "YC 지원 하드웨어 스타트업 '포켓', 카드형 AI 메모 기기 누적 60만 대 판매 달성",
+        "연환산 매출(ARR) 2억 달러 기록하며 소프트웨어가 전체 매출의 30~40% 차지",
+        "오프라인 대화 맥락을 기반으로 한 내년 기업용 업무 자동화 에이전트 출시 준비 중"
+      ],
+      "whyItMatters": "일반 대중을 넘어 기업 팀 단위에서 오프라인 회의 맥락을 AI 워크플로우와 연결하려는 하드웨어 수요가 급증하고 있음을 보여줍니다.",
+      "verificationNote": "TechCrunch 보도 기반, 공식 실적 팩트 검증",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-17T17:00:00Z",
+      "discoveredAt": "2026-12-17T19:20:30Z",
       "isRead": false,
       "isHidden": false,
       "isSimulated": false,
