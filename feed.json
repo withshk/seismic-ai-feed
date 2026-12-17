@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T08:18:00Z",
-  "sourceCount": 18,
+  "updatedAt": "2026-12-17T08:48:08Z",
+  "sourceCount": 17,
   "model": "gemini-flash-lite-latest",
   "warning": null,
   "events": [
@@ -155,6 +155,54 @@
       "judgedByLLM": true
     },
     {
+      "id": "검사-공개...안전성-권리장전-민주당-부과-수수료",
+      "tier": "B",
+      "magnitude": 6.8,
+      "category": "industry_policy",
+      "koreanTitle": "미 하원 민주당, 'AI 권리장전' 및 토큰 수수료 부과 추진",
+      "originalTitle": "미 하원 민주당, 'AI 권리장전' 공개...안전성 검사 의무화·토큰 수수료 부과",
+      "oneLineImpact": "AI 안전성 검사 의무화와 함께 토큰 수수료 부과 정책 도입 추진",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "토큰 수수료 부과 검토",
+          "detail": "규제 및 인프라 비용 충당을 위한 정책적 수수료 신설 논의"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "안전성 검사 의무화",
+          "detail": "출시 전 엄격한 레드티밍 및 컴플라이언스 검증 절차 도입"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "법적 권리장전 제정",
+          "detail": "AI 알고리즘 투명성 및 이용자 보호 법안 구체화"
+        }
+      ],
+      "comparisonContext": "기존 자율 규제 중심의 AI 생태계에서 벗어나, 정부 차원의 강력한 안전성 검사 의무화와 비용 부과 체계를 구축하려는 시도다. 글로벌 빅테크의 독점력과 리스크를 통제하기 위한 제도적 장치로 평가받는다.",
+      "threeLineSummary": [
+        "미 하원 민주당, AI의 안전성 검사 의무화 골자 담은 'AI 권리장전' 공개",
+        "AI 서비스 이용 및 인프라 관리를 위한 토큰 수수료 부과 방안 포함",
+        "강화된 규제를 통해 소비자 권익 보호와 시스템 리스크 선제 차단 도모"
+      ],
+      "whyItMatters": "향후 글로벌 AI 기업들의 컴플라이언스 비용 증가와 서비스 운영 방식에 직접적인 영향을 미칠 규제 표준이 될 수 있습니다.",
+      "verificationNote": "AI타임스 단독 보도 기반, 정책 제안 단계의 사안임.",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218580",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-17T16:20:00Z",
+      "discoveredAt": "2026-12-17T08:48:08Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
       "id": "arm-개발...로봇-공장-설비로-앤트로픽-연결",
       "tier": "B",
       "magnitude": 7.2,
@@ -250,6 +298,54 @@
       ],
       "publishedAt": "2026-12-17T15:57:28Z",
       "discoveredAt": "2026-12-17T07:14:35Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "sds-부사장-수장에-신계영-영입-전문가",
+      "tier": "B",
+      "magnitude": 6.5,
+      "category": "industry_policy",
+      "koreanTitle": "현대차그룹, 현대오토에버 수장에 삼성SDS 출신 AI 전문가 영입",
+      "originalTitle": "현대차그룹, 현대오토에버 수장에 SDS 출신 AI 전문가 신계영 부사장 영입",
+      "oneLineImpact": "현대오토에버 신임 부사장으로 AI 전문가 신계영 영입",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "그룹사 AI 투자 확대",
+          "detail": "전사 차원의 AI 인프라 및 디지털 전환 가속화"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "전문 역량 강화",
+          "detail": "소프트웨어 및 AI 중심의 IT 서비스 경쟁력 제고"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "리더십 교체",
+          "detail": "외부 전문 인재 영입을 통한 실행력 중심 체질 개선"
+        }
+      ],
+      "comparisonContext": "현대차그룹이 소프트웨어 중심 자동차(SDV) 전환과 스마트팩토리 고도화를 위해 외부 핵심 AI 전문가를 전진 배치한 인사다. 기존 내부 승진 위주에서 벗어나 실질적인 AI 실행력을 강화하려는 전략적 조치다.",
+      "threeLineSummary": [
+        "현대차그룹, 현대오토에버 신임 수장으로 신계영 부사장 영입",
+        "삼성SDS 출신의 베테랑 AI·IT 전문가로 그룹 디지털 전환 총괄",
+        "SDV 및 제조 AI 혁신을 위한 조직 역량 강화 포석"
+      ],
+      "whyItMatters": "국내 대기업의 AI 및 소프트웨어 자회사 경영진 재편 흐름 속에서 제조·모빌리티 분야의 AI 실전 적용 속도가 한층 빨라질 것입니다.",
+      "verificationNote": "AI타임스 공식 인사 보도 내용.",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218559",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-17T15:26:49Z",
+      "discoveredAt": "2026-12-17T08:48:08Z",
       "isRead": false,
       "isHidden": false,
       "isSimulated": false,
@@ -6531,6 +6627,54 @@
       ],
       "publishedAt": "2026-12-09T19:14:53Z",
       "discoveredAt": "2026-12-17T05:47:59Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "assistant-co-designing-policymakers.-re-research",
+      "tier": "B",
+      "magnitude": 6.8,
+      "category": "dev_open_source",
+      "koreanTitle": "구글, Gemini API에 대화 중 시스템 지침 수정 기능 도입",
+      "originalTitle": "We’re co-designing an AI research assistant for policymakers.",
+      "oneLineImpact": "Gemini API에서 대화 도중 실시간으로 시스템 인스트럭션 수정 가능",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "기존 Gemini API 요금 체계 유지",
+          "detail": "추가 비용 없이 개발자 적용 가능"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "실시간 지침 반영",
+          "detail": "대화 중단 없이 문맥 유지하며 프롬프트 제어"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "중도 시스템 지침 변경",
+          "detail": "챗봇 및 에이전트의 유연성 대폭 향상"
+        }
+      ],
+      "comparisonContext": "기존에는 대화 세션 시작 시에만 시스템 인스트럭션을 고정할 수 있었으나, 이번 업데이트로 대화 중간에 실시간으로 지침을 바꾸어 유연한 제어가 가능해졌다. 개발자들은 복잡한 멀티턴 대화나 에이전트 흐름에서 세션을 새로 파지 않고도 행동 양식을 즉시 교정할 수 있다.",
+      "threeLineSummary": [
+        "Gemini API에 대화 중 시스템 지침 변경 기능 추가",
+        "세션 재시작 없이 실시간으로 에이전트 행동 양식 제어 가능",
+        "개발자의 멀티턴 대화 및 에이전트 구현 유연성 대폭 개선"
+      ],
+      "whyItMatters": "개발자들이 에이전트의 응답 방식을 실시간으로 세밀하게 통제할 수 있게 되어 복잡한 대화형 애플리케이션 개발 효율이 높아집니다.",
+      "verificationNote": "Google AI 공식 개발자 블로그 공지 사항 확인",
+      "hasOfficialSource": true,
+      "sources": [
+        {
+          "name": "Google AI",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
+          "authority": "official_lab"
+        }
+      ],
+      "publishedAt": "2026-12-09T17:00:00Z",
+      "discoveredAt": "2026-12-17T08:48:02Z",
       "isRead": false,
       "isHidden": false,
       "isSimulated": false,
