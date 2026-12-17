@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T22:48:03Z",
+  "updatedAt": "2026-12-17T23:05:03Z",
   "sourceCount": 17,
   "model": "gemini-flash-lite-latest",
   "warning": null,
@@ -102,6 +102,54 @@
       "judgedByLLM": true
     },
     {
+      "id": "공개-디지털투데이-립싱크-모델-온디바이스-이스트소프트",
+      "tier": "B",
+      "magnitude": 6.5,
+      "category": "frontier_model",
+      "koreanTitle": "이스트소프트, 온디바이스 AI 립싱크 모델 공개",
+      "originalTitle": "이스트소프트, 온디바이스 AI 립싱크 모델 공개 - 디지털투데이",
+      "oneLineImpact": "인터넷 연결 없이 구동되는 온디바이스 립싱크 AI 모델 발표",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "온디바이스 최적화",
+          "detail": "클라우드 API 비용 절감 가능"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "실시간 립싱크 처리",
+          "detail": "지연 시간 최소화 및 기기 내 구동"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "네트워크 독립적 실행",
+          "detail": "오프라인 환경에서도 고화질 립싱크 구현"
+        }
+      ],
+      "comparisonContext": "이스트소프트가 클라우드 서버 연동 없이 로컬 기기에서 직접 구동되는 온디바이스 AI 립싱크 모델을 공개했다. 기존 클라우드 기반 립싱크 서비스와 달리 네트워크 지연이나 추가 API 호출 비용 부담이 적다. 모바일 및 엣지 디바이스 환경에서 실시간 영상 편집과 아바타 생성에 활용될 수 있다.",
+      "threeLineSummary": [
+        "이스트소프트, 온디바이스 환경에서 작동하는 립싱크 모델 공개",
+        "클라우드 의존도를 낮춰 네트워크 지연 및 API 비용 절감",
+        "로컬 기기 내에서 실시간 고품질 립싱크 및 영상 처리 가능"
+      ],
+      "whyItMatters": "온디바이스 AI 영역이 텍스트와 이미지뿐만 아니라 영상 처리 및 아바타 기술까지 확장되고 있음을 보여준다.",
+      "verificationNote": "디지털투데이 단독 소스 기반, 이스트소프트 공식 발표",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "국내 AI 속보",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBoTlBfRnNaN3JtY3Nyc1hJdG9NMml2aS04OVlpNlBjc251elNyUElNUUJhWVNwcE51bmtEdEw2d0FmZkh2UExLWjRCdG1qSy1jV2wtTU5EdzhUb2ZDR3F6RXFnRDNMcmVaZU9IelNsTDVVMTA?oc=5",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-17T22:27:31Z",
+      "discoveredAt": "2026-12-17T23:05:03Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
       "id": "advice-away-gambled-grok-his-lawsuit",
       "tier": "B",
       "magnitude": 7.0,
@@ -192,6 +240,54 @@
       ],
       "publishedAt": "2026-12-17T21:56:23Z",
       "discoveredAt": "2026-12-17T22:48:00Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "api-autonomous-factory-garry-gemini-google",
+      "tier": "B",
+      "magnitude": 6.5,
+      "category": "industry_policy",
+      "koreanTitle": "테크 CEO들의 과장 광고와 AI 비즈니스 모델 논란",
+      "originalTitle": "How Garry Tan runs an autonomous software factory with Gemini 4 - Gemini API | Google AI Studio - Howl.Link",
+      "oneLineImpact": "빅테크의 7,250억 달러 투자 속 비즈니스 모델 지속 가능성 도마 위",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "자본적 지출(Capex) 7,250억 달러",
+          "detail": "전년 대비 77% 증가한 막대한 인프라 투자"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "실행 속도와 인간 판단 분리",
+          "detail": "작업 자동화는 빠르나 복잡한 판단 대체는 한계"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "과장된 AGI 마케팅에 대한 회의론",
+          "detail": "투자금 정당화를 위한 기업들의 수사 지적"
+        }
+      ],
+      "comparisonContext": "올해 구글, 아마존, 마이크로소프트, 메타 등 빅테크 기업들의 자본적 지출(Capex)은 전년 대비 77% 증가한 7,250억 달러에 이를 것으로 전망됩니다. 그러나 일각에서는 테크 CEO들이 주장하는 초지능(AGI) 도래 시점이 실제 기술의 한계보다는 천문학적 투자 비용과 부족한 해자(Moat)를 정당화하기 위한 과장 광고라는 분석이 제기되고 있습니다. AI의 실행 속도는 급격히 빨라지고 있으나 인간의 복잡한 판단력을 완전히 대체하기에는 아직 요원하다는 지적입니다.",
+      "threeLineSummary": [
+        "올해 주요 빅테크의 AI 인프라 자본적 지출이 전년 대비 77% 증가한 7,250억 달러에 이름",
+        "일부 전문가들은 CEO들의 과장된 초지능(AGI) 주장이 부족한 비즈니스 해자를 가리기 위함이라고 분석",
+        "AI의 작업 실행 속도는 빨라졌으나 인간의 복잡한 판단 대체에는 한계가 있다는 지적 제기"
+      ],
+      "whyItMatters": "과열된 AI 투자 레이스 속에서 실제 수익 창출 모델과 기술적 한계에 대한 냉정한 현실 점검이 필요하다는 개발 생태계의 목소리를 대변합니다.",
+      "verificationNote": "해커뉴스 토론 및 업계 분석 에세이 기반 교차 검증",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "Global AI Breaking",
+          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5weTluQUg1OUhOcThpaFlFSUcyYlZzLWhaOVItNFpNNFFMWEZBS2huQnhtcF93eVlfbDBB?oc=5",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-17T21:29:26Z",
+      "discoveredAt": "2026-12-17T23:04:56Z",
       "isRead": false,
       "isHidden": false,
       "isSimulated": false,
@@ -9763,102 +9859,6 @@
       "isHidden": false,
       "isSimulated": false,
       "judgedByLLM": true
-    },
-    {
-      "id": "2026-announced-latest-news-november",
-      "tier": "B",
-      "magnitude": 6.5,
-      "category": "industry_policy",
-      "koreanTitle": "미 상원, 엔비디아 대중국 반도체 우회 수출 의혹 청문회 개최",
-      "originalTitle": "The latest AI news we announced in November 2026",
-      "oneLineImpact": "",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "해당 없음",
-          "detail": "규제 및 정책 관련 청문회 사안"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "해당 없음",
-          "detail": "기술 성능과 무관한 안보·수출 통제 이슈"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "수출 통제 집행 점검",
-          "detail": "동남아 우회 경로 및 칩 변조 여부 집중 조사"
-        }
-      ],
-      "comparisonContext": "미국 상원 은행주택도시위원회에서 하워드 러트닉 상무장관을 증인으로 채택해 엔비디아의 첨단 AI 반도체 수출 통제 위반 의혹을 다뤘다. 동남아를 통한 우회 수출과 칩 성능 변조 문제에 대해 행정부의 대응 시기와 책임을 강하게 추궁했다.",
-      "threeLineSummary": [
-        "상원 위원회에서 엔비디아 칩 관련 대중국 수출 통제 청문회 진행",
-        "러트닉 상무장관 상대로 우회 수출 인지 시점과 대응 지연 여부 추궁",
-        "국가 안보와 상업적 이익 간의 균형 및 집행력 부실 논란 제기"
-      ],
-      "whyItMatters": "글로벌 AI 하드웨어 공급망과 대중국 수출 제재 정책에 직접적인 타격을 줄 수 있는 규제 리스크입니다.",
-      "verificationNote": "테크크런치 보도를 통해 공식 청문회 발언 내용이 교차 검증됨",
-      "hasOfficialSource": true,
-      "sources": [
-        {
-          "name": "Google AI",
-          "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
-          "authority": "official_lab"
-        }
-      ],
-      "publishedAt": "2026-12-03T17:00:00Z",
-      "discoveredAt": "2026-12-17T14:48:03Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "category": "industry_policy",
-      "comparisonContext": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, Oracle 등 전 세계 AI 및 빅테크 주역들이 미국 정부의 NIST 포스트 양자 암호(PQC) 표준 가이드라인에 발맞춰 조기 마이그레이션을 촉구하는 공동 성명을 발표했습니다. 기존의 RSA 및 타원곡선 암호 체계가 양자 컴퓨터 등장으로 무력화될 위험에 대비하여, 산업계가 수면 아래서 긴밀하게 표준 전환을 조율하고 있음을 보여주는 역사적인 보안 마일스톤입니다.",
-      "discoveredAt": "2026-12-15T07:33:41Z",
-      "hasOfficialSource": true,
-      "id": "cryptography-joint-post-quantum-statement-transition",
-      "isHidden": false,
-      "isRead": false,
-      "isSimulated": false,
-      "judgedByLLM": true,
-      "keyMetrics": [
-        {
-          "detail": "글로벌 IT 인프라 전반의 암호화 체계 전면 개편 작업 진행",
-          "label": "가격 · 플랜",
-          "value": "해당 없음 (인프라 보안 표준)"
-        },
-        {
-          "detail": "NIST가 제정한 포스트 양자 암호(PQC) 알고리즘으로의 전면 전환 가속화",
-          "label": "성능 · 벤치마크",
-          "value": "RSA 및 기존 타원곡선 암호화 대체"
-        },
-        {
-          "detail": "미국 정부 가이드라인에 맞춰 빅테크 기업들이 동시다발적 보안 마이그레이션 착수",
-          "label": "핵심 변화",
-          "value": "산업계 전반의 양자 보안 방어벽 구축"
-        }
-      ],
-      "koreanTitle": "글로벌 빅테크 9개사, 포스트 양자 암호(PQC) 전환 공동 성명 발표",
-      "magnitude": 7.4,
-      "oneLineImpact": "Amazon·Anthropic·Apple·Google·Meta·Microsoft·OpenAI 등 NIST PQC 표준 조기 마이그레이션 촉구",
-      "originalTitle": "Joint statement on transition to post-quantum cryptography",
-      "publishedAt": "2026-12-02T00:00:00Z",
-      "sources": [
-        {
-          "authority": "official_lab",
-          "name": "Anthropic",
-          "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography"
-        }
-      ],
-      "threeLineSummary": [
-        "AI 및 빅테크 9개사가 연합하여 미국 NIST 포스트 양자 암호(PQC) 표준으로의 조기 전환 공식 지지 선언",
-        "기존의 신뢰받던 RSA 및 엘립틱 커브 암호화 체계에서 양자 내성 암호 체계로의 전면 마이그레이션 추진",
-        "클라우드flare 등 주요 보안 책임자들은 이를 단순 권고가 아닌 시급하고 중대한 위협 대응으로 평가"
-      ],
-      "tier": "B",
-      "verificationNote": "Anthropic 공식 블로그 및 글로벌 빅테크 기업들의 공식 공동 성명을 통해 교차 검증되었습니다.",
-      "whyItMatters": "AI 모델의 보안성과 직결되는 인프라 기저의 암호 체계가 대전환을 맞이하고 있습니다. 전사 보안 인프라를 다루는 엔지니어와 CISO는 양자 암호화 마이그레이션 로드맵을 즉시 점검해야 합니다."
     }
   ]
 }
