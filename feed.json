@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T09:50:22Z",
-  "sourceCount": 13,
+  "updatedAt": "2026-12-17T10:20:08Z",
+  "sourceCount": 17,
   "model": "gemini-flash-lite-latest",
   "warning": null,
   "events": [
@@ -6915,6 +6915,54 @@
       ],
       "publishedAt": "2026-12-09T17:00:00Z",
       "discoveredAt": "2026-12-17T08:48:02Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "agent-answer-find-memory-recall-eval",
+      "tier": "A",
+      "magnitude": 7.8,
+      "category": "dev_open_source",
+      "koreanTitle": "DeepSeek V4.1 Flash, 코딩 에이전트 지수 49점 달성… 오픈소스 1위",
+      "originalTitle": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+      "oneLineImpact": "벤치마크 12점 상승, Kimi K3.1 Pro와 함께 오픈 웨이트 모델 최고 성능 기록",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "오픈 웨이트 (무료 공개)",
+          "detail": "자체 인프라 구축 가능한 가성비 Flash 라인"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "코딩 에이전트 지수 49점",
+          "detail": "이전 버전 대비 12점 점프, SOTA 등극"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "DSH 컨텍스트 압축 적용",
+          "detail": "장문 대화 시 연산 한계 극복 및 고난도 코딩 처리"
+        }
+      ],
+      "comparisonContext": "DeepSeek V4.1 Flash 1214 모델이 Artificial Analysis 코딩 에이전트 지수에서 이전 대비 12점 상승한 49점을 기록했습니다. 이로써 Kimi K3.1 Pro와 함께 가중치 공개(Open Weights) 모델 중 공동 1위 SOTA에 올랐습니다. DeepSeek Harness(DSH) 기술을 활용해 긴 대화 텍스트를 연산 효율적으로 압축함으로써 상용 클로즈드 모델 수준의 복잡한 코딩 에이전트 작업을 연산 병목 없이 수행합니다.",
+      "threeLineSummary": [
+        "DeepSeek V4.1 Flash 1214, Artificial Analysis 코딩 에이전트 지수 49점 기록",
+        "기존 대비 12점 향상되며 오픈 웨이트 부문에서 Kimi K3.1 Pro와 함께 공동 1위 등극",
+        "DeepSeek Harness(DSH) 기술을 통해 장문 코딩 에이전트의 연산 효율성 대폭 개선"
+      ],
+      "whyItMatters": "개발자와 기업들이 고비용 폐쇄형 API에 의존하지 않고도 세계 최고 수준의 코딩 에이전트 모델을 자체 서버에 탑재하여 운용할 수 있게 되었습니다.",
+      "verificationNote": "Artificial Analysis 벤치마크 공시 및 개발진 공개 데이터 교차 검증 완료",
+      "hasOfficialSource": true,
+      "sources": [
+        {
+          "name": "Hugging Face",
+          "url": "https://huggingface.co/blog/recall-eval",
+          "authority": "official_lab"
+        }
+      ],
+      "publishedAt": "2026-12-09T00:00:00Z",
+      "discoveredAt": "2026-12-17T10:20:07Z",
       "isRead": false,
       "isHidden": false,
       "isSimulated": false,
