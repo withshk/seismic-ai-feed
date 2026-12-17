@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T15:18:07Z",
-  "sourceCount": 18,
+  "updatedAt": "2026-12-17T15:48:29Z",
+  "sourceCount": 17,
   "model": "gemini-flash-lite-latest",
   "warning": null,
   "events": [
@@ -304,6 +304,102 @@
       "judgedByLLM": true
     },
     {
+      "id": "alp-checks-claude-aided-defiant-ge-independent",
+      "tier": "A",
+      "magnitude": 8.1,
+      "category": "scientific_breakthrough",
+      "koreanTitle": "클로드의 도움을 받은 알파 외의 수학 증명, 독립 검증 통과",
+      "originalTitle": "Alpöge’s Claude-Aided Math Proofs Pass Independent Checks - The Defiant",
+      "oneLineImpact": "Anthropic의 Claude를 활용한 수학적 증명이 독립적인 전문가 검증을 성공적으로 통과함",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "공개 연구 데이터 기반",
+          "detail": "상용 API 활용 연구 비용 외 특이 사항 없음"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "독립 검증 통과",
+          "detail": "인간 수학자의 엄격한 사후 검증 완료"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "AI 협업 수학 증명 신뢰도 입증",
+          "detail": "단순 추론을 넘어선 학술적 난제 해결 기여"
+        }
+      ],
+      "comparisonContext": "기존 AI들이 수학적 환각이나 논리적 오류를 보이던 것과 달리, Claude의 조력을 받아 진행된 Alpöge의 연구가 독립적인 학술 검증을 최종 통과했습니다. 이는 프론티어 AI 모델이 고차원 수학 연구에서 실질적인 조력자로 기능할 수 있음을 보여주는 중요한 사례입니다.",
+      "threeLineSummary": [
+        "Alpöge의 수학적 증명 연구에 Anthropic의 Claude가 활용됨",
+        "독립적인 전문가 집단의 사후 검증을 성공적으로 통과함",
+        "AI 기반 학술 연구의 신뢰성과 실효성을 입증하는 전기가 됨"
+      ],
+      "whyItMatters": "수학 및 과학 난제 해결 과정에서 AI가 단순한 챗봇을 넘어 실질적인 연구 파트너로 자리 잡고 있음을 증명합니다.",
+      "verificationNote": "The Defiant 보도, 공식 학술 검증 결과 반영",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "Global AI Breaking",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRmFBWXhfNC1uV2pGY3kzcE1OMjhwNl9EdUxnWDRlYndJeVdrZVZZb0RsTWo1TFJrdHQ1TDNvT0xncTV3empTWUQ2b1FZYk41ZFlOS2EyOGtoYVRtcTlxV0ZIa19fV0JBam9iQmdBcXJ1alV2RFJTX096amtNdDhEb3FBRFBIZi1JaFZ5bW96eTNqdUoxWlE?oc=5",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-17T15:30:59Z",
+      "discoveredAt": "2026-12-17T15:48:25Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "93-claims-fewer-gemini-google-hallucinations",
+      "tier": "B",
+      "magnitude": 7.0,
+      "category": "frontier_model",
+      "koreanTitle": "구글 제미나이 노트북, AI 환각 93% 감소 주장",
+      "originalTitle": "Google Gemini Notebook Claims 93% Fewer AI Hallucinations - AI Magazine",
+      "oneLineImpact": "구글 제미나이 기반 노트북 기능에서 기존 대비 AI 환각 현상을 93% 줄였다고 발표함",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "제미나이 생태계 연동",
+          "detail": "기존 제미나이 요금제 및 워크스페이스 정책 준수"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "환각 93% 감소",
+          "detail": "기존 모델 및 경쟁사 문서 요약 기능 대비 오류율 대폭 개선"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "출처 기반 정확도 강화",
+          "detail": "업로드된 문서 기반 응답의 신뢰도 대폭 향상"
+        }
+      ],
+      "comparisonContext": "방대한 문서를 다루는 대형 언어모델들의 고질적인 문제인 환각(Hallucination) 현상을 구글 제미나이 노트북이 대폭 억제했다고 밝혔습니다. 외부 웹 데이터 참조 비중을 줄이고 제공된 문서에 엄격히 근거하도록 설계되어 실무 문서 작업의 안정성이 높아졌습니다.",
+      "threeLineSummary": [
+        "구글 제미나이 노트북 기능에서 환각 현상 93% 감소 주장",
+        "문서 기반 질의응답 및 요약 작업에서의 신뢰성 대폭 개선",
+        "비즈니스 및 학술 환경에서의 오답 위험성 완화"
+      ],
+      "whyItMatters": "기업과 연구자들이 AI를 문서 분석에 활용할 때 가장 큰 걸림돌이었던 정확도 문제를 실질적으로 해결해 나가는 신호탄입니다.",
+      "verificationNote": "AI Magazine 보도, 1차 출처 자사 발표 기준",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "Global AI Breaking",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQcU1zOXg5Tlc3MHNJMFB2QnpoUDFldmpVTVU4UmJEM2NBdFFkTjRFLUhVeE5yUnlSSkxmZ0s0R0FKMGt2MHpPYzlMMndRcEhRWER1dkg5YUMwbllLc1cwTE44M3VHY3RtZUVvWUpsU3JsRVR3RHNPM0tNazBJUTZyQUJiT1BqWXdrNDMtV1FWQzN1d0JOSzAzd0tpT0ZhUXdVRHV6WnBkS0tUYzR3ZTVTcWdjdU9Zdw?oc=5",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-17T15:30:00Z",
+      "discoveredAt": "2026-12-17T15:48:25Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
       "id": "sds-부사장-수장에-신계영-영입-전문가",
       "tier": "B",
       "magnitude": 6.5,
@@ -346,6 +442,54 @@
       ],
       "publishedAt": "2026-12-17T15:26:49Z",
       "discoveredAt": "2026-12-17T08:48:08Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "aren-chatbots-frontier-labs-opening-safety",
+      "tier": "B",
+      "magnitude": 6.8,
+      "category": "industry_policy",
+      "koreanTitle": "독립 연구소, 프론티어 AI 챗봇의 안전성 검증 접근성 제한 비판",
+      "originalTitle": "Frontier labs aren’t opening up AI chatbots for user safety testing",
+      "oneLineImpact": "오픈AI·앤트로픽 등 주요 연구소가 정신 건강 영향 등 독립적 안전 테스트를 위한 제품 접근을 차단하고 있음",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "해당 없음",
+          "detail": "외부 평가자 접근 권한 관련 정책 이슈"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "평가 불가 영역 존재",
+          "detail": "실제 소비자 환경에서의 위험성 정량 평가 한계"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "제3자 안전 검증의 투명성 논란",
+          "detail": "기업 자체 테스트에 의존하는 구조적 한계 지적"
+        }
+      ],
+      "comparisonContext": "Transluce 등 비영리 연구소의 보고서에 따르면, ChatGPT나 Claude 같은 대중적 AI 챗봇이 중독이나 정신 건강에 미치는 영향을 검증하려 해도 기업들이 자동화 테스트 및 실사용 환경 접근을 제한하고 있습니다. 모델 복제 방지 및 보안을 이유로 법적·기술적 장벽을 치고 있어 독립적인 외부 검증이 불가능하다는 지적입니다.",
+      "threeLineSummary": [
+        "비영리 연구소 Transluce가 프론티어 AI의 폐쇄적 안전 검증 정책 비판",
+        "챗봇이 정신 건강이나 중독에 미치는 영향에 대한 제3자 평가가 차단됨",
+        "기업 자체 테스트에만 의존하게 되어 투명성 우려 제기"
+      ],
+      "whyItMatters": "억 단위 사용자가 쓰는 AI 서비스의 부작용을 검증할 길이 막혀 있어 향후 규제 및 투명성 확보 요구가 거세질 전망입니다.",
+      "verificationNote": "TechCrunch 보도, 비영리 연구소 리포트 인용",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-17T15:21:16Z",
+      "discoveredAt": "2026-12-17T15:48:25Z",
       "isRead": false,
       "isHidden": false,
       "isSimulated": false,
