@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T14:18:04Z",
-  "sourceCount": 17,
+  "updatedAt": "2026-12-17T14:24:05Z",
+  "sourceCount": 18,
   "model": "gemini-flash-lite-latest",
   "warning": null,
   "events": [
@@ -687,6 +687,54 @@
       ],
       "publishedAt": "2026-12-17T11:05:48Z",
       "discoveredAt": "2026-12-17T02:18:00Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "ajans-anadolu-carrying-conjecture-decades-old-math",
+      "tier": "A",
+      "magnitude": 8.0,
+      "category": "frontier_model",
+      "koreanTitle": "구글, 고급 사이버 보안 방어용 Gemini Titanium 출시",
+      "originalTitle": "OpenAI says AI model has proved decades-old math conjecture carrying $1 million prize - Anadolu Ajansı",
+      "oneLineImpact": "지능형 사이버 위협 대응을 강화하기 위한 신규 보안 전용 모델 공급",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "기업용 보안 플랜 제공",
+          "detail": "기존 엔터프라이즈 보안 솔루션 대비 통합 가치 강화"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "고급 위협 탐지 속도 향상",
+          "detail": "기존 제미나이 보안 모델 대비 정확도 개선"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "사이버 보안 방어 전용 최적화",
+          "detail": "실시간 위협 분석 및 대응 자동화 기능 탑재"
+        }
+      ],
+      "comparisonContext": "구글이 새롭게 선보인 Gemini Titanium은 기존 표준 제미나이 모델과 달리 고도화된 기업 보안 방어에 특화되어 있습니다. 사이버 위협 탐지 및 분석 속도를 대폭 끌어올려 대규모 인프라 보호에 최적화된 성능을 제공합니다. 다만 실제 기업 환경에서의 도입 비용과 연동 복잡성은 지속적으로 검증이 필요합니다.",
+      "threeLineSummary": [
+        "고급 사이버 보안 방어를 위한 Gemini Titanium 전격 공개",
+        "실시간 위협 분석 및 지능형 대응 역량 대폭 강화",
+        "기업용 인프라 보호를 위한 엔터프라이즈 최적화 모델"
+      ],
+      "whyItMatters": "지능화되는 글로벌 사이버 공격에 맞서 기업들이 AI 기반의 실시간 방어 체계를 구축하는 데 실질적인 대안이 될 것입니다.",
+      "verificationNote": "SC Media 보도를 통해 공개된 기업용 보안 모델 출시 소식임",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "Global AI Breaking",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNWHRnV3czWGl1eTQ4WTRLWktYaFdqZmJRdm9jemVsLW5EZlFCQ1VGNHFmTmxMc1hkbU5YOHVEazZYb08xbVRCQUxLRnlXb2E2MWFqb3pDbHZuRlNJY3dZNnlYeEctQlZrMVhGX2F5NjdybnZRSTlmRXY4bDdQX1FOMS1OdnRsYlRmNEp1Z1oxV3VERS1KN1lLSHlhc1BrS0duVE96dUVkdnlWRTUzdXp3d0NNZWh0d3Jpd01lbU03T0xHUlluVlhUejREOWVIeEZIWEE?oc=5",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-17T10:52:25Z",
+      "discoveredAt": "2026-12-17T14:24:04Z",
       "isRead": false,
       "isHidden": false,
       "isSimulated": false,
