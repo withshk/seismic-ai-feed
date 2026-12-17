@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T14:48:04Z",
+  "updatedAt": "2026-12-17T15:18:07Z",
   "sourceCount": 18,
   "model": "gemini-flash-lite-latest",
   "warning": null,
@@ -394,6 +394,54 @@
       ],
       "publishedAt": "2026-12-17T15:09:44Z",
       "discoveredAt": "2026-12-17T07:14:35Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "could-end-meredith-messaging-private-signal",
+      "tier": "B",
+      "magnitude": 7.0,
+      "category": "industry_policy",
+      "koreanTitle": "시그널 대표, 프런티어 AI 에이전트로 인한 프라이버시 위협 경고",
+      "originalTitle": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
+      "oneLineImpact": "AI 에이전트의 확산으로 1~2년 내 프라이빗 메신저의 보안이 무너질 수 있다고 경고",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "해당 없음",
+          "detail": "비영리 암호화 메신저 시그널 재단의 보안 전망 분석"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "운영체제와 앱 간의 경계 붕괴",
+          "detail": "에이전트가 신용카드·이메일·메시지 등 개인정보에 접근"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "프라이버시 메신저의 종말 우려",
+          "detail": "인터넷 연결만 되면 누구나 접근 가능한 프런티어 AI 모델의 부작용"
+        }
+      ],
+      "comparisonContext": "과거 정부의 백도어 요구가 주요 위협이었던 것과 달리, 현재는 사용자를 대신해 작업을 수행하는 AI 에이전트가 개인 민감 데이터에 광범위하게 접근하면서 프라이버시를 위협하고 있습니다. 시그널 재단 메레디스 휘태커(Meredith Whittaker) 대표는 현 추세가 지속될 경우 1~2년 안에 의미 있는 수준의 프라이버시 제공이 불가능해질 수 있다고 진단했습니다. 이는 AI 에이전트 생태계 확장과 양자 암호화 전환 레이스 속에서 보안 아키텍처의 근본적인 재검토가 필요함을 시사합니다.",
+      "threeLineSummary": [
+        "시그널 메레디스 휘태커 대표, AI 에이전트가 프라이빗 메시징을 위협한다고 경고",
+        "에이전트가 신용카드, 이메일, 캘린더 등 개인 데이터를 수집하며 보안 장벽을 무너뜨림",
+        "대응책이 마련되지 않으면 1~2년 내 완전한 프라이버시 보장이 어려울 수 있음"
+      ],
+      "whyItMatters": "AI 에이전트의 권한이 OS와 앱 전반으로 확대되면서 개인정보 보호와 보안 표준에 대한 새로운 규제 및 기술적 논쟁이 가속화될 전망입니다.",
+      "verificationNote": "The Verge 인터뷰 기사 기반, 공식 프레스릴리스 아님",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-17T14:41:23Z",
+      "discoveredAt": "2026-12-17T15:18:00Z",
       "isRead": false,
       "isHidden": false,
       "isSimulated": false,
