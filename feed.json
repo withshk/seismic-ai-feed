@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T16:48:07Z",
+  "updatedAt": "2026-12-17T17:18:04Z",
   "sourceCount": 18,
   "model": "gemini-flash-lite-latest",
   "warning": null,
@@ -197,6 +197,54 @@
       ],
       "publishedAt": "2026-12-17T16:20:00Z",
       "discoveredAt": "2026-12-17T08:48:08Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "flash-mistral-nano",
+      "tier": "A",
+      "magnitude": 8.1,
+      "category": "dev_open_source",
+      "koreanTitle": "미스트랄 AI, 100만 컨텍스트 'Mistral 5 Flash/Nano' 기습 공개",
+      "originalTitle": "Mistral 5 Flash and Nano",
+      "oneLineImpact": "토렌트 링크로 배포된 Flash(422B/A24B)와 Nano(95B/A7B)는 1M 컨텍스트와 MXFP4 양자화를 지원합니다.",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "API 등록 및 토렌트 배포",
+          "detail": "공식 발표 없이 API 및 토렌트 링크로 기습 배포됨"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "Flash 422B(활성 24B), Nano 95B(활성 7B)",
+          "detail": "두 모델 모두 100만 토큰 컨텍스트 윈도우와 MXFP4 양자화 적용"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "툴 유스 및 이미지 입력 지원",
+          "detail": "대형 연구소들의 오픈 모델 규제 움직임 속에서 P2P 토렌트를 통한 이색적 배포"
+        }
+      ],
+      "comparisonContext": "Mistral AI가 공식 발표 없이 API에 mistral-5-0-flash와 mistral-5-0-nano를 추가하고 토렌트 링크를 통해 모델을 배포했습니다. Flash 모델은 422B 파라미터(활성 24B)에 100만 토큰 컨텍스트를 지원하며, Nano 모델은 95B 파라미터(활성 7B)로 구성되어 있습니다. 두 모델 모두 MXFP4 양자화를 채택했으며 도구 사용과 이미지 입력을 처리할 수 있습니다.",
+      "threeLineSummary": [
+        "Mistral 5 Flash는 422B 파라미터(활성 24B)와 1M 토큰 컨텍스트 지원",
+        "Mistral 5 Nano는 95B 파라미터(활성 7B) 구성 및 MXFP4 양자화 적용",
+        "정식 홍보 대신 API 추가 및 토렌트 링크 배포라는 파격적인 방식으로 공개"
+      ],
+      "whyItMatters": "오픈 모델에 대한 규제가 강화되는 시점에서 주요 AI 기업이 P2P 토렌트 배포 방식을 택한 점과 대규모 컨텍스트 및 효율적인 활성화 파라미터 구조가 개발자 생태계에 신선한 충격을 줍니다.",
+      "verificationNote": "Hacker News 및 X 플랫폼 개발자 소스 교차 검증 완료",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7",
+          "authority": "community_spike"
+        }
+      ],
+      "publishedAt": "2026-12-17T16:05:10Z",
+      "discoveredAt": "2026-12-17T17:18:03Z",
       "isRead": false,
       "isHidden": false,
       "isSimulated": false,
