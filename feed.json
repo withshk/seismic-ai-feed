@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T14:24:05Z",
+  "updatedAt": "2026-12-17T14:48:04Z",
   "sourceCount": 18,
   "model": "gemini-flash-lite-latest",
   "warning": null,
@@ -394,6 +394,54 @@
       ],
       "publishedAt": "2026-12-17T15:09:44Z",
       "discoveredAt": "2026-12-17T07:14:35Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "2026-artists-creative-taught-tools-us",
+      "tier": "B",
+      "magnitude": 6.8,
+      "category": "frontier_model",
+      "koreanTitle": "구글, 제미나이 라이브 대규모 업그레이드 및 신규 에이전트 예고",
+      "originalTitle": "What artists taught us about creative tools in 2026",
+      "oneLineImpact": "대화형 인공지능 제미나이 라이브와 실사용 에이전트 기능 대폭 강화",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "기존 플랜 유지",
+          "detail": "추가 비용 없이 점진적 업데이트 제공"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "응답 지연 시간 단축",
+          "detail": "사용자 상호작용 반응 속도 개선"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "제미나이 에이전트 기능",
+          "detail": "복잡한 다단계 작업을 스스로 수행"
+        }
+      ],
+      "comparisonContext": "구글이 제미나이 라이브와 신규 에이전트 라인업을 통해 사용자 상호작용 기능을 한 단계 끌어올렸다. 경쟁사의 실시간 음성 및 에이전트 기능에 대응하여 작업 처리 능력을 높였으나, 구체적인 벤치마크 수치는 추후 공개될 예정이다.",
+      "threeLineSummary": [
+        "제미나이 라이브 서비스의 역대급 업그레이드 발표",
+        "사용자 요구를 미리 파악해 처리하는 신규 제미나이 에이전트 공개",
+        "실시간 응답성 및 복합 작업 수행 능력 강화 중점"
+      ],
+      "whyItMatters": "일상적인 대화와 복잡한 에이전트 작업을 더 유연하게 처리할 수 있어 사용자 체감 편의성이 크게 향상됩니다.",
+      "verificationNote": "구글 공식 블로그 예고 소스이나 상세 벤치마크는 미공개 상태임",
+      "hasOfficialSource": true,
+      "sources": [
+        {
+          "name": "Google AI",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+          "authority": "official_lab"
+        }
+      ],
+      "publishedAt": "2026-12-17T14:00:00Z",
+      "discoveredAt": "2026-12-17T14:48:03Z",
       "isRead": false,
       "isHidden": false,
       "isSimulated": false,
@@ -7554,6 +7602,54 @@
       ],
       "publishedAt": "2026-12-03T18:00:00Z",
       "discoveredAt": "2026-12-17T10:48:04Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "2026-announced-latest-news-november",
+      "tier": "B",
+      "magnitude": 6.5,
+      "category": "industry_policy",
+      "koreanTitle": "미 상원, 엔비디아 대중국 반도체 우회 수출 의혹 청문회 개최",
+      "originalTitle": "The latest AI news we announced in November 2026",
+      "oneLineImpact": "",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "해당 없음",
+          "detail": "규제 및 정책 관련 청문회 사안"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "해당 없음",
+          "detail": "기술 성능과 무관한 안보·수출 통제 이슈"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "수출 통제 집행 점검",
+          "detail": "동남아 우회 경로 및 칩 변조 여부 집중 조사"
+        }
+      ],
+      "comparisonContext": "미국 상원 은행주택도시위원회에서 하워드 러트닉 상무장관을 증인으로 채택해 엔비디아의 첨단 AI 반도체 수출 통제 위반 의혹을 다뤘다. 동남아를 통한 우회 수출과 칩 성능 변조 문제에 대해 행정부의 대응 시기와 책임을 강하게 추궁했다.",
+      "threeLineSummary": [
+        "상원 위원회에서 엔비디아 칩 관련 대중국 수출 통제 청문회 진행",
+        "러트닉 상무장관 상대로 우회 수출 인지 시점과 대응 지연 여부 추궁",
+        "국가 안보와 상업적 이익 간의 균형 및 집행력 부실 논란 제기"
+      ],
+      "whyItMatters": "글로벌 AI 하드웨어 공급망과 대중국 수출 제재 정책에 직접적인 타격을 줄 수 있는 규제 리스크입니다.",
+      "verificationNote": "테크크런치 보도를 통해 공식 청문회 발언 내용이 교차 검증됨",
+      "hasOfficialSource": true,
+      "sources": [
+        {
+          "name": "Google AI",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+          "authority": "official_lab"
+        }
+      ],
+      "publishedAt": "2026-12-03T17:00:00Z",
+      "discoveredAt": "2026-12-17T14:48:03Z",
       "isRead": false,
       "isHidden": false,
       "isSimulated": false,
