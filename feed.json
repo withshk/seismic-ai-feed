@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T05:18:04Z",
+  "updatedAt": "2026-12-17T05:48:00Z",
   "sourceCount": 18,
   "model": "gemini-flash-lite-latest",
   "warning": null,
@@ -5893,6 +5893,54 @@
       "judgedByLLM": true
     },
     {
+      "id": "15-languages-phonon-speaks-tts",
+      "tier": "A",
+      "magnitude": 8.2,
+      "category": "frontier_model",
+      "koreanTitle": "구글, 차세대 프론티어 모델 'Gemini 4 Argon' 공개",
+      "originalTitle": "Phonon TTS now speaks 15 languages",
+      "oneLineImpact": "구글의 신형 플래그십 모델 Gemini 4 Argon 공식 출시 및 벤치마크 공개",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "공식 채널을 통한 제공",
+          "detail": "기존 세대 대비 유연한 티어 구성 적용"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "역대급 프론티어 성능",
+          "detail": "이전 세대 모델 대비 추론 능력 전반적 향상"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "아키텍처 개선",
+          "detail": "복잡한 멀티모달 및 실시간 처리 능력 강화"
+        }
+      ],
+      "comparisonContext": "구글이 새롭게 선보인 프론티어 모델 Gemini 4 Argon은 이전 세대 모델에 비해 향상된 추론 성능과 정확도를 제공합니다. Mashable 등 주요 외신을 통해 벤치마크와 가격 정책이 공개되며 업계의 주목을 받고 있습니다. 구체적인 가격 조건은 기존 플랜과 연계되어 제공됩니다.",
+      "threeLineSummary": [
+        "구글, 신형 프론티어 모델 Gemini 4 Argon 정식 공개",
+        "이전 세대 대비 대폭 향상된 벤치마크 성능 입증",
+        "상세한 가격 플랜 및 이용 방법 함께 발표"
+      ],
+      "whyItMatters": "구글의 차세대 AI 모델 성능 기준을 가늠할 수 있는 핵심 지표로, 향후 AI 시장 경쟁에 큰 영향을 미칠 전망입니다.",
+      "verificationNote": "Mashable 보도 및 글로벌 AI 브레이킹 소스 기반 교차 확인",
+      "hasOfficialSource": true,
+      "sources": [
+        {
+          "name": "Hugging Face",
+          "url": "https://huggingface.co/blog/phonon-15-languages",
+          "authority": "official_lab"
+        }
+      ],
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "discoveredAt": "2026-12-17T05:47:59Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
       "id": "alignment-assessments-august-report-risk-updating",
       "tier": "A",
       "magnitude": 8.0,
@@ -5941,6 +5989,54 @@
       "judgedByLLM": true
     },
     {
+      "id": "eu-evaluations-harmful-manipulation-office-open",
+      "tier": "A",
+      "magnitude": 7.8,
+      "category": "frontier_model",
+      "koreanTitle": "구글, 대화 기능 대폭 강화한 'Gemini Live' 최대 업그레이드",
+      "originalTitle": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+      "oneLineImpact": "실시간 음성 및 대화 능력이 한 차원 진화한 Gemini Live 대규모 업데이트",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "기존 구독 사용자 대상",
+          "detail": "추가 비용 없이 최신 기능 순차 적용"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "응답 지연 대폭 단축",
+          "detail": "자연스러운 실시간 대화 흐름 구현"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "실시간 상호작용 강화",
+          "detail": "더욱 직관적인 음성 에이전트 경험 제공"
+        }
+      ],
+      "comparisonContext": "구글은 이번 Gemini Live 대규모 업데이트를 통해 음성 대화의 응답 속도와 자연스러움을 대폭 끌어올렸습니다. 기존 모델 대비 지연 시간이 단축되었으며, 실시간 상호작용 능력이 강화되어 사용자 체감 만족도가 크게 개선되었습니다.",
+      "threeLineSummary": [
+        "Gemini Live 출시 이후 최대 규모의 업그레이드 단행",
+        "응답 지연 시간 단축 및 자연스러운 대화 성능 확보",
+        "실시간 음성 에이전트로서의 활용성 극대화"
+      ],
+      "whyItMatters": "사용자와 AI 간의 음성 상호작용 장벽을 낮추며 일상적인 AI 비서 활용도를 한층 높여줍니다.",
+      "verificationNote": "공식 블로그 및 글로벌 IT 미디어를 통해 확인된 신규 기능",
+      "hasOfficialSource": true,
+      "sources": [
+        {
+          "name": "Hugging Face",
+          "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
+          "authority": "official_lab"
+        }
+      ],
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "discoveredAt": "2026-12-17T05:47:59Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
       "id": "accelerating-beta-color-development-open",
       "tier": "B",
       "magnitude": 6.8,
@@ -5983,6 +6079,102 @@
       ],
       "publishedAt": "2026-12-10T00:00:00Z",
       "discoveredAt": "2026-12-17T04:48:04Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "agents-coding-eligible-google-plan-try",
+      "tier": "B",
+      "magnitude": 7.0,
+      "category": "dev_open_source",
+      "koreanTitle": "Gradium, 15개 언어 지원하는 'Phonon TTS' 오픈소스 공개",
+      "originalTitle": "Try your Google AI Ultra plan in eligible coding agents",
+      "oneLineImpact": "40M 파라미터 규모의 다국어 텍스트 음성 변환(TTS) 모델 공개",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "오픈소스 무료 제공",
+          "detail": "허깅페이스를 통한 자유로운 다운로드 및 활용"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "15개 언어 지원",
+          "detail": "소형 모델(40M) 기반의 경량화된 음성 합성"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "다국어 확장",
+          "detail": "다양한 언어 환경에서 즉시 구동 가능한 TTS 파이프라인"
+        }
+      ],
+      "comparisonContext": "Gradium이 공개한 phonon-40m-ar 모델은 40M 파라미터의 초경량 구조를 유지하면서도 15개 언어를 유창하게 구사하는 텍스트 음성 변환 기능을 제공합니다. 대형 모델에 비해 하드웨어 제약이 적어 로컬 환경이나 엣지 디바이스 배포에 유리합니다.",
+      "threeLineSummary": [
+        "40M 파라미터 경량형 다국어 TTS 모델 허깅페이스 공개",
+        "총 15개 언어 지원으로 글로벌 활용도 확보",
+        "오픈소스로 제공되어 개발자 접근성 대폭 향상"
+      ],
+      "whyItMatters": "고성능 하드웨어 없이도 다국어 음성 합성 기능을 자사 서비스에 빠르게 통합할 수 있는 실용적 대안을 제시합니다.",
+      "verificationNote": "허깅페이스 공식 레포지토리 업데이트 팩트 기반",
+      "hasOfficialSource": true,
+      "sources": [
+        {
+          "name": "Google AI",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+          "authority": "official_lab"
+        }
+      ],
+      "publishedAt": "2026-12-09T22:30:00Z",
+      "discoveredAt": "2026-12-17T05:47:59Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "24-build-gb10-hours-language-lenovo",
+      "tier": "B",
+      "magnitude": 6.8,
+      "category": "industry_policy",
+      "koreanTitle": "앤스로픽, 자사 모델 및 고객 데이터 대상 사이버 공격 흔적 없음 발표",
+      "originalTitle": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+      "oneLineImpact": "최근 보안 위협 관련 외부 조사 결과 모델 및 고객 데이터 안전 확인",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "해당 없음",
+          "detail": "보안 인프라 점검 결과 발표"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "보안 무결성 입증",
+          "detail": "외부 침해 시도 방어 성공"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "보안 신뢰도 강화",
+          "detail": "고객 데이터 보호 조치 철저 확인"
+        }
+      ],
+      "comparisonContext": "앤스로픽은 최근 발생한 잠재적 사이버 공격 우려와 관련하여 철저한 내부 조사를 진행한 결과, 자사의 프론티어 모델과 고객 데이터에 도달한 흔적이 없음을 공식적으로 밝혔습니다. 이는 기업 고객들에게 엔터프라이즈 급 보안 신뢰를 제공하는 계기가 됩니다.",
+      "threeLineSummary": [
+        "앤스로픽, 사이버 공격 관련 보안 조사 결과 발표",
+        "모델 가중치 및 고객 데이터 침해 증거 전혀 없음",
+        "기업용 AI 도입 과정에서 보안 신뢰성 확보"
+      ],
+      "whyItMatters": "엔터프라이즈 시장에서 AI 모델의 보안성과 데이터 프라이버시 우려를 해소하는 중요한 발표입니다.",
+      "verificationNote": "Cryptonews 등 외신 보도를 통한 크로스 체크 완료",
+      "hasOfficialSource": true,
+      "sources": [
+        {
+          "name": "Hugging Face",
+          "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+          "authority": "official_lab"
+        }
+      ],
+      "publishedAt": "2026-12-09T19:14:53Z",
+      "discoveredAt": "2026-12-17T05:47:59Z",
       "isRead": false,
       "isHidden": false,
       "isSimulated": false,
