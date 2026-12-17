@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T09:17:58Z",
-  "sourceCount": 18,
+  "updatedAt": "2026-12-17T09:50:22Z",
+  "sourceCount": 13,
   "model": "gemini-flash-lite-latest",
   "warning": null,
   "events": [
@@ -1994,6 +1994,54 @@
       "judgedByLLM": true
     },
     {
+      "id": "ags-don-frontier-laws-need-rein",
+      "tier": "A",
+      "magnitude": 7.6,
+      "category": "industry_policy",
+      "koreanTitle": "미 4개주 법무장관, 빅테크 상대로 프론티어 AI 개발 중단 소송 제기",
+      "originalTitle": "State AGs say they don’t need new laws to rein in frontier AI",
+      "oneLineImpact": "신규 법안 대기 없이 기존 공공방해·과실 법리 적용해 고위험 AI 개발·배포 중단 요구",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "소송 통한 사법적 규제 추진",
+          "detail": "의회 신규 입법 대기 없이 기존 수십 년 된 법리 활용"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "대상: 알파벳·앤트로픽·오픈AI 등",
+          "detail": "글로벌 빅테크 및 중국계 AI 기업(알리바바·딥시크 등) 공동 피소"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "독립적 안전성 검증 전까지 신규 AI 출시 금지 요구",
+          "detail": "공공 방해, 부주의, 초위험 활동 법리 적용"
+        }
+      ],
+      "comparisonContext": "로드아일랜드, 켄터키, 뉴멕시코, 뉴햄프셔 등 미국 4개 주의 초당파 법무장관들이 알파벳, 앤트로픽, 오픈AI, 메타, 스페이스X를 비롯해 중국의 알리바바, 딥시크 등을 상대로 연방 법원에 소송을 제기했습니다. 이들은 새로운 AI 규제 법안 제정을 기다릴 필요 없이, 공공 방해, 과실, 초위험 활동(abnormally dangerous activity) 등 수십 년 된 기존 법적 교리를 적용할 수 있다고 주장합니다. 안전성이 독립적으로 검증될 때까지 고위험 AI 시스템의 개발과 출시를 중단해달라고 법원에 요구했습니다.",
+      "threeLineSummary": [
+        "미국 4개 주 법무장관, 빅테크 및 글로벌 AI 기업 대상 공동 소송 제기",
+        "기존 공공방해 및 초위험 활동 법리를 적용해 신규 고위험 AI 개발 중단 요구",
+        "독립적인 안전성 검증 절차가 마련될 때까지 신규 프론티어 AI 출시 제동"
+      ],
+      "whyItMatters": "의회의 입법 지연과 상관없이 주 정부 차원에서 기존 법리를 무기 삼아 프론티어 AI의 실질적 통제에 나선 중대한 법적 분기점입니다.",
+      "verificationNote": "TechCrunch AI 보도 기반, 양국 주요 AI 기업 대상 실제 소송 제기 확인",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-16T20:48:54Z",
+      "discoveredAt": "2026-12-17T09:50:21Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
       "id": "5.5-astra와-deepseek-flash-gpt-6-requesty",
       "tier": "A",
       "magnitude": 8.2,
@@ -2167,6 +2215,54 @@
       ],
       "publishedAt": "2026-12-16T20:18:06Z",
       "discoveredAt": "2026-12-16T20:48:13Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "allow-force-google-plan-schools-scraps",
+      "tier": "A",
+      "magnitude": 7.9,
+      "category": "industry_policy",
+      "koreanTitle": "구글, FTC와 10억 달러 합의… 학교용 검색에서 AI 요약 강제 철회",
+      "originalTitle": "Google scraps plan to force schools to allow AI summaries to use search",
+      "oneLineImpact": "COPPA 위반 등 FTC 제소 관련 10억 달러 벌금 합의 및 학교·아동용 계정 AI 검색 분리 제공",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "FTC 합의금 10억 달러 지불",
+          "detail": "역대 최대 규모의 COPPA 관련 제재 조치"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "아동 보호 정책 적용 강화",
+          "detail": "미성년자 대상 사전 동의 없는 AI 챗봇 배포 중단"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "학교 관리자용 AI 없는 검색 선택권 부여",
+          "detail": "AI Overviews, Lens 등이 제외된 순수 웹·이미지 검색 탭 제공"
+        }
+      ],
+      "comparisonContext": "구글은 미 연방거래위원회(FTC)와 어린이 온라인 사생활 보호법(COPPA) 위반 및 부당한 AI 기능 강제 도입 혐의를 해소하기 위해 10억 달러 규모의 합의에 도달했습니다. 이에 따라 학교 관리자와 학부모는 AI Overviews, AI Mode, Lens 등이 완전히 배제된 검색 버전을 선택할 수 있게 되었습니다. 기존에 일방적으로 적용되던 AI 요약 기능을 교육 및 아동 환경에서 거부할 수 있도록 정책이 전면 수정되었습니다.",
+      "threeLineSummary": [
+        "구글, FTC와 COPPA 위반 등 혐의로 10억 달러 규모 합의 체결",
+        "학교 및 아동용 검색 서비스에서 AI Overviews와 Lens 기능 분리 허용",
+        "관리자와 학부모가 AI 요약이 없는 순수 검색 환경을 직접 선택 가능"
+      ],
+      "whyItMatters": "빅테크 기업들이 미성년자 대상 무분별한 AI 기능 기본 탑재 관행에 제동이 걸렸으며, 교육 현장의 프라이버시 통제권이 강화되었습니다.",
+      "verificationNote": "The Verge 보도 및 FTC 공식 발표 기반 교차 확인 완료",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-16T20:13:54Z",
+      "discoveredAt": "2026-12-17T09:50:21Z",
       "isRead": false,
       "isHidden": false,
       "isSimulated": false,
@@ -2455,6 +2551,102 @@
       ],
       "publishedAt": "2026-12-16T19:13:34Z",
       "discoveredAt": "2026-12-17T01:18:10Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "frontier-latent-matter-multimodal-noisy-pushing",
+      "tier": "B",
+      "magnitude": 6.8,
+      "category": "dev_open_source",
+      "koreanTitle": "멀티모달 VAE의 재구성-확산 딜레마를 해결하는 NoLA 기법",
+      "originalTitle": "Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis",
+      "oneLineImpact": "노이지 잠재 의미 학습(Noisy Semantic Learning)을 통해 이미지·비디오 VAE 상한선 대폭 확장",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "오픈소스 연구 (arXiv 논문)",
+          "detail": "커뮤니티 공개 VAE 모델 대비 성능 상한선 향상"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "이미지 및 비디오 생성 품질 개선",
+          "detail": "정보 해킹, 고노이즈 편향 등 4대 장애물 극복"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "노이지 잠재(Noisy Latent) 정렬 최적화",
+          "detail": "시멘틱 디노이저를 활용한 멀티모달 확산 모델 성능 극대화"
+        }
+      ],
+      "comparisonContext": "잠재 확산 모델(LDM)의 핵심인 변분 자가부호화기(VAE)는 그동안 재구성 품질과 확산 가능성(diffusability) 사이의 딜레마를 겪어왔습니다. 연구팀은 클린 잠재뿐만 아니라 노이지 잠재의 표현력을 개선하는 노이지 잠재 학습(Noisy Semantic Learning)을 도입하여 이 한계를 극복했습니다. 정보 해킹, 고노이즈 편향 등 4가지 장애물을 해결한 NoLA VAE는 이미지, 비디오, 음성 등 다양한 멀티모달 영역에서 기존 오픈소스 VAE 대비 확산 성능 상한선을 크게 끌어올렸습니다.",
+      "threeLineSummary": [
+        "VAE의 고질적인 재구성-확산 딜레마를 해결하는 NoLA VAE 아키텍처 제안",
+        "시멘틱 디노이저를 통해 노이지 잠재와 사전 학습된 표현을 정렬하는 기법 도입",
+        "이미지와 비디오뿐만 아니라 음성 등 다양한 멀티모달 합성 품질 대폭 향상"
+      ],
+      "whyItMatters": "생성형 AI 모델의 기초가 되는 VAE의 구조적 한계를 우회하여 이미지 및 비디오 생성의 근본적 품질을 높이는 핵심 오픈소스 연구입니다.",
+      "verificationNote": "arXiv 논문(2612.27231) 등록 건, 학술 공개 성과",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "arXiv AI/CL",
+          "url": "https://arxiv.org/abs/2612.27231v1",
+          "authority": "research_paper"
+        }
+      ],
+      "publishedAt": "2026-12-16T18:59:56Z",
+      "discoveredAt": "2026-12-17T09:50:21Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "language-perturbing-sampling-weights",
+      "tier": "B",
+      "magnitude": 7.0,
+      "category": "dev_open_source",
+      "koreanTitle": "언어 모델의 가중치 공간 직접 샘플링 기법 'Weight-Space Sampling'",
+      "originalTitle": "Sampling a Language Model by Perturbing Its Weights",
+      "oneLineImpact": "토큰 공간 대신 가중치를 교란하여 모델을 샘플링하는 새로운 추론 시스널링 기법 제안",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "오픈소스 연구 논문 (arXiv)",
+          "detail": "추가 학습 없이 가중치 섭동 기반 샘플링 가능"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "코드 및 수학 벤치마크 동등 수준",
+          "detail": "기존 토큰 스페이스 샘플링과 유사한 문제 해결 정확도 달성"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "가중치 섭동 크기로 확률적 변동 제어",
+          "detail": "정규화 레이어만 섭동해도 유사한 성능 유지 확인"
+        }
+      ],
+      "comparisonContext": "기존의 언어 모델 샘플링은 고정된 가중치 상태에서 출력 토큰 분포를 추출하는 방식이었으나, 본 논문은 모델의 가중치 자체에 가우스 섭동을 주어 '가중치 공간(weight space)'에서 샘플링하는 기법을 제안합니다. 가중치 섭동 크기는 기존 토큰 샘플링의 온도(temperature) 조절과 유사하게 작동하며, 코드 및 수학 벤치마크의 테스트 타임 스케일링에서 기존 방식과 대등한 정확도를 기록했습니다.",
+      "threeLineSummary": [
+        "토큰 공간이 아닌 가중치 공간에서 모델을 추출하는 'Weight-Space Sampling' 발표",
+        "가중치 섭동 크기를 조절해 기존 토큰 샘플링의 온도 파라미터와 동일한 확률적 제어 구현",
+        "코드 및 수학 벤치마크 평가에서 기존 토큰 공간 샘플링과 견줄 만한 성능 입증"
+      ],
+      "whyItMatters": "LLM의 추론 및 샘플링 패러다임에 새로운 시각을 제공하며, 모델 탐색 및 테스트 타임 스케일링의 선택지를 넓혀줍니다.",
+      "verificationNote": "arXiv 논문(2612.27227) 등록 건, 학술적 연구 성과",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "arXiv AI/CL",
+          "url": "https://arxiv.org/abs/2612.27227v1",
+          "authority": "research_paper"
+        }
+      ],
+      "publishedAt": "2026-12-16T18:59:34Z",
+      "discoveredAt": "2026-12-17T09:50:21Z",
       "isRead": false,
       "isHidden": false,
       "isSimulated": false,
