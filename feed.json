@@ -1,10 +1,164 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T18:48:06Z",
+  "updatedAt": "2026-12-17T19:18:16Z",
   "sourceCount": 18,
   "model": "gemini-flash-lite-latest",
   "warning": null,
   "events": [
+    {
+      "id": "대화-도입...개발자와-말로-실시간-앤트로픽-음성",
+      "tier": "B",
+      "magnitude": 6.8,
+      "category": "dev_open_source",
+      "koreanTitle": "앤트로픽, '클로드 코드'에 실시간 음성 대화 기능 도입",
+      "originalTitle": "앤트로픽, 클로드 코드에 실시간 음성 대화 도입...개발자와 말로 협업",
+      "oneLineImpact": "개발자가 코딩 도중 말로 클로드와 협업할 수 있는 실시간 음성 인터페이스 지원",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "클로드 코드 이용자 대상",
+          "detail": "기존 개발자 플랜 및 API 구독 체계 연동"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "실시간 음성 상호작용",
+          "detail": "텍스트 타이핑 없이 음성으로 코드 디버깅 및 설계 논의 가능"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "개발 환경 내 음성 협업",
+          "detail": "키보드 입력 중심의 워크플로우를 음성으로 확장"
+        }
+      ],
+      "comparisonContext": "기존의 텍스트 기반 터미널 및 IDE 인터페이스에 머물렀던 AI 코딩 도구와 달리, 실시간 음성을 통해 개발자와 에이전트가 구두로 코드를 리뷰하고 수정 방향을 논의할 수 있게 되었습니다. 타이핑 제약을 줄여 복잡한 아키텍처 설계나 디버깅 과정에서의 피로도를 낮춘 것이 특징입니다.",
+      "threeLineSummary": [
+        "개발용 인터페이스인 클로드 코드에 실시간 음성 대화 기능 추가",
+        "키보드 타이핑 없이 말로 코드를 설명하고 피드백을 주고받는 협업 가능",
+        "복잡한 디버깅 및 설계 단계에서 개발 생산성 향상 기대"
+      ],
+      "whyItMatters": "개발자들이 코딩 작업을 수행할 때 핸즈프리로 AI와 소통하며 업무 효율을 극대화할 수 있습니다.",
+      "verificationNote": "AI타임스 단독 보도 기반",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218555",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-17T18:23:59Z",
+      "discoveredAt": "2026-12-17T19:18:16Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "claude-emails-let-tasks-techcrunch-trigger",
+      "tier": "A",
+      "magnitude": 8.0,
+      "category": "frontier_model",
+      "koreanTitle": "앤트로픽, Claude에 60개 언어 실시간 음성 및 Quick Write 도입",
+      "originalTitle": "Claude will now let you trigger tasks and write emails by voice - TechCrunch",
+      "oneLineImpact": "Claude 음성 모드 개편 및 모든 데스크톱 앱에서 음성 받아쓰기 가능",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "무료/유료 플랜 전면 지원",
+          "detail": "받아쓰기는 Free, Pro, Max, Ultra 모두 지원"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "60개 언어 번역·지원",
+          "detail": "터미널 및 비밀번호 창을 제외한 거의 모든 데스크톱 앱 호환"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "Quick Write 기능 탑재",
+          "detail": "화면 캡처 없이 음성 명령으로 이메일 초안 작성 및 문서 편집 가능"
+        }
+      ],
+      "comparisonContext": "기존 Claude 음성 모드는 단순 대화 위주였으나, 이번 업데이트로 윈도우, 맥, 리눅스 등 거의 모든 앱에서 단축키 하나로 직접 텍스트를 입력하는 Quick Write 기능이 추가되었습니다. 프레젠테이션 생성, 스프레드시트 업데이트 등 복잡한 작업 지시를 대화하면서 동시에 수행할 수 있습니다. 오디오는 저장되지 않으며 모델 학습에 사용되지 않아 프라이버시가 강화되었습니다.",
+      "threeLineSummary": [
+        "Claude 데스크톱 앱에 Quick Write 베타 기능 추가로 모든 앱에서 음성 입력 가능",
+        "Pro, Max, Ultra 플랜에서 문서 작성, 프레젠테이션 등 작업 트리거 지원",
+        "iOS 및 Android 앱에서 50~60개 언어 지원하는 실시간 음성 번역 기능 도입"
+      ],
+      "whyItMatters": "별도의 복사-붙여넣기 없이 타건 속도와 업무 효율을 극적으로 높여주며, 다양한 언어의 실시간 음성 번역으로 글로벌 커뮤니케이션 장벽을 낮춰줍니다.",
+      "verificationNote": "TechCrunch 및 The Verge 복수 보도를 통해 공식 확인됨",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "Global AI Breaking",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSXhnRWxvZXFBMkdKeXpZLW1Sc1ZTZlc2cnkzb05PeTV5dWVwSFFaRTF2dzZsVTZ6eTNRN3Z3RGZjak9TWTdaMUlmWnU4dy1MYUtRTUpCYlBHSWlibDhDLUYyWkhiVWZFUU94RW5rcU1uWTdHdDg4Q2tua0VvTnp1MllyczhJWWM2dUxtOUlST05tcjJtRHZXWExmaWZ1M2s?oc=5",
+          "authority": "major_tech_press"
+        },
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-17T18:00:08Z",
+      "discoveredAt": "2026-12-17T19:18:10Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "공개...대화-구글-동시에-듣고-말하기-맞장구도",
+      "tier": "A",
+      "magnitude": 8.0,
+      "category": "frontier_model",
+      "koreanTitle": "구글, 보고 듣고 말하기 동시에 하는 실시간 멀티모달 AI 공개",
+      "originalTitle": "구글, 보고 듣고 말하기 동시에 하는 AI 공개...대화 중 맞장구도",
+      "oneLineImpact": "텍스트·음성·시각 입력을 동시에 처리하며 대화 중 실시간 맞장구 기능 탑재",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "공개 직후 순차 적용",
+          "detail": "기존 제미나이 플랜 내 통합 제공 예정"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "동시 멀티모달 처리",
+          "detail": "지연 시간 대폭 단축 및 실시간 상호작용 강화"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "보고 듣고 말하기 동시 수행",
+          "detail": "대화 도중 자연스러운 맞장구 및 끼어들기 지원"
+        }
+      ],
+      "comparisonContext": "기존 음성 모드나 순차적 멀티모달 AI 모델들과 달리, 보고 듣고 말하는 과정을 동시 처리하여 대화의 자연스러움이 극대화되었습니다. 사용자의 발화 중간에도 맞장구를 치거나 즉각 반응할 수 있어 인간 대 인간의 대화에 훨씬 가까워졌습니다. 다만 실시간 고부하 연산에 따른 서버 부하 및 레이턴시 제어는 지속적인 개선 과제로 남습니다.",
+      "threeLineSummary": [
+        "보고 듣고 말하기를 동시에 처리하는 실시간 멀티모달 AI 전격 공개",
+        "대화 도중 자연스럽게 맞장구를 치는 등 상호작용 능력이 대폭 향상",
+        "기존 순차 처리 방식 대비 지연 시간을 줄이고 몰입감을 높임"
+      ],
+      "whyItMatters": "단순 질의응답을 넘어 인간과 실시간으로 음성과 시각 정보를 공유하며 교감하는 에이전트 경험을 제공합니다.",
+      "verificationNote": "AI타임스 복수 보도 기반, 신뢰도 높음",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218569",
+          "authority": "major_tech_press"
+        },
+        {
+          "name": "국내 AI 속보",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE53VXFJaDNmSFNPQU1Nb3hONzVIZU9NZWkyNTN2UDlVdm9TMHROZElEeGhlMUVya1B1akI4clZ3UDVDYnBFclRQUHBFNDc0MEFyanJOQ0g4TkRXa0pHQ3ljc3MxbnA4S1Z2WEE?oc=5",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-17T17:58:03Z",
+      "discoveredAt": "2026-12-17T19:18:16Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
     {
       "id": "4.1.2-augmenting-frontier-granite-switch",
       "tier": "A",
@@ -48,6 +202,54 @@
       ],
       "publishedAt": "2026-12-17T17:52:43Z",
       "discoveredAt": "2026-12-17T18:18:04Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "2.6-3d-공개...8k-모델-모델도-바이트댄스",
+      "tier": "B",
+      "magnitude": 7.0,
+      "category": "frontier_model",
+      "koreanTitle": "바이트댄스, 8K 텍스처 지원 3D 모델 및 영상 생성 '시댄스 2.6' 공개",
+      "originalTitle": "바이트댄스, 영상 생성 모델 '시댄스 2.6' 공개...8K 텍스처 지원 3D 모델도 출시",
+      "oneLineImpact": "8K 고해상도 텍스처를 지원하는 3D 모델과 고도화된 영상 생성 기술 동시 출시",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "플랫폼 생태계 내 제공",
+          "detail": "기존 버전 대비 고해상도 출력 지원 강화"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "8K 텍스처 3D 모델링",
+          "detail": "기존 모델 대비 세밀한 디테일과 표현력 대폭 개선"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "영상 및 3D 동시 생성",
+          "detail": "텍스트/이미지 기반 3D 에셋 제작 품질 업그레이드"
+        }
+      ],
+      "comparisonContext": "기존 영상 생성 모델들이 단순 2D 비디오 출력에 그쳤던 것과 달리, 시댄스 2.6은 8K 고해상도 텍스처를 지원하는 3D 모델링 기능까지 결합하여 메타버스 및 게임 개발 등 실무 활용도를 높였습니다. 생성 속도와 디테일 면에서 경쟁사 오픈소스·상용 모델들을 추격하는 성능을 보여줍니다.",
+      "threeLineSummary": [
+        "바이트댄스의 최신 영상 생성 모델 '시댄스 2.6' 정식 공개",
+        "8K 고해상도 텍스처를 지원하는 3D 모델 제작 기능 동시 탑재",
+        "게임 및 콘텐츠 제작 분야에서 즉시 활용 가능한 고품질 에셋 생성"
+      ],
+      "whyItMatters": "영상 제작뿐만 아니라 3D 그래픽 에셋 제작 영역까지 AI 생성 기술의 활용 범위를 크게 넓혔습니다.",
+      "verificationNote": "AI타임스 보도 기반",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218579",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-17T17:42:18Z",
+      "discoveredAt": "2026-12-17T19:18:16Z",
       "isRead": false,
       "isHidden": false,
       "isSimulated": false,
@@ -298,6 +500,54 @@
       ],
       "publishedAt": "2026-12-17T16:51:18Z",
       "discoveredAt": "2026-12-17T08:18:00Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "gcp-gemini-google-project-suspected-suspended",
+      "tier": "B",
+      "magnitude": 6.8,
+      "category": "industry_policy",
+      "koreanTitle": "구글 클라우드, Gemini 약관 위반 오인으로 GCP 프로젝트 전체 중단 소동",
+      "originalTitle": "Google suspended our whole GCP project on a suspected Gemini terms violation",
+      "oneLineImpact": "중소기업 음성 에이전트 프로젝트가 Gemini 사용 제한 조항으로 일시 차단",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "GCP 서비스 이용 중단",
+          "detail": "AI/ML 서비스 이용 제한(섹션 17) 사유로 전체 인프라 차단"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "고객 서비스 즉시 마비",
+          "detail": "발트해 지역 주차장 및 차고 출입 관리 음성 에이전트 서비스 중단"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "지침 위반 모니터링 강화",
+          "detail": "구글 클라우드 지원팀의 수동 개입으로 2시간 만에 프로젝트 복구"
+        }
+      ],
+      "comparisonContext": "라트비아의 소규모 개발팀이 운영하는 음성 에이전트 GCP 프로젝트가 구글의 AI/ML 서비스 이용 약관 위반 의심으로 갑작스럽게 정지되었습니다. Gemini API 접근뿐만 아니라 프로젝트 전체가 중단되면서 실생활 차단기 제어 서비스가 멈추는 피해가 발생했습니다. 개발자의 해명 요청과 해커뉴스 공론화 이후 구글 클라우드 지원팀이 개입해 프로젝트는 복구되었으나, 하이퍼스케러의 일방적인 자동 차단 정책의 위험성을 적나라하게 드러냈습니다.",
+      "threeLineSummary": [
+        "구글 클라우드가 Gemini 약관 위반 혐의로 소규모 업체의 GCP 프로젝트 전체 중단",
+        "차단된 프로젝트에는 실시간 음성 에이전트 및 핵심 인프라가 포함되어 서비스 마비 발생",
+        "개발자의 해커뉴스 공론화 이후 구글 지원팀이 인지하여 약 2시간 만에 프로젝트 정상 복구"
+      ],
+      "whyItMatters": "클라우드 인프라와 AI 플랫폼을 결합해 비즈니스를 운영하는 중소 스타트업들이 빅테크의 불투명한 자동 제재 정책에 얼마나 취약한지 보여주는 대표적 사건입니다.",
+      "verificationNote": "Hacker News 개발자 커뮤니티 트래픽 283점 기록 및 실시간 복구 확인",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://canarics.com/blog/google-suspended-our-gcp-project",
+          "authority": "community_spike"
+        }
+      ],
+      "publishedAt": "2026-12-17T16:45:43Z",
+      "discoveredAt": "2026-12-17T19:18:10Z",
       "isRead": false,
       "isHidden": false,
       "isSimulated": false,
