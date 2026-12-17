@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T08:48:08Z",
-  "sourceCount": 17,
+  "updatedAt": "2026-12-17T09:17:58Z",
+  "sourceCount": 18,
   "model": "gemini-flash-lite-latest",
   "warning": null,
   "events": [
@@ -735,6 +735,54 @@
       ],
       "publishedAt": "2026-12-17T09:40:00Z",
       "discoveredAt": "2026-12-17T02:48:07Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "디일렉-명칭-변경-비서-스페이스-에서",
+      "tier": "B",
+      "magnitude": 6.8,
+      "category": "industry_policy",
+      "koreanTitle": "카카오, AI 비서 '하츠' 출시 임박… 카나나 스페이스에서 명칭 변경",
+      "originalTitle": "카카오, AI 비서 '하츠' 출시 임박...기존 '카나나 스페이스'에서 명칭 변경 - 디일렉",
+      "oneLineImpact": "카카오의 AI 비서 서비스가 '하츠'로 이름을 바꾸고 본격적인 출시를 준비 중",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "추후 공개 예정",
+          "detail": "기존 카카오 생태계 연동 기반 플랜 검토 중"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "대화형 AI 비서 기능 최적화",
+          "detail": "개인화된 사용자 경험 및 실시간 상호작용 강화"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "브랜드 명칭 변경 및 서비스 정비",
+          "detail": "기존 '카나나 스페이스'에서 '하츠'로 리브랜딩"
+        }
+      ],
+      "comparisonContext": "카카오가 자체 AI 서비스 라인업을 정비하며 대중에게 다가갈 준비를 하고 있다. 기존 카나나 스페이스라는 가칭에서 '하츠'로 명칭을 확정 지으며 브랜드 정체성을 다지는 단계다. 향후 카카오톡 등 기존 플랫폼과의 연계성이 핵심 경쟁력이 될 것으로 보인다.",
+      "threeLineSummary": [
+        "카카오의 차세대 AI 비서 서비스 명칭이 '하츠'로 변경됨",
+        "기존 '카나나 스페이스' 프로젝트의 연장선으로 출시 임박 상태",
+        "카카오 생태계와의 긴밀한 연동을 통해 실사용자 접점 확대 목표"
+      ],
+      "whyItMatters": "국내 대표 메신저 플랫폼인 카카오가 본격적인 AI 비서 상용화에 다가서면서 국내 사용자들의 일상 속 AI 접근성이 한층 높아질 전망이다.",
+      "verificationNote": "국내 AI 속보 기반 단독 보도, 공식 출시일 및 상세 스펙 추후 확인 필요",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "국내 AI 속보",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1Lb1Q3R1M5VzBrNl9uVHB1VlliaVR6aHppS1dWbVVOVDFiZ3ZqYk1tM2FSSGtqd3U2b3hXSWtxUGdSQkgtbExvc1RzTGV2VDJvVVpvei11ZjdpNU04cmFwZEdiWnZPdw?oc=5",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-17T09:13:33Z",
+      "discoveredAt": "2026-12-17T09:17:58Z",
       "isRead": false,
       "isHidden": false,
       "isSimulated": false,
