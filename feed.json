@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T07:17:59Z",
+  "updatedAt": "2026-12-17T07:48:00Z",
   "sourceCount": 17,
   "model": "gemini-flash-lite-latest",
   "warning": null,
@@ -687,6 +687,54 @@
       ],
       "publishedAt": "2026-12-17T04:53:24Z",
       "discoveredAt": "2026-12-17T05:18:02Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "alp-anthropic-anti-scientific-behavior-condemn-ge",
+      "tier": "A",
+      "magnitude": 7.8,
+      "category": "scientific_breakthrough",
+      "koreanTitle": "앤트로픽 레벤트 알파외, ABC 등 수학 증명 '1,457만 줄' Lean 소스 공개",
+      "originalTitle": "Condemn Alpöge and Anthropic's anti-scientific behavior",
+      "oneLineImpact": "클로드가 생성한 ABC·Vojta 등 역사적 수학 증명 14.5M 줄 Lean 파일 공개",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "오픈소스 / 무료 공개",
+          "detail": "수학 및 검증 커뮤니티 전용 공개 데이터셋 형태"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "1,457만 줄의 Lean 검증 코드",
+          "detail": "기계 형식 검증(Lean)을 모두 통과한 역사적 수학 난제 증명 데이터"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "AI가 도출한 고난도 수학 증명의 기계적 검증 완료",
+          "detail": "복잡한 코딩 및 난독화 문제로 인해 학계 일각에서는 투명성 논란 제기"
+        }
+      ],
+      "comparisonContext": "앤트로픽 소속 레벤트 알파외(Levent Alpöge) 등이 Claude를 활용해 ABC 추측, Vojta 추측, ERH 등의 역사적 수학 난제를 해결하며 얻어낸 1,457만 줄의 Lean 증명 코드가 공개되었습니다. 모든 코드가 기계 검증(Lean)을 통과했으나, 코드가 지나치게 난독화되어 인간 수학자가 직접 읽고 검증하기 어렵다는 점에서 학계의 거센 비판과 논쟁이 이어지고 있습니다.",
+      "threeLineSummary": [
+        "클로드를 활용해 도출한 ABC 추측 등 고난도 수학 난제 증명 공개",
+        "1,457만 줄에 달하는 Lean 형식 검증 파일이 전면 공개됨",
+        "검증은 통과했으나 지나친 난독화로 인해 학계에서 투명성 부족 논란 발생"
+      ],
+      "whyItMatters": "AI가 수학적 난제를 해결하는 능력을 입증했으나, 블랙박스 형태의 결과물을 학계가 어떻게 검증하고 수용해야 할지에 대한 중요한 선례를 남겼습니다.",
+      "verificationNote": "Hacker News 238점 및 학계 공식 서명 운동 교차 확인",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/",
+          "authority": "community_spike"
+        }
+      ],
+      "publishedAt": "2026-12-17T04:20:49Z",
+      "discoveredAt": "2026-12-17T07:48:00Z",
       "isRead": false,
       "isHidden": false,
       "isSimulated": false,
@@ -1691,6 +1739,11 @@
           "name": "GeekNews",
           "url": "https://news.hada.io/topic?id=39135&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
           "authority": "community_spike"
+        },
+        {
+          "name": "X (글로벌 AI)",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE80cXNlcDk1TGRsYkU5UElpZHJLMjFGMF9NVlV0RTR6anFOZmV0WGQ0bFRfWWJGcVdmMVNCWWtKejhqMmRaTUFXZzNaSHJvRGlrVTN3ZTdvSm53SWxPV0E?oc=5",
+          "authority": "x_social"
         }
       ],
       "publishedAt": "2026-12-16T20:48:03Z",
@@ -6468,6 +6521,54 @@
       ],
       "publishedAt": "2026-12-05T00:00:00Z",
       "discoveredAt": "2026-12-17T07:17:58Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "ads-context-extended-history-long-memory",
+      "tier": "B",
+      "magnitude": 7.2,
+      "category": "frontier_model",
+      "koreanTitle": "메타, 광고 추천 모델에 장기 기억 탐색(Long Memory Search) 도입",
+      "originalTitle": "Meta Long Memory Search Modeling: How Meta Is Scaling Extended History Context for Ads Recommendation Modeling",
+      "oneLineImpact": "페이스북 피드 및 릴스 광고 추천에서 CTR 1% 및 전환율 1.2% 향상 달성",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "시스템 내부 프로덕션 적용",
+          "detail": "선형 역사 스케일링 대비 5~10배 향상된 연산 효율성 확보"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "CTR 1% 및 전환율 1.2% 상승",
+          "detail": "기존 LastN 방식 대비 계절성 쇼핑 습관 등 장기 선호도 반영"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "대형 언어 모델의 RAG 기술을 광고 추천 시스템에 최초 응용",
+          "detail": "사용자 참여 이력을 인덱싱된 문서 세트로 취급하여 장기 컨텍스트 활용"
+        }
+      ],
+      "comparisonContext": "메타는 기존의 단기 이력 필터링 방식(LastN)의 한계를 극복하기 위해 LLM의 RAG(검색 증강 생성) 기술을 광고 추천에 도입했습니다. 사용자 참여 이력을 장기 인덱싱 문서로 처리함으로써 연산 효율성을 5~10배 높이면서도, 페이스북 피드와 릴스에서 각각 클릭률(CTR) 1%와 전환율 1.2폭의 상승을 기록했습니다.",
+      "threeLineSummary": [
+        "메타, LLM의 RAG 기술을 광고 추천 모델에 접목한 'Long Memory Search' 공개",
+        "기존 LastN 방식의 한계를 극복하고 계절성 쇼핑 습관 등 장기 선호도 학습",
+        "컴퓨팅 효율성 5~10배 개선과 동시에 CTR 1% 및 전환율 1.2% 향상 입증"
+      ],
+      "whyItMatters": "단순 대화형 모델을 넘어 대규모 광고 및 추천 시스템 인프라 전반에 대형 언어 모델의 컨텍스트 확장 기술이 실질적인 비즈니스 지표 개선으로 이어지고 있음을 보여줍니다.",
+      "verificationNote": "Meta AI 공식 엔지니어링 블로그 발표 기반",
+      "hasOfficialSource": true,
+      "sources": [
+        {
+          "name": "Meta AI",
+          "url": "https://engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search/",
+          "authority": "official_lab"
+        }
+      ],
+      "publishedAt": "2026-12-04T18:56:54Z",
+      "discoveredAt": "2026-12-17T07:48:00Z",
       "isRead": false,
       "isHidden": false,
       "isSimulated": false,
