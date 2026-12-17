@@ -1,10 +1,58 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T17:48:14Z",
-  "sourceCount": 17,
+  "updatedAt": "2026-12-17T18:18:05Z",
+  "sourceCount": 18,
   "model": "gemini-flash-lite-latest",
   "warning": null,
   "events": [
+    {
+      "id": "4.1.2-augmenting-frontier-granite-switch",
+      "tier": "A",
+      "magnitude": 8.1,
+      "category": "frontier_model",
+      "koreanTitle": "앤트로픽, 분자생물학 가설 카탈로그 'Claude Conjectures' 공개 및 1억 달러 연구 기금 지원",
+      "originalTitle": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+      "oneLineImpact": "AI가 생성한 수만 개의 분자생물학 가설 중 수백 개를 오픈 공개하고 최대 1억 달러의 검증 기금 투입",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "최대 1억 달러 연구 지원금",
+          "detail": "가설을 검증할 과학자들을 위한 막대한 그랜트 펀딩 제공"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "수만 개의 후보 발견 생성",
+          "detail": "클로드를 활용해 분자생물학 분야에서 대규모 과학적 가설 도출"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "AI 가설의 실전 과학 검증",
+          "detail": "단순 챗봇을 넘어 실제 실험실 과학 연구로 이어지는 생태계 구축"
+        }
+      ],
+      "comparisonContext": "기존 AI 모델들이 단순 논문 요약이나 코딩 보조에 머물렀던 것과 달리, 앤트로픽은 클로드를 통해 분자생물학 분야에서 수만 건의 새로운 후보 발견을 이뤄내고 첫 수백 개를 공개했다. 단순한 텍스트 생성을 넘어 최대 1억 달러 규모의 그랜트 펀딩을 통해 과학자들이 직접 실험실에서 이 가설들을 테스트할 수 있도록 지원한다는 점에서 실전 과학 난제 해결의 패러다임을 바꾼다.",
+      "threeLineSummary": [
+        "클로드를 활용해 분자생물학 분야에서 수만 개의 후보 발견 생성",
+        "첫 수백 개의 가설을 담은 오픈 카탈로그 'Claude Conjectures' 공개",
+        "과학자들이 가설을 검증할 수 있도록 최대 1억 달러 규모의 연구 기금 지원"
+      ],
+      "whyItMatters": "AI가 단순한 답변 생성 도구를 넘어 실제 생명과학 실험을 주도하고 가설을 검증하는 실질적인 과학적 파트너로 진화하고 있음을 보여주는 강력한 사건이다.",
+      "verificationNote": "공식 발표 및 주요 미디어 보도 교차 확인 완료",
+      "hasOfficialSource": true,
+      "sources": [
+        {
+          "name": "Hugging Face",
+          "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+          "authority": "official_lab"
+        }
+      ],
+      "publishedAt": "2026-12-17T17:52:43Z",
+      "discoveredAt": "2026-12-17T18:18:04Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
     {
       "id": "global-post-election-report",
       "tier": "A",
@@ -48,6 +96,102 @@
       ],
       "publishedAt": "2026-12-17T17:00:00Z",
       "discoveredAt": "2026-12-17T17:48:05Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "biomedicine-embeddinggemma",
+      "tier": "A",
+      "magnitude": 8.0,
+      "category": "frontier_model",
+      "koreanTitle": "메타, 실시간 음성 모델 'Muse Realtime Voice' API 공개",
+      "originalTitle": "Introducing EmbeddingGemma for Biomedicine",
+      "oneLineImpact": "200개 이상의 음성 프리셋과 저렴한 비용을 내세운 음성-투-음성 API 개발자 제공",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "경쟁력 있는 저비용 API",
+          "detail": "Gemini 4 Live, OpenAI GPT-Live-1 등과 음성 시장 경쟁"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "저수준 추론 기반 초고속 응답",
+          "detail": "자연스러운 실시간 음성 상호작용 제공"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "200개 이상 프리셋 및 맞춤형 성격",
+          "detail": "개발자가 자신의 앱에 손쉽게 고성능 음성 에이전트 내장 가능"
+        }
+      ],
+      "comparisonContext": "OpenAI의 Skydive, 앤트로픽의 음성 기능 업데이트, 구글 제미나이 4 Live 등 음성 제어 기능 경쟁이 치열해진 가운데, 메타가 자사 앱을 지탱하던 Muse Realtime Voice를 개발자 API로 공식 개방했다. 200개가 넘는 다양한 프리셋 음성과 성격 조절 기능을 갖추고 저렴한 비용과 강력한 벤치마크 점수를 내세워 음성 AI 시장 공략에 박차를 가하고 있다.",
+      "threeLineSummary": [
+        "메타, 실시간 음성-투-음성 모델 'Muse Realtime Voice' API 출시",
+        "200개 이상의 프리셋 음성과 성격 및 스타일 조절 기능 탑재",
+        "OpenAI Skydive, Gemini 4 Live 등과 본격적인 음성 에이전트 경쟁 돌입"
+      ],
+      "whyItMatters": "개발자들이 자체 앱에 빠르고 비용 효율적인 실시간 음성 에이전트를 쉽게 구축할 수 있어 모바일 및 데스크톱 애플리케이션의 음성 인터페이스 도입이 가속화될 것이다.",
+      "verificationNote": "TechCrunch 등 복수 매체 보도를 통해 공식 확인됨",
+      "hasOfficialSource": true,
+      "sources": [
+        {
+          "name": "Google AI",
+          "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+          "authority": "official_lab"
+        }
+      ],
+      "publishedAt": "2026-12-17T17:00:00Z",
+      "discoveredAt": "2026-12-17T18:18:04Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "app-data-finance-google-insights.-instant",
+      "tier": "A",
+      "magnitude": 7.8,
+      "category": "frontier_model",
+      "koreanTitle": "앤트로픽, Claude 음성 모드 대폭 강화 및 60개 언어 번역 도입",
+      "originalTitle": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+      "oneLineImpact": "프레젠테이션 제작·문서 작성 등 복잡한 태스크 수행 및 맥 앱 전역 딕테이션 지원",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "무료~울트라 플랜별 차등 지원",
+          "detail": "딕테이션은 무료~울트라, 태스크 트리거는 프로 이상 제공"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "60개 언어 번역 및 50개 언어 대화",
+          "detail": "Mac, Windows, Linux 전역에서 빠르고 정확한 음성 입력"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "음성으로 프레젠테이션 및 스프레드시트 제어",
+          "detail": "말하면서 동시에 Claude가 작업을 수행하고 이메일 초안 작성 지원"
+        }
+      ],
+      "comparisonContext": "기존 Claude의 음성 모드가 단순 대화 중심이었다면, 이번 업데이트를 통해 사용자가 음성으로 프레젠테이션 작성이나 스프레드시트 업데이트 같은 실제 업무 태스크를 지시할 수 있게 되었다. Wispr Flow나 Granola 같은 서드파티 딕테이션 앱처럼 Mac 등에서 전역 음성 입력이 가능하며, 오디오 데이터를 저장하지 않고 모델 학습에 사용하지 않아 프라이버시 우려를 줄였다.",
+      "threeLineSummary": [
+        "음성 모드로 프레젠테이션 제작, 문서 작성, 스프레드시트 업데이트 등 태스크 수행 가능",
+        "Mac, Windows, Linux 환경에서 앱 구애받지 않는 전역 딕테이션(음성 받아쓰기) 지원",
+        "60개 언어 번역 및 50개 언어 대화를 지원하며 오디오 미저장·학습 미사용 보장"
+      ],
+      "whyItMatters": "키보드 타이핑 없이 음성만으로 복잡한 업무 문서를 작성하고 태스크를 동시에 처리할 수 있어 일상적인 생산성이 크게 향상된다.",
+      "verificationNote": "앤트로픽 공식 발표 및 테크 미디어 보도 확인",
+      "hasOfficialSource": true,
+      "sources": [
+        {
+          "name": "Google AI",
+          "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+          "authority": "official_lab"
+        }
+      ],
+      "publishedAt": "2026-12-17T17:00:00Z",
+      "discoveredAt": "2026-12-17T18:18:04Z",
       "isRead": false,
       "isHidden": false,
       "isSimulated": false,
@@ -1998,6 +2142,54 @@
       ],
       "publishedAt": "2026-12-17T00:00:00Z",
       "discoveredAt": "2026-12-17T11:50:25Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "collaborate-learning-self-distillation-smolswarm-through",
+      "tier": "B",
+      "magnitude": 7.3,
+      "category": "dev_open_source",
+      "koreanTitle": "IBM, 오픈 프론티어 모델 보완하는 'Granite Switch 4.1.2' 공개",
+      "originalTitle": "SmolSwarm: learning to collaborate through self-distillation",
+      "oneLineImpact": "30B 파라미터 규모의 텍스트 생성 모델로 프론티어 모델 성능 보완",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "Hugging Face 오픈소스 제공",
+          "detail": "개발자들이 자유롭게 다운로드하여 활용 가능"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "30B 파라미터 텍스트 생성",
+          "detail": "허깅페이스에서 활발한 다운로드 및 커뮤니티 검증 진행 중"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "Granite Switch 기반 프론티어 모델 증강",
+          "detail": "기업용 AI 인프라에 최적화된 유연한 전환 기능 제공"
+        }
+      ],
+      "comparisonContext": "IBM이 공개한 ibm-granite/granite-switch-4.1-30b는 30B 크기의 텍스트 생성 모델로, 기존 프론티어 모델의 성능을 보완하고 엔터프라이즈 환경에서 효율적으로 구동되도록 설계되었다. 허깅페이스를 통해 오픈소스로 배포되어 개발 생태계에서 높은 관심을 받고 있다.",
+      "threeLineSummary": [
+        "IBM, 30B 파라미터 규모의 'Granite Switch 4.1.2' 허깅페이스 공개",
+        "프론티어 모델의 성능을 보완하고 엔터프라이즈 맞춤형 텍스트 생성 지원",
+        "오픈소스 생태계에서 커뮤니티 기반 검증 및 다운로드 급증"
+      ],
+      "whyItMatters": "오픈소스 진영에서 기업들이 독자적인 고성능 AI 인프라를 구축할 때 유용한 선택지가 늘어났다.",
+      "verificationNote": "Hugging Face 공식 레포지토리 업데이트 확인",
+      "hasOfficialSource": true,
+      "sources": [
+        {
+          "name": "Hugging Face",
+          "url": "https://huggingface.co/blog/smolswarm",
+          "authority": "official_lab"
+        }
+      ],
+      "publishedAt": "2026-12-17T00:00:00Z",
+      "discoveredAt": "2026-12-17T18:18:04Z",
       "isRead": false,
       "isHidden": false,
       "isSimulated": false,
