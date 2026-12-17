@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T18:18:05Z",
+  "updatedAt": "2026-12-17T18:48:06Z",
   "sourceCount": 18,
   "model": "gemini-flash-lite-latest",
   "warning": null,
@@ -102,6 +102,54 @@
       "judgedByLLM": true
     },
     {
+      "id": "ai-made-anthropic-catalog-claude-conjectures-endpoints",
+      "tier": "A",
+      "magnitude": 8.2,
+      "category": "dev_open_source",
+      "koreanTitle": "앤트로픽, 대대적인 Claude 음성 모드 개편 및 60개 언어 번역 도입",
+      "originalTitle": "Anthropic launches Claude Conjectures: an open catalog of hundreds of AI-made scientific ideas - Endpoints News",
+      "oneLineImpact": "Claude 음성 모드로 프레젠테이션 작성·문서 수정 등 실제 업무 지시 가능",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "무료/유료 플랜 전체 적용",
+          "detail": "딕테이션은 Free, Pro, Max, Ultra 제공, 작업 트리거는 Pro 이상"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "60개 언어 번역 및 50개 언어 대화",
+          "detail": "지연 시간 대폭 단축 및 실시간 음성 응답 성능 강화"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "음성으로 프레젠테이션·문서·스프레드시트 동시 제어 가능",
+          "detail": "작업 수행 중에도 대화 유지, 퀵 라이트(Quick Write)로 데스크톱 타 앱 직접 입력 지원"
+        }
+      ],
+      "comparisonContext": "기존 Claude 음성 모드가 단순 대화 중심이었다면, 이번 업데이트는 프레젠테이션이나 문서 작성 등 실제 복합 작업을 음성으로 직접 지시하고 수행하는 기능이 추가되었습니다. 맥, 윈도우, 리눅스 전용 데스크톱 앱에서 제공되는 '퀵 라이트' 기능을 통해 단축키만 누르면 터미널이나 비밀번호 필드를 제외한 거의 모든 앱에 음성 딕테이션 및 문장 정제 입력을 지원합니다. 오디오는 저장되지 않으며 모델 학습에 사용되지 않는 보안 정책을 유지합니다.",
+      "threeLineSummary": [
+        "Claude 음성 모드로 프레젠테이션 제작, 문서 작성, 스프레드시트 업데이트 등 복합 작업 수행 가능",
+        "데스크톱 앱 전용 '퀵 라이트' 기능을 통해 단축키로 외부 앱에 음성 딕테이션 및 이메일 답장 자동 초안 작성 지원",
+        "50개 언어 음성 대화 및 60개 언어 라이브 번역 기능 탑재 (Free~Ultra 플랜별 차등 지원)"
+      ],
+      "whyItMatters": "단순 챗봇을 넘어 다양한 데스크톱 애플리케이션과 연동되는 음성 및 텍스트 작성 에이전트로 진화하여 일상적인 문서 작업 속도가 크게 향상됩니다.",
+      "verificationNote": "TechCrunch 및 The Verge 복수 매체 보도를 통해 공식 확인됨.",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "Global AI Breaking",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMjh0WjBwMENxS2Z0SUtFTHFwMkRLTmhXbjZhZ1dGd01sdHEzc0tkWTR5Und2djB3N214RnRzVXNtS0h0cTRfZUJJeXk5SWJFY1ZzT2ljTXg3TlpJR3F6NE05Tk4zNGJVTDBwVjFUejhROFpaaW5IU1NzbUxIVURIUmlQOFNHeWpDcDFSVVJlM2xXR3hvLU53cUV1MA?oc=5",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-17T17:00:00Z",
+      "discoveredAt": "2026-12-17T18:48:02Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
       "id": "biomedicine-embeddinggemma",
       "tier": "A",
       "magnitude": 8.0,
@@ -140,6 +188,16 @@
           "name": "Google AI",
           "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
           "authority": "official_lab"
+        },
+        {
+          "name": "Global AI Breaking",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQY1Mxc2c5bmFQUDM5Qkd3OElYeVJJQVo0dTh2MlBreE1XOE92Z01rUnhZMkZYYlI3TG5sVkMyN056UHllM211S3NOcFZhdnhrQmpfQkpwNnVnU1FreHZDYWItOXY4UkxGS0ctRFhnc3dRR3J2YTg5R3A5QkptSDZsRGFqNFJTZw?oc=5",
+          "authority": "major_tech_press"
+        },
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
+          "authority": "major_tech_press"
         }
       ],
       "publishedAt": "2026-12-17T17:00:00Z",
