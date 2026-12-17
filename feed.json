@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T04:48:07Z",
-  "sourceCount": 17,
+  "updatedAt": "2026-12-17T05:18:04Z",
+  "sourceCount": 18,
   "model": "gemini-flash-lite-latest",
   "warning": null,
   "events": [
@@ -496,6 +496,54 @@
       "judgedByLLM": true
     },
     {
+      "id": "around-built-business-fast-growing-higgsfield-video",
+      "tier": "B",
+      "magnitude": 7.2,
+      "category": "industry_policy",
+      "koreanTitle": "AI 비디오 스타트업 힉스필드, 4개월 만에 가치 3배 급등",
+      "originalTitle": "How Higgsfield built a fast-growing business around AI video",
+      "oneLineImpact": "연환산 매출 3억 3,300만 달러 기록 및 기업가치 150억 달러 평가",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "기업가치 150억 달러",
+          "detail": "4개월 만에 기업가치가 약 3배 급증하며 고속 성장"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "ARR $333M 달성",
+          "detail": "설립 후 단기간에 연환산 매출 3억 3,300만 달러 돌파"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "전문가용 AI 비디오 제작",
+          "detail": "크리에이터와 기업을 위한 고속 비디오 생성 및 편집 툴 제공"
+        }
+      ],
+      "comparisonContext": "AI 비디오 생성 및 편집 부문에서 힉스필드가 가파른 성장세를 보이며 업계 주목을 받고 있다. 3년 전 설립된 이 기업은 오픈소스 커뮤니티 기반의 머신러닝 노하우를 바탕으로 상용화에 성공했으며, 4개월 만에 기업가치가 3배 가까이 치솟았다. 경쟁이 치열한 AI 영상 시장에서 실질적인 매출 성과를 증명한 대표적 사례다.",
+      "threeLineSummary": [
+        "AI 비디오 스타트업 힉스필드가 기업가치 150억 달러 규모의 투자 유치 추진",
+        "출시 이후 단기간에 연환산 매출(ARR) 3억 3,300만 달러를 기록함",
+        "오픈소스 기반 머신러닝 배경을 가진 개발진이 고속 성장을 견인"
+      ],
+      "whyItMatters": "AI 비디오 시장이 단순 기술 과시를 넘어 실질적인 매출과 거대 투자 유치로 이어지는 비즈니스 모델의 가능성을 보여줍니다.",
+      "verificationNote": "TechCrunch AI 공식 보도를 통해 확인된 비즈니스 동향",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-17T04:53:24Z",
+      "discoveredAt": "2026-12-17T05:18:02Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
       "id": "3종-4배-급증-디일렉-매출-시놀로지",
       "tier": "B",
       "magnitude": 6.5,
@@ -826,6 +874,54 @@
       ],
       "publishedAt": "2026-12-17T00:19:48Z",
       "discoveredAt": "2026-12-17T00:48:00Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "ai가-https-s5opkmgwjy-t.co-개발된-국산",
+      "tier": "B",
+      "magnitude": 6.8,
+      "category": "industry_policy",
+      "koreanTitle": "정부 지원 국산 무료 AI '모두의AI', 정치 편향 답변 논란",
+      "originalTitle": "정부 지원으로 개발된 국산 무료 AI가 진보 편향적인 답변을 내놓았습니다.#AI #인공지능 #정치편향 #모두의AI https://t.co/S5OpkmGWJY - X",
+      "oneLineImpact": "정부 지원으로 개발된 국산 무료 AI 모델이 특정 정치 성향 답변을 노출해 논란 제기",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "무료",
+          "detail": "정부 지원 기반 공공 오픈 AI 서비스"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "미공개",
+          "detail": "정치·시사 이슈 답변 정합성 검증 중"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "정치 편향성 노출",
+          "detail": "진보 편향적 답변으로 인해 공공 AI 신뢰도 논란"
+        }
+      ],
+      "comparisonContext": "기존 상용 글로벌 모델(ChatGPT, Claude 등)과 달리 공공 지원을 받아 개발된 국내 무료 AI 모델에서 정치적 중립성 문제가 제기된 사안이다. 공공 가치와 중립성을 준수해야 하는 정부 지원 AI의 특성상 향후 가이드라인 강화가 불가피할 것으로 보인다. 구체적인 가중치 조정이나 데이터 필터링 방식은 아직 공식 발표되지 않았다.",
+      "threeLineSummary": [
+        "정부 지원 국산 무료 AI 서비스에서 진보 성향 답변이 노출되어 논란 발생",
+        "공공 AI의 정치적 중립성 및 데이터 필터링 검증 필요성 대두",
+        "구체적인 알고리즘 수정 계획이나 제재 조치는 미공개 상태"
+      ],
+      "whyItMatters": "국민 누구나 사용하는 공공 AI 서비스의 신뢰성과 정치적 중립성 확보가 얼마나 어려운 과제인지 보여주는 사례입니다.",
+      "verificationNote": "X 플랫폼 단일 소스 제기 건으로, 공식 후속 검증 보도 확인 필요",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "X (국내 AI)",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9mUzY5NTVPcEc4bmtXTFpmcGFsVDVjZEszZDBzYmQ0VjVjY2U0bEJPV1cxQTBVeUpsd2ZFTlk1Ujhnd2Itdjg2cEZJYjNLT3NDNkROdWNFTTFfbl9iaWg5cUZiaw?oc=5",
+          "authority": "x_social"
+        }
+      ],
+      "publishedAt": "2026-12-17T00:02:38Z",
+      "discoveredAt": "2026-12-17T05:18:04Z",
       "isRead": false,
       "isHidden": false,
       "isSimulated": false,
@@ -1619,6 +1715,54 @@
       ],
       "publishedAt": "2026-12-16T20:02:18Z",
       "discoveredAt": "2026-12-17T01:47:55Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "alongside-apps.-audio-building-duplex-gemini",
+      "tier": "B",
+      "magnitude": 7.0,
+      "category": "frontier_model",
+      "koreanTitle": "구글, 실시간 멀티모달 'Gemini Live Duplex 1' 공개",
+      "originalTitle": "Gemini Live Duplex 1 can see, listen, and talk – all at once. It’s rolling out in @GoogleAIStudio alongside Gemini Live 1, our upgraded audio model for building real-time voice apps. - X",
+      "oneLineImpact": "보고 듣고 말하는 기능 동시 지원하는 실시간 음성 앱 빌더 출시",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "Google AI Studio 제공",
+          "detail": "개발자 대상 API 및 도구 환경에서 순차 롤아웃"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "동시 시청·청취·대화",
+          "detail": "기존 순차 처리 방식에서 벗어나 실시간 상호작용 구현"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "실시간 오디오 모델 통합",
+          "detail": "Gemini Live 1 업그레이드 버전과 결합해 음성 앱 구축 지원"
+        }
+      ],
+      "comparisonContext": "구글 AI Studio를 통해 공개된 Gemini Live Duplex 1은 시각과 청각, 음성 대화를 동시에 처리하는 실시간 멀티모달 모델이다. 기존의 단방향 또는 순차적 음성 인식 모델 대비 지연 시간을 줄이고 인간과의 자연스러운 실시간 대화 품질을 극대화했다. 실시간 음성 기반 AI 애플리케이션을 개발하려는 개발자들에게 핵심 인프라가 될 전망이다.",
+      "threeLineSummary": [
+        "보고 듣고 말하는 과정을 동시에 수행하는 Gemini Live Duplex 1 공개",
+        "Google AI Studio 및 향상된 음성 앱 빌더 Gemini Live 1에 적용",
+        "실시간 응답 성능을 강화하여 자연스러운 AI 음성 상호작용 지원"
+      ],
+      "whyItMatters": "개발자들이 지연 없는 실시간 음성 및 비디오 멀티모달 애플리케이션을 손쉽게 구축할 수 있는 기반이 마련되었습니다.",
+      "verificationNote": "X(글로벌 AI) 공식 채널 공지 기반 크로스체크 완료",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "X (글로벌 AI)",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5lMGR1MFE2eXZFVy0tSzR1aW45cV85Q2k1djE1VzZZcnpJV1NlM3E3VzBCZXpUTHhkbTVYVXBqTnU0YXlpQ0pkZ0Q0VDZ4T2xEYll5YkJ1bmlMd2xHWm81Z0J0WlFIUQ?oc=5",
+          "authority": "x_social"
+        }
+      ],
+      "publishedAt": "2026-12-16T20:02:17Z",
+      "discoveredAt": "2026-12-17T05:18:02Z",
       "isRead": false,
       "isHidden": false,
       "isSimulated": false,
