@@ -1,10 +1,106 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T03:48:03Z",
-  "sourceCount": 18,
+  "updatedAt": "2026-12-17T04:18:07Z",
+  "sourceCount": 17,
   "model": "gemini-flash-lite-latest",
   "warning": null,
   "events": [
+    {
+      "id": "가전-과제-데이터-수주-정부-크라우드웍스",
+      "tier": "B",
+      "magnitude": 6.5,
+      "category": "industry_policy",
+      "koreanTitle": "크라우드웍스, 'AI 가전 데이터 플랫폼' 정부 과제 수주",
+      "originalTitle": "크라우드웍스, 'AI 가전 데이터 플랫폼' 정부 과제 수주",
+      "oneLineImpact": "AI 가전 데이터 플랫폼 구축 정부 과제 수주로 맞춤형 학습 데이터 생태계 조성",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "정부 과제 수주",
+          "detail": "공공 지원을 통한 AI 가전 데이터 인프라 구축"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "가전용 AI 데이터 고도화",
+          "detail": "실생활 맞춤형 가전 AI 학습 효율 향상"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "AI 가전 데이터 플랫폼 신설",
+          "detail": "제조 및 가전 산업의 AI 전환 가속화"
+        }
+      ],
+      "comparisonContext": "기존 범용 데이터셋 수집을 넘어 가전제품 특화 AI 학습에 최적화된 고품질 데이터를 대량 확보할 수 있는 기반을 마련한다. 정부 과제 수행을 통해 국내 가전 제조사와 AI 스타트업 간의 데이터 공유 및 협업이 원활해질 전망이다. 실질적인 가전 AI 서비스의 고도화에 기여할 것으로 기대된다.",
+      "threeLineSummary": [
+        "크라우드웍스, AI 가전 데이터 플랫폼 구축 정부 과제 낙찰",
+        "가전 특화 고품질 데이터 수집 및 학습 체계 마련",
+        "제조·가전 산업의 AI 실증 및 생태계 확장 지원"
+      ],
+      "whyItMatters": "국내 가전 산업이 AI를 접목하여 스마트 홈 및 피지컬 AI 영역에서 경쟁력을 확보하는 데 중요한 데이터 기반이 됩니다.",
+      "verificationNote": "AI타임스 보도 기반, 공식 발표 연계 과제",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218546",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-17T12:44:37Z",
+      "discoveredAt": "2026-12-17T04:18:07Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "1000명-ai로-공격자보다-국내-먼저-보안",
+      "tier": "B",
+      "magnitude": 6.8,
+      "category": "industry_policy",
+      "koreanTitle": "오픈AI, 국내 보안 인재 1000명 양성 및 AI 보안 전략 발표",
+      "originalTitle": "오픈AI \"AI로 공격자보다 먼저 취약점 찾아야\"…국내 보안 인재 1000명 양성",
+      "oneLineImpact": "AI를 활용한 선제적 취약점 탐지 및 국내 보안 인재 1000명 양성 계획 발표",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "국내 양성 프로그램 지원",
+          "detail": "오픈AI의 보안 인재 육성 이니셔티브"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "공격자보다 빠른 취약점 탐지",
+          "detail": "AI 기반 자동 취약점 분석 역량 강화"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "보안 인재 1000명 육성",
+          "detail": "국내 사이버 보안 생태계와의 협력 확대"
+        }
+      ],
+      "comparisonContext": "기존의 수동 취약점 점검 방식에서 벗어나 AI를 활용해 공격자보다 신속하게 보안 취약점을 찾아내는 체계를 구축한다. 국내 보안 인재 1000명을 양성함으로써 국내 AI 보안 역량을 한 단계 끌어올리는 계기가 될 것으로 기대된다. 다만 구체적인 커리큘럼과 실행 일정 등은 지속적인 검증이 필요하다.",
+      "threeLineSummary": [
+        "오픈AI, AI를 통한 선제적 취약점 탐지 중요성 강조",
+        "국내 사이버 보안 인재 1000명 양성 계획 추진",
+        "공격자보다 빠른 방어 체계 구축 목표"
+      ],
+      "whyItMatters": "국내 개발자와 보안 전문가들에게 AI 기반의 최신 보안 공방 트렌드를 익히고 실무 역량을 강화할 수 있는 기회를 제공합니다.",
+      "verificationNote": "AI타임스 보도 출처, 단일 미확인 뉴스이나 정책 발표 성격임",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218543",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-17T12:40:33Z",
+      "discoveredAt": "2026-12-17T04:18:07Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
     {
       "id": "과정-래블업-생산-스위트-지원-출시...",
       "tier": "B",
