@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T23:47:55Z",
-  "sourceCount": 18,
+  "updatedAt": "2026-12-17T00:17:58Z",
+  "sourceCount": 17,
   "model": "gemini-flash-lite-latest",
   "warning": null,
   "events": [
@@ -101,6 +101,54 @@
       ],
       "publishedAt": "2026-12-17T05:48:04Z",
       "discoveredAt": "2026-12-16T21:18:02Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "claude-don-goddamn-output-want",
+      "tier": "B",
+      "magnitude": 6.8,
+      "category": "industry_policy",
+      "koreanTitle": "무분별한 Claude 답변 남발에 개발 생태계 피로감 호소",
+      "originalTitle": "I don't want your goddamn Claude output",
+      "oneLineImpact": "Slack 등에 Claude 답변을 자동 연동해 소통하는 문화가 확산되면서 조직 내 소통 단절과 피로감 유발",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "해당 없음",
+          "detail": "API 및 플랫폼 이용 요금 변동 없음"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "대화형 에이전트 자동 응답",
+          "detail": "Slack 봇 등 연동을 통한 실시간 답변 생성"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "동료 간 직접 대화 감소",
+          "detail": "질문 시 인간 대신 Claude 출력을 들이밀어 소통 저하"
+        }
+      ],
+      "comparisonContext": "Hacker News에서 260점 이상을 기록하며 큰 공감을 얻은 이슈로, LLM 성능 향상에 따라 직장 내에서 직접 소통 대신 Claude 등 AI 출력을 강요하거나 자동 응답 봇을 남용하는 현상이 도마에 올랐다. 비영어권 사용자에게는 긍정적이라는 의견도 있으나, 상대방에 대한 존중 부족과 업무적 피로감을 가중시킨다는 비판이 주를 이룬다.",
+      "threeLineSummary": [
+        "Slack 등 업무 툴에 Claude 자동 응답 연동 확산",
+        "직접 소통 대신 AI 출력을 떠넘기는 행태로 조직 내 피로감 증가",
+        "비영어권 사용자에게는 유용하다는 반론도 존재"
+      ],
+      "whyItMatters": "고성능 LLM의 보급이 실제 업무 환경의 인간 소통 방식에 어떤 부정적 부작용과 반발을 불러일으키는지 보여주는 대표적 개발 문화 단면입니다.",
+      "verificationNote": "Hacker News 커뮤니티 토론 및 실사용자 반응 기반 교차 검증",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50927814",
+          "authority": "community_spike"
+        }
+      ],
+      "publishedAt": "2026-12-16T23:28:40Z",
+      "discoveredAt": "2026-12-17T00:17:56Z",
       "isRead": false,
       "isHidden": false,
       "isSimulated": false,
