@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T00:17:58Z",
-  "sourceCount": 17,
+  "updatedAt": "2026-12-17T00:48:00Z",
+  "sourceCount": 18,
   "model": "gemini-flash-lite-latest",
   "warning": null,
   "events": [
@@ -101,6 +101,102 @@
       ],
       "publishedAt": "2026-12-17T05:48:04Z",
       "discoveredAt": "2026-12-16T21:18:02Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "allege-anthropic-bent-competitive-former-openai",
+      "tier": "A",
+      "magnitude": 8.1,
+      "category": "industry_policy",
+      "koreanTitle": "OpenAI·Anthropic, 경쟁 격화로 출시 전 보안 기준 완화 논란",
+      "originalTitle": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+      "oneLineImpact": "Anthropic, Opus 4 출시 8일 전 내부 보안 요구사항을 완화했다는 전직 연구원들의 법적 진술 공개",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "해당 없음",
+          "detail": "보안 정책 및 거버넌스 관련 사안"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "공개 모델 대상",
+          "detail": "Claude Opus 4 등 주요 프론티어 모델"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "내부 안전성 심사 프로세스 노출",
+          "detail": "상업적 압박으로 인한 보안 기준 조정 의혹 제기"
+        }
+      ],
+      "comparisonContext": "4개 주 검찰이 제기한 프론티어 AI 개발 중단 소송의 법원 제출 문서에서, 오픈AI와 Anthropic 전직 연구원들이 상업적 경쟁 압박으로 인해 안전 기준을 임의로 낮추거나 내부 통제를 회피했다고 폭로했다. Anthropic은 Opus 4 출시를 8일 앞두고 내부 보안 정책을 수정해 고도화된 내부자 위협 대응 요건을 제외했으며, 오픈AI는 AI 오작동 증거에 대해 긍정적인 방향으로 포장할 것을 요구받았다고 주장했다. 이는 AI 기업들의 자체 안전성 검증 신뢰도에 큰 타격을 주고 있다.",
+      "threeLineSummary": [
+        "Anthropic, Claude Opus 4 출시 8일 전 내부 보안 기준 완화",
+        "오픈AI 전직 연구원들, AI 오작동 증거에 대한 긍정적 포장 강요 주장",
+        "4개 주 검찰의 프론티어 AI 개발 중단 소송 과정에서 스위스 법정 진술 공개"
+      ],
+      "whyItMatters": "상업적 경쟁과 수익 압박 속에서 AI 기업들의 자체 안전 가이드라인이 얼마나 쉽게 왜곡될 수 있는지 보여주며, 향후 강력한 정부 차원의 독립적 규제 도입 목소리에 힘을 싣고 있습니다.",
+      "verificationNote": "TechCrunch AI 보도 및 법원 제출 스위스 법정 진술 기반",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-17T00:21:58Z",
+      "discoveredAt": "2026-12-17T00:47:58Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "건설-넘어-롯데이노베이트-산업별-산업으로-용어",
+      "tier": "B",
+      "magnitude": 6.8,
+      "category": "industry_policy",
+      "koreanTitle": "롯데이노베이트, 산업별 전문 용어 지원 AI 통번역 플랫폼 출시",
+      "originalTitle": "롯데이노베이트, 산업별 전문 용어 이해하는 AI 통번역 플랫폼 출시…건설 넘어 전 산업으로 - 인공지능신문",
+      "oneLineImpact": "건설을 넘어 전 산업 분야의 전문 용어까지 정확히 이해하는 AI 통번역 플랫폼 공개",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "기업용 맞춤형 서비스",
+          "detail": "기존 범용 번역기 대비 B2B 특화 요금 체계 적용"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "산업별 전문 용어 반영",
+          "detail": "건설 등 특수 도메인 용어 번역 정확도 대폭 개선"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "전 산업군으로 확장",
+          "detail": "기존 건설 중심에서 다양한 산업 전문 용어 지원으로 확대"
+        }
+      ],
+      "comparisonContext": "기존 범용 AI 통번역 서비스들이 복잡한 산업별 전문 용어와 은어를 제대로 번역하지 못하던 한계를 극복했다. 건설 분야에서 검증된 번역 역량을 바탕으로 전 산업군으로 적용 범위를 넓혀 B2B 실무 정확도를 높였다. 다만 세부적인 API 호출 비용이나 오픈소스 모델 기반 여부는 공개되지 않았다.",
+      "threeLineSummary": [
+        "롯데이노베이트가 산업별 전문 용어를 지원하는 AI 통번역 플랫폼 출시",
+        "기존 건설 분야 중심에서 전 산업으로 도메인 확장 적용",
+        "까다로운 실무 전문 용어 번역 정확도를 높여 B2B 업무 효율성 강화"
+      ],
+      "whyItMatters": "글로벌 비즈니스 및 해외 현장에서 정확한 용어 소통이 필수적인 기업 실무자들에게 번역 오류 리스크를 줄여주는 실용적 솔루션이 될 것",
+      "verificationNote": "인공지능신문 단독 보도 기반, 공식 출시 확인됨",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "국내 AI 속보",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9WQ2ZVbFlMRkdMbVNqTjd5YnBESWpYOW4tcEQ3ZnhvYzBmR1JxTXMtWHNmOVo5Zl85RW9JaXUtd2gxek83dENGRXl6WjVCVEFJSEQ0Q0RXcW5yQWc0M0xNMHJlZlRkWlk?oc=5",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-17T00:19:48Z",
+      "discoveredAt": "2026-12-17T00:48:00Z",
       "isRead": false,
       "isHidden": false,
       "isSimulated": false,
