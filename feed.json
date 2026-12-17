@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T10:20:08Z",
+  "updatedAt": "2026-12-17T10:48:06Z",
   "sourceCount": 17,
   "model": "gemini-flash-lite-latest",
   "warning": null,
@@ -7155,6 +7155,54 @@
       ],
       "publishedAt": "2026-12-04T18:56:54Z",
       "discoveredAt": "2026-12-17T07:48:00Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "api-gemini-instructions-mid-conversation",
+      "tier": "B",
+      "magnitude": 7.0,
+      "category": "dev_open_source",
+      "koreanTitle": "제미나이 API, 대화 중간 시스템 지시어 지원 추가",
+      "originalTitle": "Introducing mid-conversation instructions in the Gemini API",
+      "oneLineImpact": "API 호출 도중 실시간으로 시스템 지시어를 수정·반영 가능",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "기존 API 가격 유지",
+          "detail": "추가 과금 없이 제미나이 API 개발자 전용 기능으로 제공"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "컨텍스트 유지력 향상",
+          "detail": "대화를 초기화하지 않고 중간에 프롬프트 규칙 실시간 변경"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "대화 제어 유연성 극대화",
+          "detail": "멀티턴 세션 도중 프롬프트 오버라이드 및 규칙 주입 가능"
+        }
+      ],
+      "comparisonContext": "기존에는 대화 세션이 시작되면 시스템 프롬프트를 바꾸기 위해 세션을 새로 생성해야 했으나, 이번 업데이트로 대화 중간에도 지시어(Mid-conversation system instructions)를 동적으로 변경할 수 있게 되었습니다. 에이전트 개발 시 복잡한 대화 흐름 제어가 훨씬 수월해집니다.",
+      "threeLineSummary": [
+        "제미나이 API에 대화 중간 시스템 지시어 적용 기능 도입",
+        "세션 재시작 없이 실시간으로 모델의 제어 규칙과 페르소나 수정 가능",
+        "복잡한 멀티턴 에이전트 애플리케이션 개발 효율성 대폭 향상"
+      ],
+      "whyItMatters": "개발자들이 대화형 에이전트를 구축할 때 유연한 상태 관리와 실시간 프롬프트 조율이 가능해져 사용자 경험을 크게 개선할 수 있습니다.",
+      "verificationNote": "Google AI 공식 개발자 블로그 업데이트 공지 확인.",
+      "hasOfficialSource": true,
+      "sources": [
+        {
+          "name": "Google AI",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+          "authority": "official_lab"
+        }
+      ],
+      "publishedAt": "2026-12-03T18:00:00Z",
+      "discoveredAt": "2026-12-17T10:48:04Z",
       "isRead": false,
       "isHidden": false,
       "isSimulated": false,
