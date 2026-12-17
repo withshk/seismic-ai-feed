@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T12:51:53Z",
+  "updatedAt": "2026-12-17T13:18:10Z",
   "sourceCount": 18,
   "model": "gemini-flash-lite-latest",
   "warning": null,
@@ -932,6 +932,54 @@
       ],
       "publishedAt": "2026-12-17T07:00:00Z",
       "discoveredAt": "2026-12-16T22:18:01Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "jtbc-굴종하는-권력에-논란-모두의ai-못해",
+      "tier": "B",
+      "magnitude": 6.8,
+      "category": "industry_policy",
+      "koreanTitle": "오세훈 시장, '모두의AI' 정치 편향 논란 비판",
+      "originalTitle": "오세훈 \"권력에 굴종하는 AI 용납 못해\"…‘정치 편향 논란’ 모두의AI 비판 - JTBC",
+      "oneLineImpact": "정부 주도 '모두의AI' 모델의 정치적 중립성 및 편향성 문제 정식 제기",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "공공 재정 투입 국산 AI",
+          "detail": "국가 예산이 투입된 공공 AI 인프라 사업"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "정치적 가치 판단 영역",
+          "detail": "기술적 벤치마크 외에 사상적·정치적 잣대 검증 단계"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "공공 AI 편향성 논란 부각",
+          "detail": "권력 굴종 여부 등 공공 AI의 중립성 가이드라인 요구 증대"
+        }
+      ],
+      "comparisonContext": "기존 글로벌 상용 LLM들이 가진 가치관 논란과 유사하게, 국내 공공 주도 AI 모델인 '모두의AI' 역시 정치적 편향성 시비에 휘말렸다. 오세훈 서울시장이 공개적으로 문제를 제기함에 따라 향후 국산 공공 AI의 데이터 필터링 및 가치관 정렬(Alignment) 기준 마련에 큰 파장이 예상된다. 기술적 성능뿐만 아니라 윤리적 검증 절차가 강화될 전망이다.",
+      "threeLineSummary": [
+        "오세훈 서울시장이 '모두의AI'의 정치 편향 논란을 공개적으로 비판함.",
+        "권력에 굴종하는 AI를 용납할 수 없다는 입장을 표명하며 공공 AI의 중립성 강조.",
+        "향후 국산 공공 AI 모델의 데이터 정제 및 가치관 정렬 기준에 큰 영향 미칠 전망."
+      ],
+      "whyItMatters": "국가 및 지자체 차원에서 도입하는 공공 AI 서비스의 정치적 중립성과 윤리적 검증 기준이 사회적 화두로 떠올랐음을 보여주는 사건입니다.",
+      "verificationNote": "JTBC 보도 및 국내 주요 언론 속보 기반 교차 검증",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "국내 AI 속보",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0ycWl1QTIyTy1uTDlOVEJIY0NfNVpRZXlpWF8zLVdVT3B1cHFaZlNNeWcyQnNQZVdkMElTakpEcExIUlYtUlJ1SXNHRHFjNGRZLXNhYg?oc=5",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-17T06:51:00Z",
+      "discoveredAt": "2026-12-17T13:18:10Z",
       "isRead": false,
       "isHidden": false,
       "isSimulated": false,
