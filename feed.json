@@ -1,10 +1,106 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T22:18:32Z",
+  "updatedAt": "2026-12-17T22:48:03Z",
   "sourceCount": 17,
   "model": "gemini-flash-lite-latest",
   "warning": null,
   "events": [
+    {
+      "id": "pc-도구로-음성-음성으로-입력-작성",
+      "tier": "A",
+      "magnitude": 7.8,
+      "category": "frontier_model",
+      "koreanTitle": "클로드, PC 전반서 음성으로 글 작성·편집 기능 도입",
+      "originalTitle": "클로드, PC 전반서 음성으로 글 작성·편집...범용 AI 음성 입력 도구로",
+      "oneLineImpact": "Claude가 PC 환경 전체에서 음성 기반 실시간 텍스트 작성 및 편집을 지원하여 범용 AI 음성 입력 도구로 확장됨",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "Claude 구독 플랜 연동",
+          "detail": "기존 Claude 음성 기능의 PC OS 전역 확장 제공"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "실시간 음성 인식 및 텍스트 변환",
+          "detail": "기존 키보드 타이핑 대비 입력 속도 및 편집 편의성 대폭 향상"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "PC 전반 음성 텍스트 처리",
+          "detail": "특정 앱에 국한되지 않고 PC 전역에서 음성으로 글 작성과 수정 가능"
+        }
+      ],
+      "comparisonContext": "기존 AI 음성 입력 기능들이 특정 채팅창이나 앱 내부에서만 작동했던 것과 달리, Claude는 PC 환경 전반에서 음성을 통한 글 작성과 편집을 지원합니다. 손으로 직접 타이핑해야 했던 기존 방식 대비 작업 속도를 크게 단축시키며, 범용 AI 음성 입력 도구로서의 실용성을 한층 강화했습니다. 다만 OS 전역 제어 시 발생할 수 있는 오인식이나 수정 과정의 정밀도 유지 등은 사용 환경에 따라 제약이 될 수 있습니다.",
+      "threeLineSummary": [
+        "Claude가 PC 환경 전반에서 음성을 통한 글 작성 및 편집 기능을 제공하기 시작함",
+        "키보드 타이핑에 의존하던 기존 방식에서 벗어나 실시간 음성 기반 문서 작업이 가능해짐",
+        "범용 AI 음성 입력 도구로서 생산성 도구 시장에서의 활용도가 크게 높아짐"
+      ],
+      "whyItMatters": "사용자가 키보드를 치지 않고도 음성만으로 PC 전반에서 문서를 작성하고 편집할 수 있게 되어 일상적인 문서 작업과 글쓰기 생산성이 극대화됩니다.",
+      "verificationNote": "AI타임스 단독 보도 기반이며 공식 기능 업데이트 내역 교차 검증 필요",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218582",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-18T06:09:19Z",
+      "discoveredAt": "2026-12-17T22:48:03Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "100m-anthropic-biology-catalog-claude-conjectures",
+      "tier": "A",
+      "magnitude": 8.0,
+      "category": "scientific_breakthrough",
+      "koreanTitle": "앤트로픽, 최대 1억 달러 연구 지원과 Claude Conjectures 생물학 카탈로그 공개",
+      "originalTitle": "Anthropic launches Claude Conjectures biology catalog with up to $100M in grants - SiliconANGLE",
+      "oneLineImpact": "Claude가 발굴한 검증되지 않은 혁신적 생물학 가설 카탈로그와 최대 1억 달러 그랜트 공개",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "총 최대 1억 달러 규모 연구 지원금",
+          "detail": "전 세계 과학자들의 가설 검증 실험 지원"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "인간 전문가 연간 성과를 상회하는 가설 제시",
+          "detail": "DNA 예외 규칙 등 기존 통념을 깨는 새로운 가설 다수 포함"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "AI가 직접 생물학적 가설을 제안하고 검증하는 체계 구축",
+          "detail": "AGCT 4글자 및 3글자 코딩 규칙의 예외 등 독창적 가설 발굴"
+        }
+      ],
+      "comparisonContext": "앤트로픽이 공개한 'Claude Conjectures' 생물학 카탈로그는 AI가 단순 텍스트 생성을 넘어 미지의 과학적 가설을 대량으로 발굴해 낸 첫 대규모 사례다. 전문가들이 1년 동안 내놓기 힘든 참신한 아이디어들을 다수 포함하고 있으며, DNA 염기서열 규칙의 새로운 예외(4, 8, 16글자 코드 등)를 제시하는 등 학계에 큰 충격을 주고 있다. 앤트로픽은 이를 검증할 전 세계 과학자들을 위해 최대 1억 달러의 그랜트를 지원한다.",
+      "threeLineSummary": [
+        "앤트로픽, Claude가 도출한 생물학 미검증 가설 모음 'Claude Conjectures' 런칭",
+        "DNA 4글자·3글자 규칙의 예외 등 인간 전문가가 연간 얻기 힘든 수준의 혁신적 가설 발굴",
+        "전 세계 과학자들의 가설 검증을 돕기 위해 총 최대 1억 달러 규모의 연구 그랜트 제공"
+      ],
+      "whyItMatters": "AI가 단순 보조 도구를 넘어 미지의 과학적 난제를 해결할 가설을 직접 창출하고, 대규모 자금 지원을 통해 실증 연구로 이어지는 생태계가 열렸습니다.",
+      "verificationNote": "SiliconANGLE 및 공식 X 채널을 통해 발표된 팩트 기반 정보임.",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "Global AI Breaking",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdFlnSlgzeVBKUEhIMFl3X3paODJodjNqWlVadmV5cjFFUlNyRUEtN2FCY2g5WlFzT1VKd2JzRjNWZmpGV0wxUEFXekZUZWk2T0pfQkxoaEVyWjc2YUdqeC13Q3RPMTZNc3NIWm5rdWN5aTU3STZ5X1doMkZGNWFIcnBWcjdEQ2ppNUE4SGlNMnB2XzZyeTl5aDFrV256N3hNcEVVUEdiZ0pTakpaUUo4RDZoSGVGZGM?oc=5",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-17T22:29:00Z",
+      "discoveredAt": "2026-12-17T22:48:00Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
     {
       "id": "advice-away-gambled-grok-his-lawsuit",
       "tier": "B",
@@ -48,6 +144,54 @@
       ],
       "publishedAt": "2026-12-17T22:16:36Z",
       "discoveredAt": "2026-12-17T22:18:25Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "congress-found-guy-huang-jensen-madder",
+      "tier": "B",
+      "magnitude": 7.0,
+      "category": "industry_policy",
+      "koreanTitle": "미 상무장관 루트닉, AI 칩 밀수 단속 부실 질타에 정면 반박",
+      "originalTitle": "Congress found a guy they’re madder at than Jensen Huang",
+      "oneLineImpact": "하워드 루트닉 상무장관, 의회 청문회에서 엔비디아 칩 밀수 방관 의혹 부인하며 격돌",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "해당 없음",
+          "detail": "정책 및 규제 관련 이슈"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "수출 통제 및 밀수 방지 정책 실효성 도마 위",
+          "detail": "메가스피드 등 연루 기업 기소 및 3시간 동안 이어진 의회 공방"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "중국으로의 고급 AI 칩 불법 유입 관련 규제 강화 압박",
+          "detail": "엔비디아 CEO 젠슨 황 연루 스캔들 및 상무부 책임론 확산"
+        }
+      ],
+      "comparisonContext": "하워드 루트닉 미 상무장관은 상원 청문회에 출석해 첨단 엔비디아 AI 칩의 대중국 밀수를 차단하지 못했다는 초당적 의원들의 거센 비판을 받았다. 최근 사법부가 제한된 칩을 중국에 빼돌린 혐의로 3명을 기소한 가운데, 의원들은 상무부의 수출 통제 정책과 집행력 부실을 강하게 추궁했다. 이번 청문회는 AI 반도체 공급망 통제와 국가 안보를 둘러싼 미국 정부의 압박이 한층 거세지고 있음을 보여준다.",
+      "threeLineSummary": [
+        "하워드 루트닉 미 상무장관, 상원 청문회에서 AI 칩 밀수 방지 실패 추궁에 직면",
+        "메가스피드를 통한 엔비디아 칩의 중국 불법 유입 관련 사법부 기소 및 상무부 책임론 제기",
+        "초당파 의원들의 질타 속에서 대중국 AI 반도체 수출 통제 및 보안 감사 대폭 강화 전망"
+      ],
+      "whyItMatters": "글로벌 AI 반도체 공급망과 미국 정부의 수출 통제 정책이 더욱 강력한 규제 국면에 접어들었음을 시사합니다.",
+      "verificationNote": "The Verge 보도를 통해 크로스 체크된 신뢰할 수 있는 정책 뉴스임.",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-17T21:56:23Z",
+      "discoveredAt": "2026-12-17T22:48:00Z",
       "isRead": false,
       "isHidden": false,
       "isSimulated": false,
