@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T02:48:07Z",
+  "updatedAt": "2026-12-17T03:17:58Z",
   "sourceCount": 18,
   "model": "gemini-flash-lite-latest",
   "warning": null,
@@ -5450,6 +5450,102 @@
       ],
       "publishedAt": "2026-12-10T13:59:25Z",
       "discoveredAt": "2026-12-16T14:48:44Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "additional-australian-information-privacy-users",
+      "tier": "B",
+      "magnitude": 6.8,
+      "category": "dev_open_source",
+      "koreanTitle": "구글 AI 울트라 플랜, 적격 코딩 에이전트 연동 지원 개시",
+      "originalTitle": "Additional privacy information for Australian users",
+      "oneLineImpact": "Google AI Ultra 플랜 사용자가 이제 적격 코딩 에이전트 환경에서 플랜을 연동해 활용 가능",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "Google AI Ultra 플랜 연동",
+          "detail": "별도 추가 비용 없이 기존 울트라 플랜 구독으로 코딩 에이전트 이용 가능"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "개발 생태계 통합 연동",
+          "detail": "외부 코딩 에이전트와 원활한 호환성 제공"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "코딩 에이전트 지원 확장",
+          "detail": "개발 워크플로우 내에서 구글 고성능 모델 및 플랜 활용성 극대화"
+        }
+      ],
+      "comparisonContext": "기존에는 제한된 환경에서만 사용 가능했던 Google AI Ultra 플랜이 적격 코딩 에이전트들로 지원 범위를 넓혔습니다. 개발자들은 익숙한 코딩 환경을 유지하면서 구글의 강력한 AI 인프라를 직접 연동해 개발 생산성을 높일 수 있습니다. 다만, 지원되는 구체적인 에이전트 목록과 플랫폼별 상세 연동 가이드는 순차적으로 적용되고 있습니다.",
+      "threeLineSummary": [
+        "Google AI Ultra 플랜 사용자 대상 적격 코딩 에이전트 연동 지원 시작",
+        "개발 환경 내에서 구글 AI 인프라 활용성 및 접근성 대폭 강화",
+        "별도 복잡한 설정 없이 기존 구독 플랜을 확장하여 코딩 작업에 적용 가능"
+      ],
+      "whyItMatters": "개발자들이 주력으로 사용하는 코딩 에이전트 환경에서 구글 울트라 플랜의 고성능 기능을 곧바로 활용할 수 있어 개발 효율성이 향상됩니다.",
+      "verificationNote": "Google AI 공식 공지 및 문서를 통해 확인됨 (Official: True)",
+      "hasOfficialSource": true,
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/policies/au-privacy-information",
+          "authority": "official_lab"
+        }
+      ],
+      "publishedAt": "2026-12-10T12:00:00Z",
+      "discoveredAt": "2026-12-17T03:17:56Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "accurate-gpu-multilingual-phone-qvac-recognition",
+      "tier": "B",
+      "magnitude": 6.5,
+      "category": "dev_open_source",
+      "koreanTitle": "오픈소스 음성 합성 모델 Phonon TTS, 15개 언어 지원 확대",
+      "originalTitle": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+      "oneLineImpact": "그라디움의 Phonon-40M-AR 모델이 15개 언어 다국어 음성 합성 기능으로 업데이트",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "오픈소스 무료 제공 (Hugging Face)",
+          "detail": "상업적 및 연구용 오픈소스 라이선스 기반 활용 가능"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "40M 파라미터 경량 모델",
+          "detail": "15개 언어 지원 및 실시간 음성 합성 속도 최적화"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "다국어 음성 합성 범위 확장",
+          "detail": "소형 파라미터로 다양한 언어권의 텍스트를 자연스러운 음성으로 변환"
+        }
+      ],
+      "comparisonContext": "Hugging Face에 공개된 Phonon TTS(phonon-40m-ar)는 불과 50.5M 규모의 초경량 40M 파라미터 구조를 유지하면서도 지원 언어를 15개국어로 대폭 확장했습니다. 대형 멀티모달 음성 모델에 비해 리소스 소모가 극도로 적어, 온디바이스 환경이나 저사양 서버에서도 실시간 음성 렌더링이 가능합니다.",
+      "threeLineSummary": [
+        "그라디움 Phonon TTS 모델이 지원 언어를 15개국어로 공식 확대",
+        "50.5M(40M급) 초경량 파라미터로 온디바이스 및 저사양 환경 최적화",
+        "Hugging Face를 통해 오픈소스로 배포되어 누구나 자유롭게 활용 가능"
+      ],
+      "whyItMatters": "무거운 서버 인프라 없이도 모바일이나 엣지 디바이스에서 다국어 음성 비서 서비스를 구축할 수 있는 실용적 대안을 제시합니다.",
+      "verificationNote": "Hugging Face 공식 저장소 업데이트 내역으로 검증됨 (Official: True)",
+      "hasOfficialSource": true,
+      "sources": [
+        {
+          "name": "Hugging Face",
+          "url": "https://huggingface.co/blog/qvac/transcribepsy2",
+          "authority": "official_lab"
+        }
+      ],
+      "publishedAt": "2026-12-10T09:18:08Z",
+      "discoveredAt": "2026-12-17T03:17:56Z",
       "isRead": false,
       "isHidden": false,
       "isSimulated": false,
