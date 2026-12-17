@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T23:18:05Z",
+  "updatedAt": "2026-12-17T23:48:04Z",
   "sourceCount": 18,
   "model": "gemini-flash-lite-latest",
   "warning": null,
@@ -48,6 +48,54 @@
       ],
       "publishedAt": "2026-12-18T06:09:19Z",
       "discoveredAt": "2026-12-17T22:48:03Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "3.5-agents-decision-fine-tuning-handoff-nemotron",
+      "tier": "B",
+      "magnitude": 6.8,
+      "category": "dev_open_source",
+      "koreanTitle": "Hugging Face, NVIDIA Nemotron 3.5 Decision 8B 공개",
+      "originalTitle": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+      "oneLineImpact": "에이전트 모델 핸드오프를 위한 8B 파라미터 기반 오픈소스 모델 등록",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "오픈소스 무료 제공",
+          "detail": "Hugging Face 플랫폼 통해 즉시 다운로드 가능"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "8B 파라미터 (BF16)",
+          "detail": "에이전트 의사결정 및 작업 분배 최적화 설계"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "모델 간 핸드오프 지원",
+          "detail": "복잡한 에이전트 파이프라인에서 효율적 라우팅 수행"
+        }
+      ],
+      "comparisonContext": "NVIDIA의 Nemotron 라인업 중 의사결정(Decision) 특화 모델로, 에이전트 시스템에서 적절한 서브 모델로 작업을 넘겨주는 라우팅 역할을 수행한다. 대형 프론티어 모델 대비 가벼운 8B 규모로 구성되어 추론 비용을 대폭 절감할 수 있다.",
+      "threeLineSummary": [
+        "Hugging Face를 통해 NVIDIA Nemotron 3.5 Decision 8B 모델 공개",
+        "에이전트 아키텍처에서 모델 간 핸드오프 및 작업 분배를 담당",
+        "BF16 정밀도로 제공되며 개발 생태계에서 자유로운 파인튜닝 지원"
+      ],
+      "whyItMatters": "멀티 에이전트 시스템을 구축할 때 거대 모델 호출을 줄이고 비용 효율적인 라우팅을 구현할 수 있는 실용적 선택지가 늘어났습니다.",
+      "verificationNote": "Hugging Face 공식 플랫폼 등록 확인 (Official: True)",
+      "hasOfficialSource": true,
+      "sources": [
+        {
+          "name": "Hugging Face",
+          "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+          "authority": "official_lab"
+        }
+      ],
+      "publishedAt": "2026-12-17T22:51:03Z",
+      "discoveredAt": "2026-12-17T23:47:59Z",
       "isRead": false,
       "isHidden": false,
       "isSimulated": false,
@@ -152,7 +200,7 @@
     {
       "id": "공개-디지털투데이-립싱크-모델-온디바이스-이스트소프트",
       "tier": "B",
-      "magnitude": 6.5,
+      "magnitude": 6.7,
       "category": "frontier_model",
       "koreanTitle": "이스트소프트, 온디바이스 AI 립싱크 모델 공개",
       "originalTitle": "이스트소프트, 온디바이스 AI 립싱크 모델 공개 - 디지털투데이",
@@ -9807,54 +9855,6 @@
       ],
       "publishedAt": "2026-12-05T00:00:00Z",
       "discoveredAt": "2026-12-17T07:17:58Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "ads-context-extended-history-long-memory",
-      "tier": "B",
-      "magnitude": 7.2,
-      "category": "frontier_model",
-      "koreanTitle": "메타, 광고 추천 모델에 장기 기억 탐색(Long Memory Search) 도입",
-      "originalTitle": "Meta Long Memory Search Modeling: How Meta Is Scaling Extended History Context for Ads Recommendation Modeling",
-      "oneLineImpact": "페이스북 피드 및 릴스 광고 추천에서 CTR 1% 및 전환율 1.2% 향상 달성",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "시스템 내부 프로덕션 적용",
-          "detail": "선형 역사 스케일링 대비 5~10배 향상된 연산 효율성 확보"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "CTR 1% 및 전환율 1.2% 상승",
-          "detail": "기존 LastN 방식 대비 계절성 쇼핑 습관 등 장기 선호도 반영"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "대형 언어 모델의 RAG 기술을 광고 추천 시스템에 최초 응용",
-          "detail": "사용자 참여 이력을 인덱싱된 문서 세트로 취급하여 장기 컨텍스트 활용"
-        }
-      ],
-      "comparisonContext": "메타는 기존의 단기 이력 필터링 방식(LastN)의 한계를 극복하기 위해 LLM의 RAG(검색 증강 생성) 기술을 광고 추천에 도입했습니다. 사용자 참여 이력을 장기 인덱싱 문서로 처리함으로써 연산 효율성을 5~10배 높이면서도, 페이스북 피드와 릴스에서 각각 클릭률(CTR) 1%와 전환율 1.2폭의 상승을 기록했습니다.",
-      "threeLineSummary": [
-        "메타, LLM의 RAG 기술을 광고 추천 모델에 접목한 'Long Memory Search' 공개",
-        "기존 LastN 방식의 한계를 극복하고 계절성 쇼핑 습관 등 장기 선호도 학습",
-        "컴퓨팅 효율성 5~10배 개선과 동시에 CTR 1% 및 전환율 1.2% 향상 입증"
-      ],
-      "whyItMatters": "단순 대화형 모델을 넘어 대규모 광고 및 추천 시스템 인프라 전반에 대형 언어 모델의 컨텍스트 확장 기술이 실질적인 비즈니스 지표 개선으로 이어지고 있음을 보여줍니다.",
-      "verificationNote": "Meta AI 공식 엔지니어링 블로그 발표 기반",
-      "hasOfficialSource": true,
-      "sources": [
-        {
-          "name": "Meta AI",
-          "url": "https://engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search/",
-          "authority": "official_lab"
-        }
-      ],
-      "publishedAt": "2026-12-04T18:56:54Z",
-      "discoveredAt": "2026-12-17T07:48:00Z",
       "isRead": false,
       "isHidden": false,
       "isSimulated": false,
