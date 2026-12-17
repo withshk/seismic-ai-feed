@@ -1,10 +1,58 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T17:18:04Z",
-  "sourceCount": 18,
+  "updatedAt": "2026-12-17T17:48:14Z",
+  "sourceCount": 17,
   "model": "gemini-flash-lite-latest",
   "warning": null,
   "events": [
+    {
+      "id": "global-post-election-report",
+      "tier": "A",
+      "magnitude": 8.2,
+      "category": "frontier_model",
+      "koreanTitle": "딥시크 V4.1 플래시, 탑 10 진입하며 제미나이·GPT 추월",
+      "originalTitle": "Global post-election report",
+      "oneLineImpact": "DeepSeek V4.1-Flash-1214가 2개월 만에 #12에서 #4위로 급상승하며 제미나이와 GPT 위협",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "경쟁 모델 대비 약 1/15 비용",
+          "detail": "초가성비 고성능 오픈 모델로 압도적인 경제성 제공"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "상위권 랭크 #4위 달성",
+          "detail": "Gemini 4 Argon 및 GPT-6 Astra를 상회하는 평가 점수 기록"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "오픈 모델의 성능 한계 돌파",
+          "detail": "상위 10개 프론티어 모델 중 유일한 오픈 모델로 자리매김"
+        }
+      ],
+      "comparisonContext": "DeepSeek V4.1-Flash-1214는 출시 두 달 만에 평가 순위가 12위에서 4위로 급등하며 거대 프론티어 폐쇄형 모델들과 어깨를 나란히 하고 있습니다. 특히 Gemini 4 Argon 및 GPT-6 Astra 같은 최고급 모델보다 우수한 순위를 기록하면서도 비용은 약 1/15 수준에 불과해 오픈 모델 생태계의 판도를 흔들고 있습니다.",
+      "threeLineSummary": [
+        "DeepSeek V4.1-Flash-1214 모델이 주요 평가 플랫폼에서 2개월 만에 12위에서 4위로 급상승함",
+        "Gemini 4 Argon과 GPT-6 Astra 등 주요 프론티어 모델을 상회하는 성능을 기록함",
+        "상위 10개 모델 중 유일한 오픈 모델이면서 비용은 경쟁사의 1/15 수준으로 효율성 극대화"
+      ],
+      "whyItMatters": "오픈 웨이트 모델이 고비용 프론티어 모델과 동등하거나 그 이상의 성능을 가성비 있게 제공할 수 있음을 증명하며 개발자들의 선택 폭을 넓혀줍니다.",
+      "verificationNote": "글로벌 AI 소스 및 X 플랫폼 평가 리포트 기반 (Official: False, Cross-checked)",
+      "hasOfficialSource": true,
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/global-post-election-report",
+          "authority": "official_lab"
+        }
+      ],
+      "publishedAt": "2026-12-17T17:00:00Z",
+      "discoveredAt": "2026-12-17T17:48:05Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
     {
       "id": "1만7000대...전국-cctv-npu-국산-도로-산단",
       "tier": "B",
@@ -1849,6 +1897,59 @@
       ],
       "publishedAt": "2026-12-17T00:02:38Z",
       "discoveredAt": "2026-12-17T05:18:04Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "claude-conjectures",
+      "tier": "S",
+      "magnitude": 9.2,
+      "category": "scientific_breakthrough",
+      "koreanTitle": "앤트로픽, 클로드와 생물학 난제 1만 건 발굴 및 1억 불 지원",
+      "originalTitle": "Introducing Claude Conjectures",
+      "oneLineImpact": "클로드가 공개 유전체 데이터를 분석해 분자생물학 후보 발견 수만 건 도출 및 1억 달러 연구 기금 조성",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "최대 1억 달러 연구 보조금",
+          "detail": "과학자들이 발견을 검증할 수 있도록 대규모 자금 지원 제공"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "수만 건의 후보 발견",
+          "detail": "분자생물학 팀과 클로드 에이전트가 협력하여 공개 유전체 데이터를 분석"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "오픈 카탈로그 공개 및 연구 지원",
+          "detail": "인간 뇌 유전자, 새로운 RNA 스플라이싱 등 검증 가능한 가설 목록 제공"
+        }
+      ],
+      "comparisonContext": "기존의 단순 가설 생성을 넘어, 클로드 에이전트들이 공공 과학 데이터를 직접 대규모로 스캔하여 강력한 증거를 갖춘 수백 개의 구체적 생물학적 가설(Claude Conjectures)을 도출했다는 점에서 차별화됩니다. 8개 염기 유전 코드, 뇌 활성 미발견 유전자 등 실험적 검증만 남은 고품질 연구 대상을 제공합니다. 앤트로픽은 단순 모델 제공자를 넘어 바이오 과학 연구의 핵심 파트너로 진화하고 있습니다.",
+      "threeLineSummary": [
+        "앤트로픽이 클로드와 함께 수만 건의 분자생물학 후보 발견을 도출하고 오픈 카탈로그로 공개함",
+        "8개 염기 유전 코드, 신규 뇌 활성 유전자 등 생물학 패러다임을 바꿀 가설 수백 개 수록",
+        "과학자들이 이를 직접 검증하고 연구할 수 있도록 최대 1억 달러 규모의 그랜트 프로그램을 시작함"
+      ],
+      "whyItMatters": "AI가 단순한 텍스트 생성을 넘어 실제 생명과학 분야의 근본적인 미스터리와 새로운 발견을 가속화하는 실질적인 도구로 자리 잡았음을 보여줍니다.",
+      "verificationNote": "Anthropic 공식 발표 및 글로벌 AI 브레이킹 채널 교차 확인 완료 (Official: True)",
+      "hasOfficialSource": true,
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://www.anthropic.com/conjectures",
+          "authority": "official_lab"
+        },
+        {
+          "name": "Global AI Breaking",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBDQUtFWjJRTmh1ZGNLdDNvRVN3Rnc5dHhsTENUZUV4dFBOYWJkbTlTbGZmdVo1RWxfT3RqbnhMR0d1ZEd0LXIzYXdRcEdJQQ?oc=5",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-17T00:00:00Z",
+      "discoveredAt": "2026-12-17T17:48:05Z",
       "isRead": false,
       "isHidden": false,
       "isSimulated": false,
