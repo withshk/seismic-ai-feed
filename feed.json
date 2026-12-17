@@ -1,10 +1,63 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T02:18:00Z",
-  "sourceCount": 17,
+  "updatedAt": "2026-12-17T02:48:07Z",
+  "sourceCount": 18,
   "model": "gemini-flash-lite-latest",
   "warning": null,
   "events": [
+    {
+      "id": "과정-래블업-생산-스위트-지원-출시...",
+      "tier": "B",
+      "magnitude": 6.8,
+      "category": "industry_policy",
+      "koreanTitle": "래블업, '토큰 팩토리 스위트' 출시",
+      "originalTitle": "래블업, '토큰 팩토리 스위트' 출시...\"토큰 생산·판매 전 과정 지원\"",
+      "oneLineImpact": "AI 모델 토큰 생산부터 판매까지 전 과정을 통합 지원하는 플랫폼 공개",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "기업 맞춤형 통합 패키지",
+          "detail": "토큰 생성 인프라 구축 비용 절감 목표"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "토큰 생산·판매 일원화",
+          "detail": "복잡한 인프라 연동 과정을 단일 플랫폼으로 통합"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "AI 서비스 상용화 가속",
+          "detail": "개발사가 자체 LLM 토큰 비즈니스를 쉽게 운영 가능"
+        }
+      ],
+      "comparisonContext": "기존에는 LLM 서비스 구축을 위해 여러 인프라와 결제 솔루션을 따로 연동해야 했으나, 이번 스위트는 토큰 생성 및 유통 전 과정을 원스톱으로 지원한다. 국내 AI 생태계에서 중소 기업 및 스타트업이 독자적인 토큰 기반 비즈니스 모델을 구축하는 데 실질적인 도움을 줄 것으로 기대된다. 다만 대규모 클러스터 운영에 따른 초기 세팅 비용과 실제 트래픽 처리 성능은 현장에서 검증이 필요하다.",
+      "threeLineSummary": [
+        "래블업이 AI 토큰 생산·판매 전 과정을 지원하는 '토큰 팩토리 스위트'를 출시함",
+        "복잡한 토큰 발행 및 유통 인프라를 통합하여 기업의 AI 비즈니스 진입 장벽을 낮춤",
+        "국내 AI 인프라 생태계의 상용화 및 서비스 다각화에 기여할 것으로 전망됨"
+      ],
+      "whyItMatters": "자체 AI 모델이나 서비스를 운영하려는 기업들이 인프라 구축의 복잡성을 덜고 토큰 이코노미를 쉽게 설계할 수 있게 됩니다.",
+      "verificationNote": "AI타임스 보도를 통해 확인된 국내 AI 인프라 관련 소식임",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218535",
+          "authority": "major_tech_press"
+        },
+        {
+          "name": "국내 AI 속보",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1fcG9CLVFGT1pQejJZZHFNSzJWd184MElaYXpRMzNUbHlOMERyOGVmYjFNMms5b0F3TTNpTEFlaGt1bUtwX0daSkRuckxjdlVTSjNodEJoX2dtQ25lRFhRMXlHTXB3bnho?oc=5",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-17T11:14:12Z",
+      "discoveredAt": "2026-12-17T02:48:07Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
     {
       "id": "60종-ax-공무원이-만든-본격화-전남광주",
       "tier": "B",
@@ -48,6 +101,54 @@
       ],
       "publishedAt": "2026-12-17T11:05:48Z",
       "discoveredAt": "2026-12-17T02:18:00Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "공모-김치-대중교통까지-발효부터-생활-실증과제",
+      "tier": "B",
+      "magnitude": 6.5,
+      "category": "industry_policy",
+      "koreanTitle": "전남광주, 생활 AI 실증과제 공모 추진",
+      "originalTitle": "김치 발효부터 대중교통까지…전남광주, 생활 AI 실증과제 공모",
+      "oneLineImpact": "김치 발효부터 대중교통까지 지역 밀착형 생활 AI 실증 과제 본격 공모",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "지자체 지원 공모 사업",
+          "detail": "지역 현안 해결형 AI 솔루션 도입 예산 투입"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "생활 밀착형 도메인 특화",
+          "detail": "김치 발효 공정 최적화 및 대중교통 효율화 등"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "지역 산업 AI 전환 가속",
+          "detail": "공공 서비스 및 지역 특화 산업에 실전 AI 적용"
+        }
+      ],
+      "comparisonContext": "기존의 범용 AI 도입에서 벗어나 지역 특화 산업(김치 발효 등)과 대중교통 등 실생활 영역에 직접 AI를 적용하는 실증 과제다. 행정 AI 프로그램 도입에 이어 지자체 차원에서 실제 체감할 수 있는 AI 서비스 발굴에 적극 나서는 모양새다. 구체적인 예산 규모와 선정 기업에 따라 실질적인 성과가 갈릴 것으로 보인다.",
+      "threeLineSummary": [
+        "전남광주가 김치 발효 및 대중교통 등 생활 밀착형 AI 실증과제 공모를 시작함",
+        "지역 특화 산업과 공공 영역에 AI 기술을 접목하여 실질적 효용성을 검증할 계획임",
+        "지자체 주도의 AI 실증 사례를 확대하여 지역 경제 체질 개선을 도모함"
+      ],
+      "whyItMatters": "일상생활과 밀접한 지역 산업 현장에 AI가 실제로 도입되어 구체적인 문제 해결 능력을 검증받는 계기가 됩니다.",
+      "verificationNote": "AI타임스 보도를 통해 확인된 지자체 AI 실증 소식임",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218528",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-17T09:40:00Z",
+      "discoveredAt": "2026-12-17T02:48:07Z",
       "isRead": false,
       "isHidden": false,
       "isSimulated": false,
@@ -5019,6 +5120,150 @@
       "judgedByLLM": true
     },
     {
+      "id": "around-countries-expanding-languages-playground-world.",
+      "tier": "B",
+      "magnitude": 6.8,
+      "category": "frontier_model",
+      "koreanTitle": "구글, 제미나이 플레이그라운드 지원 국가 및 언어 대폭 확장",
+      "originalTitle": "Playground is expanding to more countries and languages around the world.",
+      "oneLineImpact": "제미나이 플레이그라운드가 30개 이상의 신규 국가와 언어로 서비스를 확대 개편함.",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "기본 제공",
+          "detail": "기존 플랫폼 이용자 대상 무료 확대 적용"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "글로벌 접근성 강화",
+          "detail": "30개국 이상 추가 지원으로 지연 시간 및 언어 장벽 완화"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "다국어 지원 대폭 추가",
+          "detail": "비영어권 지역 사용자의 AI 실험 환경 개선"
+        }
+      ],
+      "comparisonContext": "기존에 제한된 지역에서만 테스트할 수 있었던 제미나이 플레이그라운드가 30개국 이상으로 커버리지를 넓혔다. 다양한 언어 환경에서의 AI 테스트가 원활해졌으나, 전용 유료 플랜이나 하드웨어 가속 관련 세부 벤치마크 수치는 공개되지 않았다.",
+      "threeLineSummary": [
+        "제미나이 플레이그라운드 서비스 지역 30개국 이상 추가",
+        "비영어권 국가 사용자를 위한 다국어 지원 대폭 강화",
+        "글로벌 개발자와 연구진의 접근성과 테스트 편의성 향상"
+      ],
+      "whyItMatters": "글로벌 개발자와 연구원들이 더 넓은 지역에서 제미나이 기반의 다양한 실험을 지연 없이 수행할 수 있게 됩니다.",
+      "verificationNote": "Google AI 공식 블로그 발표 기반, Official=True",
+      "hasOfficialSource": true,
+      "sources": [
+        {
+          "name": "Google AI",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
+          "authority": "official_lab"
+        }
+      ],
+      "publishedAt": "2026-12-10T17:00:00Z",
+      "discoveredAt": "2026-12-17T02:48:00Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "adds-conversations.-live-responses-search-visual",
+      "tier": "B",
+      "magnitude": 6.7,
+      "category": "frontier_model",
+      "koreanTitle": "구글 검색 라이브, 음성 대화 중 시각적 응답 기능 추가",
+      "originalTitle": "Search Live adds new visual responses for your voice conversations.",
+      "oneLineImpact": "음성 기반 대화 중 실시간으로 시각 자료를 함께 제공하는 멀티모달 기능 도입.",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "기본 기능 내장",
+          "detail": "기존 검색 라이브 사용자 대상 무료 적용"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "실시간 시각화 응답",
+          "detail": "음성 입력 즉시 관련 시각 정보 매칭 속도 개선"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "음성-시각 동시 출력",
+          "detail": "기존 음성 중심 대화에서 시각적 도표·이미지 추가 지원"
+        }
+      ],
+      "comparisonContext": "기존 검색 라이브가 음성 청취 및 답변에만 집중했던 것과 달리, 이번 업데이트는 대화 도중 필요한 시각적 응답을 화면에 함께 띄워준다. 복잡한 정보 전달력이 향상되었으나 구체적인 대기 시간(Latency) 단축 수치는 명시되지 않았다.",
+      "threeLineSummary": [
+        "음성 대화 진행 시 실시간 시각적 응답 자료 동시 제공",
+        "복잡한 질문에 대해 음성과 이미지를 결합한 멀티모달 피드백",
+        "사용자 상호작용의 직관성과 정보 전달력 대폭 개선"
+      ],
+      "whyItMatters": "음성만으로 이해하기 힘들었던 정보를 시각 자료와 함께 즉시 확인할 수 있어 검색 경험이 크게 직관적으로 변합니다.",
+      "verificationNote": "Google AI 공식 소스 기반, Official=True",
+      "hasOfficialSource": true,
+      "sources": [
+        {
+          "name": "Google AI",
+          "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+          "authority": "official_lab"
+        }
+      ],
+      "publishedAt": "2026-12-10T17:00:00Z",
+      "discoveredAt": "2026-12-17T02:48:00Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "bureau-farm-farmers-support-u.s.-work",
+      "tier": "B",
+      "magnitude": 6.5,
+      "category": "industry_policy",
+      "koreanTitle": "OpenAI, 인권의 날 맞아 인권 옹호자 대상 AI 활용 지원 발표",
+      "originalTitle": "Our work with the Farm Bureau to support U.S. farmers",
+      "oneLineImpact": "임금 체불 방지 리클라모 AI 등 인권 옹호 활동에 필요한 리소스와 협력 방안 공개.",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "공익 지원 프로그램",
+          "detail": "시민사회 및 인권 단체 대상 맞춤형 지원"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "현장 적용성 중시",
+          "detail": "커뮤니티 법률 지원 및 언어 장벽 해소에 초점"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "공익 목적 AI 리소스 공유",
+          "detail": "취약계층 권익 보호를 위한 Reclamo AI 등 연계 강화"
+        }
+      ],
+      "comparisonContext": "OpenAI는 AGI의 혜택이 모든 인류에게 돌아가야 한다는 미션 하에, 저소득 이민 노동자의 임금 체불 구제를 돕는 Reclamo AI 사례 등을 조명했다. 기술 성능 벤치마크보다는 사회적 안전망과 인권 옹호 현장에서의 AI 실용성에 집중한 행보다.",
+      "threeLineSummary": [
+        "세계 인권의 날 맞아 인권 옹호자를 위한 AI 활용 자원 공개",
+        "Justicia Lab의 Reclamo AI 등 노동자 권익 보호 사례 조명",
+        "AI 기술의 사회적 책임 및 공익적 활용 범위 지속 확대"
+      ],
+      "whyItMatters": "개발자 중심의 성능 경쟁을 넘어, 실제 현장에서 소외된 계층의 권익을 지키는 공익적 AI 활용 모델을 제시합니다.",
+      "verificationNote": "OpenAI 공식 글로벌 어페어스 발표, Official=True",
+      "hasOfficialSource": true,
+      "sources": [
+        {
+          "name": "Google AI",
+          "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
+          "authority": "official_lab"
+        }
+      ],
+      "publishedAt": "2026-12-10T16:00:00Z",
+      "discoveredAt": "2026-12-17T02:48:00Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
       "id": "cloud-google-next-olmo-tpus-training",
       "tier": "A",
       "magnitude": 8.0,
@@ -5109,6 +5354,54 @@
       ],
       "publishedAt": "2026-12-10T15:00:00Z",
       "discoveredAt": "2026-12-16T23:18:25Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "defenders-honoring-human-rights",
+      "tier": "B",
+      "magnitude": 6.4,
+      "category": "industry_policy",
+      "koreanTitle": "OpenAI, 호주 사용자 대상 개인정보 처리 방침 추가 안내 공지",
+      "originalTitle": "Honoring human rights defenders",
+      "oneLineImpact": "호주 프라이버시법에 발맞추어 계정 관리 및 이용자 데이터 처리 투명성 강화.",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "해당 없음",
+          "detail": "규정 준수를 위한 컴플라이언스 업데이트"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "보안 및 프라이버시",
+          "detail": "이용자 연령 추정 및 계정 제재 프로세스 명시"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "데이터 처리 투명성 제고",
+          "detail": "사용자 프롬프트 및 접속 로그 활용 목적 상세 고지"
+        }
+      ],
+      "comparisonContext": "호주 현지 프라이버시 법률에 부합하기 위해 마련된 규정 안내로, 부정 이용 탐지 및 연령별 보호 조치에 개인정보가 어떻게 쓰이는지 명시했다. 성능 향상이나 모델 업데이트와는 무관한 정책·법률 대응 공지다.",
+      "threeLineSummary": [
+        "호주 개인정보 보호법 준수를 위한 투명성 고지문 발표",
+        "사기 방지 및 연령 적합 보호 조치에 활용되는 데이터 범위 명시",
+        "사용자 프롬프트 및 접속 로그의 관리 지침 구체화"
+      ],
+      "whyItMatters": "글로벌 규제 환경 변화에 대응하여 AI 서비스의 법적 투명성과 사용자 권리 보호 체계를 정비합니다.",
+      "verificationNote": "OpenAI 공식 공지 기반, Official=True",
+      "hasOfficialSource": true,
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/honoring-human-rights-defenders",
+          "authority": "official_lab"
+        }
+      ],
+      "publishedAt": "2026-12-10T14:00:00Z",
+      "discoveredAt": "2026-12-17T02:48:00Z",
       "isRead": false,
       "isHidden": false,
       "isSimulated": false,
