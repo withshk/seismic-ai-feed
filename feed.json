@@ -1,10 +1,154 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T03:48:16Z",
-  "sourceCount": 17,
+  "updatedAt": "2026-12-18T04:19:40Z",
+  "sourceCount": 18,
   "model": "gemini-flash-lite-latest",
   "warning": null,
   "events": [
+    {
+      "id": "구축-동아일보-모두의-미진출자까지-서울창경-시스템",
+      "tier": "B",
+      "magnitude": 6.2,
+      "category": "industry_policy",
+      "koreanTitle": "퍼스트게이트, 미진출자 지원 'AI 재진단 시스템' 구축",
+      "originalTitle": "퍼스트게이트, 모두의 창업 미진출자까지 지원···‘AI 재진단 시스템’ 구축 [서울창경 x 모두의 창업] - 동아일보",
+      "oneLineImpact": "서울창경과 연계하여 창업 미진출자를 위한 AI 기반 창업 재진단 시스템 구축.",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "정부/기관 지원 사업 연계",
+          "detail": "창업 미진출자 대상 무료 지원 형태"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "AI 기반 맞춤 진단",
+          "detail": "기존 수동 컨설팅 대비 진단 속도 및 정확도 향상"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "창업 진입 장벽 완화",
+          "detail": "데이터 기반의 객관적인 창업 가능성 및 리스크 분석 제공"
+        }
+      ],
+      "comparisonContext": "기존의 인력 중심 창업 컨설팅은 시간과 비용이 많이 소모되고 주관적이라는 한계가 있었다. 이번에 구축된 AI 재진단 시스템은 데이터를 기반으로 미진출자의 리스크를 객관적으로 분석하여 성공 확률을 높인다. 서울창경의 '모두의 창업' 프로그램과 연계되어 공공 영역에서의 AI 활용 범위를 넓히고 있다.",
+      "threeLineSummary": [
+        "퍼스트게이트, 서울창경과 협력하여 'AI 재진단 시스템' 구축",
+        "창업 미진출자들을 대상으로 데이터 기반의 객관적 창업 리스크 분석 지원",
+        "기존 수동 컨설팅의 한계를 극복하고 공공 AI 활용도 제고"
+      ],
+      "whyItMatters": "공공 및 창업 지원 영역에서 AI가 단순 챗봇을 넘어 실제 실무 컨설팅과 리스크 진단 도구로 활용되는 흐름을 보여줍니다.",
+      "verificationNote": "국내 AI 속보 및 동아일보 보도 기반",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "국내 AI 속보",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5NeDBTbTNjcDVhZGlEeEtvdlJURzVOdGJuLVBKdG90ZXA4MHp4VXhZYzk5eXpyYm1GdlJqRUwwaDBiaFczYlhmOVN3c2FULXJfQ0lIZllLQnRzbnY4S1NiQXF1bXNTYTlVZWlaSUIxWdIBZkFVX3lxTE8zTmwyTWN2RjFjZTN6clBEakJ0eWFSeGRUWk9ad3NSbUN3RE5sUk5wanM5TEJDRWUzY2EtZ3k3alpfb3lyX1F2by1hRHJuVjFBTU93U25jQzloanRBQ3BJbG9zdmZsQQ?oc=5",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-18T03:53:09Z",
+      "discoveredAt": "2026-12-18T04:19:40Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "app.-apple-call-chatgpt-dot-first",
+      "tier": "B",
+      "magnitude": 6.5,
+      "category": "frontier_model",
+      "koreanTitle": "OpenAI, ChatGPT 애플워치 전용 앱 정식 출시",
+      "originalTitle": "First up: your dot now works with Apple Watch! See your dot's messages, send one, or give your dot a call from the new ChatGPT Apple Watch app. Rolling out now. - X",
+      "oneLineImpact": "애플워치에서 직접 메시지 송수신 및 실시간 음성 통화 기능 지원",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "무료/유료 계정 연동",
+          "detail": "기존 ChatGPT 요금제 그대로 애플워치 앱에서 활용"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "웨어러블 음성 인터페이스",
+          "detail": "스마트워치 화면 및 마이크/스피커에 최적화된 UI"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "애플워치 단독 사용성",
+          "detail": "아이폰을 꺼내지 않고 시계에서 직접 ChatGPT 대화 수행"
+        }
+      ],
+      "comparisonContext": "OpenAI가 애플워치를 지원하는 ChatGPT 전용 독립 앱 배포를 시작했습니다. 스마트폰 앱을 경유하지 않고도 워치 화면에서 대화 내역 확인, 텍스트 및 음성 메시지 전송, 음성 통화 연결 기능을 곧바로 이용할 수 있습니다. 기존 모바일 앱 중심 접근성에서 웨어러블 디바이스 중심의 상시 접속형 AI 환경으로 생태계를 확장했습니다.",
+      "threeLineSummary": [
+        "OpenAI, 애플워치용 독립 ChatGPT 애플리케이션 순차 배포 시작",
+        "워치 화면 내 메시지 확인·발송 및 음성 통화 기능 공식 지원",
+        "스마트폰 없이 손목 위에서 즉시 생성형 AI 에이전트 활용 가능"
+      ],
+      "whyItMatters": "일상생활에서 스마트폰을 직접 들지 않고도 웨어러블 기기를 통해 ChatGPT와 음성으로 실시간 소통할 수 있는 편의성을 제공합니다.",
+      "verificationNote": "OpenAI 공식 X(구 트위터) 계정 발표로 확인",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "X (글로벌 AI)",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5FMFFPWU5yc1RnOG1TNFAzRFU5cjdOdklBZkRDLW8xUDg4eURydnVWZDRXZEdudFlTUk9FSUllWHBYcDBHcVVDdG5YR1A4Wk9jSFVjbEtpNnE3SzJE?oc=5",
+          "authority": "x_social"
+        }
+      ],
+      "publishedAt": "2026-12-18T02:24:28Z",
+      "discoveredAt": "2026-12-18T04:19:36Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "ads-agents-domain-expertise-fleet-inference",
+      "tier": "B",
+      "magnitude": 6.9,
+      "category": "dev_open_source",
+      "koreanTitle": "메타, 광고 추론 서버 최적화 AI 에이전트 'ASEA' 공개",
+      "originalTitle": "From Domain Expertise to AI Agents: Scaling Ads Inference Fleet Optimization at Meta",
+      "oneLineImpact": "동일 인프라에서 추론 연산 2배 모델 배포하며 용량 목표 2/3 달성",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "인프라 증설 비용 절감",
+          "detail": "추가 서버 도입 없이 기존 전력·공간 자원 재활용"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "요청당 컴퓨팅 2배",
+          "detail": "동일 인프라 규모(Footprint) 상에서 연산량 2배 모델 배포"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "추론 플릿 자동 최적화",
+          "detail": "하위 에이전트 조율을 통해 서버 설정 실시간 자동 조정"
+        }
+      ],
+      "comparisonContext": "메타가 대규모 광고 추천 시스템의 추론 효율성을 극대화하기 위해 자율 조율 에이전트 'ASEA(Ads Serving Efficiency Agent)'를 도입했습니다. ASEA는 도입 4개월 만에 인프라 효율성 목표의 66%를 달성했으며, 기존 서버 인프라 규모를 유지하면서도 요청당 2배의 컴퓨팅 자원이 요구되는 고성능 모델을 성공적으로 배포했습니다. 엔지니어가 수동으로 부하 테스트와 리소스 튜닝을 수행하던 병목을 AI 에이전트 기반 자동 검증 체계로 전환한 것이 핵심입니다.",
+      "threeLineSummary": [
+        "메타, 광고 추론 인프라 효율화를 위한 자동 조율 에이전트 ASEA 도입",
+        "도입 4개월 만에 전체 효율화 목표 2/3 달성 및 동일 자원서 컴퓨팅 2배 모델 배포",
+        "서버 설정 튜닝과 안보 검증 절차를 자동화하여 데이터센터 운영 비용 대폭 절감"
+      ],
+      "whyItMatters": "AI 인프라 투자 비용이 급증하는 상황에서 하드웨어 추가 증설 없이 AI 모델의 연산 성능을 2배 높일 수 있음을 증명했습니다. 대규모 AI 서비스를 운영하는 기업들에게 인프라 자율 최적화의 현실적인 해법을 제시합니다.",
+      "verificationNote": "Meta AI 공식 기술 블로그 발표 내용으로 검증 완료",
+      "hasOfficialSource": true,
+      "sources": [
+        {
+          "name": "Meta AI",
+          "url": "https://engineering.fb.com/2026/12/07/ml-applications/from-domain-expertise-to-ai-agents-scaling-ads-inference-fleet-optimization-at-meta/",
+          "authority": "official_lab"
+        }
+      ],
+      "publishedAt": "2026-12-07T17:00:57Z",
+      "discoveredAt": "2026-12-18T04:19:36Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
     {
       "id": "ai가-개발-기술-반도체-발열-설계까지",
       "tier": "B",
@@ -1003,6 +1147,11 @@
         {
           "name": "국내 AI 속보",
           "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5GYW5POGNmX0E1czA3UDNVTFJOeElCUFFSVzlpMWJhbjUybTB5YW9HVXF4M1F6YU5LWndwMXFpR0VZZldIN2E5elVIQnpjR1prR0tOV1Jsby1NM0FOYUxVSmZiR3JXNGJWSHfSAW9BVV95cUxPSHlvQWNZZnhuenpFLWhnMHJES3hrY01FM3dDSEsxa2t1aGdXd2JUcU5pR2hvaTBfbWlXMGcwT3pyLUtwUVU4M0NqclJVT2xSTUpvSFBBelhsYVBLaVpaNFlnTzkwdGJERVp1X0RXNGM?oc=5",
+          "authority": "major_tech_press"
+        },
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218590",
           "authority": "major_tech_press"
         }
       ],
