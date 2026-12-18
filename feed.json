@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T00:48:09Z",
+  "updatedAt": "2026-12-18T01:18:12Z",
   "sourceCount": 18,
   "model": "gemini-flash-lite-latest",
   "warning": null,
@@ -48,6 +48,102 @@
       ],
       "publishedAt": "2026-12-18T06:09:19Z",
       "discoveredAt": "2026-12-17T22:48:03Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "10만명-가입-달새-레브잇-머니투데이-소비",
+      "tier": "B",
+      "magnitude": 7.0,
+      "category": "frontier_model",
+      "koreanTitle": "레브잇 '키링', 출시 한 달 만에 10만 가입 돌파",
+      "originalTitle": "레브잇 '키링', 소비 특화 AI 에이전트…출시 한 달새 10만명 가입 - 머니투데이",
+      "oneLineImpact": "소비 특화 AI 에이전트 키링, 출시 한 달 만에 가입자 10만 명 확보",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "무료 서비스 제공",
+          "detail": "일반 소비자 대상 쇼핑 및 소비 보조 AI"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "가입자 10만 명 달성",
+          "detail": "출시 한 달이라는 단기간 내 폭발적 유저 유입"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "맞춤형 소비 큐레이션",
+          "detail": "쇼핑 의사결정을 돕는 버티컬 AI 에이전트 안착"
+        }
+      ],
+      "comparisonContext": "범용 AI챗봇과 달리 쇼핑과 소비 영역에 특화하여 사용자 맞춤형 정보와 구매 결정을 지원하는 버티컬 에이전트다. 초기 진입 장벽을 낮추며 출시 한 달 만에 10만 명을 모으는 등 국내 실전 서비스 도입 성과를 보여주고 있다.",
+      "threeLineSummary": [
+        "레브잇의 소비 특화 AI 에이전트 '키링' 정식 런칭",
+        "출시 한 달 만에 가입자 10만 명 돌파 기록",
+        "국내 버티컬 AI 에이전트 시장의 유의미한 초기 지표"
+      ],
+      "whyItMatters": "범용 AI를 넘어 특정 도메인(소비·쇼핑)에 맞춘 버티컬 에이전트가 대중적 트랙션 확보에 성공한 사례입니다.",
+      "verificationNote": "머니투데이 보도를 통해 공식 확인됨",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "국내 AI 속보",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5GYW5POGNmX0E1czA3UDNVTFJOeElCUFFSVzlpMWJhbjUybTB5YW9HVXF4M1F6YU5LWndwMXFpR0VZZldIN2E5elVIQnpjR1prR0tOV1Jsby1NM0FOYUxVSmZiR3JXNGJWSHfSAW9BVV95cUxPSHlvQWNZZnhuenpFLWhnMHJES3hrY01FM3dDSEsxa2t1aGdXd2JUcU5pR2hvaTBfbWlXMGcwT3pyLUtwUVU4M0NqclJVT2xSTUpvSFBBelhsYVBLaVpaNFlnTzkwdGJERVp1X0RXNGM?oc=5",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-18T01:13:13Z",
+      "discoveredAt": "2026-12-18T01:18:12Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "공개-넣은-노트북-베타-오디오-음악과",
+      "tier": "B",
+      "magnitude": 6.8,
+      "category": "frontier_model",
+      "koreanTitle": "제미나이 노트북, AI 오디오 해설 베타 공개",
+      "originalTitle": "제미나이 노트북, 음악과 효과음 넣은 AI 오디오 해설 베타 공개 - 지디넷코리아",
+      "oneLineImpact": "음악과 효과음을 결합한 AI 오디오 해설 기능을 베타로 제공",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "베타 서비스 제공",
+          "detail": "제미나이 노트북 사용자 대상 무료 베타 적용"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "음악 및 효과음 자동 믹싱",
+          "detail": "텍스트 기반 문서에 실감 나는 오디오 해설 생성"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "멀티모달 오디오 확장",
+          "detail": "단순 텍스트 읽어주기를 넘어선 연출형 해설 제공"
+        }
+      ],
+      "comparisonContext": "기존의 단순 음성 합성(TTS) 기능과 달리, 문서 내용에 걸맞은 배경음악과 효과음을 자동으로 매칭하여 오디오 해설의 몰입감을 대폭 높인 것이 특징이다. 제미나이 노트북 플랫폼을 통해 문서 기반 콘텐츠 제작 효율성을 향상시킨다.",
+      "threeLineSummary": [
+        "제미나이 노트북에 AI 오디오 해설 베타 기능 도입",
+        "텍스트 내용에 어울리는 음악과 효과음 자동 추가",
+        "문서 기반 콘텐츠의 오디오 청취 경험 대폭 개선"
+      ],
+      "whyItMatters": "단순 읽기 위주의 AI 음성 기능을 넘어 연출된 멀티모달 오디오 콘텐츠를 손쉽게 만들 수 있게 됩니다.",
+      "verificationNote": "지디넷코리아 보도를 통해 공식 확인됨",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "국내 AI 속보",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1PUlBMZy1mbERWRjNVM3VCbFAxanl6bEhFZFdNWHdiQVRXVVVaMnhPOVE2ZlpfRXFDME15b0xzdlN5RjJOYmRGdXpxb1I5ajljTVBmdlRR?oc=5",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-18T01:10:40Z",
+      "discoveredAt": "2026-12-18T01:18:12Z",
       "isRead": false,
       "isHidden": false,
       "isSimulated": false,
@@ -9748,102 +9844,6 @@
         }
       ],
       "publishedAt": "2026-12-08T17:00:00Z",
-      "discoveredAt": "2026-12-17T11:50:25Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "category": "industry_policy",
-      "comparisonContext": "Hugging Face는 기존에 사용되던 취약한 SHA-1 RSA 서명(ssh-rsa)을 전면 거부하고, OpenSSH 7.2 이상(SHA-2) 및 하이브리드 포스트 퀀텀 키 교환(mlkem768x25519-sha256)을 도입했다. 최근 빅테크 기업들의 연이은 포스트 퀀텀 암호화 전환 기조와 발맞추어 개발자 인프라 레벨에서 양자 보안을 선제적으로 구현한 핵심 사례다.",
-      "discoveredAt": "2026-12-15T06:02:11Z",
-      "hasOfficialSource": true,
-      "id": "hub-post-quantum-ssh",
-      "isHidden": false,
-      "isRead": false,
-      "isSimulated": false,
-      "judgedByLLM": true,
-      "keyMetrics": [
-        {
-          "detail": "Hugging Face Hub (Git over SSH, Spaces, Jobs) 인프라 보안 업그레이드",
-          "label": "가격 · 플랜",
-          "value": "전체 사용자 무료 적용"
-        },
-        {
-          "detail": "mlkem768x25519-sha256 및 ssh-mldsa44-ed25519 키 지원",
-          "label": "성능 · 벤치마크",
-          "value": "하이브리드 포스트 퀀텀 키 교환"
-        },
-        {
-          "detail": "구형 클라이언트 보안 취약점 차단 및 차세대 양자 암호화 체계 선제 도입",
-          "label": "핵심 변화",
-          "value": "SHA-1 RSA 서명 차단 및 양자 내성 보안"
-        }
-      ],
-      "koreanTitle": "Hugging Face, Git over SSH 및 허브 인프라 양자 암호화 도입",
-      "magnitude": 7.2,
-      "oneLineImpact": "하이브리드 포스트 퀀텀 키 교환(mlkem768x25519-sha256) 및 SHA-1 RSA 서명 전면 거부",
-      "originalTitle": "Post-quantum SSH on the Hub",
-      "publishedAt": "2026-12-08T00:00:00Z",
-      "sources": [
-        {
-          "authority": "official_lab",
-          "name": "Hugging Face",
-          "url": "https://huggingface.co/blog/ssh-post-quantum"
-        }
-      ],
-      "threeLineSummary": [
-        "Hugging Face Hub의 Git over SSH, Spaces, Jobs 호스트 키에 포스트 퀀텀 암호화 적용",
-        "보안성이 취약한 SHA-1 RSA 서명(ssh-rsa) 연결을 전면 차단하고 SHA-2 및 하이브리드 키 강제",
-        "AWS, Anthropic, Google 등 빅테크 공동 성명과 맥을 같이하는 선제적 양자 보안 전환"
-      ],
-      "tier": "B",
-      "verificationNote": "Hugging Face 공식 엔지니어링 블로그 공지로 확실한 팩트입니다.",
-      "whyItMatters": "AI 모델과 데이터셋을 호스팅하는 핵심 플랫폼이 양자 컴퓨팅 위협에 대비한 포스트 퀀텀 보안 체계로 전환됨에 따라, 개발자들은 SSH 설정 및 클라이언트 버전을 점검해야 합니다."
-    },
-    {
-      "id": "evaluation-google-intensive-join-kaggle",
-      "tier": "B",
-      "magnitude": 7.0,
-      "category": "frontier_model",
-      "koreanTitle": "구글, 선제적 작업 실행 가능한 차세대 'Gemini 에이전트' 발표",
-      "originalTitle": "Join Google and Kaggle’s new AI Evaluation Intensive",
-      "oneLineImpact": "사용자 요청 전에 다음 행동을 미리 예측하여 멀티스텝을 자율 수행하는 AI 에이전트",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "개발자 API 제공 예정",
-          "detail": "Google AI Studio를 통해 기능 단계적 배포"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "다단계 작업 성공률 향상",
-          "detail": "복잡한 에이전틱 워크플로우 자동화"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "선제적(Proactive) 동작",
-          "detail": "단순 명령 수동 대기에서 선제적 행동으로 전환"
-        }
-      ],
-      "comparisonContext": "기존의 수동적 챗봇 에이전트는 사용자의 개별 명령어가 있어야만 단계별로 동작했던 반면, 이번 신규 Gemini 에이전트는 사용자의 목표를 인지하면 필요한 다음 작업 단계(검색, 서식 작성, 연동 서비스 호출 등)를 선제적으로 설계하고 수행합니다.",
-      "threeLineSummary": [
-        "구글이 사용자의 의도를 한 발 앞서 파악하고 복잡한 업무를 스스로 이어서 처리하는 차세대 Gemini 에이전트를 공개했습니다.",
-        "단순한 Q&A 답변을 넘어 일정 관리, 정보 수집, 파일 편집 등의 연쇄적인 워크플로우를 완수합니다.",
-        "에이전틱 AI 생태계 구축을 위한 핵심 기반 모델로 활용될 예정입니다."
-      ],
-      "whyItMatters": "일일이 중간 과정을 지시할 필요 없이 결과 중심의 목표 설정만으로 AI가 업무 전반을 자율 처리하는 에이전트 시대가 본격화됩니다.",
-      "verificationNote": "Google 공식 블로그(blog.google) 발표 확인",
-      "hasOfficialSource": true,
-      "sources": [
-        {
-          "name": "Google AI",
-          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
-          "authority": "official_lab"
-        }
-      ],
-      "publishedAt": "2026-12-07T18:00:00Z",
       "discoveredAt": "2026-12-17T11:50:25Z",
       "isRead": false,
       "isHidden": false,
