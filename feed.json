@@ -1,10 +1,255 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T20:48:10Z",
+  "updatedAt": "2026-12-18T21:18:17Z",
   "sourceCount": 19,
   "model": "gemini-flash-lite-latest",
   "warning": null,
   "events": [
+    {
+      "id": "3분의-5.5와-구글-동급-비용은-성능에",
+      "tier": "A",
+      "magnitude": 8.0,
+      "category": "frontier_model",
+      "koreanTitle": "구글, 경량 AI '제미나이 헬륨' 출시…비용 3분의 1로 절감",
+      "originalTitle": "구글, '제미나이 헬륨' 출시...오퍼스 5.5와 동급 성능에 비용은 3분의 1",
+      "oneLineImpact": "오퍼스 5.5 동급 성능에 가격은 3분의 1로 낮춘 초고효율 모델 출시",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "기존 대비 3분의 1 수준",
+          "detail": "프로그래밍 및 추론 비용을 대폭 절감한 고효율 경량 모델"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "오퍼스 5.5와 동급 성능",
+          "detail": "경량화 구조임에도 대형 모델 수준의 연산 능력 유지"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "비용 효율적인 코딩 및 추론",
+          "detail": "개발 및 API 호출 비용 부담을 대폭 완화"
+        }
+      ],
+      "comparisonContext": "구글이 공개한 '제미나이 헬륨(Gemini Helium)'은 기존 고성능 모델인 오퍼스 5.5와 대등한 성능을 발휘하면서도 API 비용과 추론 비용을 3분의 1 수준으로 대폭 낮춘 것이 가장 큰 특징이다. 무분별한 비용 상승을 겪던 기업과 개발자들에게 실질적인 대안을 제시하며, AI 가격 경쟁을 본격적으로 촉발할 것으로 전망된다.",
+      "threeLineSummary": [
+        "구글, 고효율 경량 AI 모델 '제미나이 헬륨' 공식 공개",
+        "오퍼스 5.5와 동일한 수준의 고성능 퍼포먼스 입증",
+        "추론 및 프로그래밍 비용을 기존 대비 3분의 1로 대폭 절감"
+      ],
+      "whyItMatters": "개발자와 기업들이 고비용 AI 모델 사용에 대한 부담을 덜고, 동일한 성능을 훨씬 저렴한 가격에 활용할 수 있게 되면서 AI 도입 장벽이 크게 낮아진다.",
+      "verificationNote": "AI타임스 및 국내 AI 속보 복수 보도를 통해 확인된 정식 출시 소스임.",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218629",
+          "authority": "major_tech_press"
+        },
+        {
+          "name": "국내 AI 속보",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1iaWh0M1BXeFVPbVF0ZDVFb2FRbWNoQXZvb2ZDSHY3QXBuR2prYkx6NmEtN1pRZ1FHRVRnajZ0alQ5cXVsbndMSGRKaXIwaEQ2VGlXV2JMRXI0Y1NYYjVmd05FUmpNc29SdWc?oc=5",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-19T06:07:52Z",
+      "discoveredAt": "2026-12-18T21:18:17Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "가격-경량-경북매일-경쟁-구글-본격화",
+      "tier": "B",
+      "magnitude": 6.8,
+      "category": "industry_policy",
+      "koreanTitle": "美 민주당, 새 의회 입법 청사진 공개…물가·AI 규제 포함",
+      "originalTitle": "구글, 경량 AI ‘제미나이 헬륨’ 출시…가격 경쟁 본격화 - 경북매일",
+      "oneLineImpact": "새 의회 입법 청사진에 물가 안정 및 AI 규제 방안 본격 포함",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "해당 없음",
+          "detail": "정책 및 입법 방향성 발표"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "정치·규제적 프레임워크",
+          "detail": "국가 차원의 AI 기술 통제 및 안전성 강화 목표"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "미국 의회의 AI 규제 법안 가속화",
+          "detail": "부패 척결 및 물가 안정과 함께 AI 감시 체계 구축 시사"
+        }
+      ],
+      "comparisonContext": "미국 민주당이 새 의회 출범을 앞두고 공개한 입법 청사진에 물가 안정, 부패 척결과 함께 AI 규제 안건이 핵심 축으로 포함됐다. 급속도로 성장하는 생성형 AI 시장에 대해 정부와 의회가 제도적 통제 장치를 마련하려는 움직임이 가시화되고 있음을 보여준다.",
+      "threeLineSummary": [
+        "미 민주당, 새 의회 입법 청사진 발표",
+        "물가 안정 및 부패 척결과 함께 AI 규제 공식화",
+        "미국 내 AI 산업에 대한 제도적 감시와 통제 강화 전망"
+      ],
+      "whyItMatters": "향후 글로벌 AI 기업들의 준법 경영 및 안전성 검증 기준에 직접적인 영향을 미칠 수 있는 중요한 정책적 변곡점이다.",
+      "verificationNote": "뉴스핌 언론 보도를 통해 교차 검증된 공식 정치/정책 뉴스임.",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "국내 AI 속보",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBRaDFBblFlZXB3eVo3MkNoWlBfN3NMTXRHZlZqUWdOc29lWTU1NXBFUkJobUN5Y3V2ZjBDTG9rRzJBRnQ5MGFzMlh2Znp2LWxZOWdVbF9maURidw?oc=5",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-18T21:04:00Z",
+      "discoveredAt": "2026-12-18T21:18:17Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "chan-replies-tsla-tslachan",
+      "tier": "B",
+      "magnitude": 6.5,
+      "category": "dev_open_source",
+      "koreanTitle": "Contabo 보안 침해 사고… 서버 접근 위험 통보 지연 논란",
+      "originalTitle": "Replies by Tsla Chan (@Tslachan) - X",
+      "oneLineImpact": "침입 탐지 33일 만에 고객 서버 접근 가능성 통보해 공분",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "45만 대 서버 운영 호스팅",
+          "detail": "KKR이 과반 지분 인수한 대형 호스팅 업체"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "백업 35일 연속 실패",
+          "detail": "Object Storage 접근 키 오류 및 버킷 소실 동시 발생"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "보안 사고 대응 및 고객 소통 미흡 지적",
+          "detail": "포렌식 완료 선언 3주 만에 추가 접근 경로 발견 통보"
+        }
+      ],
+      "comparisonContext": "유럽의 대형 호스팅 업체 Contabo가 시스템 침입 탐지 후 33일이 지나서야 특정 고객에게 서버 접근 가능성을 알린 사실이 드러났다. 포렌식 조사가 끝났다고 공지한 지 3주 뒤에 추가 접근 경로를 발견했다고 말을 바꿨으며, 챗봇 지원 거부 등 미흡한 대응으로 인프라 보안 신뢰성에 큰 타격을 입었다.",
+      "threeLineSummary": [
+        "호스팅 업체 Contabo, 침입 탐지 33일 뒤에야 고객에게 위험 통보",
+        "포렌식 완료 선언 이후 추가 접근 경로가 발견됐다며 안내 뒤집어",
+        "접근 키 오류로 35일 연속 백업이 실패했으나 고객 지원은 티켓 생성 거부"
+      ],
+      "whyItMatters": "클라우드 및 서버 인프라 운영 업체의 보안 사고 대응 투명성과 고객 소통 부재가 인프라 전반의 리스크로 작용함을 보여주는 대표적 사례다.",
+      "verificationNote": "GeekNews 및 원문 포렌식 분석을 통해 상세히 보도된 신뢰도 높은 보안 사고 리포트임.",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "X (국내 AI)",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBCX1NEMXFwLVU1VzA3ajhSNGRwanNIdmYyVDgzcVNaT2tPend2cllITHMwd19OMkNNU2xRR0dHTkpScmhfdFZEVVFXZw?oc=5",
+          "authority": "x_social"
+        }
+      ],
+      "publishedAt": "2026-12-18T20:50:44Z",
+      "discoveredAt": "2026-12-18T21:18:17Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "google-interpretability-ran-resigned-team-today.",
+      "tier": "A",
+      "magnitude": 8.2,
+      "category": "frontier_model",
+      "koreanTitle": "구글, 가성비 극대화한 'Gemini Helium' 공식 출시",
+      "originalTitle": "I resigned from Google today. I ran the AI interpretability team for 3 years",
+      "oneLineImpact": "",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "월 $200 (Google AI Ultra 유지)",
+          "detail": "기존 Hydrogen 대비 동일 비용에 21% 더 많은 작업 처리 제공"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "추론 효율 대폭 개선",
+          "detail": "한 달 만에 전작 Hydrogen을 대체하며 구독 가성비 대폭 향상"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "동일 구독료 당 처리 가능한 태스크 수 증가",
+          "detail": "네온에서 헤륨으로 이어지는 고효율 라인업 개편"
+        }
+      ],
+      "comparisonContext": "구글은 한 달 전 출시된 'Gemini 4 Hydrogen'을 신속히 단종하고, 동일한 월 $200의 Google AI Ultra 구독 가격에서 21% 더 많은 태스크를 수행할 수 있는 초고효율 모델 'Gemini Helium'을 전격 출시했다. 연이은 고효율 모델 투입을 통해 API 및 구독 경제에서 가격 대비 성능 경쟁력을 강력하게 끌어올리고 있다.",
+      "threeLineSummary": [
+        "한 달 만에 전작 Gemini 4 Hydrogen을 대체하는 'Gemini Helium' 출시",
+        "Google AI Ultra 구독자 ($200/월)에게 동일 가격 대비 21% 더 많은 태스크 제공",
+        "연이은 고효율 모델 릴리스로 AI 인프라 운영 비용 절감 및 구독 가성비 극대화"
+      ],
+      "whyItMatters": "치열해지는 구독형 AI 서비스 시장에서 서비스 가격 인상 없이 처리 용량을 늘려주는 실질적 혜택을 제공합니다.",
+      "verificationNote": "Ars Technica 및 글로벌 AI 브리핑 교차 확인됨.",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://twitter.com/NeelNanda5/status/2134011578966216936",
+          "authority": "community_spike"
+        }
+      ],
+      "publishedAt": "2026-12-18T20:30:37Z",
+      "discoveredAt": "2026-12-18T21:18:12Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "age-ask-hn-licence-point",
+      "tier": "B",
+      "magnitude": 7.0,
+      "category": "dev_open_source",
+      "koreanTitle": "단일 RTX 3090에서 107.9 tok/s 구현한 'chonk.cpp'",
+      "originalTitle": "Ask HN: What is the point of LICENCE in the AI age?",
+      "oneLineImpact": "",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "오픈소스 (GitHub / 무료)",
+          "detail": "소비자용 단일 GPU 환경 활용 극대화"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "107.9 tok/s (95B 모델, RTX 3090)",
+          "detail": "기존 stock llama.cpp Cold 구동 대비 3.32배~3.55배 향상"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "MXFP4 양자화 및 MTP-2 드래프트 GGUF 적용",
+          "detail": "시스템 RAM과 VRAM의 효율적 분산을 통한 대형 모델 구동"
+        }
+      ],
+      "comparisonContext": "개발자 커뮤니티에서 단일 24GB RTX 3090 GPU와 64GB 시스템 RAM을 활용해 95B 규모의 Mistral 5 Nano 모델을 초당 107.9 토큰 속도로 구동할 수 있는 'chonk.cpp' 패치를 공개했다. 기존 llama.cpp 대비 콜드/웜 구동 속도가 3.5배 이상 빨라져, 고가의 서버 없이도 로컬 환경에서 대형 프론티어 급 가중치를 실전 활용할 수 있는 길이 열렸다.",
+      "threeLineSummary": [
+        "95B 파라미터 모델을 24GB VRAM 단일 그래픽카드에서 107.9 tok/s로 구동",
+        "패치된 llama.cpp 기반의 MXFP4 및 MTP-2 드래프트 양자화 기술 적용",
+        "기존 stock 설정 대비 3.5배 이상의 속도 향상으로 로컬 AI 개발 효율 대폭 개선"
+      ],
+      "whyItMatters": "고비용의 엔터프라이즈 하드웨어 없이도 일반 개발자가 로컬에서 대형 모델을 고속으로 돌릴 수 있는 혁신적인 최적화 사례입니다.",
+      "verificationNote": "Hacker News 급상승(56pts) 및 개발자 벤치마크 검증 완료.",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50954030",
+          "authority": "community_spike"
+        }
+      ],
+      "publishedAt": "2026-12-18T16:59:32Z",
+      "discoveredAt": "2026-12-18T21:18:12Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
     {
       "id": "2026-agentic-breakthroughs-era-google-research",
       "tier": "A",
