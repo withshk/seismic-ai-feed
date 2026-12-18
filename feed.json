@@ -1,10 +1,58 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T13:48:16Z",
+  "updatedAt": "2026-12-18T14:19:29Z",
   "sourceCount": 18,
   "model": "gemini-flash-lite-latest",
   "warning": null,
   "events": [
+    {
+      "id": "3d-bx3d-nes에서-구현하는-엔진-타일로",
+      "tier": "B",
+      "magnitude": 6.8,
+      "category": "dev_open_source",
+      "koreanTitle": "Claude Code·Opus 5.5로 8비트 NES 3D 엔진 'BX3D' 개발",
+      "originalTitle": "BX3D - NES에서 타일로 3D 풍경을 구현하는 엔진",
+      "oneLineImpact": "Claude와 Codex를 활용해 1980년대 NES에서 동작하는 3D 타일 지형 엔진 구현",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "무료 데모 공개 예정",
+          "detail": "개발 완료 후 데모 ROM 및 기술 세부사항 무료 공개"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "32개 시점 3D 렌더링",
+          "detail": "별도 3D 칩 없이 1990년 MMC5 매퍼만으로 실제 NES 구동"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "AI 기반 고전 하드웨어 개발",
+          "detail": "LLM으로 3D 지형의 8x8 픽셀 타일 라이브러리 자동 분할 도구 제작"
+        }
+      ],
+      "comparisonContext": "기존 8비트 고전 게임 개발에서는 3D 공간 구현 시 정교한 하드웨어 최적화와 수작업 픽셀 작업에 막대한 시간이 소요되었으나, 개발자 neo는 Claude Code, Opus 5.5, Codex를 활용해 복잡한 3D 레이 트레이싱 렌더링을 8x8 픽셀 타일 라이브러리로 전환하는 파이프라인을 자동화했습니다. 수퍼 패미컴의 Super FX와 같은 전용 3D 가속 칩 없이 1990년 출시된 Konami MMC5 매퍼만으로 실제 NES 콘솔에서 3D 지형 및 16단계 스프라이트 거리 조절을 구동할 수 있습니다. 다만 정해진 32개 각도로만 카메라 회전이 가능한 고정 시점 방식이라는 한계가 있습니다.",
+      "threeLineSummary": [
+        "Claude Code 및 Opus 5.5, Codex를 활용해 닌텐도 NES용 3D 지형 타일 엔진 'BX3D' 개발",
+        "3D 섬 지형의 32개 시점 타일 라이브러리를 AI로 분할하여 MMC5 매퍼 칩만으로 동적 조립",
+        "별도 3D 그래픽 프로세서 없이 실제 NES 하드웨어 제약 조건에서 캐릭터 3D 위치 및 깊이 표현 구현"
+      ],
+      "whyItMatters": "최신 코딩 AI 에이전트가 단순 고성능 웹·앱 작성을 넘어 8비트 콘솔의 하드웨어 제약 및 레트로 그래픽 알고리즘까지 이해하고 코드를 생성할 수 있음을 입증했습니다. 이는 임베디드 및 초저사양 시스템 개발 분야에서 AI의 실전 활용 가능성을 확장합니다.",
+      "verificationNote": "GeekNews 및 bxfoundry.com 공식 개발 기술 블로그를 통한 직접 교차 검증 완료",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "GeekNews",
+          "url": "https://news.hada.io/topic?id=39227&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "authority": "community_spike"
+        }
+      ],
+      "publishedAt": "2026-12-18T13:32:50Z",
+      "discoveredAt": "2026-12-18T14:19:29Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
     {
       "id": "2027년-2030년-7월로-ai가-ceo는-jp모건",
       "tier": "B",
