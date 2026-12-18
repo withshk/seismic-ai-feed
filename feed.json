@@ -1,10 +1,58 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T15:19:06Z",
+  "updatedAt": "2026-12-18T15:21:57Z",
   "sourceCount": 18,
   "model": "gemini-flash-lite-latest",
   "warning": null,
   "events": [
+    {
+      "id": "ip-가결-독일-법안-보관-서비스",
+      "tier": "B",
+      "magnitude": 6.3,
+      "category": "industry_policy",
+      "koreanTitle": "독일, ISP의 IP 주소 3개월 보관 의무화 법안 가결",
+      "originalTitle": "독일 연방의회, 인터넷 서비스 제공업체의 IP 주소 보관 의무화 법안 가결",
+      "oneLineImpact": "기존 7일에서 3개월로 보관 기간 12배 연장 및 데이터 보전명령 신설",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "ISP 의무 부과",
+          "detail": "호텔 및 무료 공공망(Freifunk)은 보관 예외"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "보관 기간 3개월",
+          "detail": "기존 최장 7일 대비 12배 연장"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "데이터 보전명령 도입",
+          "detail": "요건 미충족 수사 초기에도 사업자에 데이터 보전 명령 가능"
+        }
+      ],
+      "comparisonContext": "독일 연방의회가 20년간 이어진 개인정보 보호와 범죄 수사 간 논쟁 끝에 인터넷 서비스 제공업체(ISP)의 IP 주소 보관 기간을 기존 7일에서 3개월로 대폭 연장했습니다. 수사기관이 IP 주소로 가입자를 식별할 시간을 확보하기 위한 조치로, 통신 내용 자체는 보관 대상에서 제외됩니다. 반대 측은 구체적 사유 발생 시 데이터를 보존하는 Quick Freeze 방식을 대안으로 제시하며 기본권 침해 문제를 지적하고 있습니다.",
+      "threeLineSummary": [
+        "독일 연방의회, ISP에 이용자 IP 주소와 가입자 이름을 3개월간 보관 의무화하는 법안 가결",
+        "통신 내용은 보관 대상에서 제외되며 호텔 및 공공 네트워크 등 가입자 정보를 수집하지 않는 사업자는 예외 적용",
+        "형사 수사 및 연방경찰 위험 방지 업무에 통신 트래픽 데이터 보전명령 제도가 새로 도입됨"
+      ],
+      "whyItMatters": "유럽 정책 생태계에서 개인정보 보호와 수사 권한 사이의 balance가 변화하고 있음을 보여주는 대표 사례입니다. 글로벌 인터넷 서비스 제공업체 및 보안 관제 기업은 규제 준수를 위한 서버 데이터 보관 시스템 정비가 필요합니다.",
+      "verificationNote": "독일 연방의회 본회의 표결 결과 및 법률소비자보호위원회 수정안 교차 확인 완료",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "GeekNews",
+          "url": "https://news.hada.io/topic?id=39230&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "authority": "community_spike"
+        }
+      ],
+      "publishedAt": "2026-12-18T14:51:41Z",
+      "discoveredAt": "2026-12-18T15:21:57Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
     {
       "id": "1340억-가설-만에-발굴...검증에-생물학-수만건",
       "tier": "A",
