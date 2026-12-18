@@ -1,10 +1,202 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T21:18:17Z",
-  "sourceCount": 19,
+  "updatedAt": "2026-12-18T21:48:33Z",
+  "sourceCount": 18,
   "model": "gemini-flash-lite-latest",
   "warning": null,
   "events": [
+    {
+      "id": "contabo가-contabo도-궁금하다-그게-얼마나-크냐고",
+      "tier": "B",
+      "magnitude": 6.8,
+      "category": "industry_policy",
+      "koreanTitle": "호스팅 업체 Contabo, 침해 사고 한 달 뒤 서버 위험 통보",
+      "originalTitle": "Contabo가 털렸다. 피해가 얼마나 크냐고? Contabo도 그게 궁금하다",
+      "oneLineImpact": "침입 탐지 후 33일 만에 고객 2대 서버 위험 통보… 백업 키 오류 및 지원 차단 논란",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "4개 대륙 45만 대 서버 운영",
+          "detail": "KKR이 2022년 과반 지분 인수한 대형 호스팅 업체"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "침입 탐지부터 통보까지 33일 소요",
+          "detail": "11월 14일 침입 탐지 후 12월 17일에야 개별 위험 고객 통보"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "[Resolved] 공지 후 추가 경로 발견",
+          "detail": "포렌식 완료 발표 3주 뒤 공격자 추가 접근 경로 확인"
+        }
+      ],
+      "comparisonContext": "유럽 호스팅 업체 Contabo가 대규모 보안 침해 사고 이후 늑장 대응과 엇갈린 공지로 논란을 빚고 있습니다. 사고 발생 한 달이 지나서야 서버 위험을 개별 통보했으며, Object Storage 접근 키 오류로 35일 연속 백업이 실패했음에도 지원 챗봇은 일반 장애로 안내하여 고객들의 강한 반발을 사고 있습니다.",
+      "threeLineSummary": [
+        "Contabo는 11월 14일 시스템 침입을 탐지했으나 위험 서버 고객에게는 12월 17일에야 통보함",
+        "포렌식 조사가 끝났다고 선언한 지 3주 뒤 추가 접근 경로를 발견했다고 말을 바꿈",
+        "Object Storage 키 무효화로 35일 연속 백업이 실패하고 지원 티켓 생성이 거부됨"
+      ],
+      "whyItMatters": "클라우드 및 호스팅 인프라의 보안 사고 대응 지연과 불투명한 소통 방식이 고객 데이터 안전에 미치는 심각한 위험을 보여주는 사례입니다.",
+      "verificationNote": "기술 블로그 및 고객 통보 내역 기반 분석",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "GeekNews",
+          "url": "https://news.hada.io/topic?id=39255&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "authority": "community_spike"
+        }
+      ],
+      "publishedAt": "2026-12-18T19:42:52Z",
+      "discoveredAt": "2026-12-18T21:48:33Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "anna-archive-분류-상태-스웜-진단",
+      "tier": "B",
+      "magnitude": 6.2,
+      "category": "dev_open_source",
+      "koreanTitle": "Anna’s Archive 토렌트 스웜 상태 대시보드 공개",
+      "originalTitle": "Anna's Archive 토렌트 스웜 상태 진단 및 분류",
+      "oneLineImpact": "잡지 및 Academia.edu 컬렉션 토렌트 300개 모두 상태 dead 기록",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "오픈 토렌트 대시보드 (ATor)",
+          "detail": "토렌트별 스웜 상태 및 조각 수 실시간 추적"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "분석 대상 토렌트 300개 모두 dead",
+          "detail": "잡지 111개, Academia.edu 189개 토렌트 스웜 분석"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "조각 수 0~25개 범위 확인",
+          "detail": "대부분의 파일 조각이 유실 상태로 확인됨"
+        }
+      ],
+      "comparisonContext": "무기한 운영 중단된 디지털 도서관 Anna's Archive의 데이터 토렌트 상태를 진단하는 대시보드 ATor가 공개되었습니다. 분석 결과 잡지 및 학술 논문 컬렉션에 속한 300개의 토렌트 스웜이 모두 dead 상태이며 조각 수도 거의 소실되어 P2P 아카이빙 유지에 경고등이 켜졌습니다.",
+      "threeLineSummary": [
+        "ATor 대시보드를 통해 Anna's Archive 주요 컬렉션의 토렌트 스웜 상태가 공개됨",
+        "잡지 컬렉션 111개와 Academia.edu 컬렉션 189개 등 총 300개 토렌트가 모두 dead 상태임",
+        "대부분의 토렌트 조각 수가 0에 가까워 P2P 네트워크를 통한 복원이 어려운 상황임"
+      ],
+      "whyItMatters": "대규모 오픈 데이터 아카이브의 폐쇄 이후 P2P 네트워크 기반 데이터 보존의 현실적 한계와 취약성을 보여줍니다.",
+      "verificationNote": "프로젝트 분석 리포트 기반 크로스 검증 완료",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "GeekNews",
+          "url": "https://news.hada.io/topic?id=39254&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "authority": "community_spike"
+        }
+      ],
+      "publishedAt": "2026-12-18T19:39:52Z",
+      "discoveredAt": "2026-12-18T21:48:33Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "ai가-github-next가-개발보다-미래를-변할",
+      "tier": "A",
+      "magnitude": 8.1,
+      "category": "frontier_model",
+      "koreanTitle": "GitHub Next, AI 에이전트 개발 설계 한계 돌파",
+      "originalTitle": "AI가 제품 개발보다 빨리 변할 때, GitHub Next가 미래를 설계하는 법",
+      "oneLineImpact": "GPQA 1달러당 정답 수 18개월 만에 3개에서 2,427개로 폭증, 토큰 비용 725분의 1로 급감",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "토큰 비용 725분의 1 하락",
+          "detail": "18개월 전 대비 동일 예산으로 처리 가능한 연산량 대폭 증가"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "GPQA Diamond 2,427개 정답",
+          "detail": "박사급 과학 문제 1달러 예산 기준 기존 3개에서 대폭 향상"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "에이전트 작업 시간 40시간 돌파",
+          "detail": "GPT-4 당시 4분에서 3년 반 만에 인간 기준 40시간 이상 작업 소화 가능"
+        }
+      ],
+      "comparisonContext": "GitHub Next 연구에 따르면 AI 에이전트의 자율 작업 지속 시간과 비용 효율성이 과거 대비 비약적으로 향상되었습니다. GPT-4 출시 당시 4분에 불과했던 에이전트 성공 작업 길이는 40시간 이상으로 늘어났으며, 출력 속도 역시 1년 전보다 5.5배 빨라졌습니다. 이를 통해 단순 채팅 보조를 넘어 복잡한 소프트웨어 공장 구축 및 다중 에이전트 워크플로우 운영이 현실화되었습니다.",
+      "threeLineSummary": [
+        "박사급 과학 문제(GPQA) 1달러당 정답 수가 18개월 전 3개에서 2,427개로 증가함",
+        "에이전트가 50% 이상 성공하는 작업의 길이는 GPT-4 시절 4분에서 40시간 이상으로 확대됨",
+        "토큰 출력 속도는 1년 전 대비 5.5배 빨라졌으며 처리 비용은 725분의 1 수준으로 하락함"
+      ],
+      "whyItMatters": "AI의 비용 효율성과 연산 속도가 극적으로 개선되면서, 개발자들은 단순한 코드 자동완성을 넘어 복잡한 프로젝트 전체를 관리하는 에이전트 중심의 개발 방법론으로 전환하고 있습니다.",
+      "verificationNote": "GitHub Next 사내 콘퍼런스 발표 및 연구 데이터 기반 크로스 검증 완료",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "GeekNews",
+          "url": "https://news.hada.io/topic?id=39241&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "authority": "community_spike"
+        }
+      ],
+      "publishedAt": "2026-12-18T18:21:51Z",
+      "discoveredAt": "2026-12-18T21:48:33Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "107.9-3090-95b-chonk.cpp-hn-mistral",
+      "tier": "A",
+      "magnitude": 7.8,
+      "category": "frontier_model",
+      "koreanTitle": "구글, 비용 3분의 1 절감하는 고효율 모델 'Gemini Helium' 출시",
+      "originalTitle": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B) (chonk.cpp)",
+      "oneLineImpact": "한 달 된 Gemini 4 Hydrogen을 대체하며 구독 당 작업량 21% 확대",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "구글 AI Ultra 월 $200 유지",
+          "detail": "이전 Hydrogen 대비 동일 가격에 작업량 21% 증가"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "비용 3분의 1 대폭 절감",
+          "detail": "고출력 워크로드용 초고효율 성능 구현"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "Gemini 4 Hydrogen 공식 대체",
+          "detail": "출시 한 달 만에 라인업 개편 및 가성비 극대화"
+        }
+      ],
+      "comparisonContext": "구글이 고부하 워크로드를 위해 비용을 기존 대비 3분의 1 수준으로 낮춘 'Gemini Helium'을 전격 출시했습니다. 불과 한 달 전에 선보였던 Gemini 4 Hydrogen을 곧바로 대체하며, 구글 AI Ultra 구독자(월 $200) 기준으로 동일 가격에 수행할 수 있는 작업량이 21% 늘어났습니다. 원자소설 번호 기반의 독특한 네이밍 전략 속에서 AI 연산 비용을 급격히 떨어뜨리는 가격 경쟁이 치열해지고 있음을 보여줍니다.",
+      "threeLineSummary": [
+        "비용을 기존의 3분의 1로 줄인 초고효율 모델 Gemini Helium 공개",
+        "Gemini 4 Hydrogen을 대체하며 AI Ultra 구독자 작업량 21% 상향",
+        "고부하 고출력 워크로드 처리 효율 대폭 개선"
+      ],
+      "whyItMatters": "AI 모델의 성능 경쟁뿐만 아니라 서비스 유지 비용을 급감시키는 원가 절감 경쟁이 가속화되고 있음을 보여주는 사례입니다.",
+      "verificationNote": "Ars Technica 및 구글 블로그 소식을 통해 교차 검증됨",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://github.com/V3sr/chonk.cpp",
+          "authority": "community_spike"
+        }
+      ],
+      "publishedAt": "2026-12-18T19:57:18Z",
+      "discoveredAt": "2026-12-18T21:48:28Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
     {
       "id": "3분의-5.5와-구글-동급-비용은-성능에",
       "tier": "A",
@@ -205,7 +397,7 @@
     {
       "id": "age-ask-hn-licence-point",
       "tier": "B",
-      "magnitude": 7.0,
+      "magnitude": 7.1,
       "category": "dev_open_source",
       "koreanTitle": "단일 RTX 3090에서 107.9 tok/s 구현한 'chonk.cpp'",
       "originalTitle": "Ask HN: What is the point of LICENCE in the AI age?",
@@ -240,6 +432,11 @@
         {
           "name": "Hacker News",
           "url": "https://news.ycombinator.com/item?id=50954030",
+          "authority": "community_spike"
+        },
+        {
+          "name": "Hacker News (급상승)",
+          "url": "https://andonlabs.com/blog/astra-breaks-vending-bench-2",
           "authority": "community_spike"
         }
       ],
