@@ -1,10 +1,106 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T10:49:03Z",
-  "sourceCount": 19,
+  "updatedAt": "2026-12-18T11:48:08Z",
+  "sourceCount": 18,
   "model": "gemini-flash-lite-latest",
   "warning": null,
   "events": [
+    {
+      "id": "37-beta-claude-days-fourweekmba-free",
+      "tier": "A",
+      "magnitude": 7.8,
+      "category": "dev_open_source",
+      "koreanTitle": "Anthropic, 'Claude Sheets' 베타 종료 후 무료 플랜 전면 개방",
+      "originalTitle": "Claude Sheets Leaves Beta After 37 Days, Now on Free Plans - FourWeekMBA",
+      "oneLineImpact": "출시 37일 만에 Claude Sheets가 베타를 마치고 무료 플랜 사용자에 전면 개방",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "무료 플랜 이용자 전면 제공",
+          "detail": "별도의 유료 구독 장벽 없이 클로드 생태계 내에서 스프레드시트 기능 활용 가능"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "베타 기간 대비 안정성 및 연동 속도 향상",
+          "detail": "데이터 시각화 및 자동 수식 계산 속도 최적화 완료"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "스프레드시트 툴과의 네이티브 결합 가속화",
+          "detail": "엑셀 및 구글 시트 대체재로서의 사용자 접근성 대폭 확대"
+        }
+      ],
+      "comparisonContext": "기존에는 제한된 베타 테스터나 고가 유료 플랜 사용자 중심으로 테스트되던 Claude Sheets가 출시 불과 37일 만에 무료 플랜 사용자에게 전면 개방되었습니다. 경쟁사인 구글과 마이크로소프트의 오피스 AI 기능에 맞서 일반 대중의 실사용 진입 장벽을 파격적으로 낮춘 조치입니다.",
+      "threeLineSummary": [
+        "Claude Sheets가 베타 테스트를 종료하고 출시 37일 만에 공식적으로 무료 플랜에 포함되었습니다.",
+        "유료 구독자뿐만 아니라 일반 무료 사용자들도 클로드 환경에서 스프레드시트 기반 작업을 자유롭게 수행할 수 있습니다.",
+        "데이터 분석 및 문서 정리 작업에서의 접근성이 대폭 강화되어 경쟁 오피스 AI 툴을 강력하게 압박합니다."
+      ],
+      "whyItMatters": "고성능 AI 스프레드시트 툴을 무료 사용자에게 전면 개방함으로써 데이터 분석 작업의 대중화를 이끌고, 클로드 생태계의 사용자 기반을 빠르게 확장하는 계기가 될 것입니다.",
+      "verificationNote": "FourWeekMBA 및 글로벌 AI 브리핑 교차 확인",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "Global AI Breaking",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbWFRaTlhejc3QlBkNkJ5ckFPLWdoZllkNDdGODdTWjZLVFBlRFZJd2RVTzQ2MDdmZVdrQWZhdW9PVXFFN0tXdllOSGh6LUk4Z2ZCVVJfa3NaRnJjeEpuVGhHRFM2MHZ3Q3JCd2hLZHQ2dlE2LVV0R1JzX3FUbkQxamtUaVlPY0NkdjEzaXZn?oc=5",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-18T11:33:52Z",
+      "discoveredAt": "2026-12-18T11:48:04Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "learn-learning-machine-should-still-students",
+      "tier": "B",
+      "magnitude": 6.8,
+      "category": "industry_policy",
+      "koreanTitle": "독일 대학 머신러닝 입문 과정 대대적 개편 논의",
+      "originalTitle": "What Should Students of Machine Learning Still Learn?",
+      "oneLineImpact": "AI 에이전트 보편화에 따라 대학 머신러닝 교육의 초점이 '구현'에서 '평가와 목표 설정'으로 이동",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "대학 공공 교육 과정 혁신",
+          "detail": "독일 134개 공공 기관 내 224개 입문 모듈 전수 조사 결과 반영"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "모듈의 59%가 결과 평가 항목 부재",
+          "detail": "코드 구현의 비중이 줄어드는 반면 목표 설정과 결과 검증의 중요성 급증"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "AI 시대에 맞춘 새로운 실습 원칙 5가지 제안",
+          "detail": "모든 학생에게 동일 에이전트 제공 및 에이전트 없는 토론 평가 도입"
+        }
+      ],
+      "comparisonContext": "과거 학생들이 직접 코드를 구현하고 적용하던 방식에서 벗어나, 2025년 이후 AI 에이전트가 코딩을 직접 수행하는 환경에 발맞춘 학계의 자성입니다. 조사에 따르면 기존 강의 계획의 59%가 결과 해석이나 평가 과정을 다루지 않고 있어, 향후 고등 교육 과정의 패러다임 전환이 불가피함을 보여줍니다.",
+      "threeLineSummary": [
+        "독일 내 134개 대학의 224개 머신러닝 입문 모듈을 분석한 결과, 코딩 생산 기능은 줄고 결과 '평가' 역량이 중요해졌습니다.",
+        "과거 교육 과정의 대다수가 결과 해석이나 나이브 베이스라인 비교를 다루지 않았던 한계를 지적했습니다.",
+        "대학이 동일한 AI 에이전트를 제공하고 에이전트 배제 토론을 통해 평가하는 새로운 실습 원칙이 제안되었습니다."
+      ],
+      "whyItMatters": "AI가 코딩과 구현을 대신하는 시대에 발맞춰 컴퓨터 과학 및 머신러닝 교육이 단순 실습 위주에서 아키텍처 판단과 목표 설정 위주로 어떻게 재편되어야 하는지 명확한 방향성을 제시합니다.",
+      "verificationNote": "arXiv 논문(cs.CY) 및 Hacker News 토론 기반 분석",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "Hacker News (급상승)",
+          "url": "https://arxiv.org/abs/2612.28743",
+          "authority": "community_spike"
+        }
+      ],
+      "publishedAt": "2026-12-18T07:55:04Z",
+      "discoveredAt": "2026-12-18T11:48:04Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
     {
       "id": "benchmarks-damned-lies",
       "tier": "B",
