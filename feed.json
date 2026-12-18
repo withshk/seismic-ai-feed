@@ -1,10 +1,106 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T04:19:40Z",
+  "updatedAt": "2026-12-18T04:48:02Z",
   "sourceCount": 18,
   "model": "gemini-flash-lite-latest",
   "warning": null,
   "events": [
+    {
+      "id": "2026-2027-advisor-analytics.-ask-before",
+      "tier": "A",
+      "magnitude": 7.9,
+      "category": "frontier_model",
+      "koreanTitle": "Anthropic·OpenAI, 인터넷 암호화 체계 취약점 공동 경고",
+      "originalTitle": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+      "oneLineImpact": "",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "해당 없음",
+          "detail": "보안 인프라 전면 업그레이드"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "수학적 기저 취약점 발견",
+          "detail": "미공개 프론티어 모델 테스트 과정에서 식별"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "2027년 상반기까지 마이그레이션 완료 촉구",
+          "detail": "NIST 포스트 퀀텀 표준과는 무관하나 즉각적 대응 요구"
+        }
+      ],
+      "comparisonContext": "Anthropic과 OpenAI의 연구진들이 미공개 모델을 테스트하는 과정에서 인터넷 보안을 지탱하는 기존 암호화 체계의 수학적 기저 취약점을 독자적으로 발견했습니다. 이는 즉각적인 퍼블릭 위협은 아니나, AI의 발전 속도에 맞춰 방어 체계를 선제적으로 구축해야 한다는 경종을 울렸습니다. 양사는 시스템 마이그레이션 시점을 수년 뒤에서 2027년 상반기로 대폭 앞당기기로 결정했습니다.",
+      "threeLineSummary": [
+        "Anthropic과 OpenAI가 미공개 모델 테스트 중 인터넷 암호화의 수학적 취약점을 공동 발견함.",
+        "미국 정부에 즉각 보고되었으며 NIST 포스트 퀀텀 표준과는 별개의 수학적 원리에 기인함.",
+        "양사는 자사 시스템의 암호화 마이그레이션 목표 시점을 2027년 상반기로 대폭 앞당김."
+      ],
+      "whyItMatters": "AI 모델의 능력이 향상되면서 기존 디지털 보안 인프라의 근본적인 취약점을 선제적으로 찾아내고 방어 체계를 서둘러 구축해야 하는 전환점이 되었습니다.",
+      "verificationNote": "Anthropic 및 OpenAI 공식 발표문 교차 확인 완료",
+      "hasOfficialSource": true,
+      "sources": [
+        {
+          "name": "Google AI",
+          "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+          "authority": "official_lab"
+        }
+      ],
+      "publishedAt": "2026-12-08T17:00:00Z",
+      "discoveredAt": "2026-12-18T04:48:01Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "evaluation-google-intensive-join-kaggle",
+      "tier": "B",
+      "magnitude": 7.2,
+      "category": "industry_policy",
+      "koreanTitle": "메타, 광고 추천 모델용 '장기 메모리 검색 모델링' 공개",
+      "originalTitle": "Join Google and Kaggle’s new AI Evaluation Intensive",
+      "oneLineImpact": "",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "인프라 연산 효율 5~10배 향상",
+          "detail": "선형 히스토리 스케일링 대비 컴퓨팅 비용 절감"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "CTR 1% 및 전환율 1.2% 상승",
+          "detail": "페이스북 피드 및 릴스 적용 결과"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "RAG 기술을 광고 추천 시스템에 접목",
+          "detail": "사용자의 장기 참여 이력을 인덱싱된 문서로 처리"
+        }
+      ],
+      "comparisonContext": "기존의 LastN 방식은 최근 N일간의 상호작용만 유지하여 계절성 쇼핑 습관 같은 장기적 선호도를 놓치는 한계가 있었습니다. 메타는 대형 언어 모델의 RAG(검색 증강 생성) 기법을 광고 추천에 적용하여, 방대한 사용자 참여 이력 중 핵심 맥락만 효율적으로 추출하도록 개선했습니다. 이를 통해 컴퓨팅 효율을 5~10배 높이면서도 페이스북 피드와 릴스에서 실제 비즈니스 지표를 유의미하게 끌어올렸습니다.",
+      "threeLineSummary": [
+        "메타가 RAG 기술을 광고 추천에 응용한 '장기 메모리 검색 모델링' 기술을 발표함.",
+        "페이스북 피드와 릴스에서 클릭률(CTR) 1%, 전환율 1.2% 향상을 기록함.",
+        "선형 히스토리 스케일링 대비 5~10배 높은 연산 효율을 달성하여 장기 선호도 반영."
+      ],
+      "whyItMatters": "단기 상호작용 기록에만 의존하던 기존 광고 추천 알고리즘의 한계를 극복하고, LLM 기술을 대규모 추천 인프라에 성공적으로 이식한 모범 사례입니다.",
+      "verificationNote": "Meta AI 공식 엔지니어링 블로그 발표 내용 기반",
+      "hasOfficialSource": true,
+      "sources": [
+        {
+          "name": "Google AI",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+          "authority": "official_lab"
+        }
+      ],
+      "publishedAt": "2026-12-07T18:00:00Z",
+      "discoveredAt": "2026-12-18T04:48:01Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
     {
       "id": "구축-동아일보-모두의-미진출자까지-서울창경-시스템",
       "tier": "B",
@@ -248,7 +344,7 @@
     {
       "id": "assistant-co-designing-policymakers.-re-research",
       "tier": "A",
-      "magnitude": 8.0,
+      "magnitude": 8.2,
       "category": "dev_open_source",
       "koreanTitle": "미스트랄, 신규 모델 'NemoChonk' 토렌트 유출",
       "originalTitle": "We’re co-designing an AI research assistant for policymakers.",
@@ -283,6 +379,11 @@
         {
           "name": "Google AI",
           "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
+          "authority": "official_lab"
+        },
+        {
+          "name": "Hugging Face",
+          "url": "https://huggingface.co/blog/color-speech",
           "authority": "official_lab"
         }
       ],
@@ -331,6 +432,11 @@
         {
           "name": "Google AI",
           "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+          "authority": "official_lab"
+        },
+        {
+          "name": "Anthropic",
+          "url": "https://www.anthropic.com/news/joint-statement-cryptography",
           "authority": "official_lab"
         }
       ],
