@@ -1,10 +1,154 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T03:04:04Z",
-  "sourceCount": 19,
+  "updatedAt": "2026-12-18T03:18:06Z",
+  "sourceCount": 18,
   "model": "gemini-flash-lite-latest",
-  "warning": "국내 트랙 오류: Expecting property name enclosed in double quotes: line 13 column 9 (char 323)",
+  "warning": null,
   "events": [
+    {
+      "id": "eu-evaluations-harmful-manipulation-office-open",
+      "tier": "A",
+      "magnitude": 8.1,
+      "category": "dev_open_source",
+      "koreanTitle": "미스트랄, 신규 소형 모델 'NemoChonk' 토렌트 배포",
+      "originalTitle": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+      "oneLineImpact": "토렌트 링크로 깜짝 공개된 63GB·258GB 규모의 신규 모델",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "오픈소스 무료",
+          "detail": "토렌트 다운로드 방식의 파격적 배포"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "Nano 및 Flash 라인업",
+          "detail": "MXFP4 양자화 적용된 효율적 구조"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "NemoChonk.2026",
+          "detail": "Nano(63GB)와 Flash(258GB) 두 가지 용량 제공"
+        }
+      ],
+      "comparisonContext": "미스트랄이 공식 발표 대신 토렌트 마그넷 링크를 통해 신규 모델 'NemoChonk'의 Nano(63GB) 및 Flash(258GB) 버전을 전격 공개했다. 기존 대형 플래시 모델들이 500B 이상으로 커져 일반 소비자용 하드웨어에서 구동하기 어려웠던 반면, 이번 모델은 실사용자 접근성을 높인 것이 특징이다. MXFP4-MiSTRAL 양자화를 적용해 효율성을 극대화했다.",
+      "threeLineSummary": [
+        "미스트랄이 토렌트 마그넷 링크를 통해 신규 모델 'NemoChonk'를 깜짝 유포함",
+        "NemoChonk.2026.Nano(63GB)와 Flash(258GB) 두 가지 용량으로 구성",
+        "MXFP4 양자화를 적용해 소비자용 하드웨어에서의 구동 효율성을 높임"
+      ],
+      "whyItMatters": "정식 공지 없이 토렌트로 모델을 배포하는 독특한 방식을 취했으며, 실사용자가 다루기 좋은 용량대의 고성능 오픈소스 선택지가 늘어났다.",
+      "verificationNote": "미스트랄 공식 X 계정 및 Hacker News 실시간 급상승 소스로 교차 검증됨.",
+      "hasOfficialSource": true,
+      "sources": [
+        {
+          "name": "Hugging Face",
+          "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
+          "authority": "official_lab"
+        }
+      ],
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "discoveredAt": "2026-12-18T03:18:05Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "agents-coding-eligible-google-plan-try",
+      "tier": "B",
+      "magnitude": 7.2,
+      "category": "scientific_breakthrough",
+      "koreanTitle": "수학 난제 해결 추적기 'Mathocalypse Tracker' 등장",
+      "originalTitle": "Try your Google AI Ultra plan in eligible coding agents",
+      "oneLineImpact": "현대 수학 상위 100대 난제 중 AI가 해결한 성과를 실시간 집계",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "무료 오픈 플랫폼",
+          "detail": "zbMATH 데이터베이스 기반 실시간 랭킹"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "100대 난제 추적",
+          "detail": "AI 단독 증명 및 Human+AI 협업 구분 기록"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "자동 난제 해결 집계",
+          "detail": "최신 논문 및 Lean 증명 도우미 연동 검증"
+        }
+      ],
+      "comparisonContext": "2026년 초 기준 수학계의 가장 중요한 오픈 문제 100개를 대상으로 AI와 인간이 이뤄낸 증명 성과를 실시간으로 추적하는 Mathocalypse Tracker가 공개됐다. zbMATH 데이터베이스의 논문 인용 및 멘션 빈도를 기반으로 하며, AI 단독 혹은 인간과의 협업으로 해결된 난제들을 정밀 분류한다. 기존 학술 생태계에서 수십 년간 풀리지 않던 문제들에 대한 AI의 기여도를 투명하게 가시화한다.",
+      "threeLineSummary": [
+        "수학 상위 100대 난제의 해결 현황을 실시간으로 추적하는 'Mathocalypse Tracker' 공개",
+        "AI 단독 증명, Human+AI 협업, 순수 인간 증명을 구분하여 투명하게 기록",
+        "zbMATH 데이터베이스의 최근 논문 가중치 반영 랭킹 시스템 적용"
+      ],
+      "whyItMatters": "AI가 단순 텍스트 생성을 넘어 고차원 수학적 난제 해결에 기여하는 속도와 규모를 객관적으로 측정할 수 있는 기준점을 제공한다.",
+      "verificationNote": "Hacker News 개발자 커뮤니티 토론 및 오픈소스 트래커 데이터 기반.",
+      "hasOfficialSource": true,
+      "sources": [
+        {
+          "name": "Google AI",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+          "authority": "official_lab"
+        }
+      ],
+      "publishedAt": "2026-12-09T22:30:00Z",
+      "discoveredAt": "2026-12-18T03:18:05Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "24-build-gb10-hours-language-lenovo",
+      "tier": "B",
+      "magnitude": 6.8,
+      "category": "industry_policy",
+      "koreanTitle": "AI 기업들의 과도한 인프라 투자와 마케팅 거품 논란",
+      "originalTitle": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+      "oneLineImpact": "올해 주요 빅테크 capex 725억 달러 전망 속 비즈니스 모델 검증 대두",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "인프라 capex 77% 증가",
+          "detail": "구글·아마존·마이크로소프트·메타 연간 7,250억 달러 투자"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "오픈소스 저가 공세",
+          "detail": "중국계 모델 등의 가격 인하 압박 심화"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "수익성 검증 단계 진입",
+          "detail": "초기 과장 광고에서 실제 비즈니스 해자 입증으로 전환"
+        }
+      ],
+      "comparisonContext": "다보스포럼 등에서 최고경영자들이 언급한 극단적인 AI 발전 속도와 대체 효과에 대해, 실제 비즈니스 모델의 해자와 투자 대비 수익성에 대한 의구심이 제기되고 있다. 올해 빅테크 4사의 설비투자(capex)는 전년 대비 77폭 증가한 7,250억 달러에 이를 것으로 예상되나, 딥시크 등 저가 오픈소스 모델과의 경쟁으로 고객 락인(Lock-in) 효과가 약화되는 추세다.",
+      "threeLineSummary": [
+        "빅테크의 올해 AI 설비투자(capex)가 전년 대비 77% 증가한 7,250억 달러에 달함",
+        "오픈소스의 저가 공세와 낮은 락인 효과로 인해 비즈니스 모델 수익성 우려 제기",
+        "초기 과장된 에이전트 만능론에서 벗어나 현실적 해자와 실행력 검증 요구 증대"
+      ],
+      "whyItMatters": "천문학적인 인프라 비용 투자가 실제 기업 가치와 지속 가능한 비즈니스 모델로 이어질 수 있는지 업계 전반의 자성 섞인 시각을 보여준다.",
+      "verificationNote": "Financial Times 분석 및 Hacker News 전문가 토론 기반 교차 검증.",
+      "hasOfficialSource": true,
+      "sources": [
+        {
+          "name": "Hugging Face",
+          "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+          "authority": "official_lab"
+        }
+      ],
+      "publishedAt": "2026-12-09T19:14:53Z",
+      "discoveredAt": "2026-12-18T03:18:05Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
     {
       "id": "alignment-assessments-august-report-risk-updating",
       "tier": "A",
