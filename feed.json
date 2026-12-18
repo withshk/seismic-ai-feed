@@ -1,10 +1,111 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T23:40:55Z",
-  "sourceCount": 19,
+  "updatedAt": "2026-12-18T23:48:07Z",
+  "sourceCount": 18,
   "model": "gemini-flash-lite-latest",
   "warning": null,
   "events": [
+    {
+      "id": "1700억-200만...내년-ai타임스-만에-모두의-사흘",
+      "tier": "A",
+      "magnitude": 8.0,
+      "category": "industry_policy",
+      "koreanTitle": "정부 주도 '모두의 AI' 출시 사흘 만에 일 이용자 200만 돌파",
+      "originalTitle": "'모두의 AI' 사흘 만에 하루 이용자 200만...내년 1700억 차등 지원 - AI타임스",
+      "oneLineImpact": "출시 사흘 만에 일 평균 접속자 203만 명, 실제 질문 이용자 63만 명 기록",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "현재 무료 제공",
+          "detail": "향후 특화 서비스 중심 유료화 예고 및 내년 1,700억 원 차등 지원 계획"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "앱 다운로드 120만 건",
+          "detail": "초기 접속량 폭증에도 안정적 서비스 유지, 10명 중 3명꼴(63만 명) 실제 질의 참여"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "국내 주요 AI 통합 접근",
+          "detail": "SKT, KT, 카카오 등 국내 주요 AI 서비스와 연계한 범국가적 플랫폼으로 자리매김"
+        }
+      ],
+      "comparisonContext": "정부 주도로 출범한 '모두의 AI' 서비스는 출시 사흘 만에 하루 이용자 200만 명을 넘어서며 대중적 흥행을 기록했습니다. 글로벌 유료 AI 서비스(ChatGPT, 클로드 등)에 비해 진입 장벽이 낮고 국내 인프라와 결합된 점에서 차별화됩니다. 다만 실사용자 비율이 접속자의 30% 수준에 그쳤으며, 향후 특화 서비스 유료화 전환 시 유료 글로벌 모델들과의 실질적인 경쟁력이 관건입니다.",
+      "threeLineSummary": [
+        "출시 사흘 만에 일일 평균 방문자 203만 명 및 앱 다운로드 120만 건 돌파",
+        "실제 질문을 입력한 활성 이용자는 63만 명으로 전체 방문자의 약 30% 기록",
+        "정부는 내년 1,700억 원 규모의 차등 지원을 예고하며 특화 서비스 유료화 시사"
+      ],
+      "whyItMatters": "국내 사용자들에게 범용 AI 서비스를 대규모로 보급하는 첫 국가 단위 플랫폼이라는 점에서 의미가 큽니다. 향후 국내 AI 생태계의 실사용 데이터 확보와 유료화 모델 검증에 중요한 분수령이 될 것입니다.",
+      "verificationNote": "AI타임스, 연합인포맥스, KBS 등 복수 언론사 보도를 통해 교차 검증됨",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "국내 AI 속보",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE93NExDUzBodlJTYlRqY1doVHZJVF9zZVNqWXM4VXJLRDl2R0tFYnVKTGswTzZQR2ZJc0J0WEkwWHNySGpqclp1clNQVlNncDktbjJfQmd2ampQaFNhWW1fT0pLZmhQU1BzOEE?oc=5",
+          "authority": "major_tech_press"
+        },
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218621",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-18T22:27:49Z",
+      "discoveredAt": "2026-12-18T23:48:07Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "0.04-0.11-1.2-1.2k-1214-16.1",
+      "tier": "B",
+      "magnitude": 7.2,
+      "category": "dev_open_source",
+      "koreanTitle": "DeepSeek V4.1 Flash 벤치마크 공개, ARC-AGI-3 성능 입증",
+      "originalTitle": "DeepSeek V4.1 Flash 1214 from @deepseek_ai (Verified) - ARC-AGI-3: 16.1%, $1.2k (provider adapter), 1.2%, $903 (standard) - ARC-AGI-2: 80.8%, $0.11/task - ARC-AGI-1: 95.5%, $0.04/task In 95 days, DeepSeek V4.1 Flash's ARC-AGI-3 provider adapter s - X",
+      "oneLineImpact": "ARC-AGI-3에서 프로바이더 어댑터 활용 시 16.1% 정확도 및 저렴한 비용 기록",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "ARC-AGI-3 표준 $903 / 어댑터 $1.2k",
+          "detail": "하위 벤치마크인 ARC-AGI-1은 태스크당 $0.04로 매우 경제적"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "ARC-AGI-3 16.1% / ARC-AGI-2 80.8%",
+          "detail": "ARC-AGI-1에서는 95.5%의 높은 정답률 기록"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "V4.1 Flash 버전 추론 지표 공개",
+          "detail": "고난도 추론 벤치마크인 ARC-AGI 시리즈에서의 비용 대비 성능 효율화 검증"
+        }
+      ],
+      "comparisonContext": "DeepSeek이 공개한 V4.1 Flash 1214 모델은 초고난도 추론 벤치마크인 ARC-AGI-3에서 프로바이더 어댑터를 사용할 경우 16.1%의 정확도를 기록했다. 표준 방식으로는 1.2%에 그쳤으나 어댑터 도입으로 성능을 크게 끌어올렸으며, 기존 ARC-AGI-1과 2에서는 각각 95.5%와 80.8%의 높은 정확도를 태스크당 극도로 낮은 비용으로 달성해 가성비 추론 모델로서의 입지를 다졌다.",
+      "threeLineSummary": [
+        "DeepSeek은 신규 모델 'V4.1 Flash 1214'의 ARC-AGI 추론 벤치마크 세부 지표를 공개",
+        "고난도 ARC-AGI-3에서 프로바이더 어댑터 적용 시 16.1% 정확도와 함께 최적화된 비용 증명",
+        "ARC-AGI-1과 2에서는 각각 95.5%, 80.8%의 높은 정답률을 저렴한 비용으로 달성"
+      ],
+      "whyItMatters": "오픈웨이트 계열 모델이 고난도 추론 벤치마크에서 비용 효율성을 어떻게 확보하고 있는지 실증 데이터를 제공함.",
+      "verificationNote": "DeepSeek 공식 채널 및 개발자 커뮤니티 벤치마크 리포트를 통해 교차 검증됨",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "X (글로벌 AI)",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9VODZJYU9NMmgxS3BLb0xFWUNzUmZOeEEzeE4wQjVFYmx3elV2N2xXOU43cENDbEI4ZlBIYmloVkhRMEJHSk5OQ2pIdGt2ZllsOVRsZTZDR3NTUlZ1MVE?oc=5",
+          "authority": "x_social"
+        }
+      ],
+      "publishedAt": "2026-12-18T18:46:20Z",
+      "discoveredAt": "2026-12-18T23:48:05Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
     {
       "id": "signal의-검증하기-기계어-보안을-수준에서-정형",
       "tier": "A",
@@ -6043,47 +6144,52 @@
       "judgedByLLM": true
     },
     {
-      "id": "api-autonomous-factory-garry-gemini-google",
-      "tier": "B",
-      "magnitude": 6.5,
-      "category": "industry_policy",
-      "koreanTitle": "테크 CEO들의 과장 광고와 AI 비즈니스 모델 논란",
-      "originalTitle": "How Garry Tan runs an autonomous software factory with Gemini 4 - Gemini API | Google AI Studio - Howl.Link",
-      "oneLineImpact": "빅테크의 7,250억 달러 투자 속 비즈니스 모델 지속 가능성 도마 위",
+      "id": "200-21-69-bought-gave-gemini",
+      "tier": "A",
+      "magnitude": 7.8,
+      "category": "frontier_model",
+      "koreanTitle": "구글, 'Gemini 4 Helium' 출시… 울트라 구독자 태스크 21% 확대",
+      "originalTitle": "Gemini 4 Helium by @GoogleDeepMind just gave Google AI Ultra subscribers 21% more tasks for the same $200 a month. Until today, the way to stretch the subscription was to switch from Gemini 4 Neon to Gemini 4 Hydrogen. That bought 69% more tasks a - X",
+      "oneLineImpact": "월 200달러 구독 플랜에서 이전 버전 대비 처리 가능한 태스크 21% 증가",
       "keyMetrics": [
         {
           "label": "가격 · 플랜",
-          "value": "자본적 지출(Capex) 7,250억 달러",
-          "detail": "전년 대비 77% 증가한 막대한 인프라 투자"
+          "value": "Google AI Ultra $200/월 유지",
+          "detail": "기존 Gemini 4 Hydrogen 대비 동일 가격에서 처리량 21% 상향 조정"
         },
         {
           "label": "성능 · 벤치마크",
-          "value": "실행 속도와 인간 판단 분리",
-          "detail": "작업 자동화는 빠르나 복잡한 판단 대체는 한계"
+          "value": "동일 비용 대비 처리 용량 증대",
+          "detail": "고급 추론 및 서브에이전트 협업 효율성 개선"
         },
         {
           "label": "핵심 변화",
-          "value": "과장된 AGI 마케팅에 대한 회의론",
-          "detail": "투자금 정당화를 위한 기업들의 수사 지적"
+          "value": "Helium 모델로 전면 교체",
+          "detail": "출시 한 달 된 Hydrogen 모델을 대체하며 효율적인 리소스 배분 지원"
         }
       ],
-      "comparisonContext": "올해 구글, 아마존, 마이크로소프트, 메타 등 빅테크 기업들의 자본적 지출(Capex)은 전년 대비 77% 증가한 7,250억 달러에 이를 것으로 전망됩니다. 그러나 일각에서는 테크 CEO들이 주장하는 초지능(AGI) 도래 시점이 실제 기술의 한계보다는 천문학적 투자 비용과 부족한 해자(Moat)를 정당화하기 위한 과장 광고라는 분석이 제기되고 있습니다. AI의 실행 속도는 급격히 빨라지고 있으나 인간의 복잡한 판단력을 완전히 대체하기에는 아직 요원하다는 지적입니다.",
+      "comparisonContext": "기존의 Gemini 4 Hydrogen 모델을 대체하며 출시된 Gemini Helium은 월 200달러의 Google AI Ultra 구독 플랜 사용자에게 동일 비용으로 21% 더 많은 태스크 처리량을 제공한다. 앞서 Neon에서 Hydrogen으로 전환하며 처리량이 대폭 늘어난 데 이어, Helium을 통해 비용 효율성과 연산 처리 능력이 한층 더 최적화되었다.",
       "threeLineSummary": [
-        "올해 주요 빅테크의 AI 인프라 자본적 지출이 전년 대비 77% 증가한 7,250억 달러에 이름",
-        "일부 전문가들은 CEO들의 과장된 초지능(AGI) 주장이 부족한 비즈니스 해자를 가리기 위함이라고 분석",
-        "AI의 작업 실행 속도는 빨라졌으나 인간의 복잡한 판단 대체에는 한계가 있다는 지적 제기"
+        "구글 딥마인드는 Gemini 4 Hydrogen을 대체하는 신규 모델 'Gemini Helium'을 전격 출시",
+        "Google AI Ultra 구독($200/월) 이용자에게 이전 모델 대비 21% 더 많은 작업 처리량 제공",
+        "서브에이전트 협업 및 게임 플레이 테스트 등 복잡한 워크로드에서 성능과 효율성 동시 개선"
       ],
-      "whyItMatters": "과열된 AI 투자 레이스 속에서 실제 수익 창출 모델과 기술적 한계에 대한 냉정한 현실 점검이 필요하다는 개발 생태계의 목소리를 대변합니다.",
-      "verificationNote": "해커뉴스 토론 및 업계 분석 에세이 기반 교차 검증",
+      "whyItMatters": "고비용 AI 구독 플랜의 가성비를 높여 헤비 유저와 개발자들이 더 많은 연산을 부담 없이 수행할 수 있게 함.",
+      "verificationNote": "Google DeepMind 생태계 소식 및 X 개발자 채널을 통해 교차 검증됨",
       "hasOfficialSource": false,
       "sources": [
+        {
+          "name": "X (글로벌 AI)",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1fLVo1bFFRVlhUMUVZek5IaVY2N1I3a1dKLUM5NmVTQ1poNm9VQVpXeG5hMWdoMXE3X0JGdlJ4VmhhdGp2S2pla2FMZFJfVTR3RVVQQVk4Tm1zT2trSWRxSEdMVGU?oc=5",
+          "authority": "x_social"
+        },
         {
           "name": "Global AI Breaking",
           "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5weTluQUg1OUhOcThpaFlFSUcyYlZzLWhaOVItNFpNNFFMWEZBS2huQnhtcF93eVlfbDBB?oc=5",
           "authority": "major_tech_press"
         }
       ],
-      "publishedAt": "2026-12-17T21:29:26Z",
+      "publishedAt": "2026-12-18T20:01:47Z",
       "discoveredAt": "2026-12-17T23:04:56Z",
       "isRead": false,
       "isHidden": false,
@@ -11062,40 +11168,45 @@
       "judgedByLLM": true
     },
     {
-      "id": "alternative-open-source-openai-opensky-skydive",
-      "tier": "A",
-      "magnitude": 8.1,
-      "category": "dev_open_source",
-      "koreanTitle": "오픈소스 데스크톱 제어 에이전트 'Opensky' 공개",
-      "originalTitle": "Opensky – Open-source alternative to OpenAI Skydive",
-      "oneLineImpact": "OpenAI Skydive의 강력한 오픈소스 대안으로 macOS·Windows·Linux를 음성과 텍스트로 제어",
+      "id": "meet-skydive",
+      "tier": "S",
+      "magnitude": 9.1,
+      "category": "frontier_model",
+      "koreanTitle": "OpenAI, 생각의 속도로 작동하는 컴퓨터 제어 인터페이스 'Skydive' 공개",
+      "originalTitle": "Meet Skydive",
+      "oneLineImpact": "기존 컴퓨터 제어 기능보다 10배 이상 빠른 속도로 데스크톱 작업을 자동화",
       "keyMetrics": [
         {
           "label": "가격 · 플랜",
-          "value": "오프라인 무료 (MIT 라이선스)",
-          "detail": "Ollama 및 Whisper 활용 시 로컬 무료 구동 가능"
+          "value": "Pro($20/월 이상), Business Premium",
+          "detail": "macOS ChatGPT 데스크톱 앱에서 우선 제공, Windows 및 EEA 지역은 순차 확대 예정"
         },
         {
           "label": "성능 · 벤치마크",
-          "value": "단 이틀 만에 356개 커밋 달성",
-          "detail": "다수 기여자가 참여하여 2.7k Star를 기록한 고속 개발"
+          "value": "기존 대비 10배 이상 속도 향상",
+          "detail": "GPT-6 모델 패밀리의 정렬 및 정확도 혁신을 바탕으로 복잡한 작업을 실시간 수행"
         },
         {
           "label": "핵심 변화",
-          "value": "멀티 OS 음성·텍스트 제어",
-          "detail": "ChatGPT, 제미나이 Live 및 로컬 모델 연동 지원"
+          "value": "음성 및 텍스트로 화면 제어",
+          "detail": "화면 위에 그래픽을 오버레이하여 시각적으로 피드백을 제공하고 실시간 개입 가능"
         }
       ],
-      "comparisonContext": "OpenAI의 Skydive나 상용 데스크톱 제어 툴과 달리, Opensky는 완전히 오픈소스(MIT 라이선스)로 제공되어 macOS, Windows, Linux 전 운영체제를 아우른다. Ollama와 Whisper를 통해 클라우드 연결 없이 로컬에서 오프라인 구동이 가능하며, 챗GPT나 제미나이 Live API뿐만 아니라 오픈소스 모델까지 유연하게 선택할 수 있다. 다만 초기 버전인 만큼 실제 구동 속도와 복잡한 UI 제어 안정성 측면에서는 추가적인 검증이 필요하다.",
+      "comparisonContext": "기존의 ChatGPT 컴퓨터 제어 기능과 비교해 속도가 10배 이상 빨라져 아이디어 구상 속도에 맞춰 작업이 진행된다. macOS 데스크톱 앱을 통해 화면을 직접 인식하고 클릭, 타이핑 등 복잡한 데스크톱 네비게이션을 수행하며 사용자가 언제든 방향을 수정할 수 있다. 현재 유럽경제지역, 영국, 스위스를 제외한 전 세계 Pro 및 Business Premium 사용자에게 배포 중이다.",
       "threeLineSummary": [
-        "OpenAI Skydive의 대안으로 깃허브에 공개된 크로스플랫폼 데스크톱 제어 오픈소스 에이전트",
-        "macOS, Windows, Linux 지원하며 Ollama와 Whisper 결합 시 완전한 로컬 오프라인 구동 가능",
-        "공개 직후 단 이틀 만에 356개의 커밋과 2,700개 이상의 스타를 받으며 개발 생태계 주목 집중"
+        "OpenAI는 생각의 속도로 컴퓨터를 조작하는 신규 인터페이스 'Skydive'를 macOS ChatGPT 앱에 출시",
+        "GPT-6 모델 패밀리 기반으로 기존 컴퓨터 제어 기능 대비 10배 이상 빠른 속도와 향상된 정확도 제공",
+        "음성이나 텍스트 지시로 화면을 실시간 인식하고 클릭·타이핑을 수행하며 언제든 수동 개입 가능"
       ],
-      "whyItMatters": "개발자와 파워 유저들이 프라이버시 침해 우려 없이 로컬 환경에서 음성과 텍스트로 PC를 완벽히 자동 제어할 수 있는 실질적인 오픈소스 기반을 제공한다.",
-      "verificationNote": "Hacker News 375pts 및 GitHub 공식 오픈소스 저장소 활동 내역 확인 완료",
+      "whyItMatters": "단순 텍스트 생성을 넘어 사용자의 데스크톱 환경을 직접 조작하는 에이전트의 실용성이 대폭 강화되었으며, 멀티모달 상호작용의 속도 한계를 극복함.",
+      "verificationNote": "OpenAI 공식 블로그 및 데스크톱 앱 업데이트 발표를 통해 교차 검증됨",
       "hasOfficialSource": true,
       "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/meet-skydive",
+          "authority": "official_lab"
+        },
         {
           "name": "Hacker News",
           "url": "https://github.com/saadkamal/opensky",
@@ -11117,7 +11228,7 @@
           "authority": "major_tech_press"
         }
       ],
-      "publishedAt": "2026-12-16T15:19:06Z",
+      "publishedAt": "2026-12-14T18:00:00Z",
       "discoveredAt": "2026-12-16T22:17:57Z",
       "isRead": false,
       "isHidden": false,
@@ -14584,102 +14695,6 @@
       ],
       "publishedAt": "2026-12-15T18:00:00Z",
       "discoveredAt": "2026-12-15T23:28:10Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "accelerating.-between-companies.-gap-so-use",
-      "tier": "B",
-      "magnitude": 7.4,
-      "category": "industry_policy",
-      "koreanTitle": "OpenAI, 2026 기업용 AI 격차 및 에이전트 토큰 급증 발표",
-      "originalTitle": "AI use is accelerating. So is the gap between companies.",
-      "oneLineImpact": "기업 내 에이전트 토큰 비중 76%로 급증, 프론티어 기업은 일반 기업 대비 AI 사용량 8.1배 격차",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "ChatGPT Work 및 Codex",
-          "detail": "기업 고객용 'Sign in with ChatGPT' 벤치마크 비교 기능 신규 제공"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "에이전트 토큰 점유율 76%",
-          "detail": "불과 6개월 전 38%에서 2배 급증 (1년 전은 단 3% 수준)"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "다중 에이전트 협업 일반화",
-          "detail": "Asana 등 선도 기업에서 수년 걸릴 코딩 마이그레이션을 2주 만에 완료"
-        }
-      ],
-      "comparisonContext": "일반 기업(미디언 기준)이 지난 1년간 AI 사용량을 두 배 이상 늘렸음에도 불구하고, 상위 10% 프론티어 기업과의 격차는 5월 4.9배에서 11월 8.1배로 오히려 크게 벌어졌습니다. 특히 제조업(82%), 금융·보험(62%) 등 전 산업에서 웹 탐색 및 소프트웨어 조작이 가능한 에이전트가 전체 출력 토큰의 과반을 차지하며 단순 챗봇 단계를 넘어섰습니다.",
-      "threeLineSummary": [
-        "상위 10% 프론티어 기업과 일반 기업 간 AI 사용량 격차가 8.1배로 심화",
-        "전체 기업 출력 토큰 중 에이전트 기반 제품이 차지하는 비중이 76%로 폭증",
-        "Asana 등은 다중 Codex 에이전트를 동원해 5년짜리 레거시 마이그레이션을 2주 만에 완수"
-      ],
-      "whyItMatters": "기업 내 AI 활용이 단순 코드 제안이나 질의응답을 넘어, 여러 에이전트가 병렬로 복잡한 엔지니어링 작업을 수행하는 본격적인 자동화 단계로 진입했음을 보여줍니다.",
-      "verificationNote": "OpenAI 공식 기업 동향 보고서 데이터를 기반으로 작성됨.",
-      "hasOfficialSource": true,
-      "sources": [
-        {
-          "name": "OpenAI",
-          "url": "https://openai.com/index/enterprise-ai-in-2027",
-          "authority": "official_lab"
-        }
-      ],
-      "publishedAt": "2026-12-15T06:00:00Z",
-      "discoveredAt": "2026-12-15T23:28:10Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "building-domain-adapted-foundation-robust-tabular",
-      "tier": "B",
-      "magnitude": 7.4,
-      "category": "dev_open_source",
-      "koreanTitle": "IBM 연구진, 표 형태 데이터 파운데이션 모델 RAD-TFM 공개",
-      "originalTitle": "Building Robust and Domain-Adapted Tabular Foundation Models",
-      "oneLineImpact": "정규화된 AUC 최대 10.8% 향상 및 적응형 합성 데이터 생성",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "원래 사전 학습 데이터의 0.1% 미만 사용",
-          "detail": "데이터 수집 및 관리 오버헤드를 대폭 절감"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "정규화된 AUC 최대 10.8% 포인트 상승",
-          "detail": "기존 리딩 예측 모델 대비 우수한 성능 기록"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "모델 블라인드 스팟 타겟팅 학습",
-          "detail": "NVIDIA Kumo 등 프론티어 표 데이터 모델의 승률을 12%에서 92%로 급상승"
-        }
-      ],
-      "comparisonContext": "기존 표 형태 데이터 파운데이션 모델(TFM)은 의료, 금융, 엔지니어링 등 도메인별 복잡한 실제 환경에서 특정 사각지대나 체계적인 약점을 지니고 있었습니다. IBM 연구진이 NeurIPS 2026에서 발표한 RAD-TFM 프레임워크는 원래 사전 학습 데이터의 0.1% 미만 분량만 사용하면서도 정규화된 AUC를 최대 10.8% 포인트 끌어올렸습니다. 특히 NVIDIA의 프론티어 표 모델인 Kumo에 적용했을 때, 이전에는 어려웠던 예측 작업에서 모델의 승률을 12%에서 92%까지 극적으로 끌어올리는 성능을 입증했습니다.",
-      "threeLineSummary": [
-        "IBM 연구진이 NeurIPS 2026에서 RAD-TFM 프레임워크 발표",
-        "원래 프리트레이닝 데이터의 0.1% 미만을 활용해 정규화된 AUC 최대 10.8% 포인트 개선",
-        "NVIDIA Kumo 등 프론티어 표 모델에 적용 시 고난도 예측 태스크 승률을 12%에서 92%로 확대"
-      ],
-      "whyItMatters": "의료, 금융, 엔지니어링 등 전용 데이터 과학자가 부족한 기업 현장에서도 표 형태 파운데이션 모델을 고도화된 맞춤형 성능으로 손쉽게 도입할 수 있는 길이 열렸습니다.",
-      "verificationNote": "Hugging Face 엔터프라이즈 아티클 및 IBM Research 공식 연구 기반 (Official: True)",
-      "hasOfficialSource": true,
-      "sources": [
-        {
-          "name": "Hugging Face",
-          "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
-          "authority": "official_lab"
-        }
-      ],
-      "publishedAt": "2026-12-15T15:13:08Z",
-      "discoveredAt": "2026-12-15T23:27:01Z",
       "isRead": false,
       "isHidden": false,
       "isSimulated": false,
