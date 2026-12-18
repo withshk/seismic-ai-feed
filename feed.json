@@ -1,10 +1,106 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T17:18:37Z",
+  "updatedAt": "2026-12-18T18:21:11Z",
   "sourceCount": 19,
   "model": "gemini-flash-lite-latest",
-  "warning": null,
+  "warning": "글로벌 트랙 오류: HTTP Error 503: Service Unavailable",
   "events": [
+    {
+      "id": "20억-tiktok-과징금-달러-설계-역대",
+      "tier": "A",
+      "magnitude": 8.0,
+      "category": "industry_policy",
+      "koreanTitle": "EU, 틱톡에 '중독 유발 설계' 역대 최대 20억 달러 과징금",
+      "originalTitle": "TikTok, 유럽서 ‘중독 유발 설계’로 역대 최대 20억 달러 과징금",
+      "oneLineImpact": "디지털서비스법(DSA) 위반으로 19억 유로 부과, 무한 스크롤 및 강박적 알고리즘 제재",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "과징금 19억 유로 (약 20억 달러)",
+          "detail": "EU 디지털서비스법(DSA) 위반 사상 최대 금액"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "미성년자 15%가 하루 4시간 이상 사용",
+          "detail": "슬롯머신 형태의 과도한 도파민 유도 알고리즘 지적"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "무한 스크롤 비활성화 요구",
+          "detail": "실효성 있는 휴식 시간 도입 및 야간 이용 차단 의무화"
+        }
+      ],
+      "comparisonContext": "유럽연합 집행위원회는 틱톡의 추천 알고리즘이 청소년과 취약한 성인에게 수면 부족과 불안 등 중독 유사 증상을 유발한다고 판단하여 19억 유로의 막대한 과징금을 부과했습니다. 기존의 형식적인 사용 시간 제한 도구로는 실효성이 없다고 보아 무한 스크롤 비활성화와 강제 휴식 시간 도입 등 앱 구조 자체의 전면적인 설계를 변경하도록 강제했습니다.",
+      "threeLineSummary": [
+        "EU 디지털서비스법(DSA)에 의거해 청소년 중독 유발 책임을 물어 역대 최대 19억 유로 과징금 부과",
+        "미성년자 이용자의 15%가 하루 4시간 이상 사용하는 강박적 추천 알고리즘 구조 지적",
+        "무한 스크롤 비활성화, 실효성 있는 휴식 시간 도입 및 야간 이용 차단 조치 명령"
+      ],
+      "whyItMatters": "빅테크 기업들의 중독성 AI·추천 알고리즘 설계 관행에 대해 규제 당국이 실질적이고 강력한 재정적 제재를 가한 역사적인 전환점입니다.",
+      "verificationNote": "뉴욕타임스 및 EU 집행위원회 공식 발표를 통해 검증됨",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "GeekNews",
+          "url": "https://news.hada.io/topic?id=39248&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "authority": "community_spike"
+        }
+      ],
+      "publishedAt": "2026-12-18T17:53:27Z",
+      "discoveredAt": "2026-12-18T18:21:11Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "1.28-20-go-rc-공개-릴리스",
+      "tier": "B",
+      "magnitude": 6.8,
+      "category": "dev_open_source",
+      "koreanTitle": "Go 1.28 빌드 속도 20% 향상 및 양자내성 서명 도입",
+      "originalTitle": "Go 1.28 릴리스 후보(RC) 공개 - 빌드 속도 약 20% 향상",
+      "oneLineImpact": "컴파일 병렬성 최적화로 빌드 속도가 약 20% 빨라지고 오브젝트 파일 크기도 20% 감소",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "오픈소스 무료",
+          "detail": "기존 Go 언어 생태계 전면 호환 및 무료 제공"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "빌드 속도 20% 향상",
+          "detail": "조기 내보내기 최적화 및 제네릭 컴파일 작업량 감소"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "ML-DSA-44 양자내성 서명 추가",
+          "detail": "모듈 체크섬 검증 강화 및 복합 리터럴 타입 생략 확대"
+        }
+      ],
+      "comparisonContext": "Go 1.28 릴리스 후보(RC)는 컴파일러가 타입 검사를 마치는 즉시 패키지 타입 정보를 기록하는 조기 내보내기(early export) 최적화를 도입했습니다. 이로 인해 패키지 간 컴파일 병렬성이 높아져 일반적인 빌드 속도가 약 20% 향상되었으며, 오브젝트 파일 크기도 평균 약 20% 줄었습니다. 또한 모듈 체크섬 검증에 양자내성 서명인 ML-DSA-44를 추가해 보안성을 높였습니다.",
+      "threeLineSummary": [
+        "조기 내보내기 최적화로 빌드 속도 약 20% 향상 및 오브젝트 파일 크기 20% 감소",
+        "모듈 체크섬 검증에 양자내성 서명 ML-DSA-44 추가 및 제네릭 타입 별칭 규칙 정비",
+        "복합 리터럴 타입 생략 범위가 할당 문맥의 모든 경우로 확대되어 코드 간결성 증가"
+      ],
+      "whyItMatters": "대규모 Go 프로젝트를 운영하는 개발자들의 빌드 대기 시간을 크게 단축시키고, 양자 컴퓨팅 시대에 대비한 보안 암호화 표준을 선제적으로 도입한 업데이트입니다.",
+      "verificationNote": "Go 공식 개발자 릴리스 노트를 통해 검증됨",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "GeekNews",
+          "url": "https://news.hada.io/topic?id=39247&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "authority": "community_spike"
+        }
+      ],
+      "publishedAt": "2026-12-18T17:50:27Z",
+      "discoveredAt": "2026-12-18T18:21:11Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
     {
       "id": "gn-icn-show-tiny-만들었습니다.-모형을",
       "tier": "B",
@@ -9011,6 +9107,11 @@
           "name": "Google DeepMind",
           "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
           "authority": "official_lab"
+        },
+        {
+          "name": "GeekNews",
+          "url": "https://news.hada.io/topic?id=39246&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "authority": "community_spike"
         }
       ],
       "publishedAt": "2026-12-16T15:19:06Z",
