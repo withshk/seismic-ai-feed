@@ -1,10 +1,202 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T03:18:06Z",
-  "sourceCount": 18,
+  "updatedAt": "2026-12-18T03:48:16Z",
+  "sourceCount": 17,
   "model": "gemini-flash-lite-latest",
   "warning": null,
   "events": [
+    {
+      "id": "ai가-개발-기술-반도체-발열-설계까지",
+      "tier": "B",
+      "magnitude": 6.8,
+      "category": "hardware_robotics",
+      "koreanTitle": "호남권, AI 기반 반도체 발열 예측·패키징 기술 개발 추진",
+      "originalTitle": "AI가 반도체 발열 예측하고 설계까지…호남권 첨단 패키징 기술 개발 추진",
+      "oneLineImpact": "AI를 활용한 반도체 발열 예측 및 첨단 패키징 기술 개발 본격화",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "지역 기반 R&D 추진",
+          "detail": "호남권을 중심으로 첨단 패키징 및 AI 설계 기술 국산화 추진"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "발열 예측 및 최적 설계",
+          "detail": "AI를 통해 반도체 패키징 과정의 발열 문제를 사전에 예측하고 최적화"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "AI 도입한 반도체 공정 혁신",
+          "detail": "전통적인 반도체 패키징 설계에 AI 분석을 결합하여 효율성 극대화"
+        }
+      ],
+      "comparisonContext": "호남권을 거점으로 추진되는 이번 프로젝트는 AI를 반도체 설계 및 발열 예측에 직접 적용하는 것이 핵심이다. 기존 인력 중심의 시행착오 방식에서 벗어나 AI 기반 시뮬레이션을 통해 고성능 반도체 패키징의 수율을 높이고 개발 기간을 단축할 수 있을 것으로 기대된다.",
+      "threeLineSummary": [
+        "호남권에서 AI 반도체 발열 예측 및 첨단 패키징 기술 개발 추진",
+        "AI 알고리즘을 통한 설계 최적화와 발열 문제 선제 대응",
+        "국내 시스템 반도체 및 패키징 경쟁력 강화에 기여"
+      ],
+      "whyItMatters": "AI 반도체 설계 및 제조 공정 전반에 AI가 깊숙이 결합하여 물리적 한계를 극복하는 실질적인 엔지니어링 사례입니다.",
+      "verificationNote": "AI타임스 보도를 통해 확인된 지역 R&D 동향",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218583",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-18T12:15:07Z",
+      "discoveredAt": "2026-12-18T03:48:16Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "2.2조-gpu-국내-금융약정...-대출-사용료로",
+      "tier": "B",
+      "magnitude": 7.0,
+      "category": "industry_policy",
+      "koreanTitle": "산은·현대차, 국내 첫 2.2조 GPU 금융약정 체결",
+      "originalTitle": "산은·현대차, 국내 첫 2.2조 GPU 금융약정...\"사용료로 대출 상환\"",
+      "oneLineImpact": "사용료로 대출을 상환하는 국내 최초 2.2조 원 규모 GPU 금융약정",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "2.2조 원 규모 금융약정",
+          "detail": "국내 최대 수준의 AI 인프라 및 GPU 확보를 위한 대규모 자금 조달"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "GPU 인프라 안정성 확보",
+          "detail": "안정적인 대규모 연산 자원 확보로 국내 AI 연구 및 서비스 개발 가속화"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "사용료 연동 상환 방식 도입",
+          "detail": "GPU 사용료로 대출을 상환하는 새로운 구조의 금융 모델 적용"
+        }
+      ],
+      "comparisonContext": "산업은행과 현대차가 체결한 이번 2.2조 원 규모의 금융약정은 GPU 사용료로 대출을 상환하는 국내 최초의 혁신적 금융 구조를 채택했다. 치열해지는 글로벌 AI 인프라 경쟁 속에서 자금 조달의 새로운 선례를 남겼으며, 국내 AI 기업들이 고비용의 GPU 인프라를 안정적으로 확보할 수 있는 길을 열었다.",
+      "threeLineSummary": [
+        "산업은행과 현대차가 2.2조 원 규모의 GPU 금융약정 체결",
+        "GPU 사용료로 대출을 갚는 국내 첫 상환 구조 도입",
+        "국내 AI 인프라 확충과 컴퓨팅 자원 확보에 큰 도움이 될 전망"
+      ],
+      "whyItMatters": "고비용의 GPU 확보에 어려움을 겪는 국내 AI 생태계에 새로운 자금 조달 모델을 제시하며 인프라 경쟁력을 높이는 계기가 됩니다.",
+      "verificationNote": "AI타임스 단독/종합 보도로 확인된 사안",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218586",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-18T11:56:52Z",
+      "discoveredAt": "2026-12-18T03:48:16Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "assistant-co-designing-policymakers.-re-research",
+      "tier": "A",
+      "magnitude": 8.0,
+      "category": "dev_open_source",
+      "koreanTitle": "미스트랄, 신규 모델 'NemoChonk' 토렌트 유출",
+      "originalTitle": "We’re co-designing an AI research assistant for policymakers.",
+      "oneLineImpact": "Flash 258GB 및 Nano 63GB 버전의 MXFP4 양자화 모델 등장",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "토렌트 무료 배포",
+          "detail": "공식 출시 전 P2P 망을 통한 비공식 유출 형태"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "MXFP4 양자화 적용",
+          "detail": "Nano(63GB)와 Flash(258GB) 두 가지 용량 구성"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "신규 소형 및 플래시 모델",
+          "detail": "기존 대형 모델 대비 로컬 구동 가능성 확대"
+        }
+      ],
+      "comparisonContext": "미스트랄이 마그넷 링크를 통해 신규 모델 'NemoChonk'의 Flash(258GB) 및 Nano(63GB) 버전을 토렌트로 암시하며 공개했다. 기존 500B 이상의 거대 플래시 모델들과 달리 로컬 및 일반 소비자 하드웨어에서 구동 가능한 중간 체급 모델에 대한 갈증을 해소할 것으로 기대된다. 다만 공식 채널이 아닌 토렌트 배포 방식으로 유출되어 실제 프로덕션 환경 적용 여부와 안정성은 검증이 필요하다.",
+      "threeLineSummary": [
+        "미스트랄, 토렌트 링크를 통해 'NemoChonk' 모델 암시 및 배포",
+        "NemoChonk.2026.Nano(63GB) 및 Flash(258GB) MXFP4 양자화 버전 포함",
+        "일반 소비자 하드웨어에서 활용 가능한 중간 체급 모델 부재를 겨냥"
+      ],
+      "whyItMatters": "거대화되는 AI 모델 트렌드 속에서 로컬 환경과 실무에서 직접 구동할 수 있는 대안적 오픈 모델 라인업의 가능성을 제시합니다.",
+      "verificationNote": "X 및 Hacker News 급상승을 통해 교차 확인됨",
+      "hasOfficialSource": true,
+      "sources": [
+        {
+          "name": "Google AI",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
+          "authority": "official_lab"
+        }
+      ],
+      "publishedAt": "2026-12-09T17:00:00Z",
+      "discoveredAt": "2026-12-18T03:48:07Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "banana-best-create-edit-image-images",
+      "tier": "B",
+      "magnitude": 7.2,
+      "category": "scientific_breakthrough",
+      "koreanTitle": "수학 100대 난제 해결 추적기 'Mathocalypse Tracker' 등장",
+      "originalTitle": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+      "oneLineImpact": "2026년 기준 주요 미해결 수학 난제들의 AI 해결 현황 실시간 추적",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "무료 오픈 플랫폼",
+          "detail": "zbMATH 데이터베이스 기반 가중치 적용 랭킹"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "100대 난제 실시간 집계",
+          "detail": "AI 단독 증명, 인간+AI 협업, 순수 인간 증명 분류"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "수학 난제 해결 가시화",
+          "detail": "Lean 증명 보조기를 통한 컴퓨터 검증 여부 표기"
+        }
+      ],
+      "comparisonContext": "Damon Binder 등이 구축한 'Mathocalypse Tracker'는 2026년 초 기준 가장 많이 연구된 100개의 수학 난제 중 AI가 해결한 비중을 실시간으로 추적한다. AI가 직접 증명을 찾거나 인간과 협업한 사례, Lean 증명 보조기를 통해 컴퓨터로 검증된 정형 증명 여부를 명확히 구분한다. 기존의 추상적인 AI 수학 역량 논란을 구체적인 논문 및 증명 데이터 기반으로 정량화했다는 점에서 의의가 크다.",
+      "threeLineSummary": [
+        "2026년 기준 상위 100개 수학 난제의 해결 현황을 실시간 집계",
+        "AI 단독, 인간+AI 협업, Lean 보조기 활용 정형 증명 여부 분류",
+        "zbMATH 데이터베이스 기반 논문 인용 및 가중치 적용 랭킹 산정"
+      ],
+      "whyItMatters": "프론티어 AI 모델들이 단순 코딩을 넘어 역사적인 과학·수학 난제를 실제로 돌파하는 속도를 객관적으로 가늠할 수 있는 이십일세기 지표가 됩니다.",
+      "verificationNote": "Hacker News 77점 기록 및 오픈소스 커뮤니티 검증",
+      "hasOfficialSource": true,
+      "sources": [
+        {
+          "name": "Google AI",
+          "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+          "authority": "official_lab"
+        }
+      ],
+      "publishedAt": "2026-12-08T17:00:00Z",
+      "discoveredAt": "2026-12-18T03:48:07Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
     {
       "id": "eu-evaluations-harmful-manipulation-office-open",
       "tier": "A",
@@ -2852,6 +3044,11 @@
         {
           "name": "TechCrunch AI",
           "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
+          "authority": "major_tech_press"
+        },
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218587",
           "authority": "major_tech_press"
         }
       ],
