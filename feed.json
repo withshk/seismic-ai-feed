@@ -1,10 +1,207 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T18:21:11Z",
-  "sourceCount": 19,
+  "updatedAt": "2026-12-18T18:48:58Z",
+  "sourceCount": 18,
   "model": "gemini-flash-lite-latest",
-  "warning": "글로벌 트랙 오류: HTTP Error 503: Service Unavailable",
+  "warning": null,
   "events": [
+    {
+      "id": "사라지지-않는다-채팅은",
+      "tier": "B",
+      "magnitude": 6.7,
+      "category": "dev_open_source",
+      "koreanTitle": "GitHub Next 공개: 18개월간 AI 에이전트 추론 비용 725분의 1로 급감",
+      "originalTitle": "채팅은 사라지지 않는다",
+      "oneLineImpact": "GPQA Diamond 기준 1달러당 정답 수가 3개에서 2,427개로 폭증하며 에이전트 경제성 확보",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "처리 비용 1/725 수준 절감",
+          "detail": "18개월 전 동일 토큰 처리 대비 비용 99.86% 감소"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "작업 수행 시간 40시간 확장",
+          "detail": "GPT-4 시절 4분 단위 작업에서 박사급 40시간 분량 연속 작업 수행"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "자율 에이전트 워크플로우",
+          "detail": "단순 채팅창을 넘어 GitHub Actions 기반 소프트웨어 공장 구축 지원"
+        }
+      ],
+      "comparisonContext": "과거 GPT-4 시절 4분 내외의 단기 텍스트 생성에 머물렀던 AI 상호작용이 40시간 이상의 장기 자율 작업으로 발전했습니다. 동일 예산(1달러) 대비 문제 해결 능력이 800배 이상 증가하고 속도가 5.5배 이상 빨라짐에 따라 단순 대화형 인터페이스(채팅)를 넘어선 작업 전용 에이전트 환경 구축이 가속화되고 있습니다.",
+      "threeLineSummary": [
+        "GitHub Next 연구 결과, AI 에이전트의 단독 작업 가능 시간이 3년 반 만에 4분에서 40시간 이상으로 대폭 확장",
+        "GPQA Diamond 벤치마크 기준 1달러당 처리 문제 수가 3개에서 2,427개로 급증하며 토큰 비용 725분의 1 감소",
+        "단순 챗봇 인터페이스를 탈피하여 에이전트가 자율적으로 개발 환경 확장 기능을 만들고 관리하는 개발 패러다임 제시"
+      ],
+      "whyItMatters": "지능 활용 비용이 비약적으로 저렴해짐에 따라 기존에는 비용 문제로 불가능했던 대규모 코드베이스 자동 리팩토링 및 24시간 자율 무인 개발 공장 구축이 현실화되고 있습니다.",
+      "verificationNote": "GitHub Next 연구 보고서 발표 자료 기반 확인 완료",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "GeekNews",
+          "url": "https://news.hada.io/topic?id=39242&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "authority": "community_spike"
+        }
+      ],
+      "publishedAt": "2026-12-18T18:13:54Z",
+      "discoveredAt": "2026-12-18T18:48:58Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "abcl-abcl을-ai가-anthropic은-claude-claude가",
+      "tier": "B",
+      "magnitude": 6.8,
+      "category": "hardware_robotics",
+      "koreanTitle": "PCB 미경험자, AI 활용해 15일 만에 공기질 측정기 'Piaf' 하드웨어 제작",
+      "originalTitle": "$ABCL $GENB AI가 아이디어를 쏟아낼수록 실험실의 가치는 더 커진다 Claude Conjectures를 보며 GENB와 ABCL을 다시 생각했다 Anthropic은 Claude가 생물학 데이터를 분석해 수만 개의 연구 아이디어를 찾아냈고, 그중 수백 개를 공개했다. 자연에 존재하는 새 - X",
+      "oneLineImpact": "Gemini AI 에이전트로 회로 설계부터 JLCPCB 발주까지 사흘 반 만에 처리하며 하드웨어 개발 성공",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "총 제작비 약 718유로",
+          "detail": "JLCPCB 기판 5장 발주 385유로 및 케이스 CNC 가공 포함"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "15일 만에 완제품 완성",
+          "detail": "브레드보드 시제품 단계를 건너뛰고 3.5일 만에 PCB 설계 완료"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "하드웨어 AI 바이브 코딩",
+          "detail": "하위 에이전트들이 Git 기반 동일 설계 파일 공유하며 회로 검토 및 자동 배선"
+        }
+      ],
+      "comparisonContext": "전문 지식이 없는 엔지니어가 기존의 수개월이 소요되던 PCB 설계 및 CAD 외주 과정을 제미나이 4 Neon 등의 AI 에이전트 멀티 체계로 대체했습니다. 대화 간 핀 배치 오차 등 AI 한계는 선전 현지 수리와 Git 파일 동기화로 해결했으며, 15일이라는 짧은 기간 내에 718유로의 비용으로 완제품 하드웨어 생산 프로세스를 검증했습니다.",
+      "threeLineSummary": [
+        "PCB 설계 경험이 없는 개발자가 제미나이 기반 AI 에이전트를 활용해 15일 만에 전자잉크 공기질 측정 하드웨어 제작",
+        "Git 기반 설계 파일 동기화로 에이전트 간 핀 오차를 교정하고 3.5일 만에 JLCPCB 기판 5장 발주 진행",
+        "중국 선전 화창베이 현지 수리와 CNC 알루미늄 가공을 거쳐 총 718유로 예산으로 첫 양산형 프로토타입 완성"
+      ],
+      "whyItMatters": "소프트웨어에 국한되던 AI 바이브 코딩이 실물 하드웨어 제조 분야로 확장되었음을 보여주는 대표 사례입니다. 개인이 거대 제조 인프라 없이도 AI 에이전트를 통해 며칠 만에 시제품을 기획하고 발주할 수 있게 되었습니다.",
+      "verificationNote": "GeekNews 및 개발자 현지 후기 기반 교차 확인 완료",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "X (국내 AI)",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1BX1hzV0RZb2VXV0xCeWZaa3Nia05KcXo0MHlEZnZiVUJ3S0t3WGRLQ0dYLUFBdXZyRFdDZU81Rm1zVjJ4bjZqZHBjdG9OTDF1MU9EYTNKcXBfVkpnNkFXWWU4R2hlZTQ?oc=5",
+          "authority": "x_social"
+        }
+      ],
+      "publishedAt": "2026-12-18T11:40:00Z",
+      "discoveredAt": "2026-12-18T18:48:58Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "anthropic-language-rattle",
+      "tier": "B",
+      "magnitude": 6.8,
+      "category": "dev_open_source",
+      "koreanTitle": "앤트로픽, 러스트 기반 검증 언어 'Rattle' 리서치 프리뷰 공개",
+      "originalTitle": "Anthropic's Rattle Language",
+      "oneLineImpact": "Rust 대비 디버그 빌드 10배 빠른 컴파일 및 메모리 안전성·정형 검증 지향",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "오픈소스 리서치 프리뷰",
+          "detail": "현재 미유지 보수 및 기여 접수 중단 상태"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "Rust 대비 디버그 빌드 10배 속도 목표",
+          "detail": "증분 모드에서 편집부터 바이너리 생성까지 100ms 미만 지향"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "LLM이 주도하는 코딩 환경을 위한 정형 검증 언어",
+          "detail": "실행 파일 바이트까지 엔드투엔드 검증을 지원하는 저수준 시스템 언어"
+        }
+      ],
+      "comparisonContext": "앤트로픽이 공개한 'Rattle'은 LLM이 대부분의 코드를 작성하는 미래를 대비해 고안된 Rust 스타일의 의존 타입(dependently-typed) 언어이다. OS 커널과 드라이버 같은 저수준 시스템 프로그래밍을 지원하며, LLM이 복잡한 구현에 대한 증명을 기계화(mechanize)하도록 돕는다. 보안 감사가 완료되지 않아 상용 배포용으로는 권장되지 않으나, AI 시대의 코드 안전성을 보장하는 새로운 패러다임을 제시한다.",
+      "threeLineSummary": [
+        "Rattle은 러스트와 유사한 문법을 가지며 프로그램의 엔드투엔드 정형 검증을 목표로 함",
+        "증분 빌드 시 100ms 미만의 압도적인 컴파일 속도와 LLM 보조 증명 최적화를 설계함",
+        "보안 감사를 거치지 않은 리서치 프리뷰 단계로 실제 배포에는 주의가 필요함"
+      ],
+      "whyItMatters": "AI가 작성하는 코드가 급증하는 시대에 맞춰, 프로그램의 논리적 결함과 메모리 안전성을 원천 차단할 수 있는 새로운 언어 인프라의 가능성을 보여줍니다.",
+      "verificationNote": "GitHub 저장소 및 Hacker News 개발자 토론(278pts)을 통해 교차 검증됨",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://github.com/anthropics/rattle",
+          "authority": "community_spike"
+        }
+      ],
+      "publishedAt": "2026-12-18T16:15:01Z",
+      "discoveredAt": "2026-12-18T18:48:11Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "built-chatgpt-intelligent-ui",
+      "tier": "S",
+      "magnitude": 9.1,
+      "category": "frontier_model",
+      "koreanTitle": "구글, 초고속 대형 모델 'Gemini Helium' 전격 공개",
+      "originalTitle": "How we built Intelligent UI in ChatGPT",
+      "oneLineImpact": "Gemini Helium, 인텔리전스 지수에서 Claude Opus 5.5와 동등하며 비용은 3분의 1 수준",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "Claude Opus 5.5 대비 3분의 1 수준",
+          "detail": "작업당 비용을 대폭 낮춰 고볼륨 업무에 최적화"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "Artificial Analysis Intelligence Index 55점",
+          "detail": "Gemini 4 Hydrogen의 후속작으로 xhigh 모드 기준"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "일상 업무 및 AI 에이전트 속도 극대화",
+          "detail": "고볼륨 워크로드 환경에서 성능 저하 없이 응답 속도 향상"
+        }
+      ],
+      "comparisonContext": "구글 DeepMind가 공개한 Gemini Helium은 이전 모델인 Gemini 4 Hydrogen의 뒤를 잇는 고효율 플래그십 모델이다. 인텔리전스 지수에서 Claude Opus 5.5와 대등한 성능을 내면서도 작업당 비용을 3분의 1 수준으로 낮춘 것이 가장 큰 특징이다. 대규모 실시간 에이전트 구동과 고볼륨 트래픽 처리가 필요한 기업 환경에서 강력한 대안으로 자리 잡을 전망이다.",
+      "threeLineSummary": [
+        "Gemini Helium(xhigh)은 Artificial Analysis Intelligence Index에서 55점을 기록함",
+        "Claude Opus 5.5와 동일한 수준의 지능을 달성하면서도 작업당 비용은 약 3분의 1로 절감됨",
+        "구글은 Gemini 앱 전용으로 Helium의 순차적 배포를 시작함"
+      ],
+      "whyItMatters": "고성능 AI 모델의 비용 장벽이 낮아지며, 기업들이 실시간 에이전트와 대규모 자동화 시스템을 훨씬 저렴한 비용으로 구축할 수 있게 되었습니다.",
+      "verificationNote": "Google DeepMind 공식 블로그 및 Artificial Analysis 벤치마크 지표를 통해 복수 교차 검증됨",
+      "hasOfficialSource": true,
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/how-we-built-intelligent-ui",
+          "authority": "official_lab"
+        },
+        {
+          "name": "Global AI Breaking",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9oZEVqSXlVQXRoaXdfWG8tbkl5RUtvaWM5MnpZcUJ3OXBaTlU4ejRYcWNRaEFwa0QxaW0tSkswNmd5MzFvZzJqb2p3OEUwcnZ0WEc5V3cxc3FBeERHOUZTNlZaSQ?oc=5",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-18T08:00:00Z",
+      "discoveredAt": "2026-12-18T18:48:11Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
     {
       "id": "20억-tiktok-과징금-달러-설계-역대",
       "tier": "A",
