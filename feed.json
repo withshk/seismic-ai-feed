@@ -1,10 +1,159 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T15:51:09Z",
+  "updatedAt": "2026-12-18T16:18:21Z",
   "sourceCount": 18,
   "model": "gemini-flash-lite-latest",
-  "warning": "글로벌 트랙 오류: HTTP Error 503: Service Unavailable",
+  "warning": null,
   "events": [
+    {
+      "id": "ai가-api를-cms-gn-onttle-rest",
+      "tier": "B",
+      "magnitude": 6.8,
+      "category": "dev_open_source",
+      "koreanTitle": "AI가 관리자와 REST API를 자동 생성하는 헤드리스 CMS 'Onttle'",
+      "originalTitle": "Show GN: Onttle - 설명하면 AI가 관리자와 REST API를 만들어 주는 헤드리스 CMS",
+      "oneLineImpact": "테이블 정의만으로 입력·수정 화면 및 REST API를 자동 구축하는 에이전트 친화적 CMS",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "무료 플랜 1개 프로젝트",
+          "detail": "테이블 10개, 월 1,000 크레딧 제공, 유료는 월 1만 원부터"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "MCP 서버 연동 지원",
+          "detail": "Claude Code, Cursor 등 에이전트가 직접 스키마 파악 가능"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "백엔드·관리자 화면 자동화",
+          "detail": "Supabase나 별도 API 서버 구축 없이 프론트엔드 개발 집중"
+        }
+      ],
+      "comparisonContext": "기존의 Contentful, Sanity, Strapi 등 해외 CMS가 한국 개발 환경이나 직관성에 맞지 않던 부분을 개선했습니다. 테이블 컬럼 정의만으로 조회·등록·수정 API와 OpenAPI 명세가 즉시 생성되며, MCP 서버를 통해 Claude Code 등 코딩 에이전트와 완벽히 연동됩니다. 범용 백엔드가 아닌 콘텐츠 중심 사이트에 특화되어 소규모 프로젝트와 프리랜서의 개발 공수를 크게 줄여줍니다.",
+      "threeLineSummary": [
+        "타입이 있는 컬럼 정의만으로 입력 화면과 REST API가 자동 생성됨",
+        "MCP 서버 및 OpenAPI 명세를 지원해 Claude Code와 Cursor에서 즉시 연동",
+        "무료 플랜은 사이드 프로젝트에 충분한 월 1,000 크레딧과 테이블 10개 제공"
+      ],
+      "whyItMatters": "프론트엔드 개발자가 CMS, DB 스키마, 관리자 화면을 일일이 따로 구축할 필요 없이 AI 코딩 에이전트와 결합해 개발 속도를 극대화할 수 있습니다.",
+      "verificationNote": "GeekNews 등록 정보 기반, 개발자 직접 공개 프로젝트",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "GeekNews",
+          "url": "https://news.hada.io/topic?id=39233&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "authority": "community_spike"
+        }
+      ],
+      "publishedAt": "2026-12-18T15:34:33Z",
+      "discoveredAt": "2026-12-18T16:18:21Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "full-duplex-gpt-live-1.2-video",
+      "tier": "A",
+      "magnitude": 8.2,
+      "category": "frontier_model",
+      "koreanTitle": "OpenAI, 실시간 양방향 비디오 지원 'GPT-Live-1.2' 전격 공개",
+      "originalTitle": "Introducing GPT-Live-1.2 with full-duplex video",
+      "oneLineImpact": "카메라로 주변을 보며 실시간 대화하는 양방향 비디오 기능 탑재 및 API 제공",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "Plus·Pro·Business 기본 탑재",
+          "detail": "Free·Go 플랜에는 향상된 지능의 GPT-Live-1.2-Quip 기본 적용"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "오디오 지각 및 지시 이행력 향상",
+          "detail": "11개 언어 41개 고유 보이스 지원 (영어·아랍어·중국어·스페인어·튀르키예어 등 신규 15종 추가)"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "실시간 비디오 및 화면 공유 대화",
+          "detail": "휴대폰 카메라나 화면을 공유하며 가구 조립, 번역, 서류 작성 등 실시간 가이드 제공"
+        }
+      ],
+      "comparisonContext": "기존 GPT-Live 모델에 네이티브 풀두플렉스(Full-duplex) 비디오 능력이 추가되어, 단순히 음성으로 듣고 말하는 것을 넘어 카메라로 입력되는 시각적 맥락을 동시에 이해할 수 있게 되었습니다. 경쟁사인 구글의 제미나이 라이브가 최근 리스트 업데이트 등 액션 기능을 강화한 데 대응하여, OpenAI는 개발자 API까지 비디오 기능을 확장하며 생태계 우위를 노리고 있습니다.",
+      "threeLineSummary": [
+        "ChatGPT Plus, Pro, Enterprise 사용자에게 실시간 비디오 및 화면 공유가 가능한 GPT-Live-1.2 기본 적용",
+        "무료 플랜 사용자에게는 오디오 인지와 지시 이행력이 개선된 GPT-Live-1.2-Quip 제공",
+        "전 세계 11개 언어 41개의 다양한 보이스를 제공하며 OpenAI API를 통해 개발자도 비디오 기능 활용 가능"
+      ],
+      "whyItMatters": "사용자가 스마트폰 카메라로 비주얼 컨텍스트를 실시간 피드백받을 수 있어 일상적인 문제 해결이나 향후 AI 하드웨어 연동 측면에서 체감 활용도가 크게 높아집니다.",
+      "verificationNote": "OpenAI 공식 발표 및 TechCrunch 등 복수 외신 크로스체크 완료 (Official: True)",
+      "hasOfficialSource": true,
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/introducing-gpt-live-1-2",
+          "authority": "official_lab"
+        },
+        {
+          "name": "Global AI Breaking",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5HMGFwSXJlaGdjcTh2Q01aVkR4QnhUMnRpejMwajNTdnhVeENZTUlSbEstb1pKZ2M2Vl9NX1VFNXljZHFnQ3ExWTRURmJOeXhBWkoxTXRhMmtobllzbENV?oc=5",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-18T08:00:00Z",
+      "discoveredAt": "2026-12-18T16:18:09Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "adapter-adapters-agentic-coding-efficient-every",
+      "tier": "B",
+      "magnitude": 7.0,
+      "category": "dev_open_source",
+      "koreanTitle": "미스트랄 AI, 초효율 오픈 모델 'Mistral 5 Nano·Flash' 프리뷰 공개",
+      "originalTitle": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "oneLineImpact": "",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "유연한 오픈웨이트 라이선스",
+          "detail": "개발자 대상 토렌트 링크 등으로 프리뷰 즉시 배포"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "평균 크기의 1/10 수준 (Nano)",
+          "detail": "Inkling 2 Small, Qwen 4, Qwen 3.8 Flash 등 주요 경쟁 모델 상회"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "사이버 방어 및 악성 태스크 거부율 최고 수준",
+          "detail": "가단성 DeltaNet 어텐션 및 DeepSeek 스파스 어텐션 적용"
+        }
+      ],
+      "comparisonContext": "미스트랄 AI가 NVIDIA와의 긴밀한 파트너십을 통해 선보인 'Mistral 5' 패밀리는 경량화 모델임에도 불구하고 프론티어급 성능을 자랑합니다. 특히 95B 크기에 7B 활성 파라미터를 가진 소형 모델은 소비자용 하드웨어에서도 원활하게 구동되어, 최근 대형 랩들의 오픈 모델 규제 움직임 속에서 오픈소스 진영에 강력한 대안을 제시합니다.",
+      "threeLineSummary": [
+        "NVIDIA 및 네모트론 연합과 협력하여 개발한 Mistral 5 Nano 및 Flash 프리뷰 공개",
+        "평균 모델 크기의 10분의 1 수준이면서도 뛰어난 사이버 보안 및 멀티 토큰 예측 성능 제공",
+        "소비자용 PC 등 하드웨어 환경에서도 효율적으로 작동하는 오픈웨이트 아키텍처 적용"
+      ],
+      "whyItMatters": "로컬 환경이나 온프레미스 인프라를 구축하려는 개발자들에게 소형이면서도 압도적인 성능을 내는 선택지가 늘어납니다.",
+      "verificationNote": "미스트랄 AI 공식 블로그 및 HN 커뮤니티 개발자 평가 교차 확인 (Official: True)",
+      "hasOfficialSource": true,
+      "sources": [
+        {
+          "name": "Hugging Face",
+          "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+          "authority": "official_lab"
+        }
+      ],
+      "publishedAt": "2026-12-18T00:00:00Z",
+      "discoveredAt": "2026-12-18T16:18:09Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
     {
       "id": "ip-가결-독일-법안-보관-서비스",
       "tier": "B",
