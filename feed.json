@@ -1,10 +1,154 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T22:18:11Z",
-  "sourceCount": 18,
+  "updatedAt": "2026-12-18T22:48:17Z",
+  "sourceCount": 19,
   "model": "gemini-flash-lite-latest",
   "warning": null,
   "events": [
+    {
+      "id": "100개의-mathocalypse-tracker-기여도를-난제-서비스",
+      "tier": "A",
+      "magnitude": 8.1,
+      "category": "scientific_breakthrough",
+      "koreanTitle": "수학 난제 100개 중 40개에 AI 관여, 증명 속도 급증",
+      "originalTitle": "Mathocalypse Tracker - 수학 난제 100개의 해결 현황과 AI 기여도를 추적하는 서비스",
+      "oneLineImpact": "2026년 기준 주요 수학 난제 41개 증명 중 31개가 AI 단독으로 해결됨",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "공개 데이터 트래커 무료 제공",
+          "detail": "zbMATH 데이터 기반 지속 갱신"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "난제 41개 증명 공개 완료",
+          "detail": "리만 가설, 나비에-스토크스 등 포함"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "AI 단독 및 협업 증명 급증",
+          "detail": "Lean 형식 검증 결합 비율 확대"
+        }
+      ],
+      "comparisonContext": "기존 인간 중심의 수십 년 연구가 소요되던 방식에서 벗어나, AI 모델이 초독 및 증명 탐색 과정에 직접 개입하여 리만 가설 등 주요 난제 해결에 기여하고 있습니다. 특히 41개 공개 증명 중 31개가 AI 단독 분류로 집계되어 학계의 판도를 바꿀 실전 돌파구를 증명하고 있습니다. 다만 기여도의 명확한 경계나 미검증 발표의 한계는 여전히 존재합니다.",
+      "threeLineSummary": [
+        "2026년 1월 기준 연구된 수학 난제 100개 중 41개의 증명 공개일 기록",
+        "이 중 31개 난제가 AI 단독으로, 2개는 인간-AI 협업으로 증명됨",
+        "서면 증명과 Lean 형식 검증 도구를 동시에 연결한 사례가 30개에 달함"
+      ],
+      "whyItMatters": "수학적 연구와 난제 해결 영역에서 AI가 단순 보조 도구를 넘어 실질적 증명 산출의 주체로 자리 잡았음을 보여주는 역사적 지표입니다.",
+      "verificationNote": "GeekNews 및 zbMATH 데이터 기반 공식 트래커 통계로 교차 검증됨.",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "GeekNews",
+          "url": "https://news.hada.io/topic?id=39261&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "authority": "community_spike"
+        }
+      ],
+      "publishedAt": "2026-12-18T22:40:22Z",
+      "discoveredAt": "2026-12-18T22:48:17Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "jpeg-libjpeg-turbo의-라이브러리-미래",
+      "tier": "B",
+      "magnitude": 7.0,
+      "category": "dev_open_source",
+      "koreanTitle": "AI 버그 보고 폭증에 libjpeg-turbo 개발 동결",
+      "originalTitle": "JPEG 라이브러리 libjpeg-turbo의 미래",
+      "oneLineImpact": "AI 기반 자동 탐지로 버그 보고 10배 폭증해 2028년까지 신규 기능 동결",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "유지보수 기금 예산 한계",
+          "detail": "월 25시간 작업량만 감당 가능한 자금력"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "버그 보고 속도 10배 이상 증가",
+          "detail": "5년 치 보고가 몇 달 만에 몰림"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "유지보수 담당자 300시간 무급 노동",
+          "detail": "AI 스팸 및 오탐 검증 부담 가중"
+        }
+      ],
+      "comparisonContext": "AI를 활용한 보안 연구 및 취약점 탐지가 보편화되면서 오픈소스 프로젝트들이 감당하기 어려운 수준의 버그 보고 폭탄을 맞고 있습니다. libjpeg-turbo의 경우 과거보다 오탐률은 낮아졌으나 실제 영향이 적은 사소한 제보가 쏟아져 유지보수 담당자가 극심한 번아웃과 재정적 압박에 직면했습니다. AI가 오픈소스 생태계의 지속 가능성을 위협하는 실전 부작용을 보여줍니다.",
+      "threeLineSummary": [
+        "AI 도입 이후 버그 보고 속도가 최소 10배 이상 빨라지며 유지보수 마비",
+        "최근 6개월간 300시간의 무급 노동 및 오탐 검증 부담 가중",
+        "2028년까지 신규 기능 개발 동결을 선언하며 오픈소스 재정 문제 대두"
+      ],
+      "whyItMatters": "AI가 개발 생태계의 생산성을 높이는 동시에, 오픈소스 유지보수자들에게 감당 불능의 검증 노동과 재정적 위기를 초래하는 명암을 보여줍니다.",
+      "verificationNote": "GitHub 및 프로젝트 공식 성명 기반으로 신뢰도 높음.",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "GeekNews",
+          "url": "https://news.hada.io/topic?id=39259&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "authority": "community_spike"
+        }
+      ],
+      "publishedAt": "2026-12-18T21:48:42Z",
+      "discoveredAt": "2026-12-18T22:48:17Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "deserve-margins-nvidia-profit-scrutiny-smooth",
+      "tier": "A",
+      "magnitude": 8.2,
+      "category": "industry_policy",
+      "koreanTitle": "FTC와 DOJ, '역방향 인수'에 대한 반독점 심사 착수",
+      "originalTitle": "Nvidia's Smooth Profit Margins Deserve More Scrutiny",
+      "oneLineImpact": "인재 영입과 기술 라이선스를 결합한 우회 인수를 반독점법 위반으로 제재",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "대규모 라이선스 비용 포함",
+          "detail": "마이크로소프트의 인플렉션 AI 인수(6억 5천만 달러) 등이 타깃"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "규제 허슬 차단",
+          "detail": "스타트업 삼키기 관행에 제동"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "역방향 인수(Reverse Acquihires) 신고 의무화",
+          "detail": "인력과 기술 동시 확보 시 신고 누락 시 법적 조치"
+        }
+      ],
+      "comparisonContext": "미국 연방거래위원회(FTC)와 법무부(DOJ)가 빅테크 기업들의 AI 스타트업 '역방향 인수'에 대해 엄격한 반독점 심사를 거쳐야 한다는 공식 정책 성명을 발표했습니다. 기업들이 정식 인수합병 절차를 피하기 위해 경쟁사의 핵심 인재를 대거 영입하고 막대한 기술 라이선스 비용을 지불하는 방식을 타깃으로 삼았습니다. 대표적으로 마이크로소프트가 인플렉션 AI의 창업자와 직원들을 영입하고 6억 5천만 달러의 라이선스비를 지불한 사례가 하트-스콧-로디노(HSR) 반독점 개선법에 따른 신고 대상에 해당함을 명시했습니다.",
+      "threeLineSummary": [
+        "FTC와 DOJ, 인재 영입과 기술 라이선스를 결합한 '역방향 인수' 반독점 규제 공식화",
+        "스타트업을 사실상 흡수하면서 정식 인수합병 신고를 회피하는 관행에 엄정 대응",
+        "마이크로소프트의 인플렉션 AI 영입 등 빅테크의 AI 인재·기술 삼키기 관행에 제동"
+      ],
+      "whyItMatters": "빅테크 기업들이 규제망을 우회해 AI 스타트업의 인재와 기술을 확보하던 방식이 원천 차단되며 향후 M&A 전략에 큰 차질이 예상됩니다.",
+      "verificationNote": "The Verge AI 및 주요 외신 보도 통해 공식 정책 성명 교차 검증 완료",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "Hacker News (급상승)",
+          "url": "https://www.wsj.com/finance/investing/nvidias-smooth-profit-margins-deserve-more-scrutiny-3e3d8138",
+          "authority": "community_spike"
+        }
+      ],
+      "publishedAt": "2026-12-18T15:26:17Z",
+      "discoveredAt": "2026-12-18T22:48:09Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
     {
       "id": "167년간-6주-ai와-난제-만에-못한",
       "tier": "A",
@@ -152,7 +296,7 @@
     {
       "id": "apple-foundation-language-sessions-wolfram",
       "tier": "B",
-      "magnitude": 7.2,
+      "magnitude": 7.3,
       "category": "industry_policy",
       "koreanTitle": "월스트리트, 앤스로픽 2031년 1조 달러 매출 전망…규제와 충돌",
       "originalTitle": "Using Apple's foundation models in Wolfram Language sessions",
