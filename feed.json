@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T01:48:18Z",
-  "sourceCount": 17,
+  "updatedAt": "2026-12-18T02:17:19Z",
+  "sourceCount": 18,
   "model": "gemini-flash-lite-latest",
   "warning": null,
   "events": [
@@ -48,6 +48,102 @@
       ],
       "publishedAt": "2026-12-18T06:09:19Z",
       "discoveredAt": "2026-12-17T22:48:03Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "뉴스톱-무사히어로-산재-안전관리자-이엠엑스-잡는",
+      "tier": "B",
+      "magnitude": 6.8,
+      "category": "industry_policy",
+      "koreanTitle": "이엠엑스, 산재 예방 위한 AI 안전관리자 '무사히어로' 출시",
+      "originalTitle": "산재 잡는 AI 안전관리자, 이엠엑스 '무사히어로' 출시 - 뉴스톱",
+      "oneLineImpact": "산업 현장 안전사고 예방을 위한 특화 AI 솔루션 도입 가속화",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "B2B 맞춤형 견적",
+          "detail": "산업 현장별 도입 비용 상이"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "실시간 위험 감지",
+          "detail": "현장 안전 징후 모니터링 정확도 제고"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "AI 기반 자동 안전 관리",
+          "detail": "기존 인력 중심 모니터링 한계 보완"
+        }
+      ],
+      "comparisonContext": "이엠엑스가 선보인 '무사히어로'는 산업 현장의 산재를 예방하기 위한 AI 안전관리 솔루션이다. 기존의 사람 중심 안전 점검 방식에서 벗어나 실시간 AI 모니터링을 통해 위험 요소를 조기에 발견하도록 지원한다.",
+      "threeLineSummary": [
+        "이엠엑스, AI 안전관리자 '무사히어로' 출시",
+        "산업 현장 실시간 위험 감지 및 산재 예방",
+        "B2B 환경에 맞춘 특화 AI 솔루션 확장"
+      ],
+      "whyItMatters": "제조 및 건설 현장 등 위험한 작업 환경에서 AI를 활용한 실질적인 안전 관리 체계를 구축할 수 있다.",
+      "verificationNote": "국내 매체를 통해 보도된 B2B 특화 AI 솔루션 출시 소식",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "국내 AI 속보",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5QWGJXRzR1VnNUaWxMNFlLWExLdnFPd2JDUGJLQ0hxVzY4TTNpY1JUci1Va0M5MDJweks4ZVNTQ1ZMbnF3Q3VzVGMyX1dGTGRiU293aW9TczVpZ3RzYUE?oc=5",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-18T02:05:14Z",
+      "discoveredAt": "2026-12-18T02:17:19Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "ai비서-네이버-떴다-버드-전자신문",
+      "tier": "A",
+      "magnitude": 8.0,
+      "category": "frontier_model",
+      "koreanTitle": "네이버, 신규 AI 비서 서비스 '버드' 전격 출시",
+      "originalTitle": "네이버 AI비서 '버드' 떴다 - 전자신문",
+      "oneLineImpact": "네이버가 새롭게 선보인 AI 비서 '버드'로 국내 AI 생태계 공략 강화",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "미공개",
+          "detail": "국내 사용자 대상 서비스 전개"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "국내 맞춤형 자연어 처리",
+          "detail": "기존 HyperCLOVA X 기반 기능 확장 예상"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "신규 AI 비서 인터페이스 도입",
+          "detail": "사용자 일상 및 업무 지원 기능 강화"
+        }
+      ],
+      "comparisonContext": "네이버가 기존 HyperCLOVA X 생태계를 바탕으로 새로운 AI 비서 '버드'를 출시했다. 국내 사용자 환경에 최적화된 인터페이스와 기능을 제공하며, 기존 서비스 대비 편의성이 향상될 것으로 기대된다. 구체적인 요금제와 세부 스펙은 추후 공개될 예정이다.",
+      "threeLineSummary": [
+        "네이버, 신규 AI 비서 '버드' 공식 공개",
+        "국내 이용자 맞춤형 AI 서비스 경험 제공",
+        "HyperCLOVA X 기반 고도화된 기능 탑재 예상"
+      ],
+      "whyItMatters": "네이버의 신규 AI 비서 출고로 국내 AI 비서 시장에서의 경쟁이 더욱 치열해질 전망이다.",
+      "verificationNote": "국내 언론 보도를 통해 공식 확인된 주요 국내 AI 출시 뉴스",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "국내 AI 속보",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB3UFVMYnotLXo0SFJJclctdGFSX0FQYmxqcGIzbHp6NjR5Q3FKMzR0QVFuMzZNOUJ6emhkblgyeW54SnN3cHRvUGs0TURrdw?oc=5",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-18T02:00:00Z",
+      "discoveredAt": "2026-12-18T02:17:19Z",
       "isRead": false,
       "isHidden": false,
       "isSimulated": false,
@@ -9749,102 +9845,6 @@
       ],
       "publishedAt": "2026-12-10T00:00:00Z",
       "discoveredAt": "2026-12-17T04:48:04Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "agents-coding-eligible-google-plan-try",
-      "tier": "B",
-      "magnitude": 7.0,
-      "category": "dev_open_source",
-      "koreanTitle": "Gradium, 15개 언어 지원하는 'Phonon TTS' 오픈소스 공개",
-      "originalTitle": "Try your Google AI Ultra plan in eligible coding agents",
-      "oneLineImpact": "40M 파라미터 규모의 다국어 텍스트 음성 변환(TTS) 모델 공개",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "오픈소스 무료 제공",
-          "detail": "허깅페이스를 통한 자유로운 다운로드 및 활용"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "15개 언어 지원",
-          "detail": "소형 모델(40M) 기반의 경량화된 음성 합성"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "다국어 확장",
-          "detail": "다양한 언어 환경에서 즉시 구동 가능한 TTS 파이프라인"
-        }
-      ],
-      "comparisonContext": "Gradium이 공개한 phonon-40m-ar 모델은 40M 파라미터의 초경량 구조를 유지하면서도 15개 언어를 유창하게 구사하는 텍스트 음성 변환 기능을 제공합니다. 대형 모델에 비해 하드웨어 제약이 적어 로컬 환경이나 엣지 디바이스 배포에 유리합니다.",
-      "threeLineSummary": [
-        "40M 파라미터 경량형 다국어 TTS 모델 허깅페이스 공개",
-        "총 15개 언어 지원으로 글로벌 활용도 확보",
-        "오픈소스로 제공되어 개발자 접근성 대폭 향상"
-      ],
-      "whyItMatters": "고성능 하드웨어 없이도 다국어 음성 합성 기능을 자사 서비스에 빠르게 통합할 수 있는 실용적 대안을 제시합니다.",
-      "verificationNote": "허깅페이스 공식 레포지토리 업데이트 팩트 기반",
-      "hasOfficialSource": true,
-      "sources": [
-        {
-          "name": "Google AI",
-          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
-          "authority": "official_lab"
-        }
-      ],
-      "publishedAt": "2026-12-09T22:30:00Z",
-      "discoveredAt": "2026-12-17T05:47:59Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "24-build-gb10-hours-language-lenovo",
-      "tier": "B",
-      "magnitude": 6.8,
-      "category": "industry_policy",
-      "koreanTitle": "앤스로픽, 자사 모델 및 고객 데이터 대상 사이버 공격 흔적 없음 발표",
-      "originalTitle": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
-      "oneLineImpact": "최근 보안 위협 관련 외부 조사 결과 모델 및 고객 데이터 안전 확인",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "해당 없음",
-          "detail": "보안 인프라 점검 결과 발표"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "보안 무결성 입증",
-          "detail": "외부 침해 시도 방어 성공"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "보안 신뢰도 강화",
-          "detail": "고객 데이터 보호 조치 철저 확인"
-        }
-      ],
-      "comparisonContext": "앤스로픽은 최근 발생한 잠재적 사이버 공격 우려와 관련하여 철저한 내부 조사를 진행한 결과, 자사의 프론티어 모델과 고객 데이터에 도달한 흔적이 없음을 공식적으로 밝혔습니다. 이는 기업 고객들에게 엔터프라이즈 급 보안 신뢰를 제공하는 계기가 됩니다.",
-      "threeLineSummary": [
-        "앤스로픽, 사이버 공격 관련 보안 조사 결과 발표",
-        "모델 가중치 및 고객 데이터 침해 증거 전혀 없음",
-        "기업용 AI 도입 과정에서 보안 신뢰성 확보"
-      ],
-      "whyItMatters": "엔터프라이즈 시장에서 AI 모델의 보안성과 데이터 프라이버시 우려를 해소하는 중요한 발표입니다.",
-      "verificationNote": "Cryptonews 등 외신 보도를 통한 크로스 체크 완료",
-      "hasOfficialSource": true,
-      "sources": [
-        {
-          "name": "Hugging Face",
-          "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
-          "authority": "official_lab"
-        }
-      ],
-      "publishedAt": "2026-12-09T19:14:53Z",
-      "discoveredAt": "2026-12-17T05:47:59Z",
       "isRead": false,
       "isHidden": false,
       "isSimulated": false,
