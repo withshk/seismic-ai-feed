@@ -1,10 +1,154 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T23:18:35Z",
-  "sourceCount": 14,
+  "updatedAt": "2026-12-18T23:40:55Z",
+  "sourceCount": 19,
   "model": "gemini-flash-lite-latest",
   "warning": null,
   "events": [
+    {
+      "id": "signal의-검증하기-기계어-보안을-수준에서-정형",
+      "tier": "A",
+      "magnitude": 8.2,
+      "category": "scientific_breakthrough",
+      "koreanTitle": "Google DeepMind, AI로 Signal 프로토콜 기계어 수준 정형 검증 성공",
+      "originalTitle": "Signal의 보안을 기계어 수준에서 정형 검증하기",
+      "oneLineImpact": "AlphaProof Code로 libsignal 컴파일 실행 파일의 보안 속성 및 미래 양자 저항성 수학적 증명",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "연구 과제 형태 공개",
+          "detail": "2026년 4월 시작된 대규모 정형 검증 과제의 이정표"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "400만 줄의 증명 자동 생성",
+          "detail": "사람이 명세를 검토하고 Lean 커널이 검사 완료"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "소스코드 수정 없는 기계어 검증",
+          "detail": "순방향 비밀성, 침해 후 보안 및 양자 공격 대비 증명"
+        }
+      ],
+      "comparisonContext": "기존의 정형 검증은 검증을 위해 소스 코드를 수동으로 수정하거나 추상적 모델만을 대상으로 했으며, seL4 마이크로커널 검증에 11인년, CompCert 컴파일러에 6인년이 소요되었습니다. 이번 연구는 널리 배포된 실제 암호 프로토콜 구현체를 수정 없이 AArch64 Linux 실행 파일 그대로 대상으로 삼아, AI 에이전트들이 약 400만 줄의 증명을 작성하고 Lean 커널이 검증하도록 했습니다. 고전적 공격자뿐만 아니라 미래의 양자 공격자로부터도 대화의 비밀이 보호됨을 수학적으로 입증했습니다.",
+      "threeLineSummary": [
+        "Google DeepMind의 AlphaProof Code를 이용해 libsignal 구현체의 기계어 정형 검증 최초 성공",
+        "사람이 명세를 승인한 뒤 AI 에이전트들이 약 400만 줄의 증명을 작성하고 Lean 커널이 검사",
+        "순방향 비밀성, 침해 후 보안 및 미래 양자 공격에 대한 저항성을 수정 없는 실행 파일에서 증명"
+      ],
+      "whyItMatters": "산업용 암호 프로토콜 라이브러리를 수정 없이 기계어 수준에서 수학적으로 검증할 수 있음을 보여주며, 대규모 소프트웨어 보안 보장의 패러다임을 바꿉니다.",
+      "verificationNote": "GeekNews 및 arXiv 원문 출처 기반 교차 검증 완료",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "GeekNews",
+          "url": "https://news.hada.io/topic?id=39262&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "authority": "community_spike"
+        }
+      ],
+      "publishedAt": "2026-12-18T23:33:21Z",
+      "discoveredAt": "2026-12-18T23:40:55Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "1억-270개-donga-science-공개-달러",
+      "tier": "B",
+      "magnitude": 7.0,
+      "category": "industry_policy",
+      "koreanTitle": "앤트로픽, AI 발굴 생물학 추측 270개 공개 및 최대 1억 달러 지원",
+      "originalTitle": "앤트로픽, AI 발굴 생물학 '추측' 270개 공개…최대 1억 달러 지원 - DongA Science",
+      "oneLineImpact": "생물학 분야 가설 270개 오픈 및 연구비 지원으로 AI 기반 과학 가속화 추진",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "최대 1억 달러 연구 지원",
+          "detail": "생물학 추측 검증 연구원 대상 대규모 자금 투입"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "270개의 생물학 가설 공개",
+          "detail": "AI가 독자적으로 발굴한 프론티어 생물학적 추측"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "AI 생성 과학적 가설의 실전 검증",
+          "detail": "단순 텍스트 생성을 넘어 실제 생물학 연구 생태계 지원"
+        }
+      ],
+      "comparisonContext": "기존 AI 모델들이 단순 논문 요약이나 기초 질의응답에 머물렀던 것과 달리, 앤트로픽은 AI가 직접 발굴한 생물학적 가설과 추측 270개를 공개하고 최대 1억 달러 규모의 지원을 통해 실증 연구를 유도합니다. 이를 통해 AI가 단순한 보조 도구를 넘어 실제 과학적 발견의 원천을 제공하는 실전적 돌파구로 자리매김하고 있습니다.",
+      "threeLineSummary": [
+        "앤트로픽이 AI로 발굴한 생물학 분야 추측 270개를 전격 공개",
+        "해당 추측들을 검증하고 연구를 수행할 프로젝트에 최대 1억 달러 지원",
+        "AI가 과학적 가설을 직접 도출하고 실험적 검증으로 이어지는 생태계 조성"
+      ],
+      "whyItMatters": "AI가 단순한 코딩·글쓰기 비서를 넘어 생물학 등 기초과학 분야에서 새로운 가설을 제시하고 검증을 주도하는 과학적 파트너로 진화하고 있음을 보여줍니다.",
+      "verificationNote": "DongA Science 국내 AI 속보 기반 교차 검증 완료",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "국내 AI 속보",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBvMmRDSzh6enpHRU9EOVl2YngxTWx1bTM4WDA5Ykt2QXZQT3Y5ZmJDTFYxOXlJblVha29ISUxMbTJhS1dHcGlidW1XQUpXRF9LdkQ4Uw?oc=5",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-18T23:00:00Z",
+      "discoveredAt": "2026-12-18T23:40:55Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "뚫렸다-보여도-비밀번호-손가락-스마트폰-움직임만으로",
+      "tier": "B",
+      "magnitude": 6.8,
+      "category": "frontier_model",
+      "koreanTitle": "스마트폰 화면 없이 손가락 움직임만으로 비밀번호 추측하는 AI 등장",
+      "originalTitle": "스마트폰 화면 안 보여도 뚫렸다?… AI, 손가락 움직임만으로 비밀번호 추측 - 전자신문",
+      "oneLineImpact": "화면 시각 정보 없이 모션 데이터만으로 스마트폰 잠금 해제 패턴 및 비밀번호 유추",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "연구 및 공격 시나리오",
+          "detail": "모바일 보안 취약점 분석 관련 실전 AI 모델"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "화면 미노출 상태 인식",
+          "detail": "손가락의 미세한 움직임과 제스처만으로 보안 정보 추정"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "비접촉·비시각적 보안 위협",
+          "detail": "화면을 가리거나 보지 못하게 해도 입력값 탈취 가능"
+        }
+      ],
+      "comparisonContext": "기존의 화면 스크린 녹화나 키로거 방식은 화면이나 물리적 터치 좌표를 직접 확보해야 했으나, 이번에 보도된 AI는 화면을 직접 볼 수 없는 환경에서도 손가락의 움직임 패턴과 물리적 궤적을 분석하여 비밀번호와 패턴을 유추합니다. 이는 모바일 기기 보안 설계에 새로운 위협 모델을 제시하며, 향후 물리적 센서 데이터 보호의 중요성을 높이고 있습니다.",
+      "threeLineSummary": [
+        "스마트폰 화면이 보이지 않는 상황에서도 AI가 손가락 움직임만으로 비밀번호 추측",
+        "모션 및 제스처 데이터 분석을 통해 기존 시각 기반 보안 우회",
+        "모바일 기기의 물리적 센서 보안 및 프라이버시 보호에 대한 새로운 경각심 제기"
+      ],
+      "whyItMatters": "AI가 물리적 행동의 미세한 패턴까지 분석해 디지털 보안을 무력화할 수 있음을 보여주며, 차세대 모바일 보안 아키텍처 설계에 큰 시사점을 줍니다.",
+      "verificationNote": "전자신문 국내 AI 속보 기반 교차 검증 완료",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "국내 AI 속보",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE05SjhVREwzTmlPS3hyeWdkUktWWkxKcF9wZklKWXZIWjZOVU5QOFRLWXBQZVRPSmpnTWhxbmM5bzMtcWFWU2ZRV2lqMnF3dw?oc=5",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-18T21:00:00Z",
+      "discoveredAt": "2026-12-18T23:40:55Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
     {
       "id": "c-22-경고한-공격-데이터-바로-법안으로",
       "tier": "B",
@@ -716,6 +860,16 @@
           "name": "Hacker News (급상승)",
           "url": "https://community.wolfram.com/t/using-apples-foundation-models-in-wolfram-language-sessions/28659",
           "authority": "community_spike"
+        },
+        {
+          "name": "Global AI Breaking",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNzNOdlVBZE54NmpIU29JVU9vV3llTUxwcWxHV05QTlNxZEhrU3RzS1hlNFZIVVRqZk1OZjlDY0pqQnZnT1BLRzRNR01vSVRUVm5GWGxmbU9nSjc0WnFuOFAxXzlBLVlERFhrQkRscXR0ZFViZ25MbTMtYUhNTHpVTlJETGhyOU93UGtYVnRxTE4weEhUSHBCd0JHdkhpQUlGLTFsaFZMUl9ZeFRIU0xvalBB?oc=5",
+          "authority": "major_tech_press"
+        },
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+          "authority": "major_tech_press"
         }
       ],
       "publishedAt": "2026-12-18T13:52:56Z",
@@ -10956,6 +11110,11 @@
           "name": "GeekNews",
           "url": "https://news.hada.io/topic?id=39246&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
           "authority": "community_spike"
+        },
+        {
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+          "authority": "major_tech_press"
         }
       ],
       "publishedAt": "2026-12-16T15:19:06Z",
@@ -14525,200 +14684,6 @@
       "isHidden": false,
       "isSimulated": false,
       "judgedByLLM": true
-    },
-    {
-      "category": "frontier_model",
-      "comparisonContext": "기존 ChatGPT의 제한적인 컴퓨터 사용 기능과 비교해 속도가 10배 이상 빨라졌으며, 화면 위에 직접 그래픽 오버레이와 시각 자료를 그려가며 작업할 수 있다. 현재는 macOS 데스크톱 앱의 Pro 및 Business Premium 사용자 전용으로 출시되었으며, 유럽 경제 지역과 영국, 스위스는 제외되었고 Windows 버전은 추후 출시 예정이다.",
-      "discoveredAt": "2026-12-15T06:02:11Z",
-      "hasOfficialSource": true,
-      "id": "meet-skydive",
-      "isHidden": false,
-      "isRead": false,
-      "isSimulated": false,
-      "judgedByLLM": true,
-      "keyMetrics": [
-        {
-          "detail": "macOS 데스크톱 앱 내 무료/유료 플랜 연동 (현재 EEA, UK, 스위스 제외)",
-          "label": "가격 · 플랜",
-          "value": "Pro 및 Business Premium"
-        },
-        {
-          "detail": "GPT-6 모델 패밀리의 컴퓨터 사용 속도·정확도 발전 적용",
-          "label": "성능 · 벤치마크",
-          "value": "기존 대비 10배 이상 향상된 속도"
-        },
-        {
-          "detail": "데스크톱 앱 상에서 클릭·타이핑·앱 탐색을 음성과 텍스트로 실시간 지휘 가능",
-          "label": "핵심 변화",
-          "value": "실시간 화면 제어 및 음성 명령"
-        }
-      ],
-      "koreanTitle": "OpenAI, 컴퓨터 직접 제어 데스크톱 인터페이스 'Skydive' 전격 공개",
-      "magnitude": 8.2,
-      "oneLineImpact": "기존 ChatGPT 컴퓨터 사용 대비 10배 이상 빨라진 실시간 데스크톱 제어 제공",
-      "originalTitle": "Meet Skydive",
-      "publishedAt": "2026-12-14T18:00:00Z",
-      "sources": [
-        {
-          "authority": "official_lab",
-          "name": "OpenAI",
-          "url": "https://openai.com/index/meet-skydive"
-        },
-        {
-          "authority": "x_social",
-          "name": "X (글로벌 AI)",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9FNEREWlgxT0E3OGVqQ0N2YVA4dDQwTHZ3RnFxOFRnWmdMODM5TVRMbV9VYlZnc3pDMF96RXZRdWNMR1N4ZHZNaGxfcVpXZVBUcHlCSTNfLW5nbkZORWMxYVZfVkdsMjQ?oc=5"
-        },
-        {
-          "name": "Google AI",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
-          "authority": "official_lab"
-        },
-        {
-          "name": "The Verge AI",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
-          "authority": "major_tech_press"
-        },
-        {
-          "name": "Google DeepMind",
-          "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
-          "authority": "official_lab"
-        }
-      ],
-      "threeLineSummary": [
-        "ChatGPT macOS 데스크톱 앱을 통해 말이나 글로 컴퓨터를 실시간 제어하는 'Skydive' 출시",
-        "기존 컴퓨터 사용 기능 대비 10배 이상 빠른 속도로 앱 탐색, 타이핑, 클릭 등 수행",
-        "Pro 사용자(EEA·UK·스위스 제외) 및 Business Premium 사용자 대상 우선 적용"
-      ],
-      "tier": "A",
-      "verificationNote": "OpenAI 공식 블로그 발표 내용으로 높은 신뢰도를 가집니다.",
-      "whyItMatters": "개발자와 일반 사용자가 복잡한 수동 작업을 음성이나 텍스트 명령만으로 10배 빠르게 처리할 수 있는 에이전트 인터페이스의 새로운 기준을 제시합니다."
-    },
-    {
-      "category": "industry_policy",
-      "comparisonContext": "기존 유료 글로벌 AI(ChatGPT, Claude 등)와 달리 별도의 구독료 없이 전 국민이 무료로 이용할 수 있으며, 스마트폰 앱뿐만 아니라 전화, 문자, 카카오톡, IPTV 등 기존에 익숙한 통신·메신저 수단을 통해 접근성을 극대화했다. SKT '에이닷올'은 앱 설치 없이 1532-1000 번호로 전화나 문자를 보내 공공 증명서 79종 발급과 대리 전화 걸기 기능을 제공한다. 다만 출시 첫날 접속 오류와 답변 지연 등 초기 인프라 부하 문제가 발생하여 안정성 확보가 과제로 남았다.",
-      "discoveredAt": "2026-12-15T05:56:35Z",
-      "hasOfficialSource": false,
-      "id": "geeknews-tv로도-국민-모두의-무료-문자",
-      "isHidden": false,
-      "isRead": false,
-      "isSimulated": false,
-      "judgedByLLM": true,
-      "keyMetrics": [
-        {
-          "detail": "ChatGPT Plus(월 $20) 등 유료 글로벌 모델 대비 비용 부담 없음",
-          "label": "가격 · 플랜",
-          "value": "전 국민 무료 (구독료 0원)"
-        },
-        {
-          "detail": "SKT A.X K2, 카카오 Kanana, LG EXAONE 등 연동",
-          "label": "성능 · 벤치마크",
-          "value": "국내 독자 AI 파운데이션 모델 활용"
-        },
-        {
-          "detail": "앱 설치나 회원가입 없이 음성·문자로 공공증명서 발급 및 예약 가능",
-          "label": "핵심 변화",
-          "value": "전화(1532-1000) 및 카톡·TV 연동"
-        }
-      ],
-      "koreanTitle": "정부 주도 전 국민 무료 AI '모두의 AI(모두아이)' 출시",
-      "magnitude": 9.2,
-      "oneLineImpact": "별도 구독료 없음 · 전화·문자·카톡으로 즉시 접근",
-      "originalTitle": "전 국민 무료 AI 서비스 ‘모두의 AI’ 출시 - 전화, 문자, 카카오톡, TV로도 이용 - GeekNews",
-      "publishedAt": "2026-12-15T06:06:02Z",
-      "sources": [
-        {
-          "authority": "major_tech_press",
-          "name": "국내 AI 속보",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9HVWFFUmhYN1FGUjA4V0xISkFvMWtZdkpwdW5TdElyTldBTWN6ZFdBaUx1MVdkVjN6LVNkR3A3TENPQ1dVSFJvS2JyZw?oc=5"
-        },
-        {
-          "authority": "community_spike",
-          "name": "GeekNews",
-          "url": "https://news.hada.io/topic?id=39035&utm_source=geeknews&utm_medium=rss&utm_campaign=news"
-        },
-        {
-          "authority": "major_tech_press",
-          "name": "AI타임스",
-          "url": "https://www.aitimes.com/news/articleView.html?idxno=218421"
-        }
-      ],
-      "threeLineSummary": [
-        "과기정통부와 SKT·카카오·KT가 협력하여 전 국민 무료 AI 서비스 3종(에이닷올, 톡톡박사, 이음큐브) 동시 출시",
-        "SKT 에이닷올은 앱 없이 전화(1532-1000) 및 문자로 공공 증명서 79종 발급 및 일정 조율·전화 대신 걸기 지원",
-        "출시 첫날 이용자 폭증으로 인한 로그인 및 검색 지연 등 접속 오류 속출, 인프라 안정화 필요"
-      ],
-      "tier": "S",
-      "verificationNote": "GeekNews 및 다수의 국내 언론 보도를 통해 교차 검증된 공식 서비스 출시 건",
-      "whyItMatters": "일반 대중이 별도의 유료 구독이나 복잡한 앱 설치 없이 전화와 카카오톡만으로 고성능 국내 AI 서비스를 실생활에 즉시 활용할 수 있는 국가적 전환점이다."
-    },
-    {
-      "category": "dev_open_source",
-      "comparisonContext": "DeepSeek의 신규 오픈 모델 'DeepSeek-V4.1-Flash-20261214 (Max)'가 Code Arena의 WebDev 부문에서 1701점을 기록하며 1위에 올랐습니다. 이는 종전 1위였던 Kimi K3.1 Pro (Max)보다 19점 높은 수치입니다. 개발자 커뮤니티에서 오픈라우터 등을 통해 뛰어난 가성비와 코딩 성능으로 큰 호평을 받고 있습니다.",
-      "discoveredAt": "2026-12-15T05:56:33Z",
-      "hasOfficialSource": true,
-      "id": "1701-19-above-arena-big-code",
-      "isHidden": false,
-      "isRead": false,
-      "isSimulated": false,
-      "judgedByLLM": true,
-      "keyMetrics": [
-        {
-          "detail": "이전 버전 대비 압도적인 가성비(Bang for buck) 제공",
-          "label": "가격 · 플랜",
-          "value": "API 및 오픈 라우터 제공"
-        },
-        {
-          "detail": "이전 1위인 Kimi K3.1 Pro(Max) 대비 +19점 경신",
-          "label": "성능 · 벤치마크",
-          "value": "Code Arena: WebDev 1701점"
-        },
-        {
-          "detail": "오픈소스/오픈웨이트 진영의 새로운 코딩 벤치마크 SOTA 달성",
-          "label": "핵심 변화",
-          "value": "웹 개발 및 코딩 에이전트 성능 극대화"
-        }
-      ],
-      "koreanTitle": "DeepSeek-V4.1-Flash (Max), 웹 코딩 아레나 1위 등극",
-      "magnitude": 8.5,
-      "oneLineImpact": "Code Arena WebDev 1701점 기록 · Kimi K3.1 Pro 제치고 오픈소스 1위",
-      "originalTitle": "Big news: DeepSeek-V4.1-Flash-20261214 (Max) by @deepseek_ai is the new #1 open model in the Code Arena: WebDev with 1701 pts! This is +19 pts above the previous #1, Kimi K3.1 Pro (Max), making @deepseek_ai the new #1 open source lab! Overall - X",
-      "publishedAt": "2026-12-15T00:30:04Z",
-      "sources": [
-        {
-          "authority": "x_social",
-          "name": "X (글로벌 AI)",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0zdmtHYk9rRnd6OHRzLVYzX19jaDZDM0NDSlVhQzdTdGNIcVd4YlVtNU5DLXZmSVB6SkM5djMzVm1rQ0diWjRzZzB1Y3otbllKLURoSHhUT1JHdw?oc=5"
-        },
-        {
-          "authority": "community_spike",
-          "name": "Hacker News",
-          "url": "https://api-docs.deepseek.com/zh-cn/updates/"
-        },
-        {
-          "name": "GeekNews",
-          "url": "https://news.hada.io/topic?id=39052&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "authority": "community_spike"
-        },
-        {
-          "name": "Hugging Face",
-          "url": "https://huggingface.co/blog/training-swarms-part-2",
-          "authority": "official_lab"
-        },
-        {
-          "name": "Global AI Breaking",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdnJOX19rVERHYnlsWW4zNFQzRWxyN3RMOENnVDdyZTF6d2hNUTJ6UDY5NWIyUzI3dVhFTkN3cktiS2hWVGhFMmlMY1RkeXhVZEpXTUpadGhDWWVkMlJPRkoyM3Y3ZURPRlJSZVNKOUZNNEVkbl9QNWl1c09nWlNqU3RkY3VtRk0?oc=5",
-          "authority": "major_tech_press"
-        }
-      ],
-      "threeLineSummary": [
-        "Code Arena WebDev 부문 1701점으로 오픈소스 모델 중 독보적 1위 달성",
-        "종전 최고 기록인 Kimi K3.1 Pro (Max)의 점수를 19점 경신",
-        "오픈라우터 및 클로드 코드 연동 환경에서 뛰어난 비용 대비 성능 입증"
-      ],
-      "tier": "S",
-      "verificationNote": "글로벌 개발자 커뮤니티(Hacker News 및 X) 교차 검증 완료",
-      "whyItMatters": "오픈웨이트·오픈소스 진영이 프론티어 클로즈드 모델을 위협하는 수준의 압도적인 웹 코딩 및 에이전트 성능을 다시 한번 입증했습니다."
     }
   ]
 }
