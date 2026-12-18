@@ -1,10 +1,250 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T18:48:58Z",
-  "sourceCount": 18,
+  "updatedAt": "2026-12-18T19:19:07Z",
+  "sourceCount": 19,
   "model": "gemini-flash-lite-latest",
   "warning": null,
   "events": [
+    {
+      "id": "anna-archive-아이러니-폐쇄의",
+      "tier": "B",
+      "magnitude": 6.8,
+      "category": "industry_policy",
+      "koreanTitle": "Anna’s Archive 폐쇄와 AI 학습 데이터 저작권 논란의 아이러니",
+      "originalTitle": "Anna’s Archive 폐쇄의 아이러니",
+      "oneLineImpact": "그림자 도서관 폐쇄 속 메타·앤트로픽의 대규모 데이터 학습은 존속",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "해당 없음",
+          "detail": "학술 자료 무단 수집 및 대기업 LLM 학습 관련 이슈"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "Meta Llama 학습 81TB+",
+          "detail": "Anna’s Archive에서만 대규모 데이터 토렌트 다운로드 수행"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "학술 정보 접근 통로 차단",
+          "detail": "지식 공유 아키텍처는 법적 압박으로 폐쇄된 반면 AI 기업은 상업화 성공"
+        }
+      ],
+      "comparisonContext": "학술 논문을 무료로 나누려던 Anna’s Archive가 운영진 서버 차단으로 문을 닫은 반면, 동일한 출처의 방대한 데이터를 활용해 모델을 학습한 빅테크 기업들은 수조 원의 가치를 인정받고 있습니다. 법원은 Meta의 학습 행위에 대해 원고 측 논거의 한계를 들어 공정 이용을 인정한 반면, 앤트로픽은 15억 달러 저작권 합의금을 내고도 해당 모델을 계속 서비스 중입니다.",
+      "threeLineSummary": [
+        "운영진 서버 접근 차단으로 대형 학술 아카이브 Anna’s Archive가 사실상 폐쇄",
+        "Meta는 Llama 학습을 위해 해당 사이트에서만 81TB 이상의 데이터를 무단 다운로드",
+        "지식을 무료로 나누려던 이들은 기소와 폐쇄를 겪은 반면 수혜 기업들은 막대한 수익 창출"
+      ],
+      "whyItMatters": "AI 모델 학습을 위한 방대한 저작물 수집과 공정 이용 법리 사이의 구조적 모순과 사회적 불평등을 여실히 보여주는 사건입니다.",
+      "verificationNote": "Carell.xyz 리서치 블로그 및 법원 판례 보도 기반",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "GeekNews",
+          "url": "https://news.hada.io/topic?id=39252&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "authority": "community_spike"
+        }
+      ],
+      "publishedAt": "2026-12-18T18:47:44Z",
+      "discoveredAt": "2026-12-18T19:19:06Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "anthropic의-rattle-rust-검증하는-스타일-실행",
+      "tier": "B",
+      "magnitude": 7.4,
+      "category": "dev_open_source",
+      "koreanTitle": "Anthropic, 실행 파일까지 정형 검증하는 Rust 스타일 언어 'Rattle' 공개",
+      "originalTitle": "Anthropic의 Rattle - 실행 파일까지 정형 검증하는 Rust 스타일 프로그래밍 언어",
+      "oneLineImpact": "바이너리 수준의 기능적 정확성 검증을 목표로 하는 연구용 언어",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "오픈소스 리서치 프리뷰",
+          "detail": "외부 기여 미접수, 현재 프로덕션 배포 불가 상태"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "Rust 대비 10배 빠른 디버그 빌드",
+          "detail": "수정 후 100ms 미만 증분 빌드 및 LLVM O3 경쟁 백엔드 탑재"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "의존 타입 및 AnTT 증명 보조기 통합",
+          "detail": "함수 사전/사후조건 검증으로 컴파일 단계에서 바이너리 오류 원천 차단"
+        }
+      ],
+      "comparisonContext": "Anthropic이 LLM이 코드를 작성하는 환경을 겨냥해 공개한 Rust 스타일의 의존 타입 프로그래밍 언어입니다. 컴파일러가 x86 실행 파일로 변환하는 과정에서 프로그램 의미가 보존됨을 수학적으로 증명합니다. 자체 벤치마크에서 검증된 zlib 압축 해제 속도가 libdeflate의 1.5배에 달하지만, 현재는 보안 감사 전 단계의 연구용 프리뷰입니다.",
+      "threeLineSummary": [
+        "Rust 수준의 메모리 안전성과 바이너리 수준의 기능적 정확성 검증을 동시에 제공",
+        "Rust 대비 10배 빠른 디버그 빌드와 100ms 미만의 증분 빌드 속도 달성",
+        "AI 모델이 복잡한 소프트웨어 구현의 증명 형식화를 돕는 미래 개발 환경에 대비"
+      ],
+      "whyItMatters": "AI가 대량의 코드를 생성하는 시대에 맞춰, 소프트웨어의 안전성과 논리적 결함을 컴파일 단계에서 완벽히 증명할 수 있는 기반 기술을 제시합니다.",
+      "verificationNote": "Anthropic GitHub 공식 저장소 발표 내용 기반",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "GeekNews",
+          "url": "https://news.hada.io/topic?id=39251&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "authority": "community_spike"
+        }
+      ],
+      "publishedAt": "2026-12-18T18:44:43Z",
+      "discoveredAt": "2026-12-18T19:19:06Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "gemini-google의-helium-대량-모델-빠르게",
+      "tier": "A",
+      "magnitude": 7.8,
+      "category": "frontier_model",
+      "koreanTitle": "구글, 코딩 비용 최대 40% 절감하는 고효율 AI 'Gemini Helium' 출시",
+      "originalTitle": "Gemini Helium - 대량 작업을 빠르게 처리하는 Google의 AI 모델",
+      "oneLineImpact": "출력 토큰 40% 절감 및 Zapier AutomationBench 1위 기록",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "API 입력 $1.50 / 출력 $7.50",
+          "detail": "100만 토큰 컨텍스트 지원, 기존 Hydrogen 대비 비용 20~30% 감소"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "AutomationBench v1.5 52.0%",
+          "detail": "동급 모델 중 1위, xhigh 설정 기준 AI Index 55점 기록"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "병렬 하위 에이전트 실행 및 코딩 최적화",
+          "detail": "Hydrogen 대비 사실 왜곡 50% 감소 및 코딩 속도 최대 2배 향상"
+        }
+      ],
+      "comparisonContext": "구글이 병렬 하위 에이전트 실행과 다단계 업무 자동화에 특화해 내놓은 고효율 모델입니다. 기존 Gemini Hydrogen과 최고 지능 점수는 동률이면서도 출력 토큰을 40% 이상 절감하여 API 코딩 비용을 대폭 낮췄습니다. 대형 모델이 복잡한 계획을 세울 때, 하위 에이전트로 투입되어 파일 검색과 백엔드 풀 리퀘스트를 고속으로 처리합니다.",
+      "threeLineSummary": [
+        "기존 Hydrogen 대비 추정 코딩 비용 20~30% 감소 및 출력 토큰 40% 이상 절감",
+        "Zapier AutomationBench v1.5에서 52.0점으로 동급 모델 중 1위 달성",
+        "반복 읽기 54% 감소 및 코딩 턴 처리 속도 최대 2배 향상으로 실무 개발 효율 극대화"
+      ],
+      "whyItMatters": "에이전트 기반 다단계 개발 작업에서 고비용 구조를 해결하고, 반복 작업의 오류와 토큰 낭비를 혁신적으로 줄인 실무형 AI입니다.",
+      "verificationNote": "Google 공식 블로그 및 국내외 미디어 크로스 체크 완료",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "GeekNews",
+          "url": "https://news.hada.io/topic?id=39250&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "authority": "community_spike"
+        }
+      ],
+      "publishedAt": "2026-12-18T18:41:43Z",
+      "discoveredAt": "2026-12-18T19:19:06Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "aot-bun의-javascript를-jit-어떻게-없이",
+      "tier": "B",
+      "magnitude": 7.0,
+      "category": "dev_open_source",
+      "koreanTitle": "Bun, JIT 없이 AOT 컴파일러로 자바스크립트 최적화 구현",
+      "originalTitle": "Bun의 AOT 컴파일러는 JIT 없이 어떻게 JavaScript를 최적화하나?",
+      "oneLineImpact": "실행 기록 없이 전체 프로그램을 기계어로 미리 컴파일하는 실험적 기능",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "Bun 오픈소스 런타임 내장",
+          "detail": "실험적 bun compile 명령으로 제공"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "시작 속도 단축 및 메모리 절약",
+          "detail": "JIT 컴파일러 오버헤드 제거로 대규모 프로그램 효율화"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "빌드 시점 타입 분석 및 AOT 적용",
+          "detail": "JavaScriptCore의 JIT 역할을 빌드 단계 정적 분석으로 대체"
+        }
+      ],
+      "comparisonContext": "기존 자바스크립트 런타임이 실행 중에 프로파일을 수집해 JIT 최적화를 하던 방식과 달리, Bun은 컴파일 시점에 전체 코드를 분석해 최적화를 완료합니다. TypeScript 선언을 최적화 단서로 활용하고 타입이 확정된 객체 필드를 메모리에서 직접 읽습니다. 다만 빌드 시간이 길어지고 런타임 동적 코드 생성 성능은 다소 떨어질 수 있습니다.",
+      "threeLineSummary": [
+        "bun compile 명령을 통해 JS/TS 프로그램 전체를 JIT 없이 미리 기계어로 변환",
+        "빌드 시점의 정적 분석으로 타입과 객체 구조를 파악해 런타임 오버헤드 제거",
+        "시작 속도가 빠르고 대규모 프로그램에서 메모리를 크게 절약할 수 있는 구조"
+      ],
+      "whyItMatters": "자바스크립트 실행 환경에서 JIT 의존성을 탈피하고 정적 컴파일을 통해 고성능 단일 실행파일을 만드는 새로운 접근법을 보여줍니다.",
+      "verificationNote": "Bun 공식 기술 블로그 및 GeekNews 크로스 체크 완료",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "GeekNews",
+          "url": "https://news.hada.io/topic?id=39240&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "authority": "community_spike"
+        }
+      ],
+      "publishedAt": "2026-12-18T18:23:27Z",
+      "discoveredAt": "2026-12-18T19:19:06Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "beyond-market-means",
+      "tier": "A",
+      "magnitude": 8.2,
+      "category": "scientific_breakthrough",
+      "koreanTitle": "앤트로픽-일라이 릴리 AI 신약 개발 맞손… 변종 DNA 가설 제시",
+      "originalTitle": "Market beyond your means",
+      "oneLineImpact": "Claude가 4·8·16글자 단위 변종 DNA 가설을 발굴하고 빅파마와 신약 개발 제휴 체결.",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "기업 파트너십",
+          "detail": "글로벌 제약사 일라이 릴리와 AI 신약 개발 제휴"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "변종 DNA 가설 발굴",
+          "detail": "기존 3글자 코돈 규범 깨는 4·8·16글자 바이러스 추정"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "가설 자동 생성",
+          "detail": "단순 데이터 분석을 넘어 미지 구조의 과학적 가설 정립"
+        }
+      ],
+      "comparisonContext": "앤트로픽이 대형 제약사 일라이 릴리(Eli Lilly)와 AI 기반 신약 개발 에이전트 협력을 체결했습니다. 이와 동시에 공개된 생물학 연구에 따르면, Claude는 기존 AGCT 4개 염기가 3글자 단위로 읽히는 생물학적 규칙을 벗어나 4, 8, 16글자 단위로 읽히는 변종 DNA 바이러스 존재 가설을 정립했습니다. 기존 알파폴드 등의 구조 예측을 넘어 AI가 스스로 생물학적 가설을 제시하고 실험을 유도하는 AGI급 연구 에이전트의 가능성을 보여주었습니다.",
+      "threeLineSummary": [
+        "앤트로픽, 글로벌 제약사 일라이 릴리와 파트너십 체결해 AI 신약 개발 에이전트 구축",
+        "Claude 모델이 기존 3글자 코돈 규칙을 벗어나는 4·8·16글자 단위의 변종 DNA 구조 가설 발굴",
+        "AI가 단순 분자 예측을 넘어 미지의 생물학적 메커니즘 가설을 자동 생성하는 연구 성과 입증"
+      ],
+      "whyItMatters": "AI가 분자 구조 분석을 넘어 바이오 생명과학 분야의 미답 영역에 대한 가설을 능동적으로 제안하기 시작했습니다. 제약 바이오 산업의 신약 후보물질 발굴 속도와 바이러스 분석 수준이 크게 도약할 전망입니다.",
+      "verificationNote": "Fierce Biotech 및 앤트로픽 공식 연구 발표 기반 교차 확인 완료.",
+      "hasOfficialSource": true,
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/market-beyond-your-means",
+          "authority": "official_lab"
+        }
+      ],
+      "publishedAt": "2026-12-18T00:00:00Z",
+      "discoveredAt": "2026-12-18T19:18:59Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
     {
       "id": "사라지지-않는다-채팅은",
       "tier": "B",
@@ -501,6 +741,11 @@
           "name": "Hugging Face",
           "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
           "authority": "official_lab"
+        },
+        {
+          "name": "GeekNews",
+          "url": "https://news.hada.io/topic?id=39253&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "authority": "community_spike"
         }
       ],
       "publishedAt": "2026-12-18T08:00:00Z",
