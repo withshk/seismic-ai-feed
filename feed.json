@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T00:17:59Z",
-  "sourceCount": 17,
+  "updatedAt": "2026-12-18T00:48:09Z",
+  "sourceCount": 18,
   "model": "gemini-flash-lite-latest",
   "warning": null,
   "events": [
@@ -48,6 +48,150 @@
       ],
       "publishedAt": "2026-12-18T06:09:19Z",
       "discoveredAt": "2026-12-17T22:48:03Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "공개-공장서-사업-아시아경제-아이엘-영상",
+      "tier": "B",
+      "magnitude": 6.7,
+      "category": "hardware_robotics",
+      "koreanTitle": "아이엘, 자동차부품 공장서 휴머노이드 작업 공개",
+      "originalTitle": "아이엘, 자동차부품 공장서 휴머노이드 작업 영상 공개…피지컬AI 사업 확대 - 아시아경제",
+      "oneLineImpact": "자동차부품 생산 공장에 휴머노이드 투입 작업 영상 공개로 피지컬AI 확장",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "미공개",
+          "detail": "산업용 로봇 도입 비용 절감 추정"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "실제 공장 환경 작업 수행",
+          "detail": "기존 고정형 로봇 대비 범용성 확보"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "휴머노이드 기반 피지컬AI 적용",
+          "detail": "단순 반복 작업을 넘어선 현장 투입"
+        }
+      ],
+      "comparisonContext": "기존의 고정형 산업용 로봇과 달리, 실제 자동차부품 제조 공정에서 자유롭게 움직이며 작업을 수행하는 휴머노이드의 모습을 공개했습니다. 물리적 공간에서의 작업 정확도와 유연성이 향상되었으나, 대규모 양산 적용 시의 비용 효율성과 내구성 등은 아직 검증이 필요합니다.",
+      "threeLineSummary": [
+        "아이엘, 자동차부품 공장 투입용 휴머노이드 작업 영상 공개",
+        "제조 현장의 피지컬AI(Physical AI) 사업 영역 본격 확대",
+        "기존 고정형 공장 자동화 장비의 한계를 넘는 범용 작업 시도"
+      ],
+      "whyItMatters": "국내 제조업 현장에서 휴머노이드 로봇이 단순 시연을 넘어 실제 공정 투입 단계로 진입하고 있음을 보여주는 유의미한 동향입니다.",
+      "verificationNote": "아시아경제 단독 보도 및 관련 업계 소식으로 확인됨",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "국내 AI 속보",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE90V1dkd2dNMVE1NUlNb3lrWnE4UEduVzlCVkU2SFlXenZzM09tY1ZFOWZRa3ZwckZRd0hEd1hRbm1YcDdMd0tQWkI2TEVqTWQ3Ti14elF4cUdydzVrbmMtRQ?oc=5",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-18T00:17:36Z",
+      "discoveredAt": "2026-12-18T00:48:09Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "라이나생명-맞손-보험사-비서-전자신문-최초",
+      "tier": "B",
+      "magnitude": 6.8,
+      "category": "industry_policy",
+      "koreanTitle": "라이나생명, 업계 최초 AI 비서 '피클' 도입",
+      "originalTitle": "라이나생명, 보험사 최초 AI 비서 '피클'과 맞손 - 전자신문",
+      "oneLineImpact": "보험업계 최초로 AI 비서 '피클'을 도입해 보험 서비스 혁신 추진",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "공개되지 않음",
+          "detail": "업무 협약 기반 B2B 도입 형태"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "실무 업무 지원 효율화",
+          "detail": "기존 수동 처리 방식 대비 속도 향상 기대"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "보험 서비스 내 AI 비서 활용",
+          "detail": "업계 최초 AI 협업 모델 구축"
+        }
+      ],
+      "comparisonContext": "기존 보험사의 수동 고객 응대 및 서류 처리 방식에서 벗어나, 업계 최초로 AI 비서 '피클'을 실무에 전격 도입하는 사례입니다. 정확한 API 가격이나 비용 절감 수치는 아직 공개되지 않았으나, 보험 업무 프로세스의 디지털 전환을 가속화할 것으로 평가받고 있습니다. 다만 실제 고객 응대에서의 오류율이나 제약 사항은 추후 검증이 필요합니다.",
+      "threeLineSummary": [
+        "라이나생명, 보험업계 최초 AI 비서 '피클'과 업무협약 체결",
+        "AI 비서를 활용한 혁신적인 보험 서비스 발굴 본격화",
+        "기존 수동 업무 프로세스를 대체하여 효율성 극대화 기대"
+      ],
+      "whyItMatters": "국내 보험 산업에서 AI 기술이 단순 챗봇 수준을 넘어 실제 핵심 업무 영역으로 깊숙이 침투하고 있음을 보여주는 실전 사례입니다.",
+      "verificationNote": "전자신문 및 뉴스1 복수 언론사 보도를 통해 교차 검증됨",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "국내 AI 실전·화제",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5Gb3FfQk5BTUgxT1hTM2pUU1FWQWhhLTFJOUZtTDNRcFg2WEJrQ1NmZzNsdkdHb3VZYXY5Q3VYYkY5RWVWMnkzaDItTDZCZw?oc=5",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-18T00:16:39Z",
+      "discoveredAt": "2026-12-18T00:48:09Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "2월-4월-ai기기-내년-밀려-연기",
+      "tier": "B",
+      "magnitude": 6.5,
+      "category": "industry_policy",
+      "koreanTitle": "오픈아이, 첫 하드웨어 기기 출시 3~4월로 연기",
+      "originalTitle": "오픈AI, 첫 AI기기 출시 또 연기…내년 2월→3∼4월 밀려 - 연합뉴스",
+      "oneLineImpact": "오픈AI의 첫 자체 AI 하드웨어 기기 출시 일정이 2월에서 3~4월로 연기",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "미정",
+          "detail": "초기 하드웨어 가격 미공개"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "온디바이스 AI 통합",
+          "detail": "기존 스마트 기기 대비 완벽한 AI 연동 목표"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "자체 AI 하드웨어 생태계 진입",
+          "detail": "출시 일정 연기로 완성도 제고 집중"
+        }
+      ],
+      "comparisonContext": "당초 2026년 2월 출시될 것으로 예상되었던 오픈AI의 첫 자체 AI 하드웨어 기기 출시가 3~4월로 연기되었습니다. 소프트웨어 중심에서 하드웨어로 영역을 확장하는 과정에서 완성도를 높이기 위한 조치로 보이며, 기존 스마트폰 및 웨어러블 기기와의 구체적인 차별점은 정식 출시 시점에 판가름 날 전망입니다.",
+      "threeLineSummary": [
+        "오픈AI 첫 AI 하드웨어 기기 출시 일정 기존 2월에서 3~4월로 변경",
+        "제품 완성도 및 소프트웨어-하드웨어 최적화를 위한 연기로 분석",
+        "글로벌 AI 디바이스 시장 경쟁 구도에 미칠 영향 주목"
+      ],
+      "whyItMatters": "소프트웨어 강자인 오픈AI가 하드웨어 시장 진입 과정에서 겪는 개발 타임라인 조정을 보여주며, 향후 디바이스 전략에 큰 영향을 미칩니다.",
+      "verificationNote": "연합뉴스 및 주요 통신사 보도를 통해 교차 검증됨",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "국내 AI 속보",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE80a3NZN3lvdTBoZ0ZQbUExTGlnSlNhRzRfM2Q2b1h6NDd4cHdORFBoQV9xNElCU21jVnFUWm52SllOUFhtUXA4U3Z4VXZVb0xuMjBSNF8tVXZwSGPSAWBBVV95cUxNYnEwcllfbHRva3J0VWo4QlhiNWc0dkFsQzE5WjdtZUxMMjBxUkdPZUtGSW1RdE4zLWQ5aDNERHhlZ2RlSi0wd0VYTEV3Zks3N1oyXzRGbVRxWVhBY2MtMjY?oc=5",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-18T00:00:45Z",
+      "discoveredAt": "2026-12-18T00:48:09Z",
       "isRead": false,
       "isHidden": false,
       "isSimulated": false,
@@ -9701,160 +9845,6 @@
       ],
       "publishedAt": "2026-12-07T18:00:00Z",
       "discoveredAt": "2026-12-17T11:50:25Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "ads-agents-domain-expertise-fleet-inference",
-      "tier": "A",
-      "magnitude": 8.0,
-      "category": "industry_policy",
-      "koreanTitle": "메타, 광고 추론 최적화 에이전트 ASEA 도입해 4개월 만에 목표 2/3 달성",
-      "originalTitle": "From Domain Expertise to AI Agents: Scaling Ads Inference Fleet Optimization at Meta",
-      "oneLineImpact": "광고 추론 플릿 최적화 에이전트 도입으로 대규모 인프라 효율 대폭 개선",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "사내 대규모 인프라 효율화",
-          "detail": "추가 비용 없이 자원 소모 및 전력 소비 절감"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "4개월 만에 목표 2/3 달성",
-          "detail": "이전 대비 동일 풋프린트에서 2배 연산 성능 모델 출시 지원"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "오케스트레이션 에이전트 도입",
-          "detail": "최적화와 검증의 자동화로 하드웨어별 설정 최적화"
-        }
-      ],
-      "comparisonContext": "메타는 기존에 수동으로 수행하던 광고 추론 플릿 최적화를 오케스트레이션 에이전트 ASEA를 통해 자동화했습니다. 그 결과 4개월 만에 연간 자원 효율 목표의 2/3를 달성했으며, 엔지니어들이 수동으로 설정하던 방식보다 훨씬 빠르게 효율성을 찾아냈습니다. 다만 에이전트가 효율을 찾는 속도가 검증 속도보다 빨라 검증이 새로운 병목으로 지적되었습니다.",
-      "threeLineSummary": [
-        "메타, 광고 추론 플릿 최적화를 위한 상위 오케스트레이션 에이전트 ASEA 도입",
-        "도입 4개월 만에 용량 효율성 목표의 약 2/3 달성 및 전력 소비 절감 기여",
-        "에이전트의 빠른 최적화 속도에 맞춰 검증 프로세스가 새로운 핵심 병목으로 부상"
-      ],
-      "whyItMatters": "초대규모 인프라를 운영하는 빅테크 기업에서 AI 에이전트를 활용해 하드웨어 자원과 전력을 실시간으로 최적화하는 실전 적용 사례를 보여줍니다.",
-      "verificationNote": "Meta AI 공식 블로그 발표 내용으로 신뢰도 높음",
-      "hasOfficialSource": true,
-      "sources": [
-        {
-          "name": "Meta AI",
-          "url": "https://engineering.fb.com/2026/12/07/ml-applications/from-domain-expertise-to-ai-agents-scaling-ads-inference-fleet-optimization-at-meta/",
-          "authority": "official_lab"
-        }
-      ],
-      "publishedAt": "2026-12-07T17:00:57Z",
-      "discoveredAt": "2026-12-17T06:17:58Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "adapters-harness",
-      "tier": "S",
-      "magnitude": 8.8,
-      "category": "frontier_model",
-      "koreanTitle": "구글, 최초의 전용 사이버 보안 프론티어 모델 'Titanium' 공개",
-      "originalTitle": "Harness Adapters for All, Now!",
-      "oneLineImpact": "48시간 만에 제로데이 취약점 100여 개 발굴, 주요 벤치마크 압도",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "선별된 파트너 조직 대상 제한적 출시",
-          "detail": "Fairwind 및 신규 Fairwind Beacon 프로그램 통해 제공"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "WebExploitBench, SEC-bench Pro 우위",
-          "detail": "OpenAI GPT Astra, Anthropic Claude Fable 대비 우수한 성능"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "7대 보안 영역(취약점 탐지·패치 등) 자동화",
-          "detail": "일반 목적 모델을 넘어선 엔드투엔드 사이버 테스트 성능 제공"
-        }
-      ],
-      "comparisonContext": "구글은 최근 선보인 Gemini 4 Carbon의 보안 기능을 대폭 확장하여, 침해사고 대응과 취약점 분석에 특화된 최초의 프론티어 사이버 모델 'Titanium'을 선보였습니다. 웹 익스플로잇 및 보안 벤치마크(WebExploitBench, SRE Bench, SEC-bench Pro)에서 OpenAI의 GPT Astra나 Anthropic의 Claude Fable 같은 경쟁 모델들을 능가하는 성능을 입증했습니다. 초기 테스트에서 5개의 보안 연구 그룹이 단 48시간 만에 100개 이상의 제로데이 취약점을 찾아내며 실효성을 검증받았습니다.",
-      "threeLineSummary": [
-        "구글이 취약점 탐지·패치·악성코드 리버스 엔지니어링 등을 수행하는 전용 사이버 보안 모델 'Titanium' 공개",
-        "5개 보안 연구 그룹이 48시간 만에 인터넷 전반의 크리티컬 시스템에서 제로데이 취약점 100개 이상 발굴",
-        "WebExploitBench 및 SEC-bench Pro 등 주요 보안 벤치마크에서 GPT Astra, Claude Fable 대비 우위 기록"
-      ],
-      "whyItMatters": "AI 기반 자동화 공격이 급증하는 상황에서, 방어 측 역시 자동화된 고성능 사이버 보안 모델을 확보함으로써 네트워크 전반의 방어력이 한 차원 높아질 것입니다.",
-      "verificationNote": "TechCrunch 등 복수 외신 보도 및 구글 공식 발표 기반, 신뢰도 높음",
-      "hasOfficialSource": true,
-      "sources": [
-        {
-          "name": "Hugging Face",
-          "url": "https://huggingface.co/blog/harness-adapters-for-all",
-          "authority": "official_lab"
-        },
-        {
-          "name": "Google AI",
-          "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
-          "authority": "official_lab"
-        },
-        {
-          "name": "Google DeepMind",
-          "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
-          "authority": "official_lab"
-        }
-      ],
-      "publishedAt": "2026-12-07T00:00:00Z",
-      "discoveredAt": "2026-12-17T11:50:25Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "advances-anthropic-cryptography-joint-openai-recent",
-      "tier": "A",
-      "magnitude": 8.1,
-      "category": "industry_policy",
-      "koreanTitle": "앤트로픽·OpenAI, 인터넷 암호화 취약점 공동 발견 및 마이그레이션 앞당겨",
-      "originalTitle": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-      "oneLineImpact": "미 출시 모델 테스트 중 인터넷 보안 수학적 취약점 발견, 2027년 상반기로 전환 가속화",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "해당 없음",
-          "detail": "보안 인프라 전환 비용 발생 예상"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "암호화 수학적 약점 포착",
-          "detail": "NIST 양자 후 암호화 표준에는 영향 없음"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "양자 후 암호화(PQC) 전환 시기 앞당김",
-          "detail": "핵심 시스템 마이그레이션을 2027년 상반기로 대폭 단축"
-        }
-      ],
-      "comparisonContext": "앤트로픽과 OpenAI의 연구원들이 미출시 모델을 테스트하던 중 인터넷을 보호하는 기존 암호화 체계의 수학적 기저에 존재하는 오랜 취약점을 각각 발견했습니다. 이는 대중에게 즉각적인 위협은 아니며 NIST의 포스트 퀀텀 표준에도 영향을 주지 않지만, 미 정부의 발표와 맞물려 양자 후 암호화(PQC)로의 전환 속도를 2027년 상반기로 대거 앞당기는 계기가 되었습니다. AI 모델의 발전이 보안 위협 진단과 방어 체계 구축 모두에 기여하고 있음을 보여주는 중요 사례입니다.",
-      "threeLineSummary": [
-        "앤트로픽과 OpenAI 연구진이 미출시 모델 테스트 중 인터넷 보안 암호화의 수학적 취약점을 독립적으로 발견",
-        "미 정부의 권고에 발맞춰 자체 시스템의 포스트 퀀텀 암호화(PQC) 마이그레이션을 2027년 상반기로 전면 앞당김",
-        "NIST의 기존 포스트 퀀텀 표준에는 영향을 주지 않으며 대중에게 즉각적인 위협은 없는 상태임"
-      ],
-      "whyItMatters": "프론티어 AI 모델이 기존 암호화 시스템의 잠재적 취약점을 사전 진단하는 능력을 입증했으며, 전 세계 보안 인프라의 양자 보안 전환 속도가 예상보다 훨씬 빨라질 것입니다.",
-      "verificationNote": "Anthropic 공식 발표 및 공동 성명 기반 (Official: True)",
-      "hasOfficialSource": true,
-      "sources": [
-        {
-          "name": "Anthropic",
-          "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-          "authority": "official_lab"
-        }
-      ],
-      "publishedAt": "2026-12-05T00:00:00Z",
-      "discoveredAt": "2026-12-17T07:17:58Z",
       "isRead": false,
       "isHidden": false,
       "isSimulated": false,
