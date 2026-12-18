@@ -1,10 +1,202 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T14:48:25Z",
+  "updatedAt": "2026-12-18T15:19:06Z",
   "sourceCount": 18,
   "model": "gemini-flash-lite-latest",
   "warning": null,
   "events": [
+    {
+      "id": "1340억-가설-만에-발굴...검증에-생물학-수만건",
+      "tier": "A",
+      "magnitude": 8.1,
+      "category": "scientific_breakthrough",
+      "koreanTitle": "앤트로픽, 클로드가 발굴한 생물학 가설 검증에 최대 1,340억 원 지원",
+      "originalTitle": "클로드, 두 달 만에 생물학 가설 수만건 발굴...검증에 최대 1340억 지원",
+      "oneLineImpact": "Claude가 생물학 데이터로 수만 개 연구 아이디어 발굴, 검증에 최대 1억 달러(약 1,340억 원) 투입",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "연구 지원 최대 1억 달러",
+          "detail": "생물학 가설 검증 프로젝트에 대규모 자금 투입"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "두 달 만에 수만 건 발굴",
+          "detail": "복잡한 생물학 데이터를 분석해 수백 건 우선 공개"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "AI 기반 가설 생성 및 검증",
+          "detail": "단순 대화를 넘어 실제 과학 연구 가설 수립을 주도"
+        }
+      ],
+      "comparisonContext": "Anthropic은 Claude를 활용해 방대한 생물학 연구 데이터를 분석하고, 인간 연구자가 놓치기 쉬운 수만 개의 연구 가설을 두 달 만에 도출했습니다. 단순한 텍스트 생성을 넘어 실제 실험실 연구와 연계하여 검증 자금까지 지원한다는 점에서 기존 AI 활용 방식과 차별화됩니다. 향후 바이오 및 제약 연구 분야에서 AI의 실질적 기여도를 높이는 중요한 이점이 될 것입니다.",
+      "threeLineSummary": [
+        "Claude가 방대한 생물학 데이터 분석을 통해 수만 개의 연구 가설을 도출함",
+        "이 중 수백 개의 핵심 아이디어를 우선 공개하며 연구 생태계 지원 확대",
+        "가설 검증을 위해 최대 1억 달러(약 1,340억 원) 규모의 재정 지원 단행"
+      ],
+      "whyItMatters": "AI가 단순 텍스트 요약을 넘어 생명과학 분야의 실질적인 가설 생성과 연구소 실험을 주도하는 새로운 국면에 접어들었습니다.",
+      "verificationNote": "AI타임스 단독 보도 및 관련 X 포스트 크로스체크 완료, 신뢰도 높음",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218611",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-18T15:15:35Z",
+      "discoveredAt": "2026-12-18T15:19:06Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "거짓말-그리고-벤치마크-새빨간",
+      "tier": "B",
+      "magnitude": 7.0,
+      "category": "dev_open_source",
+      "koreanTitle": "공개 AI 벤치마크의 심각한 결함 대거 발견... '신뢰도 비상'",
+      "originalTitle": "거짓말, 새빨간 거짓말, 그리고 AI 벤치마크",
+      "oneLineImpact": "주요 벤치마크 10여 개에서 채점 오류와 정답지 노출 등 중대한 결함 확인",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "무료 공개 벤치마크",
+          "detail": "업계 전반의 모델 평가 표준으로 활용되던 지표들"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "점수 편차 63% → 89% 상승",
+          "detail": "누락된 요구사항 전달 시 동일 모델 점수가 급등하는 오류"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "벤치마크 신뢰성 재검토",
+          "detail": "Terminal-Bench, SWE-bench 등 주요 평가 지표 대거 결함 판정"
+        }
+      ],
+      "comparisonContext": "Epoch AI와 업계 연구자들의 조사에 따르면, Artificial Analysis Index를 비롯한 주요 AI 벤치마크들이 채점기 오류, 실행 환경 변동, 정답지 복사 등의 심각한 결함을 안고 있는 것으로 드러났습니다. 동일한 모델이라도 평가 방식에 따라 점수가 극심하게 달라지며, 일부 벤치마크는 멀티모달 역량을 제대로 측정하지 못하는 것으로 확인되었습니다. 따라서 기업이나 개발자가 실제 모델을 선택할 때는 범용 벤치마크 점수 대신 자체 업무 특화 평가를 병행해야 합니다.",
+      "threeLineSummary": [
+        "ARC-AGI-3, SWE-bench Verified 등 주요 벤치마크 다수가 결함 판정 받음",
+        "채점기 오류와 정답지 노출로 인해 모델 간 객관적 우열 비교에 한계 노출",
+        "실제 도입 시 공개 벤치마크 점수 대신 자체 특화 평가 활용 권고"
+      ],
+      "whyItMatters": "AI 업계가 마케팅 지표로 삼아온 공개 벤치마크의 허점이 드러남에 따라, 향후 모델 평가 방법론에 큰 변화가 예상됩니다.",
+      "verificationNote": "GeekNews 및 원문 연구자 분석 리포트 기반 크로스체크 완료",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "GeekNews",
+          "url": "https://news.hada.io/topic?id=39231&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "authority": "community_spike"
+        }
+      ],
+      "publishedAt": "2026-12-18T14:54:41Z",
+      "discoveredAt": "2026-12-18T15:19:06Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "hn-show-기록한-나빠진-날짜와-빅테크",
+      "tier": "B",
+      "magnitude": 6.8,
+      "category": "industry_policy",
+      "koreanTitle": "'이젠 다 쓰레기다'… 빅테크 서비스 악화 기록 사이트 등장",
+      "originalTitle": "Show HN: 이젠 다 쓰레기다 - 빅테크 서비스가 나빠진 사례를 날짜와 출처와 함께 기록한 사이트",
+      "oneLineImpact": "2005년부터 빅테크 서비스의 유료화·광고·기능 삭제 사례 478건 수집",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "Disney+ 요금 207% 폭등",
+          "detail": "주요 빅테크 서비스들의 지속적인 가격 인상 및 요금제 개편"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "157개 서비스 대상 추적",
+          "detail": "총 2,469건의 근거 자료 기반 엔시티피케이션 현상 분석"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "AI 강제 도입 및 API 폐쇄",
+          "detail": "ChatGPT/Codex 이용 한도 공유, Reddit RSS 종료 등 포함"
+        }
+      ],
+      "comparisonContext": "The Enshittification Index 플랫폼은 빅테크 기업들이 초기 무료 또는 저렴한 서비스를 제공한 뒤 사용자 기반을 확보한 후 가격 인상, 광고 도입, AI 기능 강제 통합, API 폐쇄 등으로 서비스를 악화시키는 현상을 기록하고 있습니다. 최근 ChatGPT와 Codex의 유료 요금제 이용 한도 공유, Gemini의 Pro 모델 요금제 제외, Reddit RSS 피드 종료 등 실질적인 소비자 권익 저하 사례가 집중 조명되었습니다.",
+      "threeLineSummary": [
+        "빅테크 서비스의 품질 저하와 유료화 과정을 추적하는 아카이브 사이트 공개",
+        "ChatGPT 이용 한도 통합, Gemini 요금제 개편 등 최신 악화 사례 포함",
+        "가격 인상, 광고 도입, API 폐쇄 등 세부 유형별 심각도 분류 제공"
+      ],
+      "whyItMatters": "최근 AI 기능의 강제 통합 및 구독 모델 다변화 속에서 소비자들이 겪는 실질적인 효용 감소 트렌드를 객관적으로 보여줍니다.",
+      "verificationNote": "GeekNews 등록 오픈소스 프로젝트 및 헌터 리뷰 기반 검증",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "GeekNews",
+          "url": "https://news.hada.io/topic?id=39229&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "authority": "community_spike"
+        }
+      ],
+      "publishedAt": "2026-12-18T14:48:41Z",
+      "discoveredAt": "2026-12-18T15:19:06Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "civilian-deaths-implemented-military-rose-u.s.",
+      "tier": "B",
+      "magnitude": 7.0,
+      "category": "industry_policy",
+      "koreanTitle": "미 군사 AI '프로젝트 메이븐' 도입 후 민간인 피해 증가 논란",
+      "originalTitle": "When the U.S. Military Implemented AI, Civilian Deaths Rose",
+      "oneLineImpact": "컴퓨터 비전 AI 표적 인식 도입에도 민간인 피해 감소 미흡 및 정밀성 논란 부각",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "미 국방부 전용 인프라",
+          "detail": "비공개 군사 정찰 및 타격 판단 알고리즘 예산"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "실시간 비전 영상 융합",
+          "detail": "수집된 정찰 드론 영상에서 차량 및 인원 자동 표적화"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "자동 표적 탐지 도입",
+          "detail": "인간 분석관의 영상 처리 부담을 축소하고 작전 속도 향상"
+        }
+      ],
+      "comparisonContext": "미 국방부의 알고리즘 전쟁 프로그램인 '프로젝트 메이븐'은 영상 융합 컴퓨터 비전 AI를 활용해 표적 탐지 정밀도를 높이고 민간인 피해를 줄인다고 주창했으나, 에어워즈(Airwars) 조사 결과 실제 현장 작전에서 민간인 피해가 감소했다는 증거가 부족하다고 지적받았습니다. 전통적인 인간 분석관 중심의 신중한 표적 검증과 달리 AI 자동 탐지 도입이 과도한 작전 수행으로 이어졌을 가능성이 제기되었습니다. 특히 앤스로픽 등 주요 민간 AI 기업이 군사적 자율 감시/무기 체계 결합에 우려를 표해온 배경과 맞물려 논쟁이 심화되고 있습니다.",
+      "threeLineSummary": [
+        "미 국방부 컴퓨터 비전 표적 탐지 AI '프로젝트 메이븐'의 실전 작전 분석 결과 공개",
+        "AI 도입으로 표적 식별 정밀도가 높아졌음에도 민간인 피해가 줄었다는 객관적 결과 부재",
+        "자율 무기 및 군사 AI 활용에 대한 윤리적 검증과 민간 AI 기술 통제 필요성 대두"
+      ],
+      "whyItMatters": "군사 분야에서 AI 도입이 단순 성능 향상뿐만 아니라 현장 윤리적 책임과 오작동 위험을 동반한다는 점을 증명합니다. 민간 프론티어 AI 모델의 군사적 악용 방지 규제 논의에 중요한 시사점을 제공합니다.",
+      "verificationNote": "Airwars 조사 자료 및 Hacker News 교전 기록 분석 확인",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "Hacker News (급상승)",
+          "url": "https://theintercept.com/2026/11/18/ai-strikes-project-maven-civilian-deaths/",
+          "authority": "community_spike"
+        }
+      ],
+      "publishedAt": "2026-12-18T09:50:47Z",
+      "discoveredAt": "2026-12-18T15:18:55Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
     {
       "id": "virtualbox-개발자들-검토-전직-포크-프로젝트",
       "tier": "B",
