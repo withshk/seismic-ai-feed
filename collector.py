@@ -47,6 +47,7 @@ SOURCES = [
     # 4. Research & Community
     {"id": "arxiv-cs-ai-cl", "name": "arXiv AI/CL", "url": "https://export.arxiv.org/api/query?search_query=cat:cs.AI+OR+cat:cs.CL&start=0&max_results=15&sortBy=submittedDate&sortOrder=descending", "authority": "research_paper", "kind": "rss"},
     {"id": "hn-frontpage", "name": "Hacker News", "url": "https://hn.algolia.com/api/v1/search?tags=front_page&hitsPerPage=40", "authority": "community_spike", "kind": "hn"},
+    {"id": "hn-rising", "name": "Hacker News (급상승)", "url": "https://hn.algolia.com/api/v1/search_by_date?tags=story&numericFilters=points%3E35&hitsPerPage=50", "authority": "community_spike", "kind": "hn"},
     # 5. Global Tech Press & Breakthroughs
     {"id": "gnews-en-ai", "name": "Global AI Breaking", "url": "https://news.google.com/rss/search?q=(OpenAI+OR+Anthropic+OR+DeepMind+OR+Gemini+OR+Claude+OR+xAI+OR+DeepSeek)+(launch+OR+release+OR+solves+OR+conjecture+OR+breakthrough+OR+free+OR+model)+when:2d&hl=en-US&gl=US&ceid=US:en", "authority": "major_tech_press", "kind": "rss"},
     {"id": "mit-tr-ai", "name": "MIT Tech Review", "url": "https://www.technologyreview.com/topic/artificial-intelligence/feed", "authority": "major_tech_press", "kind": "rss"},
@@ -83,6 +84,7 @@ AI_KEYWORDS = [
     "alphafold", "alphaproof", "alphageometry", "machine learning", "reinforcement learning",
     "open-weight", "open weight", "weights", "benchmark", "inference", "token",
     "cuda", "tpu", "nvidia", "robotics", "humanoid", "world model", "sora", "veo",
+    "physical autonomy", "embodied", "mathocalypse", "vla", "π0", "π1",
     "codex", "copilot", "cursor", "mcp", "lean 4", "lean4", "beal", "riemann",
     "인공지능", "에이닷", "에이닷올", "모두의 ai", "모두아이", "하이퍼클로바",
     "엑사원", "exaone", "카나나", "kanana", "업스테이지", "upstage", "solar",
@@ -229,10 +231,11 @@ def fetch_source(source: dict[str, Any]) -> tuple[str, list[dict[str, Any]], str
         items: list[dict[str, Any]] = []
         if source["kind"] == "hn":
             data = json.loads(raw.decode("utf-8", errors="replace"))
+            min_pts = 35 if source["id"] == "hn-rising" else 80
             for hit in data.get("hits", []):
                 title = (hit.get("title") or "").strip()
                 pts = int(hit.get("points") or 0)
-                if not title or pts < 80 or not is_ai_related(title, ""):
+                if not title or pts < min_pts or not is_ai_related(title, ""):
                     continue
                 oid = str(hit.get("objectID", ""))
                 url = hit.get("url") or f"https://news.ycombinator.com/item?id={oid}"
