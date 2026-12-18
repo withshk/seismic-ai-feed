@@ -1,10 +1,154 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T06:48:08Z",
-  "sourceCount": 19,
+  "updatedAt": "2026-12-18T07:18:10Z",
+  "sourceCount": 18,
   "model": "gemini-flash-lite-latest",
   "warning": null,
   "events": [
+    {
+      "id": "270-36kr-anthropic-biological-clues-conjectures",
+      "tier": "A",
+      "magnitude": 8.0,
+      "category": "scientific_breakthrough",
+      "koreanTitle": "Anthropic, 클로드 기반 생물학 가설 270건 공개 및 1억 달러 펀딩",
+      "originalTitle": "Anthropic Unveiled 270 Biological Conjectures: Unexpected Life Evolution Clues Hidden in Shenzhen's Mud? - 36Kr",
+      "oneLineImpact": "클로드가 생물학 문헌과 원시 DNA 데이터 분석을 통해 도출한 270여 개의 파격적 생물학 가설 공개",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "최대 1억 달러 연구 지원",
+          "detail": "클로드가 제안한 생물학적 아이디어와 가설을 실험으로 검증하기 위해 대규모 자금 투입"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "270개의 독창적 생물 가설",
+          "detail": "AGCT 4글자 DNA 규칙 및 3글자 해독 규칙의 새로운 예외 가능성 제시"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "AI 기반 생명 진화 단서 발굴",
+          "detail": "4글자, 8글자, 심지어 16글자 단위로 읽히는 신종 DNA 바이러스 코드 추정"
+        }
+      ],
+      "comparisonContext": "Anthropic은 클로드가 원시 DNA 데이터와 방대한 과학 문헌 속에서 인간 연구자들이 미처 발견하지 못했던 생물학적 진화 가설 270개를 도출했다고 밝혔다. 이는 기존 모델들이 단순 요약에 그쳤던 것과 달리, 생명과학의 근본 규칙(DNA 4글자 체계 등)에 대한 새로운 예외 가능성을 제시했다는 점에서 차별화된다. 다만 철저한 실험적 검증을 거치지 않아 일부 가설은 오류일 수 있으므로 최대 1억 달러의 자금을 풀어 실제 검증에 착수한다.",
+      "threeLineSummary": [
+        "클로드가 방대한 생물 문헌과 원시 DNA 분석을 통해 생물학 가설 270건 도출",
+        "DNA 염기 배열 규칙(AGCT) 및 3글자 해독법의 예외 가능성(4, 8, 16글자 코드 바이러스 등) 제시",
+        "Anthropic은 이 가설들의 실험적 검증을 위해 최대 1억 달러 규모의 연구 지원금 조성"
+      ],
+      "whyItMatters": "AI가 단순 텍스트 처리를 넘어 미지의 생명과학 영역에서 인간 과학자들을 돕는 실질적 가설 생성 엔진으로 진화하고 있음을 증명한다.",
+      "verificationNote": "글로벌 미디어 및 X 채널을 통해 복수의 출처로 보도됨",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "Global AI Breaking",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1ER1pNMm5DWkJtV2l3dFNsU3pLbHIxU2xKV2VvNXk5eUN1eXVtaGhmTUU3eTRPVVFwd2ZpUHZFOVlfRW1zZTk2cGZ5VzVzMGsyeEtj?oc=5",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-18T04:04:36Z",
+      "discoveredAt": "2026-12-18T07:18:10Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "autonomy-expanding-horizon-physical",
+      "tier": "B",
+      "magnitude": 7.0,
+      "category": "hardware_robotics",
+      "koreanTitle": "물리적 자율성 확장 모델 'Π1' 공개 및 로봇 솔더링 시연",
+      "originalTitle": "Π1: Expanding the Horizon of Physical Autonomy",
+      "oneLineImpact": "정교한 납땜 작업까지 수행하는 물리적 AI 로봇 자율성 모델 Π1 등장",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "가격 미공개",
+          "detail": "하드웨어 및 로봇 공학 시장에서의 경제성 분석 필요"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "고난도 납땜 및 가사 작업 수행",
+          "detail": "기존 로봇 대비 높은 정밀도의 물리적 자율 제어 선보임"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "로봇 조작 및 물리 제어 지능 강화",
+          "detail": "사람의 개입 없이 미세한 수작업 영역까지 자동화 가능성 제시"
+        }
+      ],
+      "comparisonContext": "새롭게 공개된 물리적 자율성 모델 'Π1'은 기존의 단순 반복 작업 로봇을 넘어 정교한 납땜 같은 고난도 수작업을 수행하는 능력을 입증했다. 커뮤니티에서는 기술적 완성도에 찬사를 보내면서도, 중국 등 저비용 고효율 로봇과의 가격 경쟁력 및 실제 가정 내 가사 노동 도입 경제성에 대한 다양한 토론이 이어지고 있다.",
+      "threeLineSummary": [
+        "물리적 자율성 확장 모델 Π1이 고난도 납땜 작업을 완벽히 수행하는 시연 공개",
+        "Hacker News 프론트페이지에 오르며 기술적 완성도로 큰 주목 받음",
+        "압도적인 기술력 대비 실제 시장 경제성과 가격 경쟁력에 대한 검토 필요성 제기"
+      ],
+      "whyItMatters": "디지털 영역을 넘어 물리적 하드웨어와 로봇 공학 분야에서 프론티어 AI의 자율 제어 능력이 실전 단계로 진입하고 있음을 보여준다.",
+      "verificationNote": "Hacker News 급상승 (92 pts, 댓글 25개) 교차 검증됨",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://www.pi.website/blog/pi1",
+          "authority": "community_spike"
+        }
+      ],
+      "publishedAt": "2026-12-18T00:32:18Z",
+      "discoveredAt": "2026-12-18T07:18:10Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "day-do-if-jobs-people-takes",
+      "tier": "B",
+      "magnitude": 6.5,
+      "category": "industry_policy",
+      "koreanTitle": "AI가 모든 일자리를 대체할 경우의 사회적 생태계 논구",
+      "originalTitle": "If AI takes all the jobs, what will people do all day?",
+      "oneLineImpact": "Hacker News에서 AI 완전 자동화 시대 도래 시 인간의 삶과 일자리 변화에 대한 심층 토론 진행",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "해당 없음",
+          "detail": "사회·경제적 담론"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "서비스 및 돌봄 산업의 자동화 한계 지적",
+          "detail": "마사지, 요리, 차세대 돌봄 등 물리·휴먼 서비스는 10년 이상 유지 전망"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "포스트 노동 사회 구조 고찰",
+          "detail": "은퇴자나 고소득 자산가의 라이프스타일에 준하는 사회적 변화 예측"
+        }
+      ],
+      "comparisonContext": "Hacker News에서 AI가 대다수 일자리를 대체할 미래에 인간이 무엇을 하며 살 것인가에 대한 대규모 토론이 벌어졌다. 커뮤니티 개발자 및 전문가들은 마사지, 요리, 유아 및 노인 돌봄 등 휴먼 서비스 산업은 로봇 공학의 혁신이 있더라도 향후 10년 이상 완전 자동화가 극히 어려울 것이라 진단했다. 또한 정부 관공서의 관료제는 쉽게 변하지 않으며 새로운 업무를 창출해낼 것이라는 현실적 전망도 제기되었다.",
+      "threeLineSummary": [
+        "Hacker News에서 'AI가 모든 직업을 대체할 경우의 미래' 주제로 340개 이상의 댓글 토론 발생",
+        "요리, 마사지, 육아, 서비스 산업 등은 향후 10년 이상 자동화가 어려운 영역으로 꼽힘",
+        "은퇴자나 자산가들의 삶의 방식을 참고하여 포스트 노동 사회를 대비해야 한다는 의견 지배적"
+      ],
+      "whyItMatters": "급격한 AI 기술 발전 속에서 개발자와 업계 종사자들이 느끼는 사회적 불안과 미래 노동 구조 변화에 대한 집단 지성적 통찰을 제공한다.",
+      "verificationNote": "Hacker News 급상승 (131 pts, 댓글 340개) 분석 완료",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "Hacker News (급상승)",
+          "url": "https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day",
+          "authority": "community_spike"
+        }
+      ],
+      "publishedAt": "2026-12-17T13:40:46Z",
+      "discoveredAt": "2026-12-18T07:18:10Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
     {
       "id": "ms와-경쟁-기업용-내년-메타-뮤즈",
       "tier": "B",
