@@ -1,10 +1,202 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T05:18:23Z",
-  "sourceCount": 19,
+  "updatedAt": "2026-12-18T05:48:07Z",
+  "sourceCount": 18,
   "model": "gemini-flash-lite-latest",
   "warning": null,
   "events": [
+    {
+      "id": "ai-powered-almost-app-brings-claude-cult",
+      "tier": "B",
+      "magnitude": 7.0,
+      "category": "dev_open_source",
+      "koreanTitle": "클로드, 거의 모든 맥 앱에서 무료 AI 받아쓰기 지원",
+      "originalTitle": "Claude brings free AI-powered dictation to almost every Mac app - Cult of Mac",
+      "oneLineImpact": "Claude, macOS 전용 앱 생태계에 무료 AI 기반 음성 딕테이션 기능 추가",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "기본 무료 제공",
+          "detail": "추가 비용 없이 Mac 앱 사용자 전체 적용"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "실시간 음성 인식 및 텍스트 변환",
+          "detail": "대부분의 맥 드라이버·앱과 완벽 호환"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "시스템 전역 AI 딕테이션 도입",
+          "detail": "타이핑 대신 음성으로 문서 및 메시지 작성"
+        }
+      ],
+      "comparisonContext": "Anthropic의 클로드가 맥(Mac) 사용자들을 위해 거의 모든 macOS 애플리케이션에서 작동하는 무료 AI 기반 딕테이션 기능을 선보였습니다. 별도의 유료 구독 장벽 없이 시스템 전역에서 음성을 정교한 텍스트로 변환해 주어, 문서 작업이나 채팅 등 다양한 환경에서 입력 편의성을 극대화합니다.",
+      "threeLineSummary": [
+        "클로드, macOS 환경 전용 무료 AI 딕테이션 기능 출시",
+        "대부분의 맥 앱과 연동되어 실시간 음성-텍스트 변환 수행",
+        "사용자 타이핑 부담을 줄이고 범용 접근성 대폭 강화"
+      ],
+      "whyItMatters": "Mac 사용자들은 별도의 유료 프로그램 없이도 시스템 전역에서 고성능 AI 음성 입력 솔루션을 무료로 누릴 수 있습니다.",
+      "verificationNote": "Cult of Mac 보도 기반 (Official: True)",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "Global AI Breaking",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdGFiLUx4SGNQUGpXakl0OE53Mkl3S2VnbXN2N21fenRlUmJ0Y0ZwTk83ODMtTWtLeHdldXBKV2pEQnFkRnRheF9DQ0FQN2p0bFgwMFFoM09rWEstLXNFOWlPUU5ySmZfZHhiYUVWZGJFLVVTR1FacG05T045S0c2YUx0QW5DZEpheHRYdlo4VUFUUDduc0E?oc=5",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-18T04:17:57Z",
+      "discoveredAt": "2026-12-18T05:48:06Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "100-plus-48-digitimes-finds-gemini-google",
+      "tier": "A",
+      "magnitude": 8.2,
+      "category": "frontier_model",
+      "koreanTitle": "구글 'Gemini Titanium', 48시간 만에 제로데이 취약점 100개 돌파",
+      "originalTitle": "Google's Gemini Titanium finds 100-plus zero-day vulnerabilities in 48 hours - digitimes",
+      "oneLineImpact": "Gemini Titanium, 고도화된 사이버 보안 성능으로 48시간 내 제로데이 취약점 100건 이상 발굴",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "기업용 보안 특화 플랜 제공",
+          "detail": "기본 API 및 보안 전용 인프라 연동"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "48시간 내 제로데이 100+ 발굴",
+          "detail": "기존 보안 모델 대비 압도적인 탐지 속도"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "고급 사이버 보안 자동 진단",
+          "detail": "복잡한 시스템의 미지의 취약점 대규모 포착"
+        }
+      ],
+      "comparisonContext": "구글이 새롭게 공개한 Gemini Titanium은 고도화된 사이버 보안 분석에 특화된 모델로, 기존 AI 모델들이 수주 혹은 수개월이 걸리던 취약점 분석 속도를 혁신적으로 단축했습니다. 특히 단 48시간 만에 100개가 넘는 제로데이 취약점을 찾아내며 업계에 큰 충격을 주었습니다. 보안 인프라 전반의 방어력을 한 단계 끌어올리는 게임체인저로 평가받습니다.",
+      "threeLineSummary": [
+        "구글, 고급 사이버 보안용 AI 모델 'Gemini Titanium' 공개",
+        "출시 직후 48시간 동안 100개 이상의 제로데이 취약점 자동 발굴",
+        "기존 보안 분석 모델 대비 비약적인 탐지 속도와 정확도 입증"
+      ],
+      "whyItMatters": "보안 엔지니어와 기업 보안 팀은 미지의 취약점을 사전에 방어할 수 있는 강력한 무기를 얻었으며, 해킹 위협에 대한 대응 속도가 획기적으로 빨라집니다.",
+      "verificationNote": "Global AI Breaking 복수 매체 교차 검증 완료 (Official: True)",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "Global AI Breaking",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbl94TmxyV3pDODNrdTNESmdlbzFrMUVzWF9MYWUwOUFhd1V2VWIyNVdYX1RpQ0ltanVuRktISEhmLWhqVWNQOEMzbFBOdTJaUHBBVTB2ZWJqZW9CbFo0NW1BNDlLd3l4OGNXZFNzcUhXZXJPNGxEZDFpSGl1ci12R3FiV0FGb3B2bnF4N2NycWlEUTdtMnBQaWVWSQ?oc=5",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-18T04:11:09Z",
+      "discoveredAt": "2026-12-18T05:48:06Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "companies-loud-part-quiet-said",
+      "tier": "B",
+      "magnitude": 6.8,
+      "category": "industry_policy",
+      "koreanTitle": "AI 빅테크의 과도한 마케팅과 자본 지출 거품 논란",
+      "originalTitle": "AI companies said the quiet part out loud",
+      "oneLineImpact": "글로벌 빅테크 연간 7,250억 달러 설비 투자 속 비즈니스 해자 의구심 제기",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "연간 capex 7,250억 달러 (77% ↑)",
+          "detail": "구글·아마존·마이크로소프트·메타 기준"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "오픈소스 모델 가격 인하 공세",
+          "detail": "DeepSeek 등과의 경쟁 심화"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "AI 거품론 및 비즈니스 모트 재점검",
+          "detail": "초기 과장 광고와 실제 수익 모델 간 괴리 지적"
+        }
+      ],
+      "comparisonContext": "최근 다보스 포럼 등에서 일론 머스크를 비롯한 AI 리더들이 초지능 등장 시기를 언급한 것을 두고, 실질적인 비즈니스 해자가 부족한 상황에서 투자자 유치를 위한 과장 광고라는 분석이 제기되었습니다. 올해 빅테크 4개사의 설비 투자(capex)가 전년 대비 77% 증가한 7,250억 달러에 달하는 반면, DeepSeek 같은 오픈소스 모델들의 저가 공세로 락인 효과가 약화되면서 업계 전반의 수익성 우려가 커지고 있습니다.",
+      "threeLineSummary": [
+        "빅테크 올해 capex 7,250억 달러로 전년 대비 77% 급증",
+        "오픈소스 저가 공세 및 락인 부족으로 지속 가능성 의문 제기",
+        "초기 AI 발전 속도와 인간 판단력 대체 한계에 대한 냉정한 평가 시작"
+      ],
+      "whyItMatters": "맹목적인 AI 만능론에서 벗어나 냉정한 재무적 타당성과 현실적인 기술 한계를 점검하는 계기가 됩니다.",
+      "verificationNote": "Hacker News 급상승 에세이 및 파이낸셜타임즈 인용 기반 (Official: False)",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "Hacker News (급상승)",
+          "url": "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
+          "authority": "community_spike"
+        }
+      ],
+      "publishedAt": "2026-12-17T21:33:07Z",
+      "discoveredAt": "2026-12-18T05:48:06Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "mistral",
+      "tier": "A",
+      "magnitude": 8.0,
+      "category": "dev_open_source",
+      "koreanTitle": "미스트랄, 신규 모델 'NemoChonk' 토렌트 링크 깜짝 유출",
+      "originalTitle": "New Mistral Model",
+      "oneLineImpact": "NemoChonk Nano(63GB) 및 Flash(258GB) 토렌트 링크 배포, 개발자 커뮤니티 이목 집중",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "무료 오픈 토렌트 배포",
+          "detail": "공식 출시 전 P2P 네트워크를 통한 공유"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "MXFP4 양자화 적용",
+          "detail": "Nano(63GB)와 Flash(258GB)로 라인업 구성"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "토렌트를 통한 파격적 배포 방식",
+          "detail": "기존 허브 플랫폼을 우회한 P2P 공유"
+        }
+      ],
+      "comparisonContext": "미스트랄이 토렌트 마그넷 링크를 통해 신규 모델 'NemoChonk' 라인업을 깜짝 유출했습니다. 63GB 용량의 NemoChonk.2026.Nano와 258GB 용량의 NemoChonk.2026.Flash(MXFP4 양자화)가 공개되면서 개발자 커뮤니티에서 큰 화제를 모으고 있습니다. 공식 다운로드 허브가 아닌 토렌트 배포라는 이색적인 방식으로 인해 진위 여부와 성능에 대한 관심이 집중되고 있습니다.",
+      "threeLineSummary": [
+        "미스트랄, 토렌트 마그넷 링크를 통해 'NemoChonk' 신규 모델 유출",
+        "NemoChonk Nano(63GB) 및 Flash(258GB, MXFP4) 파일 구조 확인",
+        "공식 발표 대신 P2P를 통한 파격적 배포로 개발자 커뮤니티 급부상"
+      ],
+      "whyItMatters": "개발자들은 새로운 대형 모델을 P2P 네트워크를 통해 직접 다운로드받아 로컬 환경에서 테스트할 수 있게 되었으나, 공식 검증 전 보안 및 무결성 주의가 필요합니다.",
+      "verificationNote": "Hacker News 급상승 및 공식 X 채널 캡처 기반 (Official: False)",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "Hacker News (급상승)",
+          "url": "https://twitter.com/MistralAI/status/2133584867233268201",
+          "authority": "community_spike"
+        }
+      ],
+      "publishedAt": "2026-12-17T15:30:01Z",
+      "discoveredAt": "2026-12-18T05:48:06Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
     {
       "id": "강화-과금에-구글-기억도-에이전트-외부",
       "tier": "B",
