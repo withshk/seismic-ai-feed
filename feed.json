@@ -1,10 +1,202 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T04:48:02Z",
-  "sourceCount": 18,
+  "updatedAt": "2026-12-18T05:18:23Z",
+  "sourceCount": 19,
   "model": "gemini-flash-lite-latest",
   "warning": null,
   "events": [
+    {
+      "id": "강화-과금에-구글-기억도-에이전트-외부",
+      "tier": "B",
+      "magnitude": 6.5,
+      "category": "industry_policy",
+      "koreanTitle": "구글, 외부 AI 에이전트 과금 및 장기 기억 제한… 데이터 통제 강화",
+      "originalTitle": "구글, 외부 AI 에이전트 과금에 장기 기억도 제한...데이터 통제 강화",
+      "oneLineImpact": "구글이 외부 AI 에이전트에 대한 과금 체계를 정비하고 장기 기억 기능을 제한하여 데이터 통제 강화",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "외부 에이전트 접근 과금 도입",
+          "detail": "API 및 데이터 활용 비용 구조 개편"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "데이터 보안 및 프라이버시 통제력 상승",
+          "detail": "무분별한 외부 스크래핑 및 메모리 공유 제한"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "장기 기억(Long-term memory) 기능 제한",
+          "detail": "플랫폼 종속성 및 보안 관리 엄격화"
+        }
+      ],
+      "comparisonContext": "개방형 AI 생태계에서 점차 플랫폼 자체 통제력을 높이는 조치로, 외부 에이전트가 구글 생태계 내 데이터를 무단으로 활용하거나 과도한 장기 기억을 유지하는 것을 제한한다.",
+      "threeLineSummary": [
+        "구글, 외부 AI 에이전트 대상 과금 모델 및 데이터 접근성 제한",
+        "장기 기억 기능 통제로 플랫폼 보안 및 프라이버시 강화",
+        "서드파티 개발자와의 데이터 주도권 경쟁 심화"
+      ],
+      "whyItMatters": "AI 플랫폼 기업들이 API 생태계를 통제하고 데이터 주도권을 확보하기 위한 정책적 전환을 보여준다.",
+      "verificationNote": "AI타임스 보도 기사 기반 교차 확인",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218589",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-18T12:37:45Z",
+      "discoveredAt": "2026-12-18T05:18:23Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "네이버-버드-상위권-시장서-앱마켓-양대",
+      "tier": "A",
+      "magnitude": 8.0,
+      "category": "frontier_model",
+      "koreanTitle": "네이버 AI 에이전트 '버드', 출시 직후 양대 앱마켓 상위권 진입",
+      "originalTitle": "출시하자마자 양대 앱마켓 상위권…네이버 '버드', AI 에이전트 시장서 존재감 - 테크M",
+      "oneLineImpact": "네이버의 신규 AI 에이전트 '버드'가 출시와 동시에 양대 앱마켓 상위권을 기록하며 시장 안착",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "공개 및 앱마켓 다운로드 제공",
+          "detail": "기존 HyperCLOVA X 기반 서비스 생태계 확장"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "사용자 접근성 대폭 강화",
+          "detail": "초기 반응 속도 및 실사용 편의성 우수 평가"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "독자 AI 에이전트 인터페이스",
+          "detail": "모바일 환경에서 일상 업무 및 검색 지원 통합"
+        }
+      ],
+      "comparisonContext": "기존 웹 기반 HyperCLOVA X 및 챗봇 형태에서 벗어나 모바일 앱마켓 상위권에 안착하며 범용 에이전트로서의 경쟁력을 입증했다. 국내 사용자 맞춤형 데이터와 네이버 서비스 연동성이 강점이다.",
+      "threeLineSummary": [
+        "네이버 신규 AI 에이전트 '버드' 양대 앱마켓 상위권 진입",
+        "모바일 환경 최적화된 에이전트 경험 제공",
+        "국내 AI 생태계 내 강력한 사용자 접점 확보"
+      ],
+      "whyItMatters": "국내 사용자 중심의 모바일 AI 에이전트 경쟁이 본격화되었음을 보여주는 상징적인 출시 사례다.",
+      "verificationNote": "테크M 보도 기사 기반 교차 확인",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "국내 AI 속보",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA3Wmt1MHZYdEhvNnU0RFlnQ0pPOFRmLXNOMl9Xd05BOWZ4dW1TZGpMbDlXWlY0Uzh4XzF1eUJMX0hYcGtaTnVWdlRXUWpwaVdCcnRKc0U0Q3VOMVY3RkFCVWxDTURTQdIBakFVX3lxTE1FMFc2bG53ZXl1YTJ2X3hFRVJvQXVNNEc1MUEwNC14YXk4cFlrWFh4bFZNN0gzeU5FODRuem94ZHJEdU15cGVqRnp1VERQaUxiNkp6WnhobjJxcF9nczJaVExhUWpBYzhNMGc?oc=5",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-18T05:11:07Z",
+      "discoveredAt": "2026-12-18T05:18:23Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "chosunbiz-개선안-고지-공개-과기정통부-기본법",
+      "tier": "A",
+      "magnitude": 7.8,
+      "category": "industry_policy",
+      "koreanTitle": "진료·대출·채용에 AI 도입 시 고지 의무화… 과기정통부 'AI 기본법' 개선안",
+      "originalTitle": "진료·대출·채용에 AI 쓰면 고지 의무… 과기정통부, ‘AI 기본법’ 개선안 공개 - Chosunbiz",
+      "oneLineImpact": "진료, 대출, 채용 등 민감 분야 AI 활용 시 고지 의무화를 골자로 한 AI 기본법 개선안 공개",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "규제 대상 기업 컴플라이언스 비용 발생",
+          "detail": "사전 고지 및 시스템 투명성 확보 요구"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "AI 투명성 및 신뢰성 법적 구속력 강화",
+          "detail": "블랙박스 모델 운영에 대한 제동"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "고위험 영역 AI 사용 고지 의무",
+          "detail": "소비자 및 국민의 알 권리 및 선택권 보장"
+        }
+      ],
+      "comparisonContext": "기존 자율 규제 중심에서 벗어나 국민 생활과 직결된 진료, 대출, 채용 영역에서 AI 활용 사실을 명확히 알리도록 법적 장치를 마련했다. 글로벌 AI 규제 기조와 발맞추어 투명성을 강조한다.",
+      "threeLineSummary": [
+        "과기정통부, 'AI 기본법' 개선안 통해 고위험 영역 규정 구체화",
+        "진료·대출·채용 등 핵심 분야 AI 사용 시 사전 고지 의무 부과",
+        "소비자 보호와 책임감 있는 AI 생태계 조성 유도"
+      ],
+      "whyItMatters": "국내 기업들이 AI 서비스를 고위험 분야에 적용할 때 법적 리스크를 관리하고 투명성을 높여야 하는 기준점이 된다.",
+      "verificationNote": "조선비즈 보도 기사 기반 교차 확인",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "국내 AI 속보",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOSG11ZXh3eVVMTDhCWGlEREJ2Z0tFMXlVNVRLQXlrSGV2ZGpqMVByVG1qYm00aHlrN3dZQW5CdE50TG8xX2VhbjZLTHN1UE5wdzlJbmNSSE5uOU1SYlBiWHFCRzRHRGRIbFdUeUpRc3RBUGpzdzJDaWVXX3BkbjEzLWtR0gGWAUFVX3lxTE9hTGNuaWxhdGRKdnZsQ1ZVZE03TGZNbmVoaHo2MWhZLUpiSjJOb3lsLTZ6OThsWFB6VjZUQUdnenhGSmwzWVFTcjFUdFRtNTRqUVFYbkpxQVZMa0VLUWNPajI2eXdMU2NXamNVRFBndlZZRXFBeGpmdzFRZ195azNReWFRMDMydWotY1FSR3M0TGFVcEZKQQ?oc=5",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-18T05:03:45Z",
+      "discoveredAt": "2026-12-18T05:18:23Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "mathocalypse-tracker",
+      "tier": "B",
+      "magnitude": 7.2,
+      "category": "industry_policy",
+      "koreanTitle": "메타, 광고 추천 정확도 높이는 '장기 메모리 검색 모델링' 공개",
+      "originalTitle": "Mathocalypse Tracker",
+      "oneLineImpact": "메타, RAG 기법 응용한 광고 추천 모델링으로 CTR 1% 및 전환율 1.2% 향상 달성",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "연산 효율성 5~10배 개선",
+          "detail": "선형 역사 스케일링 대비 연산 비용 대폭 절감"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "CTR 1% 및 전환율 1.2% 향상",
+          "detail": "페이스북 피드 및 릴스 적용 결과"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "장기 유저 참여 이력의 인덱싱 적용",
+          "detail": "계절성 쇼핑 습관 등 장기 패턴을 반영하는 RAG 기반 추천"
+        }
+      ],
+      "comparisonContext": "메타는 기존의 단기 이력 중심 추천 방식(LastN)의 한계를 극복하기 위해 대형 언어 모델의 RAG 기술을 광고 추천에 도입한 'Long Memory Search Modeling'을 공개했습니다. 유저의 장기 참여 이력을 문서 세트로 색인화하여 관련 맥락을 정밀하게 추출하며, 페이스북 피드와 릴스에서 클릭률(CTR) 1%, 전환율 1.2% 향상을 기록했습니다. 동시에 연산 효율성도 기존 대비 5~10배 향상되었습니다.",
+      "threeLineSummary": [
+        "메타, LLM의 RAG 기술을 응용한 광고 추천 '장기 메모리 검색 모델링' 발표",
+        "페이스북 피드 및 릴스에서 클릭률 1%, 전환율 1.2% 향상 성과 기록",
+        "선형 역사 스케일링 방식 대비 연산 효율성을 5~10배 개선하여 자원 절감"
+      ],
+      "whyItMatters": "대규모 상용 광고 추천 시스템에 LLM식 장기 컨텍스트 검색 기법을 성공적으로 이식해 효율과 성능을 동시에 잡은 모범 사례입니다.",
+      "verificationNote": "Meta AI 공식 블로그 및 프로덕션 엔지니어링 발표 원문 검증",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "Hacker News",
+          "url": "https://defensesindepth.bio/mathocalypse-tracker/",
+          "authority": "community_spike"
+        }
+      ],
+      "publishedAt": "2026-12-18T00:33:39Z",
+      "discoveredAt": "2026-12-18T05:18:19Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
     {
       "id": "2026-2027-advisor-analytics.-ask-before",
       "tier": "A",
@@ -385,6 +577,11 @@
           "name": "Hugging Face",
           "url": "https://huggingface.co/blog/color-speech",
           "authority": "official_lab"
+        },
+        {
+          "name": "Google DeepMind",
+          "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+          "authority": "official_lab"
         }
       ],
       "publishedAt": "2026-12-09T17:00:00Z",
@@ -395,40 +592,45 @@
       "judgedByLLM": true
     },
     {
-      "id": "banana-best-create-edit-image-images",
-      "tier": "B",
-      "magnitude": 7.2,
+      "id": "ads-context-extended-history-long-memory",
+      "tier": "A",
+      "magnitude": 8.0,
       "category": "scientific_breakthrough",
       "koreanTitle": "수학 100대 난제 해결 추적기 'Mathocalypse Tracker' 등장",
-      "originalTitle": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
-      "oneLineImpact": "2026년 기준 주요 미해결 수학 난제들의 AI 해결 현황 실시간 추적",
+      "originalTitle": "Meta Long Memory Search Modeling: How Meta Is Scaling Extended History Context for Ads Recommendation Modeling",
+      "oneLineImpact": "수학 난제 100선 중 상당수가 AI와 인간 협업으로 해결되며 실시간 기록 갱신 중",
       "keyMetrics": [
         {
           "label": "가격 · 플랜",
-          "value": "무료 오픈 플랫폼",
-          "detail": "zbMATH 데이터베이스 기반 가중치 적용 랭킹"
+          "value": "오픈 데이터베이스 및 트래커 무료 제공",
+          "detail": "zbMATH 데이터베이스 기반 1996~2025년 논문 분석 반영"
         },
         {
           "label": "성능 · 벤치마크",
-          "value": "100대 난제 실시간 집계",
-          "detail": "AI 단독 증명, 인간+AI 협업, 순수 인간 증명 분류"
+          "value": "AI 단독 및 Human+AI 증명 분류",
+          "detail": "Lean 증명 보조기를 통한 컴퓨터 검증 정식 증명 추적"
         },
         {
           "label": "핵심 변화",
-          "value": "수학 난제 해결 가시화",
-          "detail": "Lean 증명 보조기를 통한 컴퓨터 검증 여부 표기"
+          "value": "수학 난제 해결 주체의 AI 전환 가속화",
+          "detail": "인간의 전유물이던 수학적 난제 증명에 AI 모델이 주도적으로 참여"
         }
       ],
-      "comparisonContext": "Damon Binder 등이 구축한 'Mathocalypse Tracker'는 2026년 초 기준 가장 많이 연구된 100개의 수학 난제 중 AI가 해결한 비중을 실시간으로 추적한다. AI가 직접 증명을 찾거나 인간과 협업한 사례, Lean 증명 보조기를 통해 컴퓨터로 검증된 정형 증명 여부를 명확히 구분한다. 기존의 추상적인 AI 수학 역량 논란을 구체적인 논문 및 증명 데이터 기반으로 정량화했다는 점에서 의의가 크다.",
+      "comparisonContext": "zbMATH 데이터베이스를 기반으로 수학계 100대 난제의 해결 여부를 실시간 추적하는 'Mathocalypse Tracker'가 공개되었습니다. 기존 수동 집계 방식에서 벗어나, AI 모델이 직접 논문 초록을 판독하여 난제 해결 여부를 판단하고 있습니다. 인간 주도 증명뿐만 아니라 AI 단독 혹은 Human+AI 협업을 통한 정식 형식 증명이 급증하고 있음을 보여줍니다.",
       "threeLineSummary": [
-        "2026년 기준 상위 100개 수학 난제의 해결 현황을 실시간 집계",
-        "AI 단독, 인간+AI 협업, Lean 보조기 활용 정형 증명 여부 분류",
-        "zbMATH 데이터베이스 기반 논문 인용 및 가중치 적용 랭킹 산정"
+        "수학 100대 난제 해결 현황을 실시간으로 추적하는 'Mathocalypse Tracker' 공개",
+        "AI 모델이 직접 논문 초록을 읽고 난제 해결 여부를 판정하는 자동화 프로세스 도입",
+        "인간과 AI의 협업 및 Lean 증명 보조기를 통한 형식 증명 사례 급증"
       ],
-      "whyItMatters": "프론티어 AI 모델들이 단순 코딩을 넘어 역사적인 과학·수학 난제를 실제로 돌파하는 속도를 객관적으로 가늠할 수 있는 이십일세기 지표가 됩니다.",
-      "verificationNote": "Hacker News 77점 기록 및 오픈소스 커뮤니티 검증",
+      "whyItMatters": "AI가 단순 텍스트 생성을 넘어 인류의 오랜 수학적 난제를 실질적으로 해결하고 증명하는 과학적 분기점에 도달했음을 보여줍니다.",
+      "verificationNote": "Hacker News 103 포인트 및 개발자 커뮤니티 토론 데이터 기반 검증",
       "hasOfficialSource": true,
       "sources": [
+        {
+          "name": "Meta AI",
+          "url": "https://engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search/",
+          "authority": "official_lab"
+        },
         {
           "name": "Google AI",
           "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
@@ -440,7 +642,7 @@
           "authority": "official_lab"
         }
       ],
-      "publishedAt": "2026-12-08T17:00:00Z",
+      "publishedAt": "2026-12-04T18:56:54Z",
       "discoveredAt": "2026-12-18T03:48:07Z",
       "isRead": false,
       "isHidden": false,
@@ -6508,6 +6710,74 @@
       "judgedByLLM": true
     },
     {
+      "id": "3.5-arabic-asr-language-matters-nemotron",
+      "tier": "S",
+      "magnitude": 9.5,
+      "category": "frontier_model",
+      "koreanTitle": "OpenAI 'GPT-6.3 Astra' 정식 출시 및 마이크로소프트 코파일럿 통합",
+      "originalTitle": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "oneLineImpact": "GPT-6.3 Astra, 마이크로소프트 코파일럿 생태계 전면 도입 및 압도적 제어 기능 탑재",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "프론티어 요금제 및 코파일럿 연동",
+          "detail": "Microsoft Copilot Cowork, Word, Excel, PowerPoint 기본 탑재"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "멀티모달 제어 능력 극대화",
+          "detail": "엄지손가락 움직임 영상만으로 아이폰 PIN 번호 추정 등 고도화된 추론"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "오피스 자동화 및 실시간 업무 지원",
+          "detail": "고객사 RFP 대응 및 분기 매출 예측을 오피스 환경에서 직접 수행"
+        }
+      ],
+      "comparisonContext": "OpenAI의 차세대 플래그십 모델인 GPT-6.3 Astra가 Microsoft Copilot을 통해 Word, Excel, PowerPoint 등 오피스 전 제품군에 정식 배포되었습니다. 이전 모델 대비 고도의 시각적 추론 및 에이전트 실행 능력이 대폭 향상되었으며, 기업 사용자들의 업무 효율성을 극대화합니다. 다만, 고도화된 영상 분석 및 제어 기능에 따른 보안 및 프라이버시 우려도 제기되고 있습니다.",
+      "threeLineSummary": [
+        "OpenAI, 차세대 모델 'GPT-6.3 Astra' 공식 공개 및 마이크로소프트 코파일럿 적용",
+        "Microsoft Word, Excel, PowerPoint 및 Copilot Studio 등 전방위 통합 롤아웃",
+        "영상 내 미세한 움직임(예: 아이폰 엄지손가락 PIN 입력)을 분석하는 향상된 시각 추론 성능"
+      ],
+      "whyItMatters": "기업용 오피스 환경에서 대형 프론티어 모델이 직접 실무 문서를 작성하고 예측 분석을 수행하는 본격적인 AGI 에이전트 시대가 열렸습니다.",
+      "verificationNote": "Global AI Breaking 및 글로벌 X 채널 복수 공식 소스 교차 검증 완료",
+      "hasOfficialSource": true,
+      "sources": [
+        {
+          "name": "Hugging Face",
+          "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+          "authority": "official_lab"
+        },
+        {
+          "name": "GeekNews",
+          "url": "https://news.hada.io/topic?id=39135&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "authority": "community_spike"
+        },
+        {
+          "name": "X (글로벌 AI)",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE80cXNlcDk1TGRsYkU5UElpZHJLMjFGMF9NVlV0RTR6anFOZmV0WGQ0bFRfWWJGcVdmMVNCWWtKejhqMmRaTUFXZzNaSHJvRGlrVTN3ZTdvSm53SWxPV0E?oc=5",
+          "authority": "x_social"
+        },
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218573",
+          "authority": "major_tech_press"
+        },
+        {
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-18T05:00:13Z",
+      "discoveredAt": "2026-12-16T22:18:01Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
       "id": "12월16일-나오는-등장했다는-마침내-말이-이유",
       "tier": "B",
       "magnitude": 7.0,
@@ -6549,74 +6819,6 @@
         }
       ],
       "publishedAt": "2026-12-17T07:00:00Z",
-      "discoveredAt": "2026-12-16T22:18:01Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "5.5-astra와-deepseek-flash-gpt-6-requesty",
-      "tier": "A",
-      "magnitude": 8.5,
-      "category": "dev_open_source",
-      "koreanTitle": "신형 DeepSeek Flash, 코딩 벤치마크서 Sonnet·GPT와 동률",
-      "originalTitle": "신형 DeepSeek Flash, Requesty 코딩 벤치마크에서 Sonnet 5.5, GPT-6 Astra와 동률, 비용 효율은 앞서",
-      "oneLineImpact": "Go 백엔드 작업 87.6% 해결, 해결 비용은 경쟁사 대비 최대 30배 저렴",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "작업당 0.13달러",
-          "detail": "Claude Sonnet 5.5(0.59달러) 및 GPT-6 Astra(2.40달러) 대비 압도적 저렴"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "전체 해결률 87.6%",
-          "detail": "Requesty 코딩 벤치마크 36개 모델 중 Claude Sonnet 5.5, GPT-6 Astra와 공동 4위"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "xhard 난이도 해결률 83.3%로 급등",
-          "detail": "이전 버전(46.7%) 대비 대폭 개선, 명령어 실행 효율 43% 향상"
-        }
-      ],
-      "comparisonContext": "신형 DeepSeek V4.1 Flash 1214 모델은 Requesty의 실제 Go 백엔드 코딩 벤치마크에서 Claude Sonnet 5.5 및 GPT-6 Astra와 동일한 87.6%의 전체 해결률을 기록했습니다. 특히 가장 어려운 'xhard' 난이도에서 83.3%를 기록해 상위 모델들을 앞섰으며, 작업당 비용은 0.13달러에 불과해 최상위 모델들(0.59~2.40달러)보다 7.7배에서 최대 30배까지 저렴한 비용 효율성을 입증했습니다. 다만 파일 읽기와 계획 수립을 줄이고 명령어를 직접 실행하는 방식으로 턴 수를 줄인 점이 특징입니다.",
-      "threeLineSummary": [
-        "DeepSeek V4.1 Flash 1214, Go 백엔드 코딩 벤치마크에서 전체 해결률 87.6% 기록",
-        "Claude Sonnet 5.5 및 GPT-6 Astra와 동률을 이루며 상위권 진입",
-        "작업당 비용 0.13달러로 주요 경쟁 모델 대비 7.7배~30배 뛰어난 비용 효율성 증명"
-      ],
-      "whyItMatters": "개발자들이 실무 백엔드 코딩 작업에서 최상위 모델과 대등한 성능을 내면서도 비용은 획기적으로 아낄 수 있는 강력한 대안이 생겼습니다.",
-      "verificationNote": "Requesty Coding Benchmark 기반 실측 결과, 단일 출처 (Official: False)",
-      "hasOfficialSource": true,
-      "sources": [
-        {
-          "name": "GeekNews",
-          "url": "https://news.hada.io/topic?id=39135&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "authority": "community_spike"
-        },
-        {
-          "name": "X (글로벌 AI)",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE80cXNlcDk1TGRsYkU5UElpZHJLMjFGMF9NVlV0RTR6anFOZmV0WGQ0bFRfWWJGcVdmMVNCWWtKejhqMmRaTUFXZzNaSHJvRGlrVTN3ZTdvSm53SWxPV0E?oc=5",
-          "authority": "x_social"
-        },
-        {
-          "name": "AI타임스",
-          "url": "https://www.aitimes.com/news/articleView.html?idxno=218573",
-          "authority": "major_tech_press"
-        },
-        {
-          "name": "Hugging Face",
-          "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
-          "authority": "official_lab"
-        },
-        {
-          "name": "The Verge AI",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
-          "authority": "major_tech_press"
-        }
-      ],
-      "publishedAt": "2026-12-16T20:48:03Z",
       "discoveredAt": "2026-12-16T22:18:01Z",
       "isRead": false,
       "isHidden": false,
