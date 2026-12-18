@@ -755,8 +755,8 @@ def merge_events(existing: list[dict[str, Any]], incoming: list[dict[str, Any]])
         else:
             merged.append(inc)
 
-    merged.sort(key=lambda e: (e.get("publishedAt", ""), e.get("magnitude", 0)), reverse=True)
-    return merged[:200]
+    merged.sort(key=lambda e: (e.get("discoveredAt", ""), e.get("publishedAt", ""), e.get("magnitude", 0)), reverse=True)
+    return merged[:300]
 
 
 def main() -> int:
@@ -793,17 +793,20 @@ def main() -> int:
     new_clusters = [c for c in clusters if not cluster_already_covered(c, existing_events)]
 
     korean_ids = {"gnews-kr-ai", "gnews-kr-impact", "aitimes-kr", "geeknews-kr", "x-korea-ai"}
+    hn_ids = {"hn-frontpage", "hn-rising"}
     korea_bucket = [c for c in new_clusters if c["primary"]["sourceId"] in korean_ids]
     x_global_bucket = [c for c in new_clusters if c["primary"]["sourceId"] == "x-global-ai"]
+    hn_bucket = [c for c in new_clusters if c["primary"]["sourceId"] in hn_ids]
     official_bucket = [c for c in new_clusters if c["primary"]["authority"] == "official_lab" and c["primary"]["sourceId"] not in korean_ids]
-    press_hn_bucket = [
+    press_bucket = [
         c for c in new_clusters
         if c["primary"]["sourceId"] not in korean_ids
+        and c["primary"]["sourceId"] not in hn_ids
         and c["primary"]["sourceId"] != "x-global-ai"
         and c["primary"]["authority"] != "official_lab"
     ]
 
-    global_sel = official_bucket[:7] + press_hn_bucket[:6] + x_global_bucket[:4]
+    global_sel = official_bucket[:5] + hn_bucket[:5] + press_bucket[:5] + x_global_bucket[:4]
     korea_sel = korea_bucket[:8]
     to_enrich = global_sel + korea_sel
 
