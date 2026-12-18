@@ -1,10 +1,106 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T13:18:15Z",
+  "updatedAt": "2026-12-18T13:48:16Z",
   "sourceCount": 18,
   "model": "gemini-flash-lite-latest",
   "warning": null,
   "events": [
+    {
+      "id": "2027년-2030년-7월로-ai가-ceo는-jp모건",
+      "tier": "B",
+      "magnitude": 6.8,
+      "category": "industry_policy",
+      "koreanTitle": "AI 암호 해독 위협에 금융권 양자내성암호 교체 앞당겨",
+      "originalTitle": "메모리 신규수요 앞당겨지는중 2030년 이후로 미뤄뒀던 금융권의 양자내성암호(PQC) 교체가 2027년 7월로 앞당겨지고 있음 AI가 암호 해독 속도를 끌어올리면서 월가 최대 은행부터 비상등을 켠 것임 로이터 단독 보도에 따르면 제이미 다이먼 JP모건 CEO는 이달 초 - X",
+      "oneLineImpact": "AI의 암호 해독 속도 상승으로 JP모건 등 금융권 PQC 전환 시점이 2027년 7월로 대폭 단축됨.",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "금융권 대규모 보안 인프라 투자",
+          "detail": "기존 예산 대비 조기 집행 불가피"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "암호 해독 속도 대폭 단축",
+          "detail": "기존 RSA/ECC 암호화 체계 위협"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "양자내성암호(PQC) 교체 3년 앞당김",
+          "detail": "2030년 목표에서 2027년 7월로 일정 단축"
+        }
+      ],
+      "comparisonContext": "기존에 2030년 이후로 계획되었던 금융권의 암호 체계 고도화 작업이 AI 기술의 급격한 발전으로 인해 대폭 앞당겨졌다. 로이터 단독 보도에 따르면 제이미 다이먼 JP모건 CEO를 비롯한 월가 주요 은행들이 비상등을 켜고 대응에 나선 상황이다. 이는 AI가 기존 보안 표준을 무력화할 수 있는 실질적인 위협으로 다가왔음을 보여준다.",
+      "threeLineSummary": [
+        "AI의 암호 해독 능력 향상으로 금융권 보안 위기 고조",
+        "JP모건 등 월가 주요 은행, PQC 교체 시점 2027년 7월로 단축",
+        "메모리 및 보안 인프라 신규 수요가 조기 창출되는 계기 마련"
+      ],
+      "whyItMatters": "AI가 사이버 보안 영역에서 미치는 파급력을 보여주는 대표적 사례로, 금융 및 보안 IT 인프라 투자의 시계열이 완전히 바뀌고 있습니다.",
+      "verificationNote": "로이터 단독 보도 기반 X 트렌드 공유 건으로 교차 검증 필요",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "X (국내 AI)",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0yem5FT05MUHNkTkFjaEtOQkR2UzhVVDFWNXZmV0VmZnFhR0Y5ME9yVWRSWHIyX2lUZWdsVzZEdE0zdnZMVEhlRDFxbG13RXZfeXZNT1pfSTQyV2k0cXdTZmd0QVM?oc=5",
+          "authority": "x_social"
+        }
+      ],
+      "publishedAt": "2026-12-18T11:59:20Z",
+      "discoveredAt": "2026-12-18T13:48:16Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "business-cost-deepseek-flash-identical-independent",
+      "tier": "B",
+      "magnitude": 7.0,
+      "category": "frontier_model",
+      "koreanTitle": "Mistral 5 Flash, 독립 테스트서 DeepSeek과 1점 차 추격",
+      "originalTitle": "Mistral 5 Flash Trails DeepSeek by One Point in Independent Test at Nearly Identical Cost - International Business Times",
+      "oneLineImpact": "Mistral 5 Flash가 거의 동일한 비용 구조로 DeepSeek을 1점 차이로 바짝 추격함.",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "DeepSeek과 거의 동일한 비용",
+          "detail": "초가성비 라인업에서 가격 경쟁력 유지하며 성능 격차 최소화"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "DeepSeek 대비 1점 차이",
+          "detail": "독립 벤치마크 테스트에서 글로벌 최상위 오픈/경량 모델과 동등 수준 기록"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "오픈 모델 진영의 판도 변화",
+          "detail": "미스트랄이 가성비와 성능 모두에서 톱티어와의 격차를 1점 내로 좁힘"
+        }
+      ],
+      "comparisonContext": "최신 독립 벤치마크 테스트 결과에 따르면, 미스트랄의 Mistral 5 Flash가 DeepSeek을 단 1점 차이로 추격하며 가성비 플래그십 모델 시장의 판도를 흔들고 있습니다. 두 모델 간의 API 및 운영 비용은 거의 동일한 수준을 유지하면서도, 성능 면에서 미스트랄이 선두 그룹과의 격차를 거의 완전히 좁혔음을 보여줍니다. 이는 저비용 고효율 AI 모델 경쟁이 더욱 치열해지고 있음을 시사합니다.",
+      "threeLineSummary": [
+        "Mistral 5 Flash가 독립 벤치마크에서 DeepSeek과 단 1점 차이를 기록함",
+        "두 모델 간 사용 비용은 거의 동일하여 가성비 측면에서 강력한 대안으로 부상",
+        "오픈·경량 프론티어 모델 시장에서 선두 그룹 간 기술 격차가 사실상 소멸함"
+      ],
+      "whyItMatters": "개발자와 기업들이 비용 부담 없이 최고 수준의 성능을 지닌 모델을 선택할 수 있는 폭이 넓어졌으며, 모델 간 가격-성능 파이트가 극에 달했음을 보여줍니다.",
+      "verificationNote": "International Business Times 보도 및 독립 테스트 결과 기반",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "Global AI Breaking",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5SWnltd2F1REJXSzk5Y0N4M2Zza1lmNXJhYUdURzFPaUp6MkdpbExNVjhGYnl4V1MzRTQtN1lraDFUM1BEcXlZRWpoQnI4a1hfSkRoTDhmRkhfSWhQOEtWUmVMZ2VZVldp?oc=5",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-18T13:16:59Z",
+      "discoveredAt": "2026-12-18T13:48:10Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
     {
       "id": "공개-대화하며-동시에-싱킹머신즈-여러-인터랙션",
       "tier": "B",
