@@ -1,10 +1,58 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T07:18:10Z",
-  "sourceCount": 18,
+  "updatedAt": "2026-12-18T07:48:07Z",
+  "sourceCount": 19,
   "model": "gemini-flash-lite-latest",
   "warning": null,
   "events": [
+    {
+      "id": "2027년-결제-과기정통부-쇼핑-실증-안심",
+      "tier": "B",
+      "magnitude": 6.5,
+      "category": "industry_policy",
+      "koreanTitle": "과기정통부, 2027년 안심 쇼핑·결제 AI 에이전트 실증 추진",
+      "originalTitle": "과기정통부, 2027년 안심 쇼핑·결제 위한 AI 에이전트 실증 추진",
+      "oneLineImpact": "2027년 목표로 소비자 피해 방지용 안심 AI 에이전트 실증 작업 착수",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "정부 실증 사업",
+          "detail": "국비 지원을 통한 시범 서비스 구축"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "안전성 검증",
+          "detail": "사기 거래 및 개인정보 유출 방지 성능 테스트"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "쇼핑·결제 특화",
+          "detail": "구매 전 과정에서 소비자 보호 기능 탑재"
+        }
+      ],
+      "comparisonContext": "기존 범용 AI 에이전트가 결제나 개인정보 입력 과정에서 겪던 보안 리스크를 줄이기 위해, 정부 주도로 안전장치가 내장된 쇼핑·결제 전용 에이전트를 실증한다. 상용화 단계에서의 소비자 신뢰도를 높이기 위한 포석이다.",
+      "threeLineSummary": [
+        "과학기술정보통신부, 2027년 상용화를 목표로 안심 쇼핑·결제 AI 에이전트 실증 추진",
+        "온라인 쇼핑 및 간편결제 과정의 보안 취약점과 사기 거래 예방에 집중",
+        "국내 소비자들의 AI 에이전트 활용 진입 장벽 완화 기대"
+      ],
+      "whyItMatters": "향후 국내 소비자들이 결제 기능을 포함한 AI 에이전트를 보다 안전하게 신뢰하고 사용할 수 있는 제도적·기술적 기반이 마련됩니다.",
+      "verificationNote": "AI타임스 단독 보도 기반, 공식 정책 발표 연계 확인",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218625",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-18T15:50:15Z",
+      "discoveredAt": "2026-12-18T07:48:07Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
     {
       "id": "270-36kr-anthropic-biological-clues-conjectures",
       "tier": "A",
@@ -811,6 +859,11 @@
         {
           "name": "국내 AI 속보",
           "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOSG11ZXh3eVVMTDhCWGlEREJ2Z0tFMXlVNVRLQXlrSGV2ZGpqMVByVG1qYm00aHlrN3dZQW5CdE50TG8xX2VhbjZLTHN1UE5wdzlJbmNSSE5uOU1SYlBiWHFCRzRHRGRIbFdUeUpRc3RBUGpzdzJDaWVXX3BkbjEzLWtR0gGWAUFVX3lxTE9hTGNuaWxhdGRKdnZsQ1ZVZE03TGZNbmVoaHo2MWhZLUpiSjJOb3lsLTZ6OThsWFB6VjZUQUdnenhGSmwzWVFTcjFUdFRtNTRqUVFYbkpxQVZMa0VLUWNPajI2eXdMU2NXamNVRFBndlZZRXFBeGpmdzFRZ195azNReWFRMDMydWotY1FSR3M0TGFVcEZKQQ?oc=5",
+          "authority": "major_tech_press"
+        },
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218615",
           "authority": "major_tech_press"
         }
       ],
