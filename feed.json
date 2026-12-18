@@ -1,10 +1,58 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T14:19:29Z",
+  "updatedAt": "2026-12-18T14:48:25Z",
   "sourceCount": 18,
   "model": "gemini-flash-lite-latest",
   "warning": null,
   "events": [
+    {
+      "id": "virtualbox-개발자들-검토-전직-포크-프로젝트",
+      "tier": "B",
+      "magnitude": 6.8,
+      "category": "dev_open_source",
+      "koreanTitle": "전직 개발자들, Oracle VirtualBox 오픈소스 포크 검토",
+      "originalTitle": "전직 VirtualBox 개발자들, 프로젝트 포크 검토",
+      "oneLineImpact": "VirtualBox 개발 종료 우려 속 전직 개발자들이 새 이름으로 포크 추진",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "무료 오픈소스 유지",
+          "detail": "핵심 기능은 기존 오픈소스 패키지에 포함"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "20년 가상화 노하우",
+          "detail": "QEMU 등 대안에 만족하지 못한 사용자를 위한 지속 개발"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "커뮤니티 중심 유지보수",
+          "detail": "독점 확장 팩에는 Intel PXE ROM과 OCI 연동만 잔존"
+        }
+      ],
+      "comparisonContext": "Oracle의 VirtualBox 개발 종료 가능성이 제기되면서 전직 개발자들이 커뮤니티 주도 포크 계획을 검토하고 있습니다. 대다수 사용자가 필요로 하는 기능은 이미 오픈소스 패키지에 포함되어 있어 향후 지속적인 개발이 기대됩니다. 독점 확장 팩에는 Intel PXE ROM과 OCI 연동 기능만 남아 있는 상태입니다.",
+      "threeLineSummary": [
+        "전직 VirtualBox 핵심 개발자들이 GitHub 개인 성명을 통해 포크 검토 의명 표명",
+        "대다수 사용자에게 필요한 기능은 이미 오픈소스 패키지에 포함",
+        "독점 확장 팩에는 Intel PXE ROM과 OCI 연동 기능만 남음"
+      ],
+      "whyItMatters": "20년간 사용되어 온 대표적 가상화 도구의 생태계가 유지될 수 있는 중요한 분수령입니다.",
+      "verificationNote": "개발자 개인 성명 및 Phoronix 보도를 통해 교차 검증됨",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "GeekNews",
+          "url": "https://news.hada.io/topic?id=39225&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "authority": "community_spike"
+        }
+      ],
+      "publishedAt": "2026-12-18T11:01:06Z",
+      "discoveredAt": "2026-12-18T14:48:25Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
     {
       "id": "3d-bx3d-nes에서-구현하는-엔진-타일로",
       "tier": "B",
