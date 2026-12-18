@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T01:18:12Z",
-  "sourceCount": 18,
+  "updatedAt": "2026-12-18T01:48:18Z",
+  "sourceCount": 17,
   "model": "gemini-flash-lite-latest",
   "warning": null,
   "events": [
@@ -48,6 +48,150 @@
       ],
       "publishedAt": "2026-12-18T06:09:19Z",
       "discoveredAt": "2026-12-17T22:48:03Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "first-limited-machines-months-preview-real-time",
+      "tier": "A",
+      "magnitude": 8.1,
+      "category": "frontier_model",
+      "koreanTitle": "미라 무라티의 'Thinking Machines', 실시간 AI 'Inkling' 제한적 공개",
+      "originalTitle": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+      "oneLineImpact": "음성·비디오·화면 공유 동시 처리하는 실시간 상호작용 AI 모델 무료 웹 데모 출시",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "미국 내 무료 웹 데모 제공",
+          "detail": "현재 제한된 프리뷰 형태로 공개 및 운영 중"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "실시간 음성·비디오·화면 동시 지원",
+          "detail": "대화 유지 중 백그라운드 에이전트로 복잡한 작업 위임"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "연속적 청취 및 맥락 기반 개입",
+          "detail": "학생의 학습을 돕는 튜터 등 실시간 상호작용 구현"
+        }
+      ],
+      "comparisonContext": "OpenAI를 떠난 미라 무라티가 설립한 Thinking Machines Lab(TML)이 올해 봄 예고했던 실시간 AI 모델 'Inkling Interaction'의 제한적 퍼블릭 프리뷰를 드디어 선보였다. 음성, 비디오, 화면 공유를 동시에 처리하며 대화 흐름을 끊지 않고 개입 시점을 스스로 판단한다. 현재 약 40억 달러 규모의 가치로 투자를 유치 중이며, 기존 음성 모델 대비 매끄러운 멀티모달 상호작용을 강점으로 내세운다.",
+      "threeLineSummary": [
+        "미라 무라티의 Thinking Machines Lab이 첫 실시간 AI 모델 'Inkling Interaction'의 제한적 웹 데모를 공개했습니다.",
+        "음성, 비디오, 화면 공유를 동시에 지원하며 사용자의 대화 맥락에 맞춰 적절한 시점에 개입하거나 침묵을 유지합니다.",
+        "대화를 진행하는 동안 백그라운드 에이전트가 복잡한 작업을 병렬로 처리할 수 있는 기능을 갖추고 있습니다."
+      ],
+      "whyItMatters": "OpenAI 출신 핵심 인물이 설립한 신생 스타트업의 첫 실제 모델이 공개됨으로써, 실시간 멀티모달 AI 시장에서 새로운 경쟁 구도가 형성되고 있습니다.",
+      "verificationNote": "TechCrunch AI 보도를 통해 공식 확인된 제한적 프리뷰 소식입니다.",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-18T01:32:25Z",
+      "discoveredAt": "2026-12-18T01:48:13Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "공개-대화하는-들으며-매터스-머신스-보고",
+      "tier": "B",
+      "magnitude": 6.7,
+      "category": "frontier_model",
+      "koreanTitle": "싱킹 머신스, 멀티모달 AI '잉클링 인터랙션' 공개",
+      "originalTitle": "싱킹 머신스, 보고 들으며 대화하는 AI ‘잉클링 인터랙션’ 공개 - AI 매터스",
+      "oneLineImpact": "보고 들으며 동시에 대화하는 실시간 멀티모달 인터랙션 AI 첫 선",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "미공개 (신규 모델)",
+          "detail": "상용화 플랜 추후 공개 예정"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "시청각 동시 처리",
+          "detail": "텍스트 위주 모델 대비 실시간 인지 능력 대폭 향상"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "보고 듣는 양방향 대화",
+          "detail": "사용자의 시각·청각 입력을 실시간으로 이해하고 반응"
+        }
+      ],
+      "comparisonContext": "기존의 텍스트 중심 혹은 단순 음성 기반 AI 모델과 달리, 시각 정보와 청각 정보를 동시에 실시간으로 처리하며 대화할 수 있는 것이 특징이다. 인간과 유사한 직관적 상호작용을 지원하여 멀티모달 에이전트 시장에서 경쟁력을 높이고 있다.",
+      "threeLineSummary": [
+        "싱킹 머신스가 보고 들으며 대화하는 '잉클링 인터랙션' 공개",
+        "시청각 데이터를 실시간으로 결합해 처리하는 멀티모달 역량 탑재",
+        "텍스트 기반 기존 모델을 넘어선 직관적 사용자 경험 제공"
+      ],
+      "whyItMatters": "단순 텍스트/음성 인터페이스를 넘어 인간처럼 보고 듣고 소통하는 차세대 AI 상호작용의 가능성을 보여줍니다.",
+      "verificationNote": "전문 매체 보도를 통해 공개된 신규 모델 정보임",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "국내 AI 속보",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE91YmdvVlZGTXJxcmo2Nlg4bFF5YlNYNzNVSHgxeTYyYkl1Y2E4MlNNLUFTNVduWTBoVXZWN2Eyc2Y0TnpwMUNia2Nlb0RESTg2V3RRSw?oc=5",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-18T01:31:32Z",
+      "discoveredAt": "2026-12-18T01:48:18Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "2026-공개-공동-교수팀-기술-뉴스h",
+      "tier": "B",
+      "magnitude": 6.8,
+      "category": "industry_policy",
+      "koreanTitle": "한양대 오현옥 교수팀, '2026 AI 챔피언' 대상 수상",
+      "originalTitle": "한양대 오현옥 교수팀, ‘2026 AI 챔피언’ 대상… 민감정보 공개 없는 AI 공동 분석 기술 인정 - 뉴스H",
+      "oneLineImpact": "민감정보 공개 없는 AI 공동 분석 기술로 2026 AI 챔피언 대상 석권",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "국내 산학협력 기술",
+          "detail": "공공 및 민간 데이터 보안 강화 목적"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "민감정보 유출 원천 차단",
+          "detail": "기존 데이터 공유 방식 대비 프라이버시 보장 강화"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "비공개 데이터 공동 분석",
+          "detail": "정보 유출 우려 없이 다자간 AI 모델 학습 및 분석 가능"
+        }
+      ],
+      "comparisonContext": "기존에는 AI 학습이나 분석을 위해 데이터를 직접 공유하거나 중앙화해야 했으나, 이번에 대상에 오른 기술은 민감정보를 노출하지 않고도 안전하게 공동 분석을 수행할 수 있는 점이 차별점이다. 국내 보안 및 AI 활용 생태계에서 데이터 프라이버시 문제를 해결할 실질적 대안으로 평가받고 있다.",
+      "threeLineSummary": [
+        "한양대 오현옥 교수팀이 '2026 AI 챔피언' 대상을 수상함",
+        "민감정보를 전혀 공개하지 않고도 AI 공동 분석이 가능한 기술을 인정받음",
+        "데이터 유출 우려를 해소하여 보안이 중요한 산업군의 AI 도입 촉진 기대"
+      ],
+      "whyItMatters": "보안 문제로 인해 AI 도입을 주저하던 금융, 공공, 의료 등 민감정보 다루는 분야에서 안전한 AI 공동 활용의 길을 열어줍니다.",
+      "verificationNote": "국내 언론 보도를 통해 공식 확인된 수상 소식임",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "국내 AI 속보",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1ObWo4Nzkxb3JLeVNmMENTQ19BcXIyYlYyT18tSkQtR3FLY3UwVGh6QnYtVGR5LUtvbzZGS1NicW8yTWVwTzloZ2hzSzFWM1VGbGJ5NFR2dVFhcVpRbkQzU1JVM1B5NmhpSERR?oc=5",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-18T01:29:09Z",
+      "discoveredAt": "2026-12-18T01:48:18Z",
       "isRead": false,
       "isHidden": false,
       "isSimulated": false,
@@ -9701,150 +9845,6 @@
       ],
       "publishedAt": "2026-12-09T19:14:53Z",
       "discoveredAt": "2026-12-17T05:47:59Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "assistant-co-designing-policymakers.-re-research",
-      "tier": "B",
-      "magnitude": 6.8,
-      "category": "dev_open_source",
-      "koreanTitle": "구글, Gemini API에 대화 중 시스템 지침 수정 기능 도입",
-      "originalTitle": "We’re co-designing an AI research assistant for policymakers.",
-      "oneLineImpact": "Gemini API에서 대화 도중 실시간으로 시스템 인스트럭션 수정 가능",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "기존 Gemini API 요금 체계 유지",
-          "detail": "추가 비용 없이 개발자 적용 가능"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "실시간 지침 반영",
-          "detail": "대화 중단 없이 문맥 유지하며 프롬프트 제어"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "중도 시스템 지침 변경",
-          "detail": "챗봇 및 에이전트의 유연성 대폭 향상"
-        }
-      ],
-      "comparisonContext": "기존에는 대화 세션 시작 시에만 시스템 인스트럭션을 고정할 수 있었으나, 이번 업데이트로 대화 중간에 실시간으로 지침을 바꾸어 유연한 제어가 가능해졌다. 개발자들은 복잡한 멀티턴 대화나 에이전트 흐름에서 세션을 새로 파지 않고도 행동 양식을 즉시 교정할 수 있다.",
-      "threeLineSummary": [
-        "Gemini API에 대화 중 시스템 지침 변경 기능 추가",
-        "세션 재시작 없이 실시간으로 에이전트 행동 양식 제어 가능",
-        "개발자의 멀티턴 대화 및 에이전트 구현 유연성 대폭 개선"
-      ],
-      "whyItMatters": "개발자들이 에이전트의 응답 방식을 실시간으로 세밀하게 통제할 수 있게 되어 복잡한 대화형 애플리케이션 개발 효율이 높아집니다.",
-      "verificationNote": "Google AI 공식 개발자 블로그 공지 사항 확인",
-      "hasOfficialSource": true,
-      "sources": [
-        {
-          "name": "Google AI",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
-          "authority": "official_lab"
-        }
-      ],
-      "publishedAt": "2026-12-09T17:00:00Z",
-      "discoveredAt": "2026-12-17T08:48:02Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "agent-answer-find-memory-recall-eval",
-      "tier": "A",
-      "magnitude": 7.8,
-      "category": "dev_open_source",
-      "koreanTitle": "DeepSeek V4.1 Flash, 코딩 에이전트 지수 49점 달성… 오픈소스 1위",
-      "originalTitle": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
-      "oneLineImpact": "벤치마크 12점 상승, Kimi K3.1 Pro와 함께 오픈 웨이트 모델 최고 성능 기록",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "오픈 웨이트 (무료 공개)",
-          "detail": "자체 인프라 구축 가능한 가성비 Flash 라인"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "코딩 에이전트 지수 49점",
-          "detail": "이전 버전 대비 12점 점프, SOTA 등극"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "DSH 컨텍스트 압축 적용",
-          "detail": "장문 대화 시 연산 한계 극복 및 고난도 코딩 처리"
-        }
-      ],
-      "comparisonContext": "DeepSeek V4.1 Flash 1214 모델이 Artificial Analysis 코딩 에이전트 지수에서 이전 대비 12점 상승한 49점을 기록했습니다. 이로써 Kimi K3.1 Pro와 함께 가중치 공개(Open Weights) 모델 중 공동 1위 SOTA에 올랐습니다. DeepSeek Harness(DSH) 기술을 활용해 긴 대화 텍스트를 연산 효율적으로 압축함으로써 상용 클로즈드 모델 수준의 복잡한 코딩 에이전트 작업을 연산 병목 없이 수행합니다.",
-      "threeLineSummary": [
-        "DeepSeek V4.1 Flash 1214, Artificial Analysis 코딩 에이전트 지수 49점 기록",
-        "기존 대비 12점 향상되며 오픈 웨이트 부문에서 Kimi K3.1 Pro와 함께 공동 1위 등극",
-        "DeepSeek Harness(DSH) 기술을 통해 장문 코딩 에이전트의 연산 효율성 대폭 개선"
-      ],
-      "whyItMatters": "개발자와 기업들이 고비용 폐쇄형 API에 의존하지 않고도 세계 최고 수준의 코딩 에이전트 모델을 자체 서버에 탑재하여 운용할 수 있게 되었습니다.",
-      "verificationNote": "Artificial Analysis 벤치마크 공시 및 개발진 공개 데이터 교차 검증 완료",
-      "hasOfficialSource": true,
-      "sources": [
-        {
-          "name": "Hugging Face",
-          "url": "https://huggingface.co/blog/recall-eval",
-          "authority": "official_lab"
-        }
-      ],
-      "publishedAt": "2026-12-09T00:00:00Z",
-      "discoveredAt": "2026-12-17T10:20:07Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "2026-2027-advisor-analytics.-ask-before",
-      "tier": "B",
-      "magnitude": 7.2,
-      "category": "frontier_model",
-      "koreanTitle": "구글, 실시간 대화형 AI 'Gemini Live' 대규모 대화 성능 업그레이드",
-      "originalTitle": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
-      "oneLineImpact": "대화 지연 시간을 최소화하고 음성 억양 추론 성능을 끌어올린 역대 최대 업데이트",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "Gemini Advanced 무료 제공",
-          "detail": "구독형 요금제 사용자 대상 순차적 무료 적용"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "응답 지연 시간 대폭 감소",
-          "detail": "자연스러운 티키타카 음성 대화 가능"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "실시간 맥락 튜닝 개선",
-          "detail": "사용자 말끊기 및 음성 톤 정밀 인지"
-        }
-      ],
-      "comparisonContext": "기존 Gemini Live 버전 대비 음성 합성 및 인식 딜레이가 획기적으로 개선되어 사람과의 실제 전화 통화와 유사한 템포로 대화가 가능해졌습니다. 단순 텍스트-음성 변환(TTS) 방식을 넘어 사용자 억양과 감정 상태까지 고려하여 음성 톤을 실시간 조율합니다.",
-      "threeLineSummary": [
-        "구글이 실시간 음성 에이전트 서비스인 Gemini Live의 역대 최대 규모 업그레이드를 발표했습니다.",
-        "사용자가 말을 중간에 끊어도 자연스럽게 맥락을 이어받으며 응답 대기 시간을 현저히 단축했습니다.",
-        "모바일 디바이스 환경에서 비서형 서비스로서의 실전 활용도를 대폭 향상시켰습니다."
-      ],
-      "whyItMatters": "텍스트 입력 없이 오직 음성만으로 복잡한 지시를 내리고 자연스럽게 피드백을 받는 음성 인터페이스 경험이 일상화됩니다.",
-      "verificationNote": "Google 공식 블로그(blog.google) 발표 확인",
-      "hasOfficialSource": true,
-      "sources": [
-        {
-          "name": "Google AI",
-          "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
-          "authority": "official_lab"
-        }
-      ],
-      "publishedAt": "2026-12-08T17:00:00Z",
-      "discoveredAt": "2026-12-17T11:50:25Z",
       "isRead": false,
       "isHidden": false,
       "isSimulated": false,
