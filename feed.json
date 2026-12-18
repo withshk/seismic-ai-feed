@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T02:17:19Z",
+  "updatedAt": "2026-12-18T02:18:09Z",
   "sourceCount": 18,
   "model": "gemini-flash-lite-latest",
   "warning": null,
@@ -54,6 +54,54 @@
       "judgedByLLM": true
     },
     {
+      "id": "100-anthropic-biology-conjectures-grants-help",
+      "tier": "A",
+      "magnitude": 8.2,
+      "category": "scientific_breakthrough",
+      "koreanTitle": "앤스로픽, 생물학 난제 증명에 1억 달러 연구 기금 투입",
+      "originalTitle": "Anthropic offers US$100 million in grants to help prove hundreds of biology ‘conjectures’ - The Straits Times",
+      "oneLineImpact": "클로드가 제시한 수백 건의 생물학 가설 검증을 위해 1억 달러 규모 그랜트 지원",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "1억 달러 (US$100M) 연구 그랜트",
+          "detail": "생물학 추측 및 가설 증명 연구팀 대상 대규모 자금 지원"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "DNA 비정형 코드 및 바이러스 가설 도출",
+          "detail": "4글자(AGCT) 및 3글자 해독 규칙의 예외 등 과학적 난제 접근"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "원시 DNA 데이터 기반 가설 생성",
+          "detail": "실험으로 아직 검증되지 않은 바이러스 및 유전 코드 예외 가설 제시"
+        }
+      ],
+      "comparisonContext": "기존 AI 모델들이 단순 코딩이나 텍스트 요약에 그쳤던 것과 달리, Claude는 방대한 원시 DNA 데이터와 문헌을 분석해 기존 생물학 교리를 뒤집는 수백 개의 가설(예: 4, 8, 16글자로 읽히는 바이러스 코드 등)을 도출해냈다. 앤스로픽은 이러한 AI의 가설이 실제로 타당한지 실험을 통해 검증할 수 있도록 1억 달러의 거대 기금을 풀었다. 비록 실험적 최종 확증은 아직 거치지 않았으나, 과학계의 오랜 난제를 해결할 새로운 패러다임을 열었다는 평가다.",
+      "threeLineSummary": [
+        "앤스로픽, 생물학 가설 증명 연구를 위해 1억 달러 규모 그랜트 발표",
+        "Claude가 원시 DNA 데이터와 문헌을 기반으로 수백 건의 새로운 생물학 추측 제시",
+        "기존 4글자(AGCT) 및 3글자 읽기 규칙의 예외가 되는 바이러스 코드 등 파격적 가설 포함"
+      ],
+      "whyItMatters": "AI가 단순 정보 검색 도구를 넘어, 과학계가 수십 년간 풀지 못한 생물학적 난제와 가설을 직접 제안하고 이를 대규모 자금 지원을 통해 증명하는 본격적인 과학 연구 파트너로 진화했음을 보여준다.",
+      "verificationNote": "Global AI Breaking 출처, 공식 발표 전 관련 보도 기반",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "Global AI Breaking",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPc2tBN1V3ZGx3aW5GYThfaXpmejdTcm9pUVBMUXRuS1NPTGllR1RiLWtla2lHLTlZM2JrMkI0LUVmOHZsUjhJM0d3RjY1MFB0ME9TZGl3Y0p2R1Ztdko2YjlraHRPZks5NlZlQzQ2Z0VyZU9NNEFYNWZLU3ZfSWsyZXVKNGpwYThoaUxNcFlwaEdJc01aajQ3bk1JMmFzcjJ5azJFRlhyTm1mNXBBQmZfbnhveDRwMWF0YlB4S0p4Yml4eWRsdldZZ1NCT2R1QW9u?oc=5",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-18T02:15:00Z",
+      "discoveredAt": "2026-12-18T02:18:07Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
       "id": "뉴스톱-무사히어로-산재-안전관리자-이엠엑스-잡는",
       "tier": "B",
       "magnitude": 6.8,
@@ -96,6 +144,54 @@
       ],
       "publishedAt": "2026-12-18T02:05:14Z",
       "discoveredAt": "2026-12-18T02:17:19Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "center-congress-data-law-massive-meta",
+      "tier": "A",
+      "magnitude": 7.8,
+      "category": "industry_policy",
+      "koreanTitle": "메타 대규모 AI 데이터센터, 미국 신규 허가법 첫 시험대에 올라",
+      "originalTitle": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+      "oneLineImpact": "루이지애나주 가스발전소 7기 추가 건설 승인… 신규 연방 규정 준수 여부 논란",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "가스발전소 7기 신설 프로젝트",
+          "detail": "메타 AI 데이터센터 전력 공급 목적, 주민 전기요금 전가 우려"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "전력 소비 급증 및 규제법(BAAJA) 시험",
+          "detail": "최근 통과된 Bipartisan American Affordability and Jobs Act 적용"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "AI 인프라 확장과 환경·주민 보호 규제의 충돌",
+          "detail": "데이터센터 전용 에너지 프로젝트 비용을 기업이 온전히 부담해야 하는 규정 적용"
+        }
+      ],
+      "comparisonContext": "메타가 루이지애나주에 건설 중인 대규모 AI 데이터센터에 전력을 공급하기 위해 현지 유틸리티 기업 Entergy가 가스발전소 7기를 추가 건설하는 계획이 주 규제 당국의 승인을 받았다. 최근 트럼프 대통령이 서명한 신규 허가법 'BAAJA(Bipartisan American Affordability and Jobs Act)'는 AI 데이터센터 등 대형 전력 소비처가 인프라 구축 비용을 직접 부담하도록 규정하고 있으나, 환경 단체인 시에라클럽 등은 이번 승인이 해당 법을 위반한 불법이라고 반발하고 있다. AI 인프라 확장에 따른 막대한 전력 수요가 미국의 연방 허가법 및 지역 주민 복지와 정면으로 충돌하는 첫 번째 대형 사례다.",
+      "threeLineSummary": [
+        "루이지애나주 규제 당국, 메타 AI 데이터센터 전력용 가스발전소 7기 건설 승인",
+        "최근 제정된 연방 허가법 BAAJA에 따라 데이터센터 전력 인프라 비용 분담 책임을 두고 거센 공방",
+        "시에라클럽 등 환경·시민단체는 주민 전기요금 전가 우려를 제기하며 이번 승인을 '불법'으로 규정 반발"
+      ],
+      "whyItMatters": "AI 모델의 규모가 커질수록 발목을 잡는 전력 인프라 부족 문제와 이에 따른 입법·규제 갈등이 본격화되었음을 보여주는 상징적 사건이다.",
+      "verificationNote": "The Verge 보도 기반 공식 인프라 정책 소식",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-18T02:01:55Z",
+      "discoveredAt": "2026-12-18T02:18:07Z",
       "isRead": false,
       "isHidden": false,
       "isSimulated": false,
@@ -288,6 +384,54 @@
       ],
       "publishedAt": "2026-12-18T01:29:09Z",
       "discoveredAt": "2026-12-18T01:48:18Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "ai는-ant-anthropic의-claude-claude가-conjectures",
+      "tier": "A",
+      "magnitude": 7.8,
+      "category": "frontier_model",
+      "koreanTitle": "Anthropic, 바이오 연구 가속화하는 'Claude Conjectures' 공개",
+      "originalTitle": "$ANT AI는 이제 생물학의 ‘질문’까지 만들기 시작했다 부제: Claude Conjectures, AI 바이오의 병목은 아이디어에서 실험으로 이동한다 나는 이번 Anthropic의 발표를 단순히 “Claude가 생물학 아이디어 수백 건을 만들었다”는 뉴스로 보고 싶지 않다. 지금까지 AI는 연 - X",
+      "oneLineImpact": "Claude가 생물학 연구 가설 수백 건을 스스로 생성하며 바이오 병목을 아이디어 단계로 이동시킴",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "Claude 생태계 연동",
+          "detail": "기존 Claude 구독 플랜 내에서 활용 가능한 바이오 특화 연구 지원 기능"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "수백 건의 생물학 가설 생성",
+          "detail": "인간 연구자의 초기 브레인스토밍 단계를 보조하는 고도화된 추론 성능 입증"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "실험 전 '질문 생성' 자동화",
+          "detail": "단순 문헌 분석을 넘어 생물학 분야의 새로운 연구 질문과 가설까지 도출"
+        }
+      ],
+      "comparisonContext": "기존 AI 모델들이 이미 존재하는 논문을 요약하거나 분석하는 데 그쳤던 것과 달리, Claude Conjectures는 생물학 분야에서 인간 연구자가 실험할 가설 자체를 직접 수백 건씩 만들어내는 차별점을 지닙니다. 바이오 연구의 병목현상을 '실험 수행'뿐만 아니라 '창의적 아이디어 도출' 영역까지 확장하여 해결하려는 시도입니다. 다만 실제 실험실에서의 유효성은 별도의 검증이 필요합니다.",
+      "threeLineSummary": [
+        "Anthropic이 생물학 연구 가설을 대량 생성하는 'Claude Conjectures' 발표",
+        "AI가 단순 요약을 넘어 바이오 연구의 '질문'과 아이디어를 직접 만드는 단계로 진화",
+        "실험 중심이었던 바이오 AI의 병목 현상을 아이디어 도출 영역으로 확장"
+      ],
+      "whyItMatters": "바이오 및 제약 분야 연구원들이 AI를 단순 검색 도구가 아닌 창의적 가설 생성 파트너로 활용할 수 있는 실질적인 전환점이 됩니다.",
+      "verificationNote": "X 플랫폼을 통해 공개된 Anthropic의 최신 바이오 연구 기능 발표 기반",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "X (국내 AI)",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5BdVRtSTN6dHJ6SUVGS1RhVnA3a3JlekphbkRVNmNPYW5jSG5VMmpSUnhlOWoza0R6bUJsdEtqTUhiMW9WVk9VaFpmZm0tcVZKODhMU3FMM294SE5yU1dKLVRpaWMzN1k?oc=5",
+          "authority": "x_social"
+        }
+      ],
+      "publishedAt": "2026-12-18T01:20:00Z",
+      "discoveredAt": "2026-12-18T02:18:09Z",
       "isRead": false,
       "isHidden": false,
       "isSimulated": false,
@@ -9601,6 +9745,11 @@
           "name": "OpenAI",
           "url": "https://openai.com/policies/au-privacy-information",
           "authority": "official_lab"
+        },
+        {
+          "name": "Google AI",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+          "authority": "official_lab"
         }
       ],
       "publishedAt": "2026-12-10T12:00:00Z",
@@ -9701,150 +9850,6 @@
       ],
       "publishedAt": "2026-12-10T00:00:00Z",
       "discoveredAt": "2026-12-17T05:47:59Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "alignment-assessments-august-report-risk-updating",
-      "tier": "A",
-      "magnitude": 8.0,
-      "category": "industry_policy",
-      "koreanTitle": "Anthropic, 최신 모델 기준 AI 잠재적 위험 평가 갱신",
-      "originalTitle": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
-      "oneLineImpact": "차세대 모델 등장으로 정렬 위험 '낮음(상승)' 및 자동화 R&D 위험 '불확실'로 상향 조정",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "해당 없음",
-          "detail": "리스크 보고서 업데이트 공지 기준"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "Model 7 도입",
-          "detail": "이전 모델 대비 기능 대폭 향상"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "위험도 평가 체계 갱신",
-          "detail": "정렬 및 자동화 AI R&D 부문 위험 수준 재평가"
-        }
-      ],
-      "comparisonContext": "Anthropic은 지난 8월 발표한 리스크 보고서 이후, 최신 내부 프론티어 모델인 'Model 7'의 성능 향상에 따라 AI 정렬(Alignment) 위험을 기존 '매우 낮음'에서 '낮음'으로 소폭 상향했습니다. 또한 AI 모델이 스스로 후속 모델을 훈련하는 자동화 R&D 부문의 위험은 더 이상 확실하게 낮다고 보기 어렵다며 '불확실' 등급으로 조정했습니다. 이는 뛰어난 모델 성능이 역설적으로 통제 및 예측의 난이도를 높이고 있음을 보여주는 객관적 평가입니다.",
-      "threeLineSummary": [
-        "Anthropic, 최신 내부 프론티어 모델 'Model 7' 반영한 리스크 보고서 업데이트",
-        "정렬 위험도는 기능 향상으로 인해 '낮음' 상태이나 이전보다 통제 난이도 상승",
-        "자동화 AI R&D 부문 리스크는 명확한 저위험을 단정하기 어려워 '불확실'로 변경"
-      ],
-      "whyItMatters": "선도적인 AI 기업들이 자체 프론티어 모델의 비약적인 능력 발전 속도에 발맞추어 안전성 평가 기준을 어떻게 조정하고 있는지 보여주는 중요한 내부 지표입니다.",
-      "verificationNote": "Anthropic 공식 블로그 발표, Official=True",
-      "hasOfficialSource": true,
-      "sources": [
-        {
-          "name": "Anthropic",
-          "url": "https://www.anthropic.com/news/risk-report-updates",
-          "authority": "official_lab"
-        }
-      ],
-      "publishedAt": "2026-12-10T00:00:00Z",
-      "discoveredAt": "2026-12-17T02:17:56Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "eu-evaluations-harmful-manipulation-office-open",
-      "tier": "A",
-      "magnitude": 7.8,
-      "category": "frontier_model",
-      "koreanTitle": "구글, 대화 기능 대폭 강화한 'Gemini Live' 최대 업그레이드",
-      "originalTitle": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
-      "oneLineImpact": "실시간 음성 및 대화 능력이 한 차원 진화한 Gemini Live 대규모 업데이트",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "기존 구독 사용자 대상",
-          "detail": "추가 비용 없이 최신 기능 순차 적용"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "응답 지연 대폭 단축",
-          "detail": "자연스러운 실시간 대화 흐름 구현"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "실시간 상호작용 강화",
-          "detail": "더욱 직관적인 음성 에이전트 경험 제공"
-        }
-      ],
-      "comparisonContext": "구글은 이번 Gemini Live 대규모 업데이트를 통해 음성 대화의 응답 속도와 자연스러움을 대폭 끌어올렸습니다. 기존 모델 대비 지연 시간이 단축되었으며, 실시간 상호작용 능력이 강화되어 사용자 체감 만족도가 크게 개선되었습니다.",
-      "threeLineSummary": [
-        "Gemini Live 출시 이후 최대 규모의 업그레이드 단행",
-        "응답 지연 시간 단축 및 자연스러운 대화 성능 확보",
-        "실시간 음성 에이전트로서의 활용성 극대화"
-      ],
-      "whyItMatters": "사용자와 AI 간의 음성 상호작용 장벽을 낮추며 일상적인 AI 비서 활용도를 한층 높여줍니다.",
-      "verificationNote": "공식 블로그 및 글로벌 IT 미디어를 통해 확인된 신규 기능",
-      "hasOfficialSource": true,
-      "sources": [
-        {
-          "name": "Hugging Face",
-          "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
-          "authority": "official_lab"
-        }
-      ],
-      "publishedAt": "2026-12-10T00:00:00Z",
-      "discoveredAt": "2026-12-17T05:47:59Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "accelerating-beta-color-development-open",
-      "tier": "B",
-      "magnitude": 6.8,
-      "category": "dev_open_source",
-      "koreanTitle": "오픈 모델 기반 실시간 음성 대화 에이전트 'Color' 베타 공개",
-      "originalTitle": "Accelerating Color’s beta development with open models",
-      "oneLineImpact": "Hugging Face S2S 프레임워크 기반의 감성 지능형 실시간 음성 에이전트",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "오픈 모델 기반 구축",
-          "detail": "Hugging Face 음성-대-음성(S2S) 프레임워크 활용"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "실시간 턴 감지 최적화",
-          "detail": "전체 문맥과 감정 상태를 파악하는 고도화된 음성 대화 파이프라인"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "모듈식 컴포넌트 교체",
-          "detail": "STT, TTS, 턴 감지(endpointing) 엔진을 자유롭게 스와프 가능"
-        }
-      ],
-      "comparisonContext": "기존의 대화형 AI들이 단편적인 키워드나 문장 끝맺음에만 반응하던 한계를 극복하기 위해, Color는 사용자의 복잡하고 자연스러운 대화 패턴 전체를 이해하도록 설계되었다. Hugging Face의 음성-대-음성 프레임워크와 LiveKit을 결합하여 개발자가 음성 파이프라인의 각 구성요소를 직접 커스텀할 수 있는 유연성을 제공한다.",
-      "threeLineSummary": [
-        "Color 팀이 오픈 모델과 Hugging Face S2S 프레임워크를 기반으로 한 실시간 음성 에이전트를 공개함",
-        "단순 키워드 반응이 아닌 인간의 자연스럽고 잡음 많은 대화 패턴 전체를 이해하는 데 초점을 맞춤",
-        "STT 및 TTS 엔진을 유연하게 교체할 수 있는 모듈식 구조를 채택함"
-      ],
-      "whyItMatters": "개발자들이 고품질의 실시간 음성 에이전트를 오픈 소스 기반으로 직접 구축하고 커스터마이징할 수 있는 실용적인 레퍼런스를 제공합니다.",
-      "verificationNote": "Hugging Face 공식 아티클 및 개발 팀 발표 내용을 통해 교차 검증됨.",
-      "hasOfficialSource": true,
-      "sources": [
-        {
-          "name": "Hugging Face",
-          "url": "https://huggingface.co/blog/color-speech",
-          "authority": "official_lab"
-        }
-      ],
-      "publishedAt": "2026-12-10T00:00:00Z",
-      "discoveredAt": "2026-12-17T04:48:04Z",
       "isRead": false,
       "isHidden": false,
       "isSimulated": false,
