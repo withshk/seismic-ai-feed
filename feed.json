@@ -1,10 +1,58 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T12:18:31Z",
-  "sourceCount": 17,
+  "updatedAt": "2026-12-18T12:48:04Z",
+  "sourceCount": 19,
   "model": "gemini-flash-lite-latest",
   "warning": null,
   "events": [
+    {
+      "id": "270-anthropic-biology-claude-conjectures-four",
+      "tier": "B",
+      "magnitude": 6.8,
+      "category": "scientific_breakthrough",
+      "koreanTitle": "Anthropic, Claude 기반 생물학 가설 270건 공개",
+      "originalTitle": "Anthropic Posts 270 Claude Biology Conjectures; Only Four Have Lab Support, Three From Older Models - Tech Times",
+      "oneLineImpact": "Claude가 생성한 270건의 생물학 가설 중 실험실 지원을 받은 것은 4건에 불과하며 대부분 추가 검증 필요",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "연구용 공개 데이터",
+          "detail": "Anthropic 공식 생물학 가설 리스트"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "270건 가설 도출",
+          "detail": "기존 4글자 DNA 규칙 예외 등 심층 생물학적 추론 포함"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "바이러스 및 DNA 코드 확장 추론",
+          "detail": "4, 8, 16글자 단위로 읽히는 새로운 DNA 코드 가능성 제기"
+        }
+      ],
+      "comparisonContext": "Anthropic이 공개한 270건의 생물학 가설 중 기존 실험실 데이터로 뒷받침되는 것은 단 4건(그중 3건은 이전 모델 버전에서 도출)에 불과합니다. 원 DNA 데이터와 학술 문헌을 기반으로 강력한 정황 증거를 제시하고 있으나, 아직 실험을 통해 최종 입증되지는 않았습니다. 일부 가설은 기존의 4글자 DNA 규칙(AGCT)을 깨는 새로운 바이러스 코드나 판독 방식을 다루고 있어 향후 과학계의 검증 결과가 주목됩니다.",
+      "threeLineSummary": [
+        "Claude가 방대한 원천 DNA 데이터와 문헌을 분석해 270개의 생물학적 가설을 새롭게 제기함",
+        "이 중 실험실의 지원이나 검증을 받은 가설은 단 4개에 불과하며 철저한 실험적 검증이 요구됨",
+        "기존 DNA 규칙의 예외나 새로운 판독 코드 가능성을 열어두어 과학계의 큰 관심을 모으고 있음"
+      ],
+      "whyItMatters": "AI가 단순 텍스트 요약을 넘어 생물학 및 유전학 분야에서 기존 패러다임을 뒤흔드는 새로운 가설을 대거 생성해 낼 수 있음을 보여주며, 향후 바이오 연구의 지형을 바꿀 잠재력을 가집니다.",
+      "verificationNote": "Global AI Breaking 및 X 채널 크로스 체크 완료",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "Global AI Breaking",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOTzBTemRCSTBuVTc5NW5oejBBOU9xLTlMV25GMFlNTDEwN01jcVVfWlJ2dXA2R01nb1NTU2FoR3V3Z0xJYmxtX1NsZ3doQVduVXFEZXFhNXpGYzdiT3d2dXBnSkRpS2Z6LXZDVzR1VkRGODhmTm5jaG4weTQ0aXY0R1VQZnAxOG1COENWOHV0S0lWcFBUbXZBTDAwYWpWV2xXd01zckVLdFluLVNDcklwUmlJc2xWUl82ajlNTnNkaU1CeHZFVk5jR3V6RlkwRDVrYzNxbTNVNTJnbHVSMkhSTg?oc=5",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-18T12:02:33Z",
+      "discoveredAt": "2026-12-18T12:48:04Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
     {
       "id": "433년-기록-기록도-발굴...기존-셰익스피어-소송",
       "tier": "A",
