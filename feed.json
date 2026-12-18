@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T15:21:57Z",
+  "updatedAt": "2026-12-18T15:51:09Z",
   "sourceCount": 18,
   "model": "gemini-flash-lite-latest",
-  "warning": null,
+  "warning": "글로벌 트랙 오류: HTTP Error 503: Service Unavailable",
   "events": [
     {
       "id": "ip-가결-독일-법안-보관-서비스",
