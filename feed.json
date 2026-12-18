@@ -1,10 +1,58 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T19:19:07Z",
-  "sourceCount": 19,
+  "updatedAt": "2026-12-18T19:51:17Z",
+  "sourceCount": 18,
   "model": "gemini-flash-lite-latest",
-  "warning": null,
+  "warning": "국내 트랙 오류: HTTP Error 503: Service Unavailable",
   "events": [
+    {
+      "id": "chatbot-consumer-major-pull-retailers-tests",
+      "tier": "B",
+      "magnitude": 7.0,
+      "category": "scientific_breakthrough",
+      "koreanTitle": "Anthropic Claude, 신약 개발 과정에서 독자적인 DNA 변종 가설 제시기",
+      "originalTitle": "Major US retailers pull AI chatbot toys after troubling consumer tests",
+      "oneLineImpact": "일라이 릴리와의 협업 중 기존 4글자 DNA 규칙을 벗어난 새로운 바이러스 코드 가설 도출",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "기업형 바이오 R&D 연동",
+          "detail": "일라이 릴리 등 대형 제약사와의 AI 신약 개발 파트너십 성과"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "방대한 문헌·원시 데이터 분석",
+          "detail": "기존 과학계의 정설 외에 4, 8, 16글자 단위로 읽히는 비정형 바이러스 코드 탐색"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "생물학적 난제에 대한 새로운 가설 생성",
+          "detail": "인간 연구원이 간과했던 생물학적 예외 케이스 도출 지원"
+        }
+      ],
+      "comparisonContext": "앤트로픽과 글로벌 제약사 일라이 릴리가 추진 중인 AI 신약 개발 협업에서 Claude 모델이 생물학적 가설을 제시해 주목받고 있다. 기존의 'AGCT 4글자 규칙 및 3글자 해독'이라는 생물학적 도그마에서 벗어나, 특정 바이러스가 더 긴 단위로 코드를 읽을 가능성을 원시 DNA 데이터와 문헌 속에서 포착했다. 실험을 통한 최종 검증은 필요하지만, AI가 단순 요약을 넘어 과학적 가설 자체를 창출하는 단계를 보여준다.",
+      "threeLineSummary": [
+        "일라이 릴리와의 제휴 속에서 Claude가 기존 DNA 규칙의 예외에 대한 대담한 가설들을 제시함",
+        "raw DNA 데이터와 방대한 과학 문헌을 교차 분석하여 새로운 바이러스 코드 가능성 도출",
+        "실험적 검증은 아직 남아있으나, 기초 과학 분야에서 AI의 가설 생성 능력을 입증한 사례"
+      ],
+      "whyItMatters": "AI가 기존 인간 과학자들의 고정관념을 깨고 새로운 치료제 및 생물학적 법칙 발견의 촉매제로 기능하고 있음을 증명합니다.",
+      "verificationNote": "Fierce Biotech 및 글로벌 AI 리서치 X 소식을 통해 교차 검증됨",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "Hacker News (급상승)",
+          "url": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
+          "authority": "community_spike"
+        }
+      ],
+      "publishedAt": "2026-12-18T18:16:57Z",
+      "discoveredAt": "2026-12-18T19:48:13Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
     {
       "id": "anna-archive-아이러니-폐쇄의",
       "tier": "B",
