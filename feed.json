@@ -1,10 +1,154 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T06:18:07Z",
+  "updatedAt": "2026-12-18T06:48:08Z",
   "sourceCount": 19,
   "model": "gemini-flash-lite-latest",
   "warning": null,
   "events": [
+    {
+      "id": "ms와-경쟁-기업용-내년-메타-뮤즈",
+      "tier": "B",
+      "magnitude": 6.8,
+      "category": "frontier_model",
+      "koreanTitle": "메타, 내년 상반기 기업용 AI '뮤즈' 출시",
+      "originalTitle": "메타, 내년 상반기 기업용 '뮤즈' 출시 추진...오픈AI·MS와 경쟁",
+      "oneLineImpact": "메타, OpenAI·MS와 경쟁할 기업용 AI '뮤즈' 내년 상반기 출시 추진",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "추후 공개 예정",
+          "detail": "기업용 B2B 시장 타겟팅 플랜 준비 중"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "오픈AI·MS 모델 대항마",
+          "detail": "기업 환경 최적화 성능 검증 단계"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "기업용 워크플로우 통합",
+          "detail": "오픈소스 중심에서 상용 기업용 솔루션으로 확장"
+        }
+      ],
+      "comparisonContext": "메타가 기존 오픈소스 기반 전략에서 벗어나 본격적으로 OpenAI 및 마이크로소프트가 선점한 기업용(B2B) AI 시장을 정조준한다. 내년 상반기 출시될 '뮤즈'는 기업 고객의 보안과 맞춤형 워크플로우 통합에 초점을 맞출 것으로 예상된다. 기존 빅테크의 독점적 기업용 AI 생태계에 강력한 대항마가 될지 주목된다.",
+      "threeLineSummary": [
+        "메타, 내년 상반기 기업용 AI 에이전트 '뮤즈' 출시 추진",
+        "OpenAI 및 마이크로소프트의 기업용 AI 생태계와 본격 경쟁 예고",
+        "기업 맞춤형 워크플로우 및 보안 강화 기능 탑재 전망"
+      ],
+      "whyItMatters": "오픈소스 진영을 이끌어온 메타가 상용 B2B 시장에 본격 진출하면서 기업용 AI 소프트웨어 가격 및 성능 경쟁이 한층 치열해질 전망이다.",
+      "verificationNote": "AI타임스 단독 보도 기반, 공식 발표 전 준비 단계 확인",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218602",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-18T14:55:41Z",
+      "discoveredAt": "2026-12-18T06:48:08Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "맞선다-방패-상시-예방-전환-정부",
+      "tier": "B",
+      "magnitude": 6.5,
+      "category": "industry_policy",
+      "koreanTitle": "정부, AI 해킹 방어용 'AI 방패' 상시 예방 체계 구축",
+      "originalTitle": "정부, AI 해킹에 'AI 방패'로 맞선다…'상시 예방' 체계로 전환",
+      "oneLineImpact": "지능화되는 AI 해킹 위협에 대응해 'AI 방패' 기반 상시 예방 체계로 전환",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "국가 예산 투입 보안 체계",
+          "detail": "공공 및 핵심 인프라 무상 적용 검토"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "실시간 위협 탐지 및 대응",
+          "detail": "기존 수동 보안 관제 대비 대응 속도 극대화"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "상시 자동 예방 체계 도입",
+          "detail": "사후 대응에서 AI 기반 사전 예측·차단으로 전환"
+        }
+      ],
+      "comparisonContext": "기존의 사후 대응형 보안 방식에서 벗어나, 인공지능 취약점을 AI로 방어하는 'AI 방패' 개념의 상시 예방 체계가 도입된다. 고도화되는 AI 대상 사이버 위협에 선제적으로 대응하기 위한 국가 차원의 인프라 방어망 구축 조치다.",
+      "threeLineSummary": [
+        "정부, AI 대상 해킹 위협에 맞설 'AI 방패' 상시 예방 체계 가동",
+        "수동적 사후 대응에서 AI 기반 실시간 예측 및 자동 방어로 전환",
+        "국가 핵심 인프라 및 공공 부문 보안 안정성 제고 기대"
+      ],
+      "whyItMatters": "급증하는 AI 보안 위협 속에서 공공 및 산업 전반의 AI 인프라를 보호하는 필수적인 국가적 방어 기준이 마련된다.",
+      "verificationNote": "AI타임스 보도 기반, 정부 보안 정책 방향성 확인",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218601",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-18T14:49:35Z",
+      "discoveredAt": "2026-12-18T06:48:08Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "5년-개편-구독료도-국가데이터처-만에-반영",
+      "tier": "B",
+      "magnitude": 6.2,
+      "category": "industry_policy",
+      "koreanTitle": "국가데이터처, AI 구독료 소비자물가지수 반영",
+      "originalTitle": "AI 구독료도 '소비자물가지수'에 반영…국가데이터처, 5년 만에 개편",
+      "oneLineImpact": "AI 구독료를 소비자물가지수에 5년 만에 전격 반영… 체감 물가 현실화",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "주요 AI 서비스 구독료 포함",
+          "detail": "ChatGPT, Claude 등 유료 플랜 반영"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "물가 지수 산정 방식 개편",
+          "detail": "디지털 서비스 소비 가중치 상향 조정"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "AI 서비스 필수 소비재 인정",
+          "detail": "일상화된 AI 구독 비용이 공식 물가 통계에 편입"
+        }
+      ],
+      "comparisonContext": "국가데이터처가 5년 만에 소비자물가지수(CPI) 개편을 단행하며, 생성형 AI 서비스 구독료를 공식 물가 지표에 포함하기로 했다. 이는 AI 서비스가 소수의 전유물이 아닌 대다수 국민의 필수 지출 항목으로 자리 잡았음을 보여주는 지표다.",
+      "threeLineSummary": [
+        "국가데이터처, 5년 만의 소비자물가지수 개편에 AI 구독료 반영",
+        "ChatGPT 및 클로드 등 유료 AI 서비스 비용이 공식 물가에 산정",
+        "디지털 전환에 따라 AI가 필수 소비재 경제 지표로 공식 편입"
+      ],
+      "whyItMatters": "일반 가구의 월 고정 지출에서 AI 구독료가 차지하는 비중이 커짐에 따라, 정부 경제 통계에도 구조적 변화가 반영되었다.",
+      "verificationNote": "AI타임스 보도 기반, 국가데이터처 통계 개편안 확인",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218612",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-18T14:47:30Z",
+      "discoveredAt": "2026-12-18T06:48:08Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
     {
       "id": "ai-generated-anthropic-biologists-hundreds-hypotheses-invited",
       "tier": "A",
