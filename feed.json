@@ -1,10 +1,116 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T16:18:21Z",
-  "sourceCount": 18,
+  "updatedAt": "2026-12-18T16:48:54Z",
+  "sourceCount": 19,
   "model": "gemini-flash-lite-latest",
   "warning": null,
   "events": [
+    {
+      "id": "gn-icn-show-tiny-만들었습니다.-모형을",
+      "tier": "B",
+      "magnitude": 6.8,
+      "category": "dev_open_source",
+      "koreanTitle": "클로드(Claude)로 구축한 인천공항 실시간 운영 모형 공개",
+      "originalTitle": "Show GN: Tiny ICN : 인천공항의 실시간 모형을 만들었습니다.",
+      "oneLineImpact": "클로드 활용 항공기 운항 빈도·커퓨타임 반영 인천공항 3D 실시간 모형 구축",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "토큰 사용량 기반 개인 개발",
+          "detail": "순수 개인 프로젝트로 클로드 API 및 웹 인터페이스 토큰 소모"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "복잡한 공간·운항 로직 구현",
+          "detail": "항공기 운항 빈도 및 커퓨타임 제약 조건을 AI가 정확히 코드로 반영"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "개인 개발자의 대규모 공간 시뮬레이션 제작 가속화",
+          "detail": "기존에 수일 이상 소요되던 복잡한 도시/공항 인프라 모형 구현을 단시간에 완료"
+        }
+      ],
+      "comparisonContext": "기존에는 전문 3D 개발 툴과 복잡한 시뮬레이션 엔진을 직접 다뤄야 했던 공항 교통 모형 제작을 클로드와의 협업을 통해 대폭 단축했습니다. 오픈소스 프로젝트인 'TinySFO'에서 영감을 받아 인천공항의 실제 운항 특성을 반영했으며, 복잡한 실시간 모형 구축에 생성형 AI가 강력한 실전 도구임을 입증했습니다. 다만 완벽한 상용 시뮬레이터 수준은 아니며 개인 창작 및 시각화 용도로 제작되었습니다.",
+      "threeLineSummary": [
+        "GeekNews 'TinySFO' 프로젝트에서 영감을 받아 인천공항 실시간 운항 모형 구현",
+        "클로드를 활용해 항공기 운항 빈도와 커퓨타임 제약 조건을 코드로 완벽 반영",
+        "복잡한 인프라 시뮬레이션 구축 과정에서 AI 코드 생성 능력을 실전 입증"
+      ],
+      "whyItMatters": "개발자가 대규모 인프라 시뮬레이션을 생성형 AI의 도움으로 얼마나 빠르게 구현할 수 있는지 보여주는 모범적인 사례입니다.",
+      "verificationNote": "GeekNews 커뮤니티 개발자 직접 공유 게시물 (Official=false, UniqueSources=1)",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "GeekNews",
+          "url": "https://news.hada.io/topic?id=39235&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "authority": "community_spike"
+        }
+      ],
+      "publishedAt": "2026-12-18T16:15:56Z",
+      "discoveredAt": "2026-12-18T16:48:54Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "gemini-helium",
+      "tier": "A",
+      "magnitude": 8.0,
+      "category": "frontier_model",
+      "koreanTitle": "구글, 초고속 고효율 대형 모델 'Gemini Helium' 전격 공개",
+      "originalTitle": "Introducing Gemini Helium",
+      "oneLineImpact": "코딩·추론·복잡한 워크플로우에 최적화된 고속·고효율 지능 제공",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "순차적 앱 및 API 롤아웃",
+          "detail": "기존 Gemini 모델 체계를 잇는 고효율 라인업"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "코딩 및 추론 처리 속도 극대화",
+          "detail": "고부하 워크플로우에 특화된 응답 속도"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "기존 번호 체계 탈피 및 경량화",
+          "detail": "속도와 효율성에 집중한 신규 모델 브랜딩"
+        }
+      ],
+      "comparisonContext": "구글은 기존의 숫자 기반 명명법에서 벗어나 'Gemini Helium'이라는 새로운 직관적 브랜드를 도입했습니다. 대규모 고부하 워크플로우와 코딩, 복잡한 추론 작업에서 속도와 효율성을 극대화한 것이 특징입니다. 경쟁사의 초경량 모델 및 오픈소스 진영과의 속도 경쟁에서 우위를 점하기 위한 전략적 모델로 평가받습니다.",
+      "threeLineSummary": [
+        "고부하 워크플로우와 코딩 처리에 특화된 'Gemini Helium' 공식 발표",
+        "복잡한 추론과 대규모 작업에서 압도적인 속도와 효율성 제공",
+        "기존 숫자 중심 명명법을 탈피하여 새로운 네이밍 체계 적용"
+      ],
+      "whyItMatters": "개발자와 기업 사용자들은 API 호출 비용과 응답 지연을 대폭 줄이면서도 복잡한 코딩 및 추론 작업을 고속으로 처리할 수 있게 됩니다.",
+      "verificationNote": "Google DeepMind 공식 블로그 및 글로벌 AI 채널을 통해 복수 확인됨",
+      "hasOfficialSource": true,
+      "sources": [
+        {
+          "name": "Google DeepMind",
+          "url": "https://deepmind.google/blog/introducing-gemini-helium/",
+          "authority": "official_lab"
+        },
+        {
+          "name": "Global AI Breaking",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQX1VDRmsxUzNPbjFuaXBtM0ZtV3NDZzlFSm00dzN4ZGF5MzIyUXNITjhJU1hnRHgxTC0wUXhKalB2TEd6d3FTZTh5TWxYQ0F4VkpTT3V1WThjWm9CVmtBWjg1Y20zZXVjZmxaYl9pU2hQVXE1SmN5UHlwWnkxS0diUHpjbEtxblRIbDVQU2M0OE5GdmFmcE1IRVYzWWM1MVk?oc=5",
+          "authority": "major_tech_press"
+        },
+        {
+          "name": "Hacker News (급상승)",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+          "authority": "community_spike"
+        }
+      ],
+      "publishedAt": "2026-12-08T14:20:38Z",
+      "discoveredAt": "2026-12-18T16:48:28Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
     {
       "id": "ai가-api를-cms-gn-onttle-rest",
       "tier": "B",
@@ -97,6 +203,11 @@
           "name": "Global AI Breaking",
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5HMGFwSXJlaGdjcTh2Q01aVkR4QnhUMnRpejMwajNTdnhVeENZTUlSbEstb1pKZ2M2Vl9NX1VFNXljZHFnQ3ExWTRURmJOeXhBWkoxTXRhMmtobllzbENV?oc=5",
           "authority": "major_tech_press"
+        },
+        {
+          "name": "Hugging Face",
+          "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+          "authority": "official_lab"
         }
       ],
       "publishedAt": "2026-12-18T08:00:00Z",
