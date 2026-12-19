@@ -1,10 +1,58 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T10:48:08Z",
+  "updatedAt": "2026-12-19T11:18:00Z",
   "sourceCount": 19,
   "model": "gemini-flash-lite-latest",
   "warning": null,
   "events": [
+    {
+      "id": "anthropic-biopharma-claude-conjectures-endpoints-losers",
+      "tier": "B",
+      "magnitude": 7.0,
+      "category": "hardware_robotics",
+      "koreanTitle": "시뮬레이션 학습 거친 2B 모델 Ash, 8GB 젯슨으로 로봇 제어",
+      "originalTitle": "Anthropic launches Claude Conjectures; Biopharma’s winners and losers; and more - Endpoints News",
+      "oneLineImpact": "8GB 젯슨 기기에서 가상 시뮬레이션 기반 2B 로봇 제어 모델 구동 성공",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "오픈소스 제공",
+          "detail": "Hugging Face를 통해 2B 파라미터 경량 모델 무료 공개"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "8GB 젯슨 하드웨어 구동",
+          "detail": "저사양 엣지 디바이스 환경에서 실제 로봇 팔 실시간 제어 실현"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "시뮬레이션 학습의 실물 전이",
+          "detail": "가상 환경에서 학습된 모션 스킬을 실제 로봇 하드웨어에 완벽히 이식"
+        }
+      ],
+      "comparisonContext": "MultiverseComputingCAI의 Ash-DROID 로보틱스 프로젝트는 2B 규모의 경량 파라미터를 활용해 저사양 엣지 디바이스인 8GB 젯슨 환경에서 실제 로봇 팔을 구동하는 데 성공했습니다. 시뮬레이션에서 학습한 모션을 실제 하드웨어에 성공적으로 전이함으로써, 고비용 로봇 제어 시스템의 진입 장벽을 대폭 낮췄습니다.",
+      "threeLineSummary": [
+        "2B 파라미터 규모의 경량 로보틱스 모델 Ash-DROID 오픈소스 공개",
+        "8GB 젯슨 보드 등 저사양 엣지 디바이스에서 실제 로봇 팔 구동 성공",
+        "시뮬레이션 환경에서 학습한 스킬을 오프라인 실물 기기로 완벽 이식"
+      ],
+      "whyItMatters": "고가의 전문 장비 없이도 저사양 하드웨어에서 정교한 AI 로봇 제어 시스템을 테스트하고 구현할 수 있는 길 열렸습니다.",
+      "verificationNote": "Hugging Face 공식 오픈소스 리포지토리 및 업데이트 내역 확인",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "Global AI Breaking",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdnlWcEdncm9xWUVhd3BhOHZEdEg0bm8zOEFlQWVXLVBoX25Eb3BtLXoyT0o2ZTJtRXAtMHc1OUVsdnJ0THhDeDVYVjl5d1prRDA1RkttQkFvNTlNUGJGMUN0dnB4eG9vRHJodGZNUnowamJ5WW9SZElteE4yelhtbndjd21id3hBWFZ6OHYzTDRPQWdhT3dqOE1Ed3d3ZVFxakE?oc=5",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-19T11:00:00Z",
+      "discoveredAt": "2026-12-19T11:18:00Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
     {
       "id": "12-22-gets-mb-open-sourcing-phonon",
       "tier": "B",
@@ -7677,6 +7725,11 @@
           "name": "Google AI",
           "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
           "authority": "official_lab"
+        },
+        {
+          "name": "Hugging Face",
+          "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+          "authority": "official_lab"
         }
       ],
       "publishedAt": "2026-12-18T20:01:47Z",
@@ -14647,54 +14700,6 @@
       ],
       "publishedAt": "2026-12-16T16:11:24Z",
       "discoveredAt": "2026-12-16T13:48:16Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "accelerating-alibaba-anthropic-attorneys-axios-debate",
-      "tier": "B",
-      "magnitude": 7.0,
-      "category": "industry_policy",
-      "koreanTitle": "미국 4개 주, 주요 AI 기업 대상 신규 모델 학습 중단 소송",
-      "originalTitle": "You really feel the AI debate accelerating now: four US states are suing OpenAI, Anthropic, Google, Meta, SpaceX, DeepSeek and Alibaba to stop them from training new models, Axios reports. Two Republican and two Democratic attorneys general want a fast - X",
-      "oneLineImpact": "공화·민주 양당 소속 4개 주 법무장관, OpenAI·앤스로픽·구글 등 7개 대형 AI 기업 상대로 학습 중단 가처분 소송 제기",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "해당 없음 (규제 및 법적 소송)",
-          "detail": "글로벌 AI 기업들의 모델 학습 및 인프라 확장 제동"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "미국 4개 주 연합 법적 대응",
-          "detail": "민주당 및 공화당 초당파적 법무장관 연합 전선 구축"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "차세대 프론티어 모델 학습 전면 제동 시도",
-          "detail": "AI 개발 속도 조절 및 저작권·안전성 검증 강제화 목적"
-        }
-      ],
-      "comparisonContext": "기존에는 개별 저작권자나 시민단체의 소송이 주를 이뤘으나, 이번에는 미국 내 4개 주의 공화당 및 민주당 소속 법무장관들이 연합하여 OpenAI, 앤스로픽, 구글, 메타, 스페이스X, 딥시크, 알리바바 등 글로벌 빅테크 전반을 상대로 신규 모델 학습을 중단시키기 위한 소송을 제기했습니다. 이는 AI 기술 발전 속도에 브레이크를 걸려는 사법 리스크가 국가 및 주 정부 차원의 초당파적 규제로 격상되었음을 의미합니다. 향후 글로벌 프론티어 모델 출시 일정에 상당한 변수가 될 수 있습니다.",
-      "threeLineSummary": [
-        "미국 4개 주(공화·민주 양당) 법무장관들이 주요 빅테크 7개사를 상대로 공동 소송 제기",
-        "새로운 AI 프론티어 모델 학습을 즉각 중단시키기 위한 패스트트랙 가처분 추진",
-        "규제 공백 상태였던 글로벌 AI 개발 경쟁에 강력한 사법적 제동 장치 등장"
-      ],
-      "whyItMatters": "AI 모델 고도화에 필수적인 대규모 학습 데이터 확보와 인프라 확장이 법적 규제로 인해 발목이 잡힐 수 있으며, 향후 전 세계 AI 규제 입법과 기업들의 컴플라이언스 비용에 결정적인 영향을 미칩니다.",
-      "verificationNote": "Axios 보도 및 X 실시간 크로스체크 완료, 신뢰도 높음",
-      "hasOfficialSource": false,
-      "sources": [
-        {
-          "name": "X (글로벌 AI)",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5sTllwbVdVYXRCNkVZUEZ5N200aTRtQUs1TzdPeUJ0N2VRWE9LTi1qRVNNSjF0VHdEYnNiaFRNcXdhcldXdW5LcndRTHE0b1U4X2xtVHVFT2hyZ1l0TTZXVHhB?oc=5",
-          "authority": "x_social"
-        }
-      ],
-      "publishedAt": "2026-12-16T12:16:34Z",
-      "discoveredAt": "2026-12-16T13:48:11Z",
       "isRead": false,
       "isHidden": false,
       "isSimulated": false,
