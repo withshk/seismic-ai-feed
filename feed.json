@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T14:39:00Z",
+  "updatedAt": "2026-12-19T14:48:05Z",
   "sourceCount": 19,
   "model": "gemini-flash-lite-latest",
-  "warning": null,
+  "warning": "국내 트랙 오류: Expecting value: line 68 column 22 (char 2234)",
   "events": [
     {
       "id": "browser-diffusers.js-generation-image-local-music",
