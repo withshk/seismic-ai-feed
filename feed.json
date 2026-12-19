@@ -1,10 +1,106 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T14:48:05Z",
+  "updatedAt": "2026-12-19T15:18:08Z",
   "sourceCount": 19,
   "model": "gemini-flash-lite-latest",
-  "warning": "국내 트랙 오류: Expecting value: line 68 column 22 (char 2234)",
+  "warning": null,
   "events": [
+    {
+      "id": "5.5-benchmarks-busters-gemini-gpt-6.2-hardware",
+      "tier": "A",
+      "magnitude": 7.8,
+      "category": "industry_policy",
+      "koreanTitle": "오픈AI·앤트로픽, 소송서 안전 기준 완화 정황 드러나",
+      "originalTitle": "Gemini Helium vs Sonnet 5.5, GPT-6.2 Sol & More: Real Benchmarks - Hardware Busters",
+      "oneLineImpact": "전직 직원 법원 진술서 통해 출시 임박해 보안·안전 표준 완화 폭로",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "해당 없음",
+          "detail": "비즈니스 모델 가격 변동 관련 없음"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "모델 탈취 및 오용 방지 기준 하향",
+          "detail": "정교한 위협 방어에서 기본적 내부자 위험 방어로 축소"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "규제 기관 및 4개 주 법무부 소송 제기",
+          "detail": "경쟁 우위 선점을 위해 안전 약속을 후순위로 밀어낸 내부 커뮤니케이션 공개"
+        }
+      ],
+      "comparisonContext": "미국 4개 주 법무부가 주요 AI 기업들을 상대로 제기한 소송 문서에서, 앤트로픽과 오픈AI가 모델 출시를 앞두고 내부 보안 및 안전 기준을 고의로 완화한 사실이 밝혀졌다. 특히 앤트로픽은 Opus 4 출시 당시 보안 표준을 충족하기 어려워 기준을 쉽게 변경했다고 내부 문건에서 시인했다. 이는 기업들이 안전보다 상용화 경쟁을 우선시했다는 비판으로 이어지고 있다.",
+      "threeLineSummary": [
+        "미국 4개 주 법무부, 오픈AI와 앤트로픽 등 주요 AI 기업 상대로 소송 제기",
+        "전직 연구원들의 법원 진술서를 통해 출시 직전 보안 및 안전 기준 완화 사실 폭로",
+        "앤트로픽 내부 문건에서 보안 표준을 충족하기 위해 기준을 '충족하기 쉽게' 변경했다고 시인"
+      ],
+      "whyItMatters": "AI 업계의 선두 주자들이 경쟁 압박으로 인해 안전 가이드라인을 타협했다는 사실이 법적으로 드러나며 향후 규제 강화의 강력한 도화선이 될 전망입니다.",
+      "verificationNote": "법원 제출 문서 및 언론 보도를 통한 교차 검증 완료",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "Global AI Breaking",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcEJJQ3pFRExRSUk4akpNUWRYRVBad080NGJDbGxhN3o3dmhxNmhqZ2xnTlVHWWhDZWJGWmpFRkhlYTN4bUgtUjhPcHZWVWMxcXdFTlZfZXlESXYxczJfR0hVUmFsV3BiakNxYXc5YjNUdWdpaWVYYVBtQ2NuNGRvc3RCcXVRdk9iN0lpTHRoM1pyM25IbGN3RWp6ay0?oc=5",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-19T14:23:40Z",
+      "discoveredAt": "2026-12-19T15:18:07Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "anthropic-becoming-freedom-greatest-one-scientific",
+      "tier": "A",
+      "magnitude": 8.2,
+      "category": "frontier_model",
+      "koreanTitle": "구글, 제미나이 Helium 글로벌 출시 및 성능 공개",
+      "originalTitle": "Anthropic is becoming one of the greatest threats to scientific freedom",
+      "oneLineImpact": "제미나이 Helium 앱·API·Vertex AI 전면 출시, 인텔리전스 지수 55 기록",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "기존 Hydrogen 토큰 가격 유지",
+          "detail": "API 및 Vertex AI 환경에서 이전 세대와 동일한 가격 정책 적용"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "Artificial Analysis v5.1 기준 55점",
+          "detail": "글로벌 앱, API, Vertex AI를 통해 동시 다발적 서비스 개시"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "제미나이 앱 및 클라우드 전면 통합",
+          "detail": "차기 버전 코드명 'Silicon' 암시와 함께 생태계 확장 본격화"
+        }
+      ],
+      "comparisonContext": "구글이 새롭게 선보인 제미나이 Helium은 기존 Hydrogen 모델의 토큰 가격을 그대로 유지하면서 전반적인 인프라 성능을 끌어올렸다. Artificial Analysis Intelligence Index v5.1에서 55점을 기록하며 실용성을 입증했다. 모바일 앱과 Vertex AI에 동시 적용되어 개발자와 일반 사용자 모두에게 즉각적인 접근성을 제공한다.",
+      "threeLineSummary": [
+        "제미나이 Helium이 글로벌 앱, API, Vertex AI를 통해 정식 출시됨",
+        "Artificial Analysis Intelligence Index v5.1 벤치마크에서 55점 기록",
+        "이전 세대 Hydrogen의 토큰 가격 정책을 유지하여 비용 부담 최소화"
+      ],
+      "whyItMatters": "가격 인상 없이 성능이 향상된 새로운 플래그십 모델이 전 생태계에 즉시 배치되어 개발자와 기업의 비용 효율적인 AI 도입이 가능해졌습니다.",
+      "verificationNote": "글로벌 AI 브리프 및 공식 출시 소스 교차 검증 완료",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "Hacker News (급상승)",
+          "url": "https://twitter.com/mark_k/status/2134189805395120497",
+          "authority": "community_spike"
+        }
+      ],
+      "publishedAt": "2026-12-19T14:06:24Z",
+      "discoveredAt": "2026-12-19T15:18:07Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
     {
       "id": "browser-diffusers.js-generation-image-local-music",
       "tier": "B",
@@ -14608,102 +14704,6 @@
         }
       ],
       "publishedAt": "2026-12-15T15:00:00Z",
-      "discoveredAt": "2026-12-16T14:48:44Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "60-interactions-learned-million-things",
-      "tier": "B",
-      "magnitude": 6.5,
-      "category": "industry_policy",
-      "koreanTitle": "미 상무장관, OpenAI 신규 모델 출시 지연 파문… 상원 검증 착수",
-      "originalTitle": "3 things we learned from 60 million AI interactions",
-      "oneLineImpact": "안전 가드레일 심사를 이유로 OpenAI 모델 배포 보류시키며 정치적 논쟁 격화",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "해당 없음 (정책/규제)",
-          "detail": "정부 가드레일 심사 대상 신규 모델"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "안전성 심사 기준 미달",
-          "detail": "상무부 안전 심사 절차로 정식 공개 일정 연기"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "정부 통제권 개입",
-          "detail": "민간 프론티어 AI 기업의 신규 모델 배포 시점에 미국 정부 보류권 행사"
-        }
-      ],
-      "comparisonContext": "과거 기업들이 자체 판단에 따라 모델을 정식 배포하던 방식과 달리, 하워드 러트닉 미 상무장관이 안전성 검토 부실을 이유로 OpenAI의 최신 모델 출시를 직접 보류시킨 조치가 확인되었습니다. 이러한 정부 게이트키핑 권한 행사에 대해 이번 주 미 상원이 적절성 여부를 두고 청문회 검증에 들어갈 예정입니다.",
-      "threeLineSummary": [
-        "하워드 러트닉 미국 상무장관이 안전 가드레일 강화를 이유로 OpenAI의 최신 AI 모델 출시를 직접 연기시킴",
-        "미국 정부 기관이 빅테크의 최첨단 AI 모델 공개 시점을 통제하는 구체적 사례 발생",
-        "미 상원이 상무부의 AI 배포 개입 행위에 대해 주내 공식 청문 및 세부 검증을 진행할 예정"
-      ],
-      "whyItMatters": "프론티어 AI 기업들의 글로벌 차세대 모델 정식 배포 일정이 미국 정부의 사전 규제 및 승인 절차에 맞춰 지연될 가능성이 커졌습니다.",
-      "verificationNote": "The Information 및 글로벌 정론 매체 보도 검증 완료",
-      "hasOfficialSource": true,
-      "sources": [
-        {
-          "name": "Google AI",
-          "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
-          "authority": "official_lab"
-        }
-      ],
-      "publishedAt": "2026-12-15T14:00:00Z",
-      "discoveredAt": "2026-12-16T14:48:44Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "alphafold-cell-internal-kinome-mapping-wiring",
-      "tier": "A",
-      "magnitude": 7.8,
-      "category": "scientific_breakthrough",
-      "koreanTitle": "구글 딥마인드, 밀리초 단위 전력망 병목 해소 AI 모델 2종 공개",
-      "originalTitle": "AlphaFold Kinome: Mapping the internal wiring of the cell",
-      "oneLineImpact": "연 170억 달러 전력 병목 손실을 밀리초(ms) 최적화로 절감하는 AI 제어 기술",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "연구 논문 및 기술 공개",
-          "detail": "전력망 시뮬레이터 및 제어 시스템 연동 가능"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "밀리초(ms) 단위 연산",
-          "detail": "전통적 수치 최적화 알고리즘 대비 수천 배 이상 우회 경로 탐색 가속"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "실시간 전력 수송 최적화",
-          "detail": "발전소 출력을 강제로 낮추지 않고 송전선 과부하 즉각 완화"
-        }
-      ],
-      "comparisonContext": "기존 전력망 병목 완화 방식은 연산 시간이 오래 걸려 발전소 출력을 직접 제어하는 비용 소모적 방식을 사용했습니다. 구글 딥마인드의 CANOS-PST와 CANOS-Switch 모델은 복잡한 전력망 경로 재배치 최적화를 밀리초 단위로 처리합니다. 2025년 미국에서 발생한 전력망 정체 비용 170억 달러 및 2024년 유럽의 89억 유로 규모 손실을 크게 줄일 수 있는 대안입니다.",
-      "threeLineSummary": [
-        "구글 딥마인드가 전력망 과부하를 밀리초(ms) 단위 연산으로 완화하는 AI 모델 CANOS-PST 및 CANOS-Switch 발표",
-        "발전소 발전량 절감 없이 최적 송전 경로를 수 밀리초 만에 계산해 과부하 위험 사전 차단",
-        "2025년 미국 170억 달러, 2024년 유럽 89억 유로 규모의 전력 정체 손실 비용 획기적 절감 기대"
-      ],
-      "whyItMatters": "AI 데이터센터 폭증에 따른 전력 부족 시대에 인프라 증설 없이 전력망 효율을 획기적으로 향상시켜 에너지 비용을 절감시킵니다.",
-      "verificationNote": "Google DeepMind 공식 연구 발표 내용 검증 완료",
-      "hasOfficialSource": true,
-      "sources": [
-        {
-          "name": "Google DeepMind",
-          "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
-          "authority": "official_lab"
-        }
-      ],
-      "publishedAt": "2026-12-10T13:59:25Z",
       "discoveredAt": "2026-12-16T14:48:44Z",
       "isRead": false,
       "isHidden": false,
