@@ -1,10 +1,106 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T17:48:05Z",
+  "updatedAt": "2026-12-19T18:18:00Z",
   "sourceCount": 19,
   "model": "gemini-flash-lite-latest",
   "warning": null,
   "events": [
+    {
+      "id": "advancing-arm-hardware-standard",
+      "tier": "A",
+      "magnitude": 8.2,
+      "category": "hardware_robotics",
+      "koreanTitle": "앤트로픽, Arm과 손잡고 AI 에이전트 하드웨어 표준(MHS) 공개",
+      "originalTitle": "Advancing the Model Hardware Standard with Arm",
+      "oneLineImpact": "센서부터 공장 로봇까지 단일 인터페이스로 제어 가능한 MHS 연구 프리뷰 도입",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "연구 프리뷰 단계 무료/파트너 통합",
+          "detail": "Infineon 및 NXP 등 반도체 제조사 칩 연동 지원"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "저전력/저메모리 칩 내장 구동 가능",
+          "detail": "별도 중계 컴퓨터 없이 온도 센서 등 소형 기기 단독 연동"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "물리적 기기 통합 제어 에이전트",
+          "detail": "다양한 제조사의 로봇과 카메라를 하나의 인터페이스로 동시 조율"
+        }
+      ],
+      "comparisonContext": "기존에는 AI가 물리 장비를 제어하려면 복잡한 커스텀 소프트웨어와 중계 서버가 필요했으나, 이번 Arm과의 협력을 통해 표준화된 인터페이스(MHS)를 제공하여 제조, 로보틱스, 생명과학 분야의 기기 접근성이 대폭 향상되었습니다. 단, 현재는 연구 프리뷰 단계로 엄격한 안전 제한 설정이 필수적입니다.",
+      "threeLineSummary": [
+        "앤트로픽과 HHMI Janelia 연구소가 Arm과 공동 개발한 Model Hardware Standard(MHS) 공개",
+        "Infineon, NXP, Universal Robots 등 하드웨어 파트너와 함께 공장 로봇 및 센서 연동 테스트 진행",
+        "메모리와 전력이 제한된 칩 내부에서도 직접 실행되어 별도 중계 장비 없이 에이전트 구동 가능"
+      ],
+      "whyItMatters": "소프트웨어에 갇혀 있던 AI 에이전트가 공장, 연구실, 우주항공 등 물리적인 하드웨어 기기를 직접 안전하게 조작할 수 있는 실질적인 표준이 마련되었습니다.",
+      "verificationNote": "Anthropic 공식 발표(Official: True, UniqueSources: 1)로 높은 신뢰도를 가집니다.",
+      "hasOfficialSource": true,
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+          "authority": "official_lab"
+        }
+      ],
+      "publishedAt": "2026-12-16T00:00:00Z",
+      "discoveredAt": "2026-12-19T18:17:59Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "according-data-really-scientists-use",
+      "tier": "B",
+      "magnitude": 7.0,
+      "category": "frontier_model",
+      "koreanTitle": "구글 AI의 과학 연구 활용 데이터 공개",
+      "originalTitle": "How scientists really use AI, according to new data",
+      "oneLineImpact": "구글 AI와 Gemini 모델이 양자 컴퓨팅 및 연구 개발에 쓰이는 실제 동향 조명",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "기존 Google Cloud 및 Gemini 생태계 연동",
+          "detail": "연구원 전용 툴킷 제공"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "과학적 발견 가속화 지원",
+          "detail": "Google DeepMind 및 Research 블로그 기반 데이터"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "학술 및 과학 연구 현장 실전 적용",
+          "detail": "Gemini와 NotebookLM 등 연구원 필수 툴 활용도 증가"
+        }
+      ],
+      "comparisonContext": "단순 챗봇을 넘어 과학자들이 실제 연구 논문 분석, 실험 데이터 처리, 양자 컴퓨팅 연구에 Google AI를 어떻게 활용하고 있는지 구체적인 활용 패턴을 제시합니다.",
+      "threeLineSummary": [
+        "구글 DeepMind 및 Research가 과학 연구원들의 AI 활용 백데이터 공개",
+        "Gemini 및 NotebookLM 등의 툴이 실제 학술 현장과 실험실에서 혁신을 가속화",
+        "양자 컴퓨팅과 헬스케어 부문에서 AI의 실질적 기여도 조명"
+      ],
+      "whyItMatters": "과학계에서 AI가 단순 보조를 넘어 실질적인 연구 파트너로 자리 잡는 현황을 파악할 수 있습니다.",
+      "verificationNote": "Google AI 공식 블로그 발표로 확인되었습니다.",
+      "hasOfficialSource": true,
+      "sources": [
+        {
+          "name": "Google AI",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+          "authority": "official_lab"
+        }
+      ],
+      "publishedAt": "2026-12-15T15:00:00Z",
+      "discoveredAt": "2026-12-19T18:17:59Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
     {
       "id": "검증은-모델-불과-안전성-앤트로픽-연구원들",
       "tier": "A",
@@ -14619,102 +14715,6 @@
       ],
       "publishedAt": "2026-12-16T16:26:23Z",
       "discoveredAt": "2026-12-16T17:48:40Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "brex-daybreak-reviews-security-speed-testing",
-      "tier": "A",
-      "magnitude": 8.2,
-      "category": "industry_policy",
-      "koreanTitle": "구글, FTC 10억 달러 과징금 합의… 학교용 검색서 AI 기능 제외 허용",
-      "originalTitle": "How Brex is testing Daybreak to speed up security reviews",
-      "oneLineImpact": "COPPA 위반 소송 합의로 K-12 학교 및 부모가 구글 검색의 AI 기능을 끌 수 있게 됨",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "10억 달러 (약 1조 3,800억 원)",
-          "detail": "역대 COPPA(아동 온라인 사생활 보호법) 위반 과징금 중 최대 규모"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "AI Overviews, Lens 등 제거",
-          "detail": "기존 웹, 이미지, 비디오, 뉴스, 책 탭만 포함된 검색 모드 제공"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "학교 및 부모의 AI 통제권 강화",
-          "detail": "당초 AI와 검색의 분리가 불가능하다던 입장을 철회하고 선택권 부여"
-        }
-      ],
-      "comparisonContext": "틱톡이 과거 FTC와 체결했던 4억 달러 규모의 합의금을 훌쩍 뛰어넘는 역대 최대 아동 프라이버시 관련 제재다. 구글은 당초 학교들이 AI 기능을 거부할 경우 검색 서비스 자체를 차단하려 했으나, 교육계와 학부모, 정치권의 거센 반발과 미 연방거래위원회(FTC)의 압박에 백기(投旗)를 들었다. 향후 수개월 내에 학교 관리자와 부모들은 아동의 데이터 수집과 무관하게 AI 없는 구글 검색 버전을 선택할 수 있게 된다.",
-      "threeLineSummary": [
-        "구글, 13세 미만 아동 동의 없이 Gemini 통합 검색 제공해 COPPA 위반",
-        "미 FTC와 10억 달러 규모 과징금 합의… 역대 아동 프라이버시 제재 중 최대",
-        "K-12 학교 관리자와 학부모가 AI Overviews 등이 제외된 구글 검색 모드 선택 가능"
-      ],
-      "whyItMatters": "그동안 전면 강제되던 빅테크의 교실 내 AI 도입에 교육계와 학부모가 통제권을 되찾은 상징적 사건이다. 향후 기업들의 아동 데이터 수집 및 AI 기능 탑재 방식에 큰 제약이 생길 것이다.",
-      "verificationNote": "TechCrunch 및 Hacker News 228포인트 복수 출처로 교차 검증됨",
-      "hasOfficialSource": true,
-      "sources": [
-        {
-          "name": "OpenAI",
-          "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
-          "authority": "official_lab"
-        }
-      ],
-      "publishedAt": "2026-12-16T00:00:00Z",
-      "discoveredAt": "2026-12-16T17:48:37Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "amazon-buckets-copy-face-hugging-petabyte-scale",
-      "tier": "B",
-      "magnitude": 7.2,
-      "category": "frontier_model",
-      "koreanTitle": "올스테이트(Allstate), 수주간 지속된 AI 기반 사이버 공격 방어 공식 발표",
-      "originalTitle": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
-      "oneLineImpact": "미국 대형 금융사가 AI 자동화 공격에 대응해 운영체제 롤링 아웃과 백업 플랜 가동",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "연체료 면제 및 만료 정책 복구 보장",
-          "detail": "운영 중단으로 피해를 입은 고객 대상 재정적 손실 전액 구제"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "AI 기반 자동화 해킹 툴 연쇄 방어",
-          "detail": "시스템 침투 및 마비 목적의 지능형 공격에 맞서 보안 인프라 강화"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "금융사의 AI 보안 침해 공식 인정",
-          "detail": "은폐 대신 투명한 공개를 통해 AI 규제 필요성 적극 제기"
-        }
-      ],
-      "comparisonContext": "미국의 대형 금융·보험사인 올스테이트(Allstate)가 최근 몇 주 동안 시스템 침투를 시도하는 AI 기반 도구들로부터 지속적인 공격을 받았다고 이례적으로 공식 발표했다. 회사는 고객 서비스 유지를 위해 운영체제 롤링 아웃과 비상 백업 플랜을 가동했으며, 이 과정에서 발생한 고객의 경제적 불이익을 전액 보상하겠다고 밝혔다. AI가 공격 무기로 악용되는 현실을 기업이 숨기지 않고 전면에 내세워 규제를 촉구했다는 점에서 주목받고 있다.",
-      "threeLineSummary": [
-        "올스테이트 CEO, 지난 수주간 AI 기반 사이버 공격에 지속 직면했다고 공식 성명",
-        "고객 서비스 방어 위해 운영체제 일시적 롤링 아웃 및 긴급 백업 플랜 가동",
-        "피해 고객 연체료 면제 및 만료 정책 복구 진행… AI 사이버 규제 필요성 주장"
-      ],
-      "whyItMatters": "AI 공격 도구가 고도화되면서 금융 등 핵심 인프라 기업들이 실질적 위협에 노출되어 있음을 보여주는 대표적 사례로, 향후 보안 업계와 규제 기관의 대응에 큰 영향을 미칠 전망이다.",
-      "verificationNote": "Hacker News 131포인트 및 올스테이트 공식 서비스 업데이트 공지 기반",
-      "hasOfficialSource": true,
-      "sources": [
-        {
-          "name": "Hugging Face",
-          "url": "https://huggingface.co/blog/hf-s3ream",
-          "authority": "official_lab"
-        }
-      ],
-      "publishedAt": "2026-12-11T00:00:00Z",
-      "discoveredAt": "2026-12-16T17:48:37Z",
       "isRead": false,
       "isHidden": false,
       "isSimulated": false,
