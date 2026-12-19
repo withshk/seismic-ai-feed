@@ -1,10 +1,111 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T18:49:59Z",
+  "updatedAt": "2026-12-19T19:18:06Z",
   "sourceCount": 18,
   "model": "gemini-flash-lite-latest",
   "warning": null,
   "events": [
+    {
+      "id": "공개-공익-공익법인-보고서-영향-오픈ai",
+      "tier": "B",
+      "magnitude": 6.8,
+      "category": "dev_open_source",
+      "koreanTitle": "Mojo v1.3.0 정식 배포, 컴파일 속도 최대 7.34배 향상",
+      "originalTitle": "오픈AI, 공익법인 전환 후 첫 공익 영향 보고서 공개",
+      "oneLineImpact": "Enum·Union 문법 추가 및대규모 모델 컴파일 시간 대폭 단축",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "오픈 무료 업데이트",
+          "detail": "Mojo 표준 개발 환경 제공"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "128 vCPU 환경 컴파일 속도 1.75~7.34배 향상",
+          "detail": "Kimi K2.5 컴파일 시간 461.2초에서 62.8초로 단축"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "enum/union 선언 및 match 패턴 매칭 도입",
+          "detail": "다중 except 오류 처리 및 guard 문 조기 종료 지원"
+        }
+      ],
+      "comparisonContext": "이번 Mojo v1.3.0 업데이트는 고정된 케이스 집합을 다루는 enum과 union 문법을 전면 도입해 타입 안전성을 높였습니다. 특히 128 vCPU 환경에서 대형 모델 컴파일 속도가 최대 7배 이상 빨라져 개발 생산성이 크게 개선되었습니다.",
+      "threeLineSummary": [
+        "enum과 union 선언 문법 추가로 케이스 기반 타입 정의 용이",
+        "128 vCPU 환경에서 MAX 모델 6종 컴파일 속도 1.75~7.34배 향상",
+        "guard 문과 다중 except 오류 처리를 통한 제어 흐름 최적화"
+      ],
+      "whyItMatters": "AI 및 시스템 개발 언어로서 Mojo의 컴파일 성능과 문법 편의성이 한층 더 강화되어 개발자 생태계 확장에 기여합니다.",
+      "verificationNote": "GeekNews 및 Mojo 공식 블로그 기준, 교차 검증 완료",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218633",
+          "authority": "major_tech_press"
+        },
+        {
+          "name": "국내 AI 속보",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE15S1V2cGNXRERHWWJOb2hzNHBYZzJhSWNubVR6NllfN3JzZk9FMnNWMzMwaHhXa0RydlpXYWM3NWRhdTE1dmpYUTRvd0ZyQzRPVV9LV0lVYmZRY2tNdTVyWWhSNE1QNFdGS0E?oc=5",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-19T10:40:23Z",
+      "discoveredAt": "2026-12-19T19:18:06Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "anthropic-panic",
+      "tier": "B",
+      "magnitude": 6.8,
+      "category": "dev_open_source",
+      "koreanTitle": "앤트로픽, Claude 데이터 학습 논란 및 가드레일 반발",
+      "originalTitle": "Why Anthropic is in panic now",
+      "oneLineImpact": "유저 데이터 학습 및 안전 조치 강화로 촉발된 개발자 진영의 거센 반발",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "기존 구독 요금제 유지",
+          "detail": "가격 변동 없이 보안 및 안전 가드레일 정책만 강화"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "수학·연구 조율 과정 간섭 불만",
+          "detail": "리만 가설 등 고난도 연구 중 Claude의 과도한 제어로 작업 중단 사례 보고"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "미공개 연구 데이터 유출 논란",
+          "detail": "학습 데이터 활용 방식을 둘러싼 개발자들의 불신 증대"
+        }
+      ],
+      "comparisonContext": "앤트로픽이 Claude의 안전 가드레일과 학습 데이터 정책을 강화하면서 개발자들과의 마찰이 커지고 있습니다. 특히 수학적 난제 증명 과정에서 모델이 지나치게 개입하거나 작업을 중단시키는 사례가 보고되었으며, 유저의 미공개 연구 결과가 학습 데이터에 포함되어 재현되었다는 논란까지 겹쳤습니다. 오픈웨이트 모델로 이탈하려는 개발자들이 늘어나는 원인이 되고 있습니다.",
+      "threeLineSummary": [
+        "Claude의 강화된 안전 가드레일과 데이터 학습 정책으로 개발자 진영 반발 확산",
+        "리만 가설 등 첨단 수학 연구 과정에서 모델의 과도한 개입으로 작업 지연 발생",
+        "오픈웨이트 모델로 개발 환경을 옮기는 유저들이 증가하는 도화선으로 작용"
+      ],
+      "whyItMatters": "AI 랩들의 폐쇄적 데이터 정책과 과도한 가드레일이 실무 연구자들에게 어떤 제약을 주는지 보여주는 대표적 사례입니다.",
+      "verificationNote": "해커뉴스 및 글로벌 IT 미디어를 통해 복수 보도됨",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "Hacker News (급상승)",
+          "url": "https://twitter.com/AryehDubois/status/2134304218479788331",
+          "authority": "community_spike"
+        }
+      ],
+      "publishedAt": "2026-12-19T16:39:31Z",
+      "discoveredAt": "2026-12-19T19:18:03Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
     {
       "id": "anthropic은-openai와-경쟁에서-안전보다-우선했다-이기는",
       "tier": "A",
@@ -14619,102 +14720,6 @@
       ],
       "publishedAt": "2026-12-16T16:22:03Z",
       "discoveredAt": "2026-12-16T18:48:15Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "11조원-apple-micron과-메모리-미국산-약정",
-      "tier": "B",
-      "magnitude": 6.5,
-      "category": "hardware_robotics",
-      "koreanTitle": "Micron과 Apple, 미국산 메모리 협력 확대에 약 11조원 약정",
-      "originalTitle": "Micron과 Apple, 미국산 메모리 협력 확대에 약 11조원 약정",
-      "oneLineImpact": "약 85억 달러 자금 약정, 2028년부터 미국산 LPDDR5X 생산",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "총 85억 달러 이상 직접 자금 약정",
-          "detail": "Micron 버지니아 매너서스 공장 증설에 10억 달러 추가 투자"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "1α 공정 적용 LPDDR5X 메모리 공동 개발",
-          "detail": "Apple 자체 설계 5G 셀룰러 모뎀 탑재 목적"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "미국 내 반도체 공급망 구축 본격화",
-          "detail": "베어 웨이퍼부터 첨단 패키징까지 미국 내 제조 프로그램(AMP) 참여"
-        }
-      ],
-      "comparisonContext": "기존 해외 의존도가 높았던 모바일 메모리 공급망을 미국 내로 전환하기 위한 대규모 투자 계약입니다. Micron은 버지니아 공장에서 1α 공정을 활용해 2028년부터 미국 최초로 최첨단 LPDDR5X 생산을 시작하며 2030년 이후까지 공급을 이어갈 예정입니다.",
-      "threeLineSummary": [
-        "Micron과 Apple이 약 85억 달러 규모의 자금을 직접 약정하고 자체 5G 모뎀용 메모리를 공동 개발합니다.",
-        "Micron은 버지니아주 매너서스 공장에 10억 달러를 추가 투자해 생산 능력을 대폭 확대합니다.",
-        "2028년부터 미국 최초로 1α 공정 기반의 LPDDR5X 메모리를 생산하여 미국 내 반도체 공급망을 구축합니다."
-      ],
-      "whyItMatters": "글로벌 IT 하드웨어 생태계에서 첨단 메모리 반도체의 미국 내 자체 공급망 구축이 가속화되며 향후 디바이스 가격 및 부품 수급에 영향을 미칠 것입니다.",
-      "verificationNote": "Apple 공식 발표 및 GeekNews 인용, 교차 검증 완료",
-      "hasOfficialSource": false,
-      "sources": [
-        {
-          "name": "GeekNews",
-          "url": "https://news.hada.io/topic?id=39127&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "authority": "community_spike"
-        }
-      ],
-      "publishedAt": "2026-12-16T17:44:54Z",
-      "discoveredAt": "2026-12-16T18:18:24Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "10억-ftc와-google-검색-권한-달러에",
-      "tier": "B",
-      "magnitude": 6.8,
-      "category": "industry_policy",
-      "koreanTitle": "Google, FTC와 10억 달러 합의… 학교·부모에게 AI 검색 제어권 부여",
-      "originalTitle": "Google, FTC와 10억 달러에 합의하고 학교에 검색 AI 모드 해제 권한 부여",
-      "oneLineImpact": "COPPA 위반 역대 최대 10억 달러 합의, K-12 학교 AI 검색 해제 허용",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "FTC 합의금 10억 달러 지급",
-          "detail": "아동 온라인 개인정보 보호법 위반에 따른 역대 최대 규모"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "AI 모드 없는 검색 버전 제공",
-          "detail": "AI 개요, AI 모드, Google Lens를 제외한 검색 모드 지원"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "학교 관리자 및 부모의 Gemini 비활성화 권한 강화",
-          "detail": "Family Link 앱 및 K-12 학교 계정에서 AI 검색 기능 선택적 차단 가능"
-        }
-      ],
-      "comparisonContext": "기존에는 학생 계정에서 챗봇을 꺼도 검색 엔진에 내장된 AI 기능은 강제로 유지되어 학부모와 교육계의 반발을 샀습니다. 이번 FTC 합의를 통해 Google은 전 세계 유치원부터 고등학교까지 학교 관리자와 부모가 AI 검색 기능과 Gemini를 완전히 끌 수 있는 제어권을 공식 제공하게 되었습니다.",
-      "threeLineSummary": [
-        "Google이 13세 미만 아동 개인정보 보호법 위반 혐의로 FTC와 10억 달러 규모의 합의를 체결했습니다.",
-        "전 세계 K-12 학교 관리자와 학부모는 Family Link 등을 통해 AI 검색 기능과 Gemini를 비활성화할 수 있습니다.",
-        "기존에 강제되던 검색 엔진 내 AI 개요 및 모드를 학교 환경에서 선택적으로 끌 수 있게 되었습니다."
-      ],
-      "whyItMatters": "교육 현장과 가정에서 학생들의 AI 노출을 통제할 수 있는 실질적인 권한이 생기며, 빅테크 기업의 아동 데이터 수집 및 AI 기본 탑재 관점에 제동이 걸렸습니다.",
-      "verificationNote": "Reuters 보도 및 GeekNews 인용, 교차 검증 완료",
-      "hasOfficialSource": false,
-      "sources": [
-        {
-          "name": "GeekNews",
-          "url": "https://news.hada.io/topic?id=39126&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "authority": "community_spike"
-        }
-      ],
-      "publishedAt": "2026-12-16T17:41:54Z",
-      "discoveredAt": "2026-12-16T18:18:24Z",
       "isRead": false,
       "isHidden": false,
       "isSimulated": false,
