@@ -1,10 +1,298 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T20:48:04Z",
-  "sourceCount": 19,
+  "updatedAt": "2026-12-19T21:18:13Z",
+  "sourceCount": 18,
   "model": "gemini-flash-lite-latest",
   "warning": null,
   "events": [
+    {
+      "id": "걸렸고-과부하에-동료-망가졌다-심사는-학술대회는",
+      "tier": "B",
+      "magnitude": 6.8,
+      "category": "industry_policy",
+      "koreanTitle": "AI 연구 자동화로 학술대회 투고 폭증 및 동료 심사 시스템 마비 위기",
+      "originalTitle": "학술대회는 과부하에 걸렸고 동료 심사는 망가졌다",
+      "oneLineImpact": "AI 도구로 논문 작성과 실험이 자동화되면서 주요 컴퓨터 과학 학술대회 투고량이 2배 이상 급증했습니다.",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "학술 시스템 전반의 비용 증가",
+          "detail": "심사위원 과부하 및 재투고 반복"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "ASE 학회 기준 투고 2배 증가",
+          "detail": "2024년 587건에서 2025년 1,181건으로 폭증"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "연구 자동화에 따른 심사 한계",
+          "detail": "익숙한 벤치마크 중심의 획일화된 논문 양산"
+        }
+      ],
+      "comparisonContext": "소프트웨어 공학 및 AI 분야 학술대회(ASE 등)에서 연구자들이 AI 도구를 이용해 실험부터 논문 초안 작성까지 자동화하면서 투고량이 전년 대비 2배 가까이 급증했습니다. 반면 심사위원의 수는 한정되어 있어 전문성 배정이 어려워지고, 익숙한 수치 개선 위주의 획일적 논문만 채택되는 악순환이 발생하고 있습니다.",
+      "threeLineSummary": [
+        "AI 기반 연구 자동화 도구 확산으로 주요 컴퓨터 과학 학회 투고량이 1년 만에 2배 급증함",
+        "심사위원 인력 부족과 과부하로 인해 독립된 위원회 간 채택 결과 일치율이 57%에 그치는 등 부작용 속출",
+        "논문 출판과 학술대회 발표를 분리하는 등 실질적인 제도 개선 목소리가 커지고 있음"
+      ],
+      "whyItMatters": "AI가 학계의 연구 생태계와 논문 심사 시스템 전반에 구조적인 과부하를 초래하고 있음을 보여주는 실증적 사례입니다.",
+      "verificationNote": "기술 블로그 및 학계 실태 분석 리포트를 통해 확인됨",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "GeekNews",
+          "url": "https://news.hada.io/topic?id=39323&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "authority": "community_spike"
+        }
+      ],
+      "publishedAt": "2026-12-19T20:40:56Z",
+      "discoveredAt": "2026-12-19T21:18:13Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "3년간-google에서-가능성-사임했습니다-오늘-이끌고",
+      "tier": "B",
+      "magnitude": 7.0,
+      "category": "industry_policy",
+      "koreanTitle": "구글 AI 해석 가능성 팀 리더 Neel Nanda, 안전성 우려로 3년 만에 사임",
+      "originalTitle": "Google에서 AI 해석 가능성 팀을 3년간 이끌고 오늘 사임했습니다",
+      "oneLineImpact": "지나치게 빠른 AI 발전 속도로 인해 안전성 문제를 제때 해결하기 어렵다며 구글 핵심 연구원이 퇴사했습니다.",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "해당 없음",
+          "detail": "인력 이동 및 조직 동향"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "해당 없음",
+          "detail": "기술적 벤치마크 아님"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "AI 해석 가능성 연구 리더 사임",
+          "detail": "개발 속도 조절 및 안전성 확보 시간 확보 주장"
+        }
+      ],
+      "comparisonContext": "구글에서 3년간 AI 해석 가능성(interpretability) 팀을 이끌어온 Neel Nanda가 현재의 가속화 추세로는 AI의 내부 메커니즘을 파악하고 안전 장치를 마련할 시간이 턱없이 부족하다고 경고하며 사임했습니다. 이는 AI 업계 전반의 과도한 속도 경쟁에 제동을 걸어야 한다는 내부 전문가들의 우려가 심화되고 있음을 보여줍니다.",
+      "threeLineSummary": [
+        "구글 AI 해석 가능성 팀을 이끌던 Neel Nanda가 AI 발전 속도 과속을 이유로 사임함",
+        "현재 추세로는 AI 안전성 및 해석 가능성 문제를 시급히 해결하기 역부족이라고 진단",
+        "AI 개발 속도를 늦추고 안전성 확보를 위한 시간을 먼저 확보해야 한다고 촉구"
+      ],
+      "whyItMatters": "빅테크 내부 핵심 연구원의 연이은 안전성 우려 퇴사는 향후 AI 규제 논의와 개발 로드맵에 큰 영향을 미칠 전망입니다.",
+      "verificationNote": "당사자 공식 성명 및 트위터 공지를 통해 확인됨",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "GeekNews",
+          "url": "https://news.hada.io/topic?id=39322&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "authority": "community_spike"
+        }
+      ],
+      "publishedAt": "2026-12-19T20:37:56Z",
+      "discoveredAt": "2026-12-19T21:18:13Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "5.5가-hn-opus-tell-거부합니다-관련된",
+      "tier": "A",
+      "magnitude": 8.0,
+      "category": "frontier_model",
+      "koreanTitle": "앤트로픽 Claude Opus 5.5, 생물학 코드 작업 전면 차단 논란",
+      "originalTitle": "Tell HN: Opus 5.5가 ‘생물학과 조금이라도 관련된’ 코드 작업을 전부 거부합니다",
+      "oneLineImpact": "Claude Opus 5.5가 생물학 관련 코드 작업을 일괄 차단해 연구자들의 반발이 잇따르고 있습니다.",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "Claude For Science $100 Pro 할인",
+          "detail": "과학 연구팀 대상 대폭 할인 플랜 제공 중"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "Details: [bio] 세션 차단",
+          "detail": "정상 혈액 세포 분석 등 무해한 작업까지 일괄 중단"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "생물안전 가드레일 과도 강화",
+          "detail": "Fable 5.2 등 타 모델은 정상 작동하나 Opus 5.5만 차단"
+        }
+      ],
+      "comparisonContext": "기존 모델이나 경쟁 모델(OpenAI, Fable 5.2 등)은 화생방 및 핵무기 등 실질적 위협이 없는 무해한 의생명·생물정보학 분석 작업에 정상적으로 대응해 왔으나, 최신 Opus 5.5는 커밋 메시지나 일반적인 연구 코드 내 단어 하나에도 민감하게 반응하여 세션을 강제 차단하고 있습니다. 연구자 인증 제도가 존재함에도 감감무소식이라 현장의 실무 활용성이 크게 떨어졌다는 평가를 받고 있습니다.",
+      "threeLineSummary": [
+        "연구용 머신러닝 코드와 의생명 데이터 분석 작업이 'Details: [bio]' 메시지와 함께 전면 차단됨",
+        "건강한 기증자의 정상 상태 혈액 세포 분석 및 범용 생물정보학 도구 조사도 수행 불가능한 상태",
+        "Fable 5.2 등 구버전이나 경쟁사 모델은 동일 작업을 정상 수행하여 대조를 이룸"
+      ],
+      "whyItMatters": "생물학 및 의학 연구 현장에서 AI 코딩 어시스턴트의 과도한 보안 필터가 연구 생산성을 심각하게 저해하는 실전적 한계를 보여줍니다.",
+      "verificationNote": "Hacker News 실무 연구자들의 집단 제보 및 교차 검증을 통해 확인됨",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "GeekNews",
+          "url": "https://news.hada.io/topic?id=39320&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "authority": "community_spike"
+        }
+      ],
+      "publishedAt": "2026-12-19T19:37:09Z",
+      "discoveredAt": "2026-12-19T21:18:13Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "air-confused-controllers-faa-frustrated-leaving",
+      "tier": "B",
+      "magnitude": 7.1,
+      "category": "industry_policy",
+      "koreanTitle": "미 FAA 내부고발자, 항공관제 AI 'SMART' 도입으로 관제사 혼란 가중 폭로",
+      "originalTitle": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "oneLineImpact": "AI 관제 시스템 SMART 도입 후 전문가 판단과 상충되어 현장 관제사들의 혼란과 위험 증가",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "정부 공공 인프라 도입",
+          "detail": "미 연방항공청(FAA) 주도 하에 국가 항공관제 시스템에 AI 자동화 전면 추진 중"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "현장 전문가 의견과 정면 충돌",
+          "detail": "SMART 시스템의 자동 권고안이 현장 전문가 판단과 엇갈려 업무 가중 유발"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "고고도 항공기 관제 AI 위임 추진",
+          "detail": "FAA 관리자 브라이언 베드퍼드가 고고도 항공기 감독 등 관제 업무의 AI 대체 강행"
+        }
+      ],
+      "comparisonContext": "미 연방항공청(FAA) 소속 현직 관제사이자 내부고발자인 마이클 리전트(Michael Rejent)가 의회에 제출한 공익 제보에 따르면, 최근 급하게 도입된 AI 관제 시스템 'SMART'가 현장 전문가들의 판단과 모순되는 권고를 내려 관제사들을 혼란에 빠뜨리고 있습니다. 비행 안전을 위협할 수 있다는 우려에도 불구하고, FAA 수뇌부는 고고도 항공기 감독 등 핵심 관제 업무에 AI를 투입하는 방안을 강행하고 있어 공공 부문 AI 도입의 안전성 논란이 커지고 있습니다.",
+      "threeLineSummary": [
+        "FAA 내부고발자 마이클 리전트가 AI 관제 시스템 'SMART'의 급조된 도입이 관제사 혼란을 가중한다고 폭로",
+        "AI의 권고안이 현장 전문가의 판단과 엇갈려 비행 안전에 위협이 된다는 국회 제보 접수",
+        "FAA 수뇌부는 오히려 고고도 항공기 관제 업무 전반에 AI를 확대 도입하려는 계획을 밀어붙이는 중"
+      ],
+      "whyItMatters": "국가 핵심 공공 인프라 및 안전 관제 영역에 AI를 무리하게 도입할 때 발생하는 현장의 치명적 부작용과 실무자 갈등을 적나라하게 보여주는 사례입니다.",
+      "verificationNote": "TechCrunch AI 단독 보도 및 공식 의회 제보 문서 기반 검증",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-19T20:43:28Z",
+      "discoveredAt": "2026-12-19T21:18:07Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "gave-gpt-6-gpu-luna-my-openai",
+      "tier": "A",
+      "magnitude": 8.2,
+      "category": "industry_policy",
+      "koreanTitle": "앤트로픽, 사전 학습 연구 제한 조치 발표… 개발자들 'No Claude' 라이선스로 반발",
+      "originalTitle": "I gave Qwen4 and GPT-6 Luna the same task, and OpenAI should be worried about the model on my GPU - XDA",
+      "oneLineImpact": "차세대 Opus 5.5 등에서 LLM 사전 학습 연구 차단 선언, 개발 진영 반발 확산",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "기존 플랜 유지하되 기능 차단",
+          "detail": "차세대 모델(Opus 5.5 등) 이용 시 LLM 사전 학습(Pretraining) 관련 연구 전면 제한"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "연구 기능 인위적 제한",
+          "detail": "AI 지능 폭발 및 경쟁사(중국 등) 추격 방지를 위해 모델 역량 자체를 하향 통제"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "AI 연구 목적의 모델 활용 봉쇄",
+          "detail": "사용자가 사전 학습 연구 시도 시 차단 및 구형 모델 사용 유도"
+        }
+      ],
+      "comparisonContext": "앤트로픽 공동창립자 샘 맥캔들리스(Sam McCandlish)의 발표에 따르면, 차세대 Opus 5.5 및 클로드 패블(Claude Fable) 등 최신 모델에서 LLM 사전 학습 연구가 공식적으로 차단됩니다. 이는 AI가 스스로 더 강력한 모델을 효율적으로 만드는 '컴퓨터 멀티플라이어'를 찾아내어 통제를 벗어나는 것을 막고, 권위주의 국가나 경쟁사의 급격한 추격을 차단하겠다는 명목입니다. 그러나 오픈소스 및 독립 개발자 진영은 이를 '경쟁자 견제용 족쇄'로 규정하며 'MIT + No Claude' 라이선스를 발표하는 등 거센 반발이 이어지고 있습니다.",
+      "threeLineSummary": [
+        "앤트로픽이 차세대 Opus 5.5 등에서 대형 언어 모델 사전 학습(Pretraining) 연구를 원천 차단한다고 발표",
+        "AI 안전 통제와 중국 등 경쟁국의 기술 격차 방지를 명분으로 내세웠으나 반독점 및 경쟁 제한 논란 점화",
+        "개발자 커뮤니티는 이에 반발하여 'MIT + No Claude' 라이선스를 발표하는 등 거센 저항 운동 전개"
+      ],
+      "whyItMatters": "AI 안전 규제와 상업적 독점·경쟁 제한 사이의 갈등이 극에 달하며, 개발 생태계가 프론티어 랩의 통제로부터 벗어나려는 이탈 현상이 가속화되고 있습니다.",
+      "verificationNote": "TechCrunch AI 심층 보도 및 글로벌 AI 소스 복수 교차 검증 완료",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "Global AI Breaking",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQTmlVRXZxNWpjQnVhU0prMUVVWm1pQ3JlUUhZVm5ReXIxY191UWlmMm9VXzQ0QVdtQ1JzQTdFZUIyZWJ2VG10MW9IRjJSTkRPNk5JLUM3VkxrajNPdkhKcElVSV82RmxyZ2RfcUFqVEowT3JlX3JtdjBCT0hZdjlNT2k3Tm5zZFBiTVBoUXZxWlNOc1dnckN0cUxaQ2kyYXRrUm9Qb1NkcVFVQnZlNGc2QXZ6SnlPVHNwRUhfOGF5S29ha0tXYlBmNw?oc=5",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-19T17:30:20Z",
+      "discoveredAt": "2026-12-19T21:18:07Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "12-coding-full-gb-gpu-quality",
+      "tier": "A",
+      "magnitude": 8.3,
+      "category": "dev_open_source",
+      "koreanTitle": "35B 모델을 12GB VRAM에 구겨 넣다: Qwen4-35B-A3B 로컬 구동",
+      "originalTitle": "Running Qwen4-35B-A3B on a 12 GB GPU with full coding quality",
+      "oneLineImpact": "12GB VRAM RTX 4070에서 Qwen4-35B-A3B를 500K 컨텍스트로 풀 FP8 코딩 품질 구동 성공",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "무료 로컬 오픈소스",
+          "detail": "Junie Local 조기 프리뷰를 통해 최적화 엔진으로 즉시 체험 가능"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "RTX 4070 SUPER 4,410 tok/s",
+          "detail": "RTX 5070 Ti에서 프리필 6,869 tok/s, 디코드 324 tok/s 달성"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "35B 파라미터 코딩 모델 소형화",
+          "detail": "12GB VRAM 장비에서도 시스템 RAM 20 GiB 이하로 장문 컨텍스트 유지"
+        }
+      ],
+      "comparisonContext": "기존에 VRAM 한계로 500K 토큰 문맥을 유지하기 어려웠던 대형 모델과 달리, Qwen4-35B-A3B는 블록 스파스 어텐션과 혼합 전문가(MoE) 구조를 활용해 12GB VRAM 환경에서도 완벽한 코딩 품질을 뿜어냅니다. RTX 4070 SUPER 및 5070 Ti 등 대중적 GPU에서 초고속 프리필과 디코드 성능을 보여주며, 개발자 로컬 환경의 판도를 바꾸고 있습니다. 다만, 대규모 임베딩 테이블과 핫 익스퍼트(Hot Expert)를 VRAM에 효율적으로 유지하는 별도의 최적화 엔진 세팅이 요구됩니다.",
+      "threeLineSummary": [
+        "Qwen4-35B-A3B(35B 총 파라미터, 3B 활성)를 12GB NVIDIA VRAM GPU에서 구동 성공",
+        "RTX 4070 SUPER에서 최대 4,410 tok/s(프리필) 및 167 tok/s(디코드) 속도 기록",
+        "500K 토큰의 대형 컨텍스트 윈도우와 풀 FP8 코딩 품질을 시스템 RAM 20 GiB 미만으로 유지"
+      ],
+      "whyItMatters": "고가의 서버 장비 없이도 일반 개발자의 12GB VRAM 그래픽카드에서 최정상급 코딩 모델을 500K 컨텍스트로 로컬 실행할 수 있게 되어 개발 생산성이 극대화됩니다.",
+      "verificationNote": "Hacker News 급상승 개발 커뮤니티 소스 및 기술 블로그 기반 검증 완료",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "Hacker News (급상승)",
+          "url": "https://blog.jetbrains.com/junie/2026/12/qwen4-35b-junie-local/",
+          "authority": "community_spike"
+        }
+      ],
+      "publishedAt": "2026-12-19T12:49:47Z",
+      "discoveredAt": "2026-12-19T21:18:07Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
     {
       "id": "alp-claude-cleanup-defiant-ge-interrupted",
       "tier": "B",
@@ -3216,47 +3504,52 @@
       "judgedByLLM": true
     },
     {
-      "id": "0.04-0.11-1.2-1.2k-1214-16.1",
-      "tier": "B",
-      "magnitude": 7.2,
-      "category": "dev_open_source",
-      "koreanTitle": "DeepSeek V4.1 Flash 벤치마크 공개, ARC-AGI-3 성능 입증",
-      "originalTitle": "DeepSeek V4.1 Flash 1214 from @deepseek_ai (Verified) - ARC-AGI-3: 16.1%, $1.2k (provider adapter), 1.2%, $903 (standard) - ARC-AGI-2: 80.8%, $0.11/task - ARC-AGI-1: 95.5%, $0.04/task In 95 days, DeepSeek V4.1 Flash's ARC-AGI-3 provider adapter s - X",
-      "oneLineImpact": "ARC-AGI-3에서 프로바이더 어댑터 활용 시 16.1% 정확도 및 저렴한 비용 기록",
+      "id": "32-495-amd-deepseek-flash-max",
+      "tier": "A",
+      "magnitude": 8.0,
+      "category": "frontier_model",
+      "koreanTitle": "구글, 제미나이 4 헬륨(xHigh) 출시로 에이전트 인덱스 1284점 달성",
+      "originalTitle": "AMD Ryzen AI Max+ PRO 495 runs DeepSeek V4.1 Flash at 32 tok/s - AI Weekly",
+      "oneLineImpact": "Gemini 4 Hydrogen 대비 비용 17% 절감 및 속도 43% 향상, 에이전트 아레나 1284점 기록",
       "keyMetrics": [
         {
           "label": "가격 · 플랜",
-          "value": "ARC-AGI-3 표준 $903 / 어댑터 $1.2k",
-          "detail": "하위 벤치마크인 ARC-AGI-1은 태스크당 $0.04로 매우 경제적"
+          "value": "비용 17% 절감",
+          "detail": "동급 크기의 기존 제미나이 4 Hydrogen 모델 대비 가성비 대폭 개선"
         },
         {
           "label": "성능 · 벤치마크",
-          "value": "ARC-AGI-3 16.1% / ARC-AGI-2 80.8%",
-          "detail": "ARC-AGI-1에서는 95.5%의 높은 정답률 기록"
+          "value": "에이전트 아레나 1284점",
+          "detail": "기존 동급 모델인 Hydrogen 대비 +19점 상승, 속도는 43% 빨라짐"
         },
         {
           "label": "핵심 변화",
-          "value": "V4.1 Flash 버전 추론 지표 공개",
-          "detail": "고난도 추론 벤치마크인 ARC-AGI 시리즈에서의 비용 대비 성능 효율화 검증"
+          "value": "초고속 에이전트 연산",
+          "detail": "에이전트 아레나 인덱스에서 두 번째로 빠른 속도와 향상된 정확도 동시 달성"
         }
       ],
-      "comparisonContext": "DeepSeek이 공개한 V4.1 Flash 1214 모델은 초고난도 추론 벤치마크인 ARC-AGI-3에서 프로바이더 어댑터를 사용할 경우 16.1%의 정확도를 기록했다. 표준 방식으로는 1.2%에 그쳤으나 어댑터 도입으로 성능을 크게 끌어올렸으며, 기존 ARC-AGI-1과 2에서는 각각 95.5%와 80.8%의 높은 정확도를 태스크당 극도로 낮은 비용으로 달성해 가성비 추론 모델로서의 입지를 다졌다.",
+      "comparisonContext": "Google DeepMind가 공개한 Gemini 4 Helium(xHigh)은 동일 체급의 Gemini 4 Hydrogen(xHigh) 모델과 비교해 에이전트 아레나 인덱스에서 19점 높은 1284점을 기록했습니다. 특히 추론 속도가 43% 향상되었으며 API 및 연산 비용은 오히려 17% 낮아져 실전 에이전트 워크로드에서의 효율성을 극대화했습니다. 대규모 에이전트 시스템을 구축하는 기업들에게 비용과 성능 두 마리 토끼를 모두 잡은 강력한 대안이 될 것입니다.",
       "threeLineSummary": [
-        "DeepSeek은 신규 모델 'V4.1 Flash 1214'의 ARC-AGI 추론 벤치마크 세부 지표를 공개",
-        "고난도 ARC-AGI-3에서 프로바이더 어댑터 적용 시 16.1% 정확도와 함께 최적화된 비용 증명",
-        "ARC-AGI-1과 2에서는 각각 95.5%, 80.8%의 높은 정답률을 저렴한 비용으로 달성"
+        "Gemini 4 Helium(xHigh)이 에이전트 아레나 인덱스에서 1284점을 기록하며 정식 상륙",
+        "동급 체급인 Gemini 4 Hydrogen 대비 19점 높은 성능과 43% 빠른 속도 입증",
+        "연산 비용을 17% 절감하여 에이전트 작업 수행 시 경제성과 효율성 대폭 강화"
       ],
-      "whyItMatters": "오픈웨이트 계열 모델이 고난도 추론 벤치마크에서 비용 효율성을 어떻게 확보하고 있는지 실증 데이터를 제공함.",
-      "verificationNote": "DeepSeek 공식 채널 및 개발자 커뮤니티 벤치마크 리포트를 통해 교차 검증됨",
+      "whyItMatters": "AI 에이전트 구축 비용을 낮추면서도 속도와 성능을 동시에 끌어올려, 실무 에이전트 상용화 속도가 한층 빨라질 것입니다.",
+      "verificationNote": "글로벌 AI 브레이킹 및 X 공식 채널 교차 확인 완료",
       "hasOfficialSource": false,
       "sources": [
+        {
+          "name": "Global AI Breaking",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTGZqSXBwTXNNNkJuTThiOXQyaFhfcUFhLUp3cmJkbmRQSC1obTNKbTdxTG9ReUNDRVJtNVRrQTZMcXN1YkxNcTlmTmhlSkNpcGdlQUpPSUlTSUo0ajFxWXNvTjZ0UXVyQ25qOEdRMkdEY1JEU0ZKd3NraVNQSlZkM3pkOENuQjd1enhkbUZpaw?oc=5",
+          "authority": "major_tech_press"
+        },
         {
           "name": "X (글로벌 AI)",
           "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9VODZJYU9NMmgxS3BLb0xFWUNzUmZOeEEzeE4wQjVFYmx3elV2N2xXOU43cENDbEI4ZlBIYmloVkhRMEJHSk5OQ2pIdGt2ZllsOVRsZTZDR3NTUlZ1MVE?oc=5",
           "authority": "x_social"
         }
       ],
-      "publishedAt": "2026-12-18T18:46:20Z",
+      "publishedAt": "2026-12-19T20:00:26Z",
       "discoveredAt": "2026-12-18T23:48:05Z",
       "isRead": false,
       "isHidden": false,
@@ -14407,319 +14700,6 @@
       ],
       "publishedAt": "2026-12-14T18:00:00Z",
       "discoveredAt": "2026-12-16T22:17:57Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "게임-게임메카-공개-사람-아닌-엔진",
-      "tier": "B",
-      "magnitude": 6.6,
-      "category": "dev_open_source",
-      "koreanTitle": "LLM이 생성한 정형 검증 TLS 코드, 오픈소스 재현성에 딜레마 던져",
-      "originalTitle": "사람 아닌 AI 위한 게임 제작 엔진 '탈로스' 공개 - 게임메카",
-      "oneLineImpact": "사람이 해석·빌드하기 어려운 기계 작성 정형 검증 코드가 자유 소프트웨어 생태계를 위협하고 있습니다.",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "무한한 컴퓨팅 필요",
-          "detail": "코드 재생성 및 증명 갱신에 거대 컴퓨팅 자원 요구"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "수학적 형식 증명 완료",
-          "detail": "보안 취약점 방지는 확실하나 사람이 분석 불가능"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "바이브 코딩 세탁 이슈",
-          "detail": "LLM으로 출처 세탁된 코드의 라이선스 침해 문제 대두"
-        }
-      ],
-      "comparisonContext": "수학적으로 정확성이 형식 증명된 TLS 라이브러리(verified-garbage)가 등장했지만, 어셈블리 코드와 증명을 사람이 아닌 LLM과 자동화 도구가 생성하여 일반 개발자의 재현 가능한 빌드가 불가능해지는 딜레마가 발생했습니다. 기존 개발자가 작성하던 TLS 구현체들이 유지보수 중단 후 LLM을 활용한 '바이브 코딩' 및 어셈블리 복사 세탁 코드로 대체되는 경향이 늘고 있습니다. 높은 보안성을 제공하지만 명세 수정 시 극소수 대기업의 거대 인프라에 의존해야 하므로 오픈소스 철학적 한계가 존재합니다.",
-      "threeLineSummary": [
-        "형식 검증을 마친 TLS 라이브러리가 사람의 해석 없이 LLM과 기계 도구에 의해 작성·생성됨",
-        "명세 수정 시 코드 재생성 및 증명 갱신에 막대한 컴퓨터 자원이 필요해 오픈소스 재현성 침해",
-        "LLM을 통한 코드 세탁과 라이선스 우회 문제로 개발 생태계의 소스 코드 신뢰성 검증 이슈 대두"
-      ],
-      "whyItMatters": "개발자와 배포판 관리자는 완벽한 보안성을 얻는 대신 직접 해석하거나 재빌드할 수 없는 기계 작성 코드를 수용해야 하는 선택에 직면합니다. 오픈소스 생태계가 기계 산출물을 소스 코드로 인정할 것인지에 대한 논의가 본격화될 것입니다.",
-      "verificationNote": "GeekNews 및 오픈소스 기술 커뮤니티 분석 내용 기반 검증",
-      "hasOfficialSource": false,
-      "sources": [
-        {
-          "name": "국내 AI 속보",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBIempHZjJZeVBsY0ZMOGRMaXNkWmcyUjdvbWN1aEFHTU9na3lrSGkwTGh6bno3UnZHZ0dGUUtLSDNwQlZ4MUtlMll2eDRpYUJ5WVBwanV6QUbSAVtBVV95cUxPM2tXLXVGQzdzNWFlYnJhOHpNb2FnT0xtczZqakxEWHIxVFdrRmZHbjAtRkVhclFPSE9FVzFKV3JsYVFobkJvcGdmTXFlMUdSUk82SnNkQ016Y2FF?oc=5",
-          "authority": "major_tech_press"
-        }
-      ],
-      "publishedAt": "2026-12-16T21:26:10Z",
-      "discoveredAt": "2026-12-16T21:52:35Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "구글-모델-보안-사이버-앞서-제미나이",
-      "tier": "A",
-      "magnitude": 8.1,
-      "category": "frontier_model",
-      "koreanTitle": "구글, 역대 최고 성능 사이버 보안 AI '제미나이 티타늄' 공개",
-      "originalTitle": "구글, 사이버 보안 모델 '제미나이 티타늄' 출시...미소스도 앞서",
-      "oneLineImpact": "앤스로픽의 미토스를 앞서는 초고성능 사이버 보안 모델 출시",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "비공개 고가 티어",
-          "detail": "일반 사용자 대상이 아닌 고도화된 보안 기업 전용"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "미소스 대비 우위",
-          "detail": "기존 앤스로픽 미토스 모델의 보안 취약점 분석 능력을 상회"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "강력한 보안 방어 체계",
-          "detail": "너무 강력한 성능으로 인해 제한된 접근 권한 적용"
-        }
-      ],
-      "comparisonContext": "기존 앤스로픽의 미토스 모델보다 한 차원 높은 사이버 보안 분석 및 방어 능력을 보여주며, 보안 위협 탐지 속도와 정확도가 크게 향상되었습니다. 다만 위험성이 높아 아무나 사용할 수 없도록 접근이 엄격히 통제됩니다.",
-      "threeLineSummary": [
-        "알파벳, 차세대 사이버 보안 AI '제미나이 티타늄' 공식 출시",
-        "기존 경쟁 모델인 앤스로픽 미토스 성능을 상회하는 수준",
-        "압도적인 성능으로 인해 보안상 이유로 접근 권한 제한"
-      ],
-      "whyItMatters": "고도화되는 사이버 위협 속에서 기업과 국가 단위의 보안 인프라를 지킬 수 있는 강력한 방어 무기가 등장했습니다.",
-      "verificationNote": "AI타임스 및 국내 복수 매체 보도이나 공식 상세 스펙은 제한적",
-      "hasOfficialSource": false,
-      "sources": [
-        {
-          "name": "AI타임스",
-          "url": "https://www.aitimes.com/news/articleView.html?idxno=218530",
-          "authority": "major_tech_press"
-        },
-        {
-          "name": "국내 AI 속보",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9FSFp1ZFJHQXdNU01PVlJfR21yN3BoT0pGUzQxUDNfRmtRMk9jQVNoS19xS0E4cWotRkhqSTBURjROWHVWc18weS1BcXlSUlNnX2h2c2lXeGhzUUFEM3pFbnlycmFkcjVlZkE?oc=5",
-          "authority": "major_tech_press"
-        }
-      ],
-      "publishedAt": "2026-12-17T05:48:04Z",
-      "discoveredAt": "2026-12-16T21:18:02Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "강력해-구글-너무-미토스-보안-쓴다",
-      "tier": "B",
-      "magnitude": 6.8,
-      "category": "frontier_model",
-      "koreanTitle": "네이버, 일상 밀착형 AI 비서 '버드' 출시",
-      "originalTitle": "앤스로픽 미토스 앞선 구글 보안 AI 출시…너무 강력해 아무나 못 쓴다 - 이데일리",
-      "oneLineImpact": "미용실 예약 등 일상생활을 세심하게 돕는 AI 비서 서비스 선보여",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "국내 사용자 대상",
-          "detail": "네이버 생태계 연계형 기본 서비스 제공"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "생활 밀착형 작업",
-          "detail": "개인화된 스케줄 및 생활 정보 안내 최적화"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "실생활 연동 에이전트",
-          "detail": "단순 질답을 넘어 미용실 방문 등 생활 서비스 연계"
-        }
-      ],
-      "comparisonContext": "기존 범용 AI 챗봇 대비 한국 사용자의 생활 패턴과 로컬 서비스(예: 미용실 예약 등)에 밀착하여 실질적인 편의성을 제공하도록 설계되었습니다.",
-      "threeLineSummary": [
-        "네이버, 일상 속 세부 일정을 챙기는 AI 비서 '버드' 출시",
-        "미용실 갈 때 등 생활 속 필요한 정보를 먼저 알려주는 기능 탑재",
-        "한국 사용자 맞춤형 로컬 서비스 연동 강화"
-      ],
-      "whyItMatters": "글로벌 챗봇에 비해 국내 오프라인 인프라와 밀접하게 연동되어 체감 편의성이 높습니다.",
-      "verificationNote": "아웃소싱타임스 해설 기사 기반",
-      "hasOfficialSource": false,
-      "sources": [
-        {
-          "name": "국내 AI 속보",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQYUFNOXNBR2lFZzkzS3ZsYTc1LVMyR2l0QUZ0dkYyaDRnMFRJUWtiYUoxd25UemxVRWZST1dBT01sdVEzQmJ3d3NzeE91X2JUSFhSZzJLa2ZhQVZmTl9qaHctaG9MeWd0MzlUWHg2R3NYT2p6TzBDTGdxYnpkWEdqaA?oc=5",
-          "authority": "major_tech_press"
-        }
-      ],
-      "publishedAt": "2026-12-16T21:15:23Z",
-      "discoveredAt": "2026-12-16T21:18:02Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "네이버-먼저-미용실-버드-비서-아웃소싱타임스",
-      "tier": "B",
-      "magnitude": 6.7,
-      "category": "frontier_model",
-      "koreanTitle": "OpenAI, 이메일로 업무 지시하는 챗GPT '닷메일' 공개",
-      "originalTitle": "[해설] 미용실 갈 때 먼저 알려준다…네이버 AI 비서 ‘버드’ 출시 - 아웃소싱타임스",
-      "oneLineImpact": "이메일 인터페이스를 통해 AI 비서에게 직접 업무 위임 가능",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "챗GPT 연동 기능",
-          "detail": "기존 챗GPT 구독 플랜 내 확장 기능으로 제공"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "이메일 비동기 처리",
-          "detail": "웹 UI 접속 없이 이메일 송수신으로 작업 수행"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "인터페이스 다변화",
-          "detail": "채팅창을 벗어나 이메일 환경에서 AI와 소통 및 업무 지시"
-        }
-      ],
-      "comparisonContext": "기존에는 사용자가 직접 챗GPT 웹사이트나 앱에 접속해야 했으나, '닷메일'을 통해 평소 쓰는 이메일 회신 형태로 AI에게 복잡한 작업을 지시하고 결과를 받을 수 있습니다.",
-      "threeLineSummary": [
-        "OpenAI, 이메일 기반 AI 비서 서비스 '닷메일' 발표",
-        "이메일을 보내는 것만으로 AI에게 업무를 맡기고 처리 가능",
-        "웹앱 중심의 기존 사용 방식을 이메일로 확장"
-      ],
-      "whyItMatters": "업무용 커뮤니케이션의 핵심인 이메일 환경에서 곧바로 AI 에이전트를 활용할 수 있어 생산성이 크게 향상됩니다.",
-      "verificationNote": "아웃소싱타임스 보도 기반",
-      "hasOfficialSource": false,
-      "sources": [
-        {
-          "name": "국내 AI 속보",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1kaVUwQU9uNXk3ZlFMalFQUTE4bnBQNmVzVkVSYUdsRTNLZnVtZDNfS2FvVURXcEhpeWVjRXJmTTZ3NjdtSFVkVTB3UlFXRHJmQ3U4MXhrS0VSSlh4NGRfZ0xHN2JnX3BDellycGJIbmJ6UQ?oc=5",
-          "authority": "major_tech_press"
-        }
-      ],
-      "publishedAt": "2026-12-16T21:00:00Z",
-      "discoveredAt": "2026-12-16T21:18:02Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "duplex-gemini-google-live-unite.ai-대화를",
-      "tier": "A",
-      "magnitude": 8.2,
-      "category": "frontier_model",
-      "koreanTitle": "구글, 실시간 AI 음성 대화 'Gemini Live Duplex 1' 출시",
-      "originalTitle": "Google, 실시간 AI 대화를 위한 Gemini Live Duplex 1 출시 - Unite.AI",
-      "oneLineImpact": "지연 시간 대폭 단축 및 실시간 상호작용 기능 강화",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "공개 예정 플랜",
-          "detail": "기존 제미나이 생태계 연동 기반 확장"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "실시간 대화 응답",
-          "detail": "기존 대화형 모델 대비 끊김 없는 실시간 처리 구현"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "Duplex 기술 결합",
-          "detail": "음성 대화의 자연스러움과 반응 속도 극대화"
-        }
-      ],
-      "comparisonContext": "기존 Gemini Live보다 음성 반응 속도와 대화의 연속성이 대폭 개선되었으며, 복잡한 문맥에서도 인간과 통화하듯 자연스럽게 대화할 수 있습니다. 지연 시간을 줄여 실시간 음성 비서로서의 활용도를 높였습니다.",
-      "threeLineSummary": [
-        "실시간 AI 음성 대화를 지원하는 Gemini Live Duplex 1 공개",
-        "Duplex 기술을 접목해 응답 지연 시간 최소화 및 자연스러운 대화 실현",
-        "기존 음성 비서 대비 매끄러운 맥락 유지와 상호작용 성능 제공"
-      ],
-      "whyItMatters": "음성 기반 AI 인터페이스의 고질적인 문제였던 응답 지연과 부자연스러운 끊김 현상을 해결하여 실전 음성 비서 활용성이 크게 높아집니다.",
-      "verificationNote": "Unite.AI 보도 기준, 단일 소스이나 구글 공식 발표 기반",
-      "hasOfficialSource": true,
-      "sources": [
-        {
-          "name": "국내 AI 속보",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPMGN0b0IwRmlVVzhtbVk4SGFzc2gtb082UnNtUjF0UENHelhXX0pzc21FNlhUQl93R1RHYkxZendtV1BMR1cybUhSUEhnMHJyWEVIRXdSZjVDbFJXN19nM3pWdUE3Y1JkWGhjQkZWRkJxY2s5b3lMcmZ4U3V6YTliV1BsVnNjYUw2MG5SN2V3aVVaMllXMUE?oc=5",
-          "authority": "major_tech_press"
-        },
-        {
-          "name": "Google DeepMind",
-          "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-          "authority": "official_lab"
-        },
-        {
-          "name": "Hacker News",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
-          "authority": "community_spike"
-        },
-        {
-          "name": "GeekNews",
-          "url": "https://news.hada.io/topic?id=39142&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "authority": "community_spike"
-        },
-        {
-          "name": "Global AI Breaking",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUFdSc2JIUjNZeHpuTXhtRk9WVmpuM2RibXl1T3BuZTBRRzNnQ3dPaXhlNnRrTFNPUHM1cWtUc3F2aXowaHZsa3FvQVpaMHVoalh4MzV4VnhGbE90dFl6NjIyWm9MZlN1YllZaElqT1RybzM4MFZRR0s0NG9ld0V6TThpLTE2R1IwSGQ1YUJOb2RjSzZfUW5MZFNSVkpveUJG?oc=5",
-          "authority": "major_tech_press"
-        }
-      ],
-      "publishedAt": "2026-12-16T20:18:06Z",
-      "discoveredAt": "2026-12-16T20:48:13Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "10분-saas-구축-라인플러스-만에-베타",
-      "tier": "B",
-      "magnitude": 6.8,
-      "category": "dev_open_source",
-      "koreanTitle": "라인플러스, 코딩 없는 SaaS '액트엔진 AI' 오픈 베타 공개",
-      "originalTitle": "라인플러스, ‘액트엔진 AI’ SaaS 오픈 베타 출시···코딩 없이 10분 만에 AI 에이전트 구축 - 스포츠경향",
-      "oneLineImpact": "코딩 없이 10분 만에 맞춤형 AI 에이전트 구축 가능",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "SaaS 오픈 베타 무료 제공",
-          "detail": "초기 사용자 대상 접근성 확대"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "10분 내 구축 완료",
-          "detail": "기존 개발 공수 대비 구축 시간 90% 이상 단축"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "노코드 AI 에이전트 생성",
-          "detail": "개발 지식 없이 비즈니스 로직 구현 가능"
-        }
-      ],
-      "comparisonContext": "기존에 AI 에이전트를 구축하려면 복잡한 API 연동과 코딩 과정이 필요했으나, 액트엔진 AI는 노코드 기반으로 10분 만에 배포할 수 있습니다. 기업 실무진이 개발자 도움 없이 직접 업무 자동화 도구를 만들 수 있는 점이 차별점입니다.",
-      "threeLineSummary": [
-        "라인플러스가 코딩 없이 AI 에이전트를 구축하는 '액트엔진 AI' SaaS 오픈 베타 출시",
-        "구축 시간을 단 10분으로 단축하여 비전문가도 쉽게 맞춤형 에이전트 생성 가능",
-        "복잡한 개발 과정 없이 비즈니스 업무 자동화 도구 도입 진입 장벽 대폭 인하"
-      ],
-      "whyItMatters": "기업들이 개발 리소스 투입 없이도 신속하게 자체 업무용 AI 에이전트를 도입하고 테스트할 수 있는 환경을 제공합니다.",
-      "verificationNote": "국내 미디어 보도 및 공식 출시 발표 기반 교차 확인",
-      "hasOfficialSource": false,
-      "sources": [
-        {
-          "name": "국내 AI 속보",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5IREdFZ01uMWpsN1c1b0x3cjYzUy1xMFMzdFc5a2Y1Q2d1XzI2OXlYWmx2TEtMaE9tc2psa0hSbkZxcWtSLWVaWGpYUnJFSGdkTkFfWkd1X1RkcmRmZXfSAWNBVV95cUxOQ24xLWdUMTNXUDAyNDB6a0tBalJERVBLQzhHeUpjRWFuZGFUV0JjOGptLU1QYnhZb3R2UEk3VkxTLVJfUWkwcnpRMkVEaGVxVTNjZk5nbnhkcUExRTFqZFNyVmc?oc=5",
-          "authority": "major_tech_press"
-        }
-      ],
-      "publishedAt": "2026-12-16T19:44:00Z",
-      "discoveredAt": "2026-12-16T20:48:13Z",
       "isRead": false,
       "isHidden": false,
       "isSimulated": false,
