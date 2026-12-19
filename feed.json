@@ -1,10 +1,58 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T05:47:59Z",
+  "updatedAt": "2026-12-19T06:18:03Z",
   "sourceCount": 19,
   "model": "gemini-flash-lite-latest",
   "warning": null,
   "events": [
+    {
+      "id": "connection-conversation-deutsche-telekom-turns",
+      "tier": "B",
+      "magnitude": 6.8,
+      "category": "frontier_model",
+      "koreanTitle": "도이치텔레콤, OpenAI API 연동 실시간 전화 통역 'Magenta AI' 출시",
+      "originalTitle": "How Deutsche Telekom turns conversation into connection",
+      "oneLineImpact": "별도 앱 없이 통화망 직접 연동, 언어 장벽 없는 실시간 음성 번역 서비스 개시",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "통신망 기본 내장",
+          "detail": "별도의 추가 앱이나 특수 단말기 없이 망 자체 통합 제공"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "실시간 음성 통화 번역",
+          "detail": "복잡하고 긴급한 전화 통화 시 지연 없는 양방향 통역 지원"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "통신 네트워크 레벨 AI 통합",
+          "detail": "OpenAI 모델 및 Codex를 활용해 음성 통화 환경에 직접 인공지능 결합"
+        }
+      ],
+      "comparisonContext": "도이치텔레콤이 OpenAI 모델과 Codex를 활용해 통신 네트워크 망에 직접 AI를 결합한 'Magenta AI Assistant'를 정식 출시했다. 사용자가 별도의 앱을 설치할 필요 없이 평소처럼 전화 통화를 하면서 실시간 번역 서비스를 이용할 수 있어, 기존 번역 앱들의 불편함을 크게 해소했다.",
+      "threeLineSummary": [
+        "도이치텔레콤이 OpenAI API 기반의 실시간 통화 번역 제품을 출시했습니다.",
+        "별도의 앱 설치 없이 이동통신 네트워크 자체에 AI가 통합되어 작동합니다.",
+        "응급 상황이나 복잡한 비즈니스 통화에서 언어 장벽 문제를 실시간으로 해결합니다."
+      ],
+      "whyItMatters": "AI 모델이 단순 웹/앱 인터페이스를 넘어 전 세계 통신 인프라 내부로 직접 파고들어 대중적 실용성을 증명한 대표적 사례입니다.",
+      "verificationNote": "OpenAI 공식 발표 및 글로벌 통신사 팩트 확인 완료",
+      "hasOfficialSource": true,
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+          "authority": "official_lab"
+        }
+      ],
+      "publishedAt": "2026-12-16T00:00:00Z",
+      "discoveredAt": "2026-12-19T06:18:03Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
     {
       "id": "advancing-cyber-defense-frontier-gemini-titanium",
       "tier": "A",
@@ -14637,54 +14685,6 @@
       ],
       "publishedAt": "2026-12-16T16:55:00Z",
       "discoveredAt": "2026-12-16T12:20:33Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "대학생과-디지털데일리-모두의ai-비교해-비판에-성능",
-      "tier": "B",
-      "magnitude": 6.3,
-      "category": "industry_policy",
-      "koreanTitle": "정부 '모두의AI' 성능 논란에 초기 단계 해명",
-      "originalTitle": "李, 모두의AI 성능 비판에 “갓 태어난 아이 대학생과 비교해 핀잔” - 디지털데일리",
-      "oneLineImpact": "글로벌 상용 AI 대비 성능 격차 지적에 서비스 초기 고도화 과정 강조",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "무료 공공 서비스",
-          "detail": "전국민 대상 공공 AI 에이전트"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "초기 구축 단계",
-          "detail": "ChatGPT 등 글로벌 플래그십 대비 답변 완성도 지적"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "공공 서비스 연계",
-          "detail": "기존 상용 LLM 대비 공공 데이터 중심 고도화 추진"
-        }
-      ],
-      "comparisonContext": "정부 주도의 공공 AI 서비스인 '모두의AI'가 ChatGPT, 클로드 등 기존 글로벌 상용 AI에 비해 답변 품질과 완성도가 떨어진다는 지적이 제기되었습니다. 이에 대해 관계자는 서비스 출시 초기 단계로서 글로벌 독주 모델과 일대일로 비교하는 것은 무리가 있으며, 향후 단계적인 모델 고도화와 데이터 학습을 통해 성능을 개선해 나갈 것이라는 입장을 밝혔습니다.",
-      "threeLineSummary": [
-        "정부 공공 AI '모두의AI' 성능이 기존 글로벌 LLM 대비 미진하다는 비판 제기",
-        "관계자, 초기 서비스 단계임을 언급하며 완성형 상용 AI와의 단순 비교 해명",
-        "향후 공공 데이터 연계 및 지속적인 모델 고도화를 통한 성능 보완 추진"
-      ],
-      "whyItMatters": "국내 공공 AI 서비스의 현재 성능 수준과 한계를 명확히 보여줍니다. 향후 국산 공공 에이전트가 글로벌 독주 AI 모델들과의 격차를 어떻게 줄여나갈지 주목할 필요가 있습니다.",
-      "verificationNote": "디지털데일리 단일 단독 인용 보도로 현장 발언 검증됨",
-      "hasOfficialSource": false,
-      "sources": [
-        {
-          "name": "국내 AI 속보",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4wempzZXJ0dnJSTTgyQ241djRObFBMR3dDc2NtaUZkWThvQWZZTXZfeFpOcVdrLXVZM0lsai0yNGQtUF9rSksxMUNieFYxTUVPYlVMZ3MxeW1HenhCaEgtTElpT0U?oc=5",
-          "authority": "major_tech_press"
-        }
-      ],
-      "publishedAt": "2026-12-16T07:48:35Z",
-      "discoveredAt": "2026-12-16T11:03:34Z",
       "isRead": false,
       "isHidden": false,
       "isSimulated": false,
