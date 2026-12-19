@@ -1,10 +1,106 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T20:18:01Z",
+  "updatedAt": "2026-12-19T20:48:04Z",
   "sourceCount": 19,
   "model": "gemini-flash-lite-latest",
   "warning": null,
   "events": [
+    {
+      "id": "alp-claude-cleanup-defiant-ge-interrupted",
+      "tier": "B",
+      "magnitude": 6.5,
+      "category": "industry_policy",
+      "koreanTitle": "FAA 내부고발자, AI SMART 시스템 도입으로 관제사 혼란 제기",
+      "originalTitle": "Alpöge Says Claude Interrupted Riemann Proof Cleanup - The Defiant",
+      "oneLineImpact": "항공관제 시스템에 급하게 도입된 AI SMART 솔루션이 전문가 의견과 충돌해 혼란 가중",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "정부 예산 투입 시스템",
+          "detail": "연방항공청(FAA) 산하 관제 인프라에 적용"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "현장 전문가 의견과 상충",
+          "detail": "현업 관제사들의 권고사항과 AI 추천 간 괴리 발생"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "고고도 항공기 관제 자동화 시도",
+          "detail": "성급한 도입으로 인해 관제사 업무 부담과 오류 위험 증가 우려"
+        }
+      ],
+      "comparisonContext": "미 연방항공청(FAA) 소속 현직 관제사이자 내부고발자인 마이클 리전트가 의회 청문회에 제출한 고발장에 따르면, AI 기반 'SMART' 시스템의 성급한 통합이 현장 관제사들을 혼란스럽고 좌절스럽게 만들고 있다. 이 시스템은 고고도 항공기 감독 등의 업무를 지원하기 위해 도입되었으나, 실제 현장 전문가들의 판단과 상반된 권고를 내려 비행 안전에 대한 우려와 추가 업무 부담을 낳고 있는 것으로 나타났다.",
+      "threeLineSummary": [
+        "FAA의 AI 관제 시스템 'SMART'의 급격한 현장 도입으로 관제사들 혼란 가중",
+        "현장 전문가의 판단과 AI 권고안이 충돌하는 사례가 다수 보고되며 안전 우려 제기",
+        "의회에 제출된 내부고발장을 통해 공공 인프라 AI 도입의 현실적 한계와 부작용 노출"
+      ],
+      "whyItMatters": "국가 핵심 공공 인프라에 AI를 무리하게 도입할 경우 발생할 수 있는 현장의 혼선과 안전 위험을 보여주는 대표적인 사례입니다.",
+      "verificationNote": "TechCrunch 보도 및 의회 내부고발장 기반",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "Global AI Breaking",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTTF3dDJKRE1EcmJhaFlnWlg0T1lHb25leFRTYkpVRzN2eEdXZjBYVzhDYmd2WmJzQklkV21rcVVwYWNyY0xDVzl6UDBWOEhRY3NnendkUlBod0h3ZWwxMUJGRVlHbWUxU2RWY2VQTFpFVEJzLUpNd3ZZcmFPUDdXYzZUbHJ5Q2t1elRkWWVMNA?oc=5",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-19T19:52:41Z",
+      "discoveredAt": "2026-12-19T20:48:03Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "against-ai-powered-attacks-chicane-defend-help",
+      "tier": "B",
+      "magnitude": 7.0,
+      "category": "dev_open_source",
+      "koreanTitle": "매니폴드, AI 기반 공격 방어용 오픈소스 툴 'Chicane' 공개",
+      "originalTitle": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
+      "oneLineImpact": "웹사이트와 API를 노리는 AI 에이전트의 정찰을 교란하는 무료 오픈소스 방어 도구 출시",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "무료 오픈소스",
+          "detail": "비용 부담 없이 웹사이트 및 API 보호에 적용 가능"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "디코이(미끼) 기반 지연",
+          "detail": "공격자 에이전트의 탐색 속도를 늦추고 의도 파악"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "AI 에이전트 전용 가짜 경로 제공",
+          "detail": "실제 시스템 접근 전 에이전트의 정찰 활동 기록"
+        }
+      ],
+      "comparisonContext": "매니폴드가 공개한 'Chicane'은 자동화된 AI 공격 프레임워크(ARTEX 등)에 대응하기 위해 설계된 무료 오픈소스 도구다. 공격용 AI 에이전트가 사이트를 탐색할 때 실제 시스템이나 데이터 대신 설득력 있는 가짜 미끼(decoy) 경로를 제공하여 공격 속도를 늦추고 의도를 파악할 수 있게 돕는다. 다만 보안 전문가들은 최신 프론티어 LLM이나 abliterated(가드레일 해제) 모델이 결국 이 도구를 우회하는 법을 학습할 수 있다고 지적한다.",
+      "threeLineSummary": [
+        "웹사이트와 API를 대상으로 한 AI 에이전트의 무차별 정찰 및 공격 방어 도구",
+        "공격 에이전트에게 convincing decoy(설득력 있는 미끼)를 제공해 접근을 차단하고 의도 파악",
+        "무료 오픈소스로 제공되나 향후 고도화된 모델에 의한 우회 가능성 등 한계도 존재"
+      ],
+      "whyItMatters": "최근 AI 기반의 자동화된 웹 공격이 증가하는 가운데, 방어 측에서 에이전트의 움직임을 선제적으로 탐지하고 지연시킬 수 있는 실전형 오픈소스 대안을 제공합니다.",
+      "verificationNote": "Hacker News 개발자 토론 및 공식 제품 공개 내용 기반",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "Hacker News (급상승)",
+          "url": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
+          "authority": "community_spike"
+        }
+      ],
+      "publishedAt": "2026-12-19T17:41:33Z",
+      "discoveredAt": "2026-12-19T20:48:03Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
     {
       "id": "넓히다-로봇이-범위를-수행할-있는-자율적으로",
       "tier": "A",
@@ -91,6 +187,11 @@
         {
           "name": "Hacker News",
           "url": "https://twitter.com/ylecun/status/2134295429923676256",
+          "authority": "community_spike"
+        },
+        {
+          "name": "Hacker News (급상승)",
+          "url": "https://twitter.com/Jwestrob/status/2133940936669581496",
           "authority": "community_spike"
         }
       ],
@@ -14619,107 +14720,6 @@
       ],
       "publishedAt": "2026-12-16T19:44:00Z",
       "discoveredAt": "2026-12-16T20:48:13Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "4개주-ai기업에-biz-sbs-고위험-소송",
-      "tier": "B",
-      "magnitude": 6.5,
-      "category": "industry_policy",
-      "koreanTitle": "미국 4개 주, 고위험 AI 출시 중단 요구 소송 제기",
-      "originalTitle": "美 4개주, AI기업에 소송…'고위험 AI' 출시 중단해야 - SBS Biz",
-      "oneLineImpact": "안전성 검증 안 된 고위험 AI 모델에 대한 법적 규제 본격화",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "해당 없음",
-          "detail": "사법적 규제 및 소송 조치"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "규제 기준 강화",
-          "detail": "빅테크 기업의 무분별한 배포 제동"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "고위험 AI 출시 중단",
-          "detail": "주 단위 차원의 AI 안전 검증 의무화 추진"
-        }
-      ],
-      "comparisonContext": "기존의 자율 규제 중심에서 벗어나, 미국 주 정부들이 직접 나서 고위험 AI 모델의 출시 중단을 요구하는 법적 소송을 제기했습니다. AI 기술 발전 속도에 비해 안전성 검증이 미흡하다는 사회적 우려가 실질적인 규제 압박으로 이어지고 있습니다.",
-      "threeLineSummary": [
-        "미국 4개 주가 안전성이 검증되지 않은 고위험 AI 모델의 출시 중단을 요구하며 소송 제기",
-        "AI 기업들의 무분별한 상용화 경쟁에 제동을 걸고 주 정부 차원의 강력한 법적 대응 시동",
-        "글로벌 AI 규제 환경이 자율에서 엄격한 사법적 잣대로 전환되는 계기 마련"
-      ],
-      "whyItMatters": "AI 기업들이 향후 신모델 출시 및 배포 과정에서 법적 리스크와 안전성 검증 절차를 더욱 엄격하게 준수해야 하는 전환점이 됩니다.",
-      "verificationNote": "SBS Biz 등 국내외 주요 매체 보도 기준 교차 확인",
-      "hasOfficialSource": false,
-      "sources": [
-        {
-          "name": "국내 AI 속보",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBNWTdkVE90N1pVdlF6Q01PMlhTN1QwWWRYSkVMR1lNY0dkbnppOHhKTHJpT3hFZVRHNGVUS2ZRSkdtemxVOWVhQ0d3M3dFZXFuVERZ0gFYQVVfeXFMTjdTZW1lN3FOSDh4dlpjcmZXaXlwYlNNclNLWXE5VWN3LTRxTHo1Rl9YcDlVV2J3TTJoQkZ1Zi16ZnhzU1FtUktaX2IwMW8tcmxhY3ZWX3dXbA?oc=5",
-          "authority": "major_tech_press"
-        }
-      ],
-      "publishedAt": "2026-12-16T19:41:00Z",
-      "discoveredAt": "2026-12-16T20:48:13Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "arrives-glasses-meta-muse-us",
-      "tier": "A",
-      "magnitude": 8.0,
-      "category": "frontier_model",
-      "koreanTitle": "메타 AI 에이전트 'Muse', 미국 내 메타 스마트안경 정식 탑재",
-      "originalTitle": "Muse arrives on Meta AI glasses in the US",
-      "oneLineImpact": "개인화된 대화와 서드파티 연동을 지원하는 Muse가 메타 안경 베타 서비스로 출시됨",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "기존 메타 안경 사용자 무료",
-          "detail": "미국 지역 대상 베타 서비스 형태로 제공"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "실시간 백그라운드 작업",
-          "detail": "카메라·마이크 연동으로 주변 상황 인식 및 태스크 수행"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "폰 없이 음성으로 복합 태스크 수행",
-          "detail": "식단 기록, 개인 맞춤 운동 가이드, 상품 구매 등 지원"
-        }
-      ],
-      "comparisonContext": "기존 메타 스마트안경의 멀티모달 및 대화형 기능에서 한 단계 더 진화하여, 크로스 디바이스 연속성과 서드파티 서비스 연동이 가능한 Muse 에이전트가 탑재되었습니다. 폰을 꺼내지 않고도 안경의 카메라와 마이크를 통해 백그라운드에서 작업을 처리할 수 있으나, 민감 정보 접근 시에는 여전히 휴대전화 잠금 해제가 필요합니다. 사생활 침해 우려라는 현실적 제약은 여전히 존재합니다.",
-      "threeLineSummary": [
-        "메타의 개인화 AI 에이전트 Muse가 미국 내 메타 스마트안경 베타 버전으로 출시됨",
-        "음성 대화를 통해 맞춤 운동 가이드, 식단 기록, 상품 구매 등의 작업을 백그라운드에서 수행",
-        "기존 기기 간 대화 연속성과 서드파티 서비스 연동을 지원하지만 민감 정보 접근 시 폰 잠금 해제 필요"
-      ],
-      "whyItMatters": "웨어러블 기기에서 별도의 스마트폰 조작 없이 AI 에이전트와 자연스러운 음성 상호작용이 가능해져 실생활 활용도가 대폭 높아집니다.",
-      "verificationNote": "TechCrunch AI, The Verge AI 등 복수 매체 보도를 통해 공식 확인됨",
-      "hasOfficialSource": false,
-      "sources": [
-        {
-          "name": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
-          "authority": "major_tech_press"
-        },
-        {
-          "name": "The Verge AI",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
-          "authority": "major_tech_press"
-        }
-      ],
-      "publishedAt": "2026-12-16T20:38:07Z",
-      "discoveredAt": "2026-12-16T20:48:04Z",
       "isRead": false,
       "isHidden": false,
       "isSimulated": false,
