@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T02:39:58Z",
-  "sourceCount": 19,
+  "updatedAt": "2026-12-19T02:48:03Z",
+  "sourceCount": 18,
   "model": "gemini-flash-lite-latest",
   "warning": null,
   "events": [
@@ -61,7 +61,7 @@
     {
       "id": "artifactory-does-help-let-messageboards-solos",
       "tier": "B",
-      "magnitude": 6.8,
+      "magnitude": 7.1,
       "category": "dev_open_source",
       "koreanTitle": "단일 CPU 코어에서 0.76밀리초 만에 다음 토큰 예측 성공",
       "originalTitle": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
@@ -96,6 +96,11 @@
         {
           "name": "Hugging Face",
           "url": "https://huggingface.co/blog/training-swarms-part-2",
+          "authority": "official_lab"
+        },
+        {
+          "name": "Google AI",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
           "authority": "official_lab"
         }
       ],
