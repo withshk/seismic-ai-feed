@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T02:48:03Z",
+  "updatedAt": "2026-12-19T03:18:27Z",
   "sourceCount": 18,
   "model": "gemini-flash-lite-latest",
   "warning": null,
@@ -246,6 +246,11 @@
           "name": "OpenAI",
           "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
           "authority": "official_lab"
+        },
+        {
+          "name": "Hacker News (급상승)",
+          "url": "https://arxiv.org/abs/2612.28930",
+          "authority": "community_spike"
         }
       ],
       "publishedAt": "2026-12-18T00:00:00Z",
