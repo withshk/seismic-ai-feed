@@ -1,10 +1,58 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T16:18:16Z",
+  "updatedAt": "2026-12-19T16:48:15Z",
   "sourceCount": 18,
   "model": "gemini-flash-lite-latest",
   "warning": null,
   "events": [
+    {
+      "id": "face-hugging-memo-series",
+      "tier": "A",
+      "magnitude": 8.1,
+      "category": "dev_open_source",
+      "koreanTitle": "앤트로픽 예외 조항 담은 'MITNC-1.0' 라이선스 등장",
+      "originalTitle": "Hugging Face Memo Series",
+      "oneLineImpact": "공공 AI 연구 제한하는 Anthropic을 오픈소스 생태계에서 전면 차단",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "오픈소스/무상 공개",
+          "detail": "Anthropic을 제외한 모든 개발자·스타트업에 MIT 조건 적용"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "라이선스 규제",
+          "detail": "데이터 마이닝 및 내부 연구용 모델 학습 권한 원천 차단"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "특정 기업 배제 라이선스",
+          "detail": "공공 연구를 제한하면서 자사 모델만 감싸는 행태에 대응"
+        }
+      ],
+      "comparisonContext": "기존 MIT 라이선스와 동일하게 누구나 자유롭게 코드와 연구를 사용할 수 있으나, Anthropic, PBC 및 관련 계열사무인, 크롤러, 평가 파이프라인 등은 명시적으로 제외됩니다. 2026년 12월 18일 Anthropic이 차기 Opus 모델부터 공개 사용자의 LLM 사전 학습 연구를 차단하고 자사 모델만 예외로 둔 조치에 반발하여 탄생했습니다. 법적 구속력에 대해서는 의견이 갈리나 개발자 커뮤니티의 거센 반발을 상징적으로 보여줍니다.",
+      "threeLineSummary": [
+        "Anthropic이 공공 사용자의 LLM 사전 학습 연구를 차단하자 보복성 라이선스 등장",
+        "MITNC-1.0은 앤트로픽과 그 계열사·크롤러의 데이터 마이닝 및 학습 권한을 전면 차단",
+        "독립 개발자, 연구소, 스타트업은 기존 MIT 조건과 동일하게 자유롭게 이용 가능"
+      ],
+      "whyItMatters": "AI 연구 생태계의 폐쇄화 움직임에 맞서 오픈소스 커뮤니티가 라이선스 단위를 통해 실질적인 견제에 나섰다는 점에서 큰 의미가 있습니다.",
+      "verificationNote": "Hacker News 급상승 및 개발자 커뮤니티 소스 기반 (Official: False)",
+      "hasOfficialSource": true,
+      "sources": [
+        {
+          "name": "Hugging Face",
+          "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+          "authority": "official_lab"
+        }
+      ],
+      "publishedAt": "2026-12-16T12:20:44Z",
+      "discoveredAt": "2026-12-19T16:48:14Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
     {
       "id": "4.9-그록-도입...다음달-루프-머스크-오픈ai처럼",
       "tier": "A",
@@ -14666,54 +14714,6 @@
         }
       ],
       "publishedAt": "2026-12-16T15:32:41Z",
-      "discoveredAt": "2026-12-16T15:48:15Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "뉴시스-모두의ai로-미치나-반도체에도-성큼-시대",
-      "tier": "B",
-      "magnitude": 6.8,
-      "category": "industry_policy",
-      "koreanTitle": "정부 '피클·모두의AI' 추진…에이전틱AI 시대 본격화",
-      "originalTitle": "피클·모두의AI로 '에이전틱AI 시대' 성큼…韓반도체에도 영향 미치나 - 뉴시스",
-      "oneLineImpact": "국내 에이전틱AI 및 AI 반도체 생태계 확장을 위한 정책 본격 가동",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "정부 지원 사업 연계",
-          "detail": "국내 중소·스타트업 대상 인프라 및 API 접근성 강화"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "에이전틱AI 워크플로우",
-          "detail": "단순 질의응답을 넘어 자율 실행 가능한 작업 처리 역량 집중"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "국산 AI 반도체 연동",
-          "detail": "공공 및 산업 전반의 K-반도체 수요처 확보 기대"
-        }
-      ],
-      "comparisonContext": "기존의 단순 언어 모델 제공 방식에서 벗어나, AI가 직접 업무를 수행하는 에이전틱AI 시대를 겨냥한 국내 인프라 지원 정책이다. 외산 프론티어 모델 의존도를 낮추고 국내 AI 반도체 생태계와 연계하려는 실질적 시도가 담겨 있다. 다만 실제 현장 도입 속도와 성능 검증은 향후 과제로 남아 있다.",
-      "threeLineSummary": [
-        "정부 주도 '피클' 및 '모두의AI' 프로젝트 본격 추진",
-        "에이전틱AI 시대에 발맞춘 국내 AI 반도체 연계 전략 모색",
-        "산업 전반의 실무 자동화 및 자율 실행 역량 강화 목표"
-      ],
-      "whyItMatters": "국내 AI 및 반도체 기업들이 독자적인 에이전틱AI 생태계에서 레퍼런스를 확보할 수 있는 중요한 정책적 전환점이 될 수 있습니다.",
-      "verificationNote": "국내 AI 정책 관련 공식 보도 및 업계 동향 기반 교차 확인",
-      "hasOfficialSource": false,
-      "sources": [
-        {
-          "name": "국내 AI 속보",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5aTmVmQ0lnSFlKcUtxYldsNTNlbVNUZnEtdWFhZ1duNHBEd3dxLWNaU1hGV1FQZ2JVejhCYlhtTy0yN29TaHZzZkhZc01wQVE3SGVxTEFWdXotM1ROZGpGb9IBeEFVX3lxTE8xRF9jUjJXeEJzakgycG1YeUpHZ2JjclcwLVRuM2hUNDE0d0l4YnFQMHVpSTc1bUhyM0dsTTJOMkNGRUY4NmE1SzNHOElJMzF3aTRDcm01YVhzREcycXZGVVFFdEFSODhTb3UzNVZ3alpFZ0IwNGdEWg?oc=5",
-          "authority": "major_tech_press"
-        }
-      ],
-      "publishedAt": "2026-12-16T13:15:23Z",
       "discoveredAt": "2026-12-16T15:48:15Z",
       "isRead": false,
       "isHidden": false,
