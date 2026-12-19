@@ -1,10 +1,58 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T09:18:11Z",
-  "sourceCount": 19,
+  "updatedAt": "2026-12-19T09:48:04Z",
+  "sourceCount": 18,
   "model": "gemini-flash-lite-latest",
   "warning": null,
   "events": [
+    {
+      "id": "clear-lets-low-risk-meesho-pull-requests",
+      "tier": "A",
+      "magnitude": 8.0,
+      "category": "dev_open_source",
+      "koreanTitle": "인도 이커머스 Meesho, GPT-6.1 Sol 기반 코드 리뷰 에이전트 도입",
+      "originalTitle": "How Meesho lets AI clear low-risk pull requests",
+      "oneLineImpact": "GPT-6.1 Sol과 Codex SDK로 저위험 풀 리퀘스트를 자동 검토하는 mReview 구축",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "OpenAI API 및 Codex SDK 활용",
+          "detail": "실시간 코드 변경 및 서비스 간 영향 분석 비용 최적화"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "다중 에이전트 분산 검증",
+          "detail": "오류, 보안 취약점, 성능 저하 요인을 각각 전담 에이전트가 교차 분석"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "저위험 풀 리퀘스트 자동 승인",
+          "detail": "개발자가 리뷰 코멘트를 직접 해결하는 비율로 신뢰도 측정"
+        }
+      ],
+      "comparisonContext": "단순히 변경된 코드 라인만 보는 것이 아니라 주변 코드와 다른 서비스와의 상호작용까지 종합적으로 추적하여 허위 경보와 놓치는 버그를 동시에 줄인다. OpenAI의 GPT-6.1 Sol 모델과 Codex SDK를 결합하여 기업 실무 환경에서 코드 리뷰 공정을 자동화하는 모범 사례를 제시한다.",
+      "threeLineSummary": [
+        "인도 이커머스 Meesho가 GPT-6.1 Sol 및 Codex SDK 기반의 mReview 도입",
+        "여러 에이전트가 분산되어 코드 오류, 보안, 성능 저하 요인을 각각 독립적으로 검증",
+        "개발자가 AI의 코멘트를 직접 수용하고 해결하는 지표를 통해 실무 신뢰도 확보"
+      ],
+      "whyItMatters": "개발 현장에서 AI가 단순 코드 작성을 넘어 복잡한 서비스 간 의존성과 보안 취약점까지 실시간으로 검토하는 성숙한 협업 단계로 진입했음을 보여줍니다.",
+      "verificationNote": "OpenAI 공식 블로그 및 개발자 사례 발표 기준",
+      "hasOfficialSource": true,
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+          "authority": "official_lab"
+        }
+      ],
+      "publishedAt": "2026-12-15T08:00:00Z",
+      "discoveredAt": "2026-12-19T09:48:00Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
     {
       "id": "big-biology-claude-conjectures-do-nothing",
       "tier": "B",
@@ -92,6 +140,11 @@
           "name": "Anthropic",
           "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
           "authority": "official_lab"
+        },
+        {
+          "name": "Global AI Breaking",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcGYtbFBVQmtETDZ4MjBZNGJFQjhBUXRwNE5fbGtidnRJRlVYSDFxYXI2d0l3OWhNeEVYYm5PT2MxSzlhUTBtdnVIX1BDVjlHZzdKYW5VZl9EWkt1bzBqWG1aVlRGSmJkOGl0SkZMV0tVNlNXNUJhZ1dKRlNXejBNYXo1NEtXd29RTDA1eU9ZWlFiVHBOUUJTSDRfaU83dVlZZDBDcUFxLTZFdjBDajEwOEJsUWZ0MjZS?oc=5",
+          "authority": "major_tech_press"
         }
       ],
       "publishedAt": "2026-12-15T00:00:00Z",
@@ -14642,54 +14695,6 @@
       ],
       "publishedAt": "2026-12-14T17:00:41Z",
       "discoveredAt": "2026-12-16T13:18:08Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "10-81-93-ct-fails-full-radiologists",
-      "tier": "A",
-      "magnitude": 8.0,
-      "category": "frontier_model",
-      "koreanTitle": "의료 AI의 한계: 8개 프론티어 모델, 전체 CT 판독의 81~93% 실패",
-      "originalTitle": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
-      "oneLineImpact": "좁은 체크리스트형 진단은 뛰어나지만 전체 CT 판독 벤치마크(RadAIBench)에서 81~93% 오답률 기록",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "독립 공개 벤치마크 RadAIBench",
-          "detail": "8개 프론티어 및 의료 특화 모델 대상 블라인드 테스트"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "사지 X선 골절 90% 검출, 전체 CT 81~93% 실패",
-          "detail": "단순 Yes/No 체크리스트와 종합 임상 보고서 간의 엄청난 성능 격차 확인"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "의료 AI 환상(Illusion) 실태 폭로",
-          "detail": "비임상 질문이나 국소적 소견에는 강하지만 복잡한 실전 영상 판독에는 여전히 역부족"
-        }
-      ],
-      "comparisonContext": "제프리 힌턴의 '방사선과 의사 양성을 중단하라'는 발언 이후 10년이 흘렀지만, 실전 임상 현장에서 프론티어 AI 모델들은 여전히 복잡한 종합 CT 판독에서 큰 약점을 보이고 있습니다. 사지 골절이나 흉수 같은 국소적 단답형 체크리스트에서는 90%에 달하는 높은 정확도를 보였으나, 70쌍의 흉부 및 복부 CT를 활용한 RadAIBench 테스트에서는 81~93%가 실제 방사선과 전문의의 종합 판독 기준을 충족하지 못했습니다. 이는 미세 조정되지 않은 범용 LLM을 의료 현장에 무작정 도입할 때 발생하는 위험성을 명확히 보여줍니다.",
-      "threeLineSummary": [
-        "방사선 전문의가 구축한 공개 벤치마크 RadAIBench를 통해 8개 프론티어 AI 모델 성능 검증",
-        "X선 골절이나 단순 흉수 등 좁은 범위의 체크리스트형 진단에서는 90% 정확도 기록",
-        "실제 응급실 및 복잡한 전체 CT 판독 보고서 테스트에서는 81~93%의 높은 실패율을 노출"
-      ],
-      "whyItMatters": "언론 헤드라인의 과장된 'AI 의사 우수' 보도와 달리, 실제 임상 현장에서 AI가 지닌 한계와 신중한 접근의 필요성을 구체적인 수치로 증명했습니다.",
-      "verificationNote": "Hacker News 상위 랭크 및 현직 전문의의 독자 벤치마크 결과, 신뢰도 높음",
-      "hasOfficialSource": false,
-      "sources": [
-        {
-          "name": "Hacker News",
-          "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
-          "authority": "community_spike"
-        }
-      ],
-      "publishedAt": "2026-12-16T11:02:32Z",
-      "discoveredAt": "2026-12-16T12:48:04Z",
       "isRead": false,
       "isHidden": false,
       "isSimulated": false,
