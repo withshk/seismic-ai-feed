@@ -1,10 +1,58 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T11:48:11Z",
-  "sourceCount": 19,
+  "updatedAt": "2026-12-19T12:18:04Z",
+  "sourceCount": 18,
   "model": "gemini-flash-lite-latest",
   "warning": null,
   "events": [
+    {
+      "id": "anthropic-block-claude-exempting-labs-own",
+      "tier": "B",
+      "magnitude": 6.8,
+      "category": "industry_policy",
+      "koreanTitle": "앤트로픽, Claude 사용자 사전 훈련 연구 차단 및 자사 실험 예외",
+      "originalTitle": "Anthropic to block Claude users from AI pretraining research while exempting its own labs - the-decoder.com",
+      "oneLineImpact": "앤트로픽, 보안 및 안전 명목으로 일반 Claude 사용자 연구 제한",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "기존 Claude 구독 플랜 유지",
+          "detail": "일반 사용자 API 및 웹 인터페이스 이용 제한"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "사전 훈련(Pretraining) 관련 프롬프트 제한",
+          "detail": "고급 AI 모델 구조 연구 관련 질의응답 차단"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "일반 사용자의 AI 프론티어 연구 지원 축소",
+          "detail": "자사 연구실(Labs)은 예외 적용하여 이중잣대 논란"
+        }
+      ],
+      "comparisonContext": "앤트로픽은 AI 안전성 확보를 이유로 일반 Claude 사용자의 프론티어 AI 사전 훈련 연구를 차단하는 정책을 도입했습니다. 그러나 자사 연구소는 예외로 두어 오픈소스 및 독립 연구자들 사이에서 형평성 논란이 제기되고 있습니다.",
+      "threeLineSummary": [
+        "앤트로픽, Claude를 활용한 AI 사전 훈련 연구 질의 제한",
+        "자사 연구실에는 동일 제한을 면제하여 형평성 논란 발생",
+        "AI 안전 가이드라인 강화 명목으로 일반 연구 생태계 위축 우려"
+      ],
+      "whyItMatters": "AI 모델 내부 구조나 사전 훈련 방법론을 연구하던 독립 개발자와 연구자들의 실무 작업에 직간접적인 제약이 생깁니다.",
+      "verificationNote": "The Decoder 단독 보도 기반 확인",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "Global AI Breaking",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdEF1cmQ2cFlxSlQ4QWdoLUlwNlNtY3MxTzBqSTVCVm4zSlZkQnhCckh5RVJYWDkzVEZwZGtfeUNqcldaODlZN2xUTnlaUDd5aFA0MlN5MXBILWVVVGQ0ODZPQ1c5SzNvOTY1NEE4R2I3dUdSb0FMRnhIUlJEdEVWZmplcU9yTEljTHRPdnNVMW1hUmpJMk5aZk9lekhBdGZjZlhMMEJ2RU5sOUdQN0gxRV9ac1Y?oc=5",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-19T12:04:45Z",
+      "discoveredAt": "2026-12-19T12:18:03Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
     {
       "id": "anthropic-biopharma-claude-conjectures-endpoints-losers",
       "tier": "B",
@@ -14651,54 +14699,6 @@
         }
       ],
       "publishedAt": "2026-12-16T17:50:39Z",
-      "discoveredAt": "2026-12-16T13:48:16Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "rsi-개발-경쟁-딥시크도-본격화-선언...중국",
-      "tier": "B",
-      "magnitude": 6.8,
-      "category": "industry_policy",
-      "koreanTitle": "딥시크도 'RSI' 개발 선언…중국 AI 자기개선 경쟁 본격화",
-      "originalTitle": "딥시크도 'RSI' 개발 선언...중국 AI 자기개선 경쟁 본격화",
-      "oneLineImpact": "딥시크가 AI 자기개선(RSI) 기술 개발을 선언하며 중국 내 추론 및 고도화 경쟁을 가속화합니다.",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "연구·개발 단계",
-          "detail": "공식 API 가격 미정, 자체 프레임워크 내재화 추진"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "자기개선(RSI)",
-          "detail": "인간 개입 없이 모델 스스로 학습 데이터를 정제하고 성능을 끌어올리는 구조"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "자율 진화형 모델",
-          "detail": "기존 인간 지도학습(RLHF) 의존도를 낮추고 자가 진화 역량 확보 시도"
-        }
-      ],
-      "comparisonContext": "기존의 대규모 데이터 파인튜닝 방식에서 벗어나, 모델 스스로 오류를 교정하고 최적화하는 RSI(Recursive Self-Improvement) 아키텍처 도입을 공식화했습니다. 오픈AI나 구글 등 글로벌 빅테크가 주도하는 자가 학습 경쟁에 중국 진영도 본격 합류한 형태입니다. 초기 연구 단계로 실제 상용 모델에 적용되기까지는 추가 검증이 필요합니다.",
-      "threeLineSummary": [
-        "딥시크가 AI 자기개선(RSI) 기술 개발에 착수한다고 공식 선언함",
-        "인간의 개입을 최소화하고 모델이 스스로 연산 과정을 고도화하는 방향으로 선회",
-        "글로벌 빅테크의 자율 진화형 AI 경쟁 구도에 중국도 가세하는 계기가 됨"
-      ],
-      "whyItMatters": "AI 모델의 한계로 지적되는 데이터 고갈 문제를 해결할 수 있는 핵심 기술로, 향후 추론 비용을 획기적으로 낮출 잠재력이 있습니다.",
-      "verificationNote": "AI타임스 보도 기반, 향후 기술 백서 공개 여부 주시 필요",
-      "hasOfficialSource": false,
-      "sources": [
-        {
-          "name": "AI타임스",
-          "url": "https://www.aitimes.com/news/articleView.html?idxno=218521",
-          "authority": "major_tech_press"
-        }
-      ],
-      "publishedAt": "2026-12-16T16:11:24Z",
       "discoveredAt": "2026-12-16T13:48:16Z",
       "isRead": false,
       "isHidden": false,
