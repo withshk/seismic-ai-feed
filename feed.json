@@ -1,10 +1,106 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T23:48:07Z",
-  "sourceCount": 18,
+  "updatedAt": "2026-12-19T00:18:04Z",
+  "sourceCount": 19,
   "model": "gemini-flash-lite-latest",
   "warning": null,
   "events": [
+    {
+      "id": "1.5x-50-code-fast-fewer-qodo",
+      "tier": "A",
+      "magnitude": 8.0,
+      "category": "dev_open_source",
+      "koreanTitle": "OpenAI GPT-6 기반 Qodo, 코드 검토 속도 1.5배 및 토큰 50% 절감",
+      "originalTitle": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "oneLineImpact": "GPT-5.6 대비 코드 리뷰 속도 1.5배, 토큰 사용량 50% 감소 및 버그 포착 정확도 향상",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "API 및 Codex 통합 플랜 제공",
+          "detail": "이전 GPT-5.5 대비 토큰 소모량 50% 절감으로 비용 효율성 극대화"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "리뷰 속도 1.5배 향상, 버그 조치율 20% 증가",
+          "detail": "GPT-5.6 대비 Qodo 벤치마크 기준 속도 1.5배 빨라지고 사용자 행동 반영률 상승"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "GPT-6 Sol의 최고 버그 회수율 제공",
+          "detail": "GPT-6 Luna는 최고 정밀도와 최저 비용을 동시에 달성하며 기업 생산성 견인"
+        }
+      ],
+      "comparisonContext": "이전 세대인 GPT-5.5 및 GPT-5.6 모델과 비교할 때, Qodo의 코드 리뷰 벤치마크에서 토큰 사용량을 절반으로 줄이면서도 속도는 1.5배 빨라졌습니다. 특히 GPT-6 Sol 모델은 코드 내 버그와 규칙 위반을 찾아내는 회수율(Recall)이 가장 뛰어나며, 실무 기업 고객들의 버그 조치율을 약 20% 끌어올렸습니다.",
+      "threeLineSummary": [
+        "Qodo 리뷰 플랫폼에서 GPT-5.6 대비 토큰 50% 절감 및 속도 1.5배 향상 달성",
+        "GPT-6 Sol 모델 도입으로 사용자가 실제로 조치하는 버그 비율이 20% 증가",
+        "소프트웨어 개발 현장에서 대규모 엔터프라이즈 리테일 고객 기준 연간 45만 시간 절감 효과 기록"
+      ],
+      "whyItMatters": "AI 코드 생성 속도가 빨라지면서 병목이 되었던 코드 리뷰 과정을 대폭 가속화하여, 엔터프라이즈 개발 조직의 생산성을 실질적으로 끌어올리는 중요한 전환점입니다.",
+      "verificationNote": "OpenAI 공식 소스 및 Qodo 발표 자료 기반, 신뢰도 높음",
+      "hasOfficialSource": true,
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/business/customer-stories/qodo",
+          "authority": "official_lab"
+        }
+      ],
+      "publishedAt": "2026-12-18T00:00:00Z",
+      "discoveredAt": "2026-12-19T00:18:04Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "building-domain-adapted-foundation-robust-tabular",
+      "tier": "A",
+      "magnitude": 7.8,
+      "category": "scientific_breakthrough",
+      "koreanTitle": "IBM 연구진, 0.1% 미만 데이터로 정밀도 높인 표 형태 기초 모델 'RAD-TFM' 공개",
+      "originalTitle": "Building Robust and Domain-Adapted Tabular Foundation Models",
+      "oneLineImpact": "기존 사전학습 데이터의 0.1% 미만을 사용해 정규화된 AUC 성능 최대 10.8%p 향상",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "오픈소스 및 엔터프라이즈 프레임워크",
+          "detail": "전체 사전학습 데이터의 0.1% 미만만 사용하여 데이터 수집 및 관리 비용 대폭 절감"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "정규화된 AUC 최대 10.8%p 우위",
+          "detail": "NeurIPS 2026 발표, 까다로운 예측 작업에서 승률을 12%에서 92%로 대폭 개선"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "적응형 합성 데이터 생성 프레임워크 탑재",
+          "detail": "의료, 금융, 엔지니어링 등 다양한 도메인의 맹점을 체계적으로 해결"
+        }
+      ],
+      "comparisonContext": "의료, 금융 등 복잡한 도메인에서 수백 개의 개별 모델을 대체하기 위해 등장한 표 형태 기초 모델(TFM)의 한계를 극복했습니다. NVIDIA의 Kumo 등 기존 프론티어 모델에 확장 적용한 결과, 기존의 까다로운 예측 작업에서 모델 승률을 12%에서 92%로 극적으로 끌어올렸으며 정규화된 AUC 지표도 최대 10.8%p 개선했습니다.",
+      "threeLineSummary": [
+        "NeurIPS 2026에 발표된 RAD-TFM 프레임워크로 표 형태 기초 모델의 사각지대 해소",
+        "전체 pretraining 데이터의 0.1% 미만을 활용해 선도적 예측 모델 성능을 최대 10.8%p 상회",
+        "NVIDIA Kumo 등 프론티어 모델 확장 시 예측 작업 승률이 12%에서 92%로 급등"
+      ],
+      "whyItMatters": "데이터 사이언티스트나 전담 ML 엔지니어 없이도 의료·금융 등의 복잡한 표 데이터를 고성능으로 예측할 수 있게 만들어 엔터프라이즈 AI 도입 장벽을 크게 낮춥니다.",
+      "verificationNote": "Hugging Face 및 IBM Research 공식 발표, 신뢰도 높음",
+      "hasOfficialSource": true,
+      "sources": [
+        {
+          "name": "Hugging Face",
+          "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+          "authority": "official_lab"
+        }
+      ],
+      "publishedAt": "2026-12-15T15:13:08Z",
+      "discoveredAt": "2026-12-19T00:18:04Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
     {
       "id": "1700억-200만...내년-ai타임스-만에-모두의-사흘",
       "tier": "A",
@@ -14594,107 +14690,6 @@
       ],
       "publishedAt": "2026-12-16T05:48:05Z",
       "discoveredAt": "2026-12-16T06:55:16Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "computer-free-gemini-mac-use",
-      "tier": "A",
-      "magnitude": 8.1,
-      "category": "frontier_model",
-      "koreanTitle": "구글, macOS용 제미나이(Gemini) 컴퓨터 제어 기능 무료 전면 개방",
-      "originalTitle": "Gemini’s computer use is now free on Mac",
-      "oneLineImpact": "미국·한국 등 개인 계정 대상 macOS 제미나이 앱 컴퓨터 제어 기능 무료 제공 시작",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "무료 전면 개방",
-          "detail": "기존 AI Plus·Pro·Ultra 구독자 전용에서 개인 구글 계정으로 확대"
-        },
-        {
-          "label": "성능 · 비주얼",
-          "value": "실시간 배경 화면 미리보기 지원",
-          "detail": "PDF 스펙 추출, 웹폼 작성, 배치 사진 편집 등 반복 작업 자동 수행"
-        },
-        {
-          "label": "핵심 연동",
-          "value": "애플 기본 앱 연동 추가",
-          "detail": "Mail, Notes, Reminders, Calendar, Messages 앱 직접 연결 지원"
-        }
-      ],
-      "comparisonContext": "기존에는 유료 구독자 전용 기능이었으나 미국, 한국, 인도, 일본 등의 18세 이상 개인 구글 계정 사용자를 대상으로 무료 제공되기 시작했다. OpenAI가 비디오 기반의 macOS 데스크톱 제어 모델 'Skydive'를 발표한 것과 맞물려, 소비자용 데스크톱 에이전트 경쟁이 본격화되고 있다. 윈도우 버전 역시 새로운 연동 기능이 순차 도입 중이다.",
-      "threeLineSummary": [
-        "macOS 제미나이 앱 내 컴퓨터 제어(Computer Use) 기능이 무료로 전환됨",
-        "미국, 한국, 인도, 일본 등의 18세 이상 개인 구글 계정 사용자 대상 지원",
-        "Apple Mail, Notes, Calendar 등 기본 앱과의 직접 연동 및 실시간 채팅 프리뷰 제공"
-      ],
-      "whyItMatters": "별도의 유료 구독 없이도 맥(Mac) 환경에서 일상적인 반복 업무를 AI 에이전트에 무료로 오프로드할 수 있게 되어 데스크톱 AI 접근성이 대폭 향상되었습니다.",
-      "verificationNote": "The Verge 및 Global AI Breaking 복수 매체 보도를 통해 공식 확인됨",
-      "hasOfficialSource": false,
-      "sources": [
-        {
-          "name": "The Verge AI",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
-          "authority": "major_tech_press"
-        },
-        {
-          "name": "Global AI Breaking",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWWtRT2JuUzFUYlZvWDh6U2VYUmstbFVYTTBlS0FDb2w1THZ5MWtEdGNma29lMUZNSVNNVjEwcWNTeW1Fb2ROT2NSeWRxVXhQSGZHT1VrYWpmZkRTTE55NDJwMmo2VVJ5NS1uYVpvYkxHcUxHUkVFRHRLYzQ5VUJ2R2kwb3ItSUdiN2RBeEFab1NVRXNrZF8tU3BMUQ?oc=5",
-          "authority": "major_tech_press"
-        }
-      ],
-      "publishedAt": "2026-12-15T23:20:39Z",
-      "discoveredAt": "2026-12-15T23:29:28Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "dynamic-machine-programming-weird",
-      "tier": "A",
-      "magnitude": 7.8,
-      "category": "dev_open_source",
-      "koreanTitle": "OpenAI, 동적 페이로드 조정 'Dynamic Weird Machine' 공개",
-      "originalTitle": "Dynamic Weird Machine Programming",
-      "oneLineImpact": "GPT-6 Cyber, 기존 실패하던 NGINX HTTP/2 취약점 공격을 모든 시도에서 원격 코드 실행(RCE) 성공",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "OpenAI 내부 연구 보안 도구",
-          "detail": "공격 표면 평가 및 방어 전략 수립을 위한 연구 결과 공유"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "NGINX 취약점 100% 성공",
-          "detail": "기존 수동 익스플로잇이 트래픽 변화 및 힙 레이아웃 문제로 실패하던 환경에서 코드 실행 달성"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "런타임 타겟 상태 동적 맞춤화",
-          "detail": "고정된 익스플로잇 대신 AI가 메모리 노출 상태를 분석해 페이로드를 실시간 변경"
-        }
-      ],
-      "comparisonContext": "기존에는 취약점 하나당 수주에서 수개월 간의 전문가 시간이 소요되었으며, 대상 시스템의 환경 차이로 인해 익스플로잇이 쉽게 무력화되었습니다. 그러나 GPT-6 Cyber 기반의 동적 프로그래밍 기법은 실시간 힙 메모리 상태를 모델이 직접 피드백 받아 페이로드를 재작성하므로 방어 체계의 허점을 완전히 뒤흔듭니다. 보안 팀은 이제 AI 기반의 고도화된 공격 가능성을 전제하고 취약점 우선순위를 재조정해야 합니다.",
-      "threeLineSummary": [
-        "GPT-6 Cyber가 NGINX HTTP/2 취약점에서 100% 코드 실행 성공",
-        "실시간 노출된 힙 메모리를 분석해 페이로드를 동적으로 수정하는 신기법 적용",
-        "과거 수개월이 걸리던 익스플로잇 제작 및 환경 적응 과정을 AI가 실시간 자동화"
-      ],
-      "whyItMatters": "보안 엔지니어들이 기존에 '악용하기 어렵다'고 판단했던 취약점들이 AI로 인해 훨씬 신뢰성 높게 뚫릴 수 있음을 입증했습니다. 방어 측은 패치 우선순위 평가 방식을 전면 수정해야 합니다.",
-      "verificationNote": "OpenAI 공식 리서치 블로그 및 보안 엔지니어 발표로 교차 검증됨.",
-      "hasOfficialSource": true,
-      "sources": [
-        {
-          "name": "OpenAI",
-          "url": "https://openai.com/index/dynamic-weird-machine-programming",
-          "authority": "official_lab"
-        }
-      ],
-      "publishedAt": "2026-12-15T18:00:00Z",
-      "discoveredAt": "2026-12-15T23:28:10Z",
       "isRead": false,
       "isHidden": false,
       "isSimulated": false,
