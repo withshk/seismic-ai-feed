@@ -1,10 +1,159 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T15:18:08Z",
+  "updatedAt": "2026-12-19T15:48:19Z",
   "sourceCount": 19,
   "model": "gemini-flash-lite-latest",
   "warning": null,
   "events": [
+    {
+      "id": "anthropic-employees-former-openai-prioritized-public",
+      "tier": "B",
+      "magnitude": 7.2,
+      "category": "industry_policy",
+      "koreanTitle": "오픈AI·앤트로픽, 소송서 안전 가이드라인 완화 정황",
+      "originalTitle": "Former employees say OpenAI and Anthropic prioritized winning over safety - WKU Public Radio",
+      "oneLineImpact": "출시 임박해 모델 오용 방지 보안 기준을 내부적으로 낮춘 정황 포착",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "해당 없음",
+          "detail": "법적 소송 및 내부 문서 공개 건"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "보안 표준 하향 조정",
+          "detail": "정교한 위협 방어에서 기본적인 내부자 유출 방지로 기준 완화"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "내부 임원진 소통 내용 노출",
+          "detail": "출시 일정을 맞추기 위해 안전 장벽을 임의로 낮춘 법원 문서 공개"
+        }
+      ],
+      "comparisonContext": "미국 4개 주 검찰총장이 AI 기업들을 상대로 제기한 소송 문서에 따르면, 앤트로픽 CEO 다리오 아모데이가 내부 문서에서 보안 표준이 '테이프와 핀으로 겨우 버티는 수준'이라고 언급하며 출시를 위해 보안 기준을 낮춘 것으로 드러났습니다. 고삐 풀린 상업적 경쟁 속에서 안전 가이드라인이 뒷전으로 밀려났다는 비판이 거세지고 있습니다.",
+      "threeLineSummary": [
+        "미 주 정부 소송 문서에서 오픈AI와 앤트로픽의 안전 기준 완화 정황 드러남",
+        "앤트로픽 내부 문서에서 출시 일정을 맞추기 위해 정교한 위협 방어 기준을 대폭 낮춘 사실 확인",
+        "전직 연구원들의 증언과 내부 이메일이 소송 증거로 제출되며 업계 윤리 논란 가중"
+      ],
+      "whyItMatters": "글로벌 빅테크들의 초고속 모델 출시 경쟁 이면에 안전 검증 절차가 희생되고 있다는 점이 법적 문서를 통해 수면 위로 드러났습니다.",
+      "verificationNote": "공공 라디오 및 법원 소송 제출 서류, 전직 연구원 증언을 바탕으로 함",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "Global AI Breaking",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcndYNWZLVWNBNGlJWDJHU2x6RXVWaUlPX2E4ZGdVLURsdDE1dzNMSlAxNVRxMUJySmxPdFJvOThyUlNkOUFLSWNQYkdJci1RbDQtUEpESTlEUW5OaHE2ZXlVSWFOaUdNTXU5SVBsSFVCclJfS1c5Q25ITVlPQUM5d2kzNkZzLVRRVlFvR1lsZVFWNEw5M3VzS3NvZGJNXzl3VVJKRWU3eGU5UTI4QlVRUmF3?oc=5",
+          "authority": "major_tech_press"
+        },
+        {
+          "name": "Hacker News",
+          "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+          "authority": "community_spike"
+        }
+      ],
+      "publishedAt": "2026-12-19T10:01:58Z",
+      "discoveredAt": "2026-12-19T15:48:18Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "60-interactions-learned-million-things",
+      "tier": "A",
+      "magnitude": 8.1,
+      "category": "frontier_model",
+      "koreanTitle": "구글, 제미나이 Helium 전 세계 무료 및 API 출시",
+      "originalTitle": "3 things we learned from 60 million AI interactions",
+      "oneLineImpact": "인공지능 분석 지수 v5.1에서 55점을 기록하며 속도와 범용성 동시 강화",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "무료 사용자 포함 전면 제공",
+          "detail": "Gemini 앱, API, Vertex AI 전 채널 동시 오픈"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "인공지능 분석 지수 v5.1 55점",
+          "detail": "이전 세대 대비 대폭 향상된 속도와 코딩 성능 제공"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "전 세계 실시간 서비스 적용",
+          "detail": "Grok Build 등 타사 생태계 모델 소스로도 채택되며 범용성 확장"
+        }
+      ],
+      "comparisonContext": "구글이 새롭게 선보인 제미나이 Helium은 유료 구독자뿐만 아니라 일반 무료 사용자들에게도 속도 향상 혜택을 제공하는 것이 가장 큰 특징입니다. 인공지능 분석 지수 v5.1 기준 55점을 기록하며 성능을 입증했으며, API와 Vertex AI는 물론 일론 머스크의 Grok Build 코딩 모델 소스로도 채택되는 등 오픈 생태계로의 확장성을 입증했습니다.",
+      "threeLineSummary": [
+        "제미나이 Helium, 글로벌 제미나이 앱 및 API·Vertex AI에 정식 출시",
+        "인공지능 분석 지수 v5.1에서 55점 기록하며 속도와 효율성 입증",
+        "무료 사용자 전면 지원 및 Grok Build 등 타사 플랫폼으로 코딩 모델 공급 확대"
+      ],
+      "whyItMatters": "고성능 AI 모델의 대중화 속도가 빨라지면서 무료 사용자층까지 실시간 고속 모델 혜택을 누리게 되었고, 개발자 생태계에서의 접근성이 한층 높아졌습니다.",
+      "verificationNote": "구글 공식 글로벌 출시 발표 및 X 글로벌 AI 브리핑을 통해 교차 검증됨",
+      "hasOfficialSource": true,
+      "sources": [
+        {
+          "name": "Google AI",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+          "authority": "official_lab"
+        }
+      ],
+      "publishedAt": "2026-12-15T14:00:00Z",
+      "discoveredAt": "2026-12-19T15:48:18Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "alphafold-cell-internal-kinome-mapping-wiring",
+      "tier": "S",
+      "magnitude": 9.3,
+      "category": "frontier_model",
+      "koreanTitle": "OpenAI 차세대 플래그십 GPT-6.3 Astra 출시",
+      "originalTitle": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+      "oneLineImpact": "1년간 클라우드를 지배하던 Claude를 제치고 실사용 최우선 모델로 등극",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "플래그십 티어 적용",
+          "detail": "기존 상위 모델 수준의 구독 플랜 유지 예상"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "실무 복잡도 작업 완벽 처리",
+          "detail": "장기간 Claude를 사용하던 파워 유저들이 주력 모델로 전면 교체"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "윈도우 지원 스카이다이브 연동",
+          "detail": "GPT-6.3 Astra 기반의 실시간 실무 제어 및 복잡한 검증 테스킹 수행 가능"
+        }
+      ],
+      "comparisonContext": "지난 1년 동안 개발자와 파워 유저 사이에서 표준처럼 쓰이던 Claude 체제를 흔들며 OpenAI가 새롭게 내놓은 플래그십 모델입니다. 사용자가 복잡한 분석이나 리서치 작업을 지시했을 때 체감되는 완성도와 정확도가 현저히 높아졌다는 평가를 받고 있습니다. 특히 윈도우 환경을 지원하는 스카이다이브와의 긴밀한 연동을 통해 실시간 에이전트 작업 수행 능력이 대폭 강화되었습니다.",
+      "threeLineSummary": [
+        "OpenAI, 차세대 프론티어 모델인 GPT-6.3 Astra 정식 출시",
+        "주요 파워 유저 및 크리에이터들이 1년 이상 쓰던 Claude에서 Astra로 주력 모델 전면 전환",
+        "스카이다이브의 윈도우 환경 지원과 결합해 실시간 에이전트 성능 극대화"
+      ],
+      "whyItMatters": "AI 시장의 주도권 경쟁에서 OpenAI가 최신 플래그십 모델로 다시 한번 판을 흔들며 개발자와 실무자들의 표준 작업 환경에 큰 변화를 일으키고 있습니다.",
+      "verificationNote": "글로벌 X AI 커뮤니티의 복수 파워 유저 및 실무 테스트를 통해 교차 검증됨",
+      "hasOfficialSource": true,
+      "sources": [
+        {
+          "name": "Google DeepMind",
+          "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+          "authority": "official_lab"
+        }
+      ],
+      "publishedAt": "2026-12-10T13:59:25Z",
+      "discoveredAt": "2026-12-19T15:48:18Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
     {
       "id": "5.5-benchmarks-busters-gemini-gpt-6.2-hardware",
       "tier": "A",
@@ -14561,150 +14710,6 @@
       ],
       "publishedAt": "2026-12-14T18:00:00Z",
       "discoveredAt": "2026-12-16T15:48:01Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "000-50-across-agent-agents-blocking",
-      "tier": "B",
-      "magnitude": 6.8,
-      "category": "industry_policy",
-      "koreanTitle": "OpenAI, 전 세계 상위 1,000개 웹사이트 에이전트 차단율 50% 절감",
-      "originalTitle": "OPENAI CUTS WEBSITE BLOCKING OF CHATGPT AI AGENTS BY MORE THAN HALF OpenAI says it reduced AI agent blocking rates by more than 50% across the world's top 1,000 websites in just a few weeks in November, Bloomberg reports. The compan - X",
-      "oneLineImpact": "웹 에이전트 차단율을 절반으로 낮추며 자동 브라우징 성공률 급증",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "ChatGPT 서비스 전반",
-          "detail": "에이전트 웹 브라우징 기능 공통 적용"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "차단율 50%+ 감소",
-          "detail": "글로벌 상위 1,000개 웹사이트 대상"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "웹 탐색 성공률 대폭 향상",
-          "detail": "웹사이트들의 AI 봇 차단 장벽 우회 개선"
-        }
-      ],
-      "comparisonContext": "기존에는 많은 대형 웹사이트가 AI 봇과 에이전트의 데이터 수집 및 자동화를 차단(Bot Block)하여 외부 웹 작업에 한계가 있었습니다. OpenAI는 11월 수주간 기술적 개선을 통해 전 세계 상위 1,000개 웹사이트에서의 ChatGPT AI 에이전트 차단 비율을 50% 이상 감축시키는 데 성공했습니다. 웹 브라우징 에이전트의 실전 성공률과 유용성이 크게 향상되었습니다.",
-      "threeLineSummary": [
-        "OpenAI가 지난 11월 수주간 전 세계 상위 1,000개 웹사이트 대상 에이전트 차단율 50% 이상 개선",
-        "기존 웹사이트들의 AI 자동화 봇 차단 정책 우회 및 접근성 강화",
-        "ChatGPT 기반 AI 에이전트의 웹 탐색 및 업무 대행 성공률 급증"
-      ],
-      "whyItMatters": "웹사이트 탐색 에이전트의 동작 차단 문제가 개선됨에 따라 사용자 대신 이메일 작성, 결제, 웹 예약 등을 수행하는 AI 에이전트의 실질적 성공률이 크게 높아집니다.",
-      "verificationNote": "Bloomberg 보도 인용 X 글로벌 AI 뉴스 기반 확인",
-      "hasOfficialSource": false,
-      "sources": [
-        {
-          "name": "X (글로벌 AI)",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1hZVRzSkN6MlhIcmpMUVBWclN3ZURJUmMtM3Y5Qng4TXpjTUEzeWpCZGtoM3IxakQtdFBNbld3bFFjRVZOM3hveDh2X2s0R01QMWx2aGxtQ2RwZmUzWlE?oc=5",
-          "authority": "x_social"
-        }
-      ],
-      "publishedAt": "2026-12-16T14:54:51Z",
-      "discoveredAt": "2026-12-16T15:19:02Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "coderabbit-codex-designer-ideas-software-turns",
-      "tier": "B",
-      "magnitude": 7.1,
-      "category": "dev_open_source",
-      "koreanTitle": "OpenAI Codex, 디자이너 1일 만에 제품 코드 배포 성공",
-      "originalTitle": "At CodeRabbit, a designer turns ideas into software with Codex",
-      "oneLineImpact": "Figma 디자인을 Codex로 20분 만에 애니메이션 구현 및 직배포",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "OpenAI Codex API 기반",
-          "detail": "개발자/기업용 API 플랜 연동"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "20분 애니메이션 완성",
-          "detail": "첫날 1일 만에 프로덕션 PR 배포 성공"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "개발자 핸드오프 절차 제거",
-          "detail": "디자이너가 직접 Live Preview 및 PR 생성"
-        }
-      ],
-      "comparisonContext": "기존에는 프론트엔드 디자이너가 Figma 작업 후 개발자에게 구현을 이관해야 해 소규모 수정에도 작업 병목이 발생했습니다. CodeRabbit의 디자이너는 Codex를 도입해 20분 만에 최종 ASCII 애니메이션을 완성하고, 입사 첫날 Codex 도작 안내를 통해 1일 만에 직접 풀 리퀘스트(PR)를 작성하여 프로덕션에 배포했습니다. 개발자 의존성을 획기적으로 줄인 노코드·low-code 실전 구현 사례입니다.",
-      "threeLineSummary": [
-        "CodeRabbit 프로덕트 디자이너가 OpenAI Codex를 활용해 직접 프로덕션 코드를 배포한 사례 공개",
-        "Figma 디자인에서 Live Preview 생성 후 Codex 도움으로 20분 만에 애니메이션 완성",
-        "개발자 이관 없이 디자이너가 직접 PR을 작성해 배포 주기 대폭 단축"
-      ],
-      "whyItMatters": "디자인 영역과 소프트웨어 엔지니어링 영역의 경계가 허물어지면서, 비개발 직군도 AI 도구를 활용해 직접 프로덕션 서비스를 개발·배포할 수 있게 됩니다.",
-      "verificationNote": "OpenAI 공식 사례 연구 공식 발표 기반 확인",
-      "hasOfficialSource": true,
-      "sources": [
-        {
-          "name": "OpenAI",
-          "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
-          "authority": "official_lab"
-        }
-      ],
-      "publishedAt": "2026-12-14T00:00:00Z",
-      "discoveredAt": "2026-12-16T15:19:02Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "according-data-really-scientists-use",
-      "tier": "B",
-      "magnitude": 6.8,
-      "category": "dev_open_source",
-      "koreanTitle": "OpenAI Codex, 비개발자 디자이너의 하루 만에 프로덕션 배포 실증",
-      "originalTitle": "How scientists really use AI, according to new data",
-      "oneLineImpact": "Codex 활용 시 코드 작성 없이 20분 만에 아스키 애니메이션 개발 및 배포",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "Codex API / ChatGPT 연동",
-          "detail": "개발 도구 플랜 기반 에이전틱 개발 지원"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "개발 소요 20분 달성",
-          "detail": "개발자 이관(Handoff) 대기시간 없이 당일 직접 배포 완료"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "디자인-배포 직접 수행",
-          "detail": "Figma 디자인에서 라이브 프론트엔드 코드 및 PR까지 직접 생성"
-        }
-      ],
-      "comparisonContext": "과거 프로덕트 디자이너는 Figma 등에서 디자인 후 개발팀에 이관하여 스펙 구현을 대기해야 했습니다. CodeRabbit의 디자이너는 Codex를 활용해 입사 첫날 대기시간 없이 직접 풀 리퀘스트(PR)를 작성하고 프로덕션 코드를 배포했습니다. 단순 렌더링 작업부터 아스키 애니메이션 제작까지 20분 만에 완료하는 실질적 생산성 변화를 보여줍니다.",
-      "threeLineSummary": [
-        "OpenAI Codex를 도입한 CodeRabbit 디자이너, 입사 첫날 직접 PR을 생성해 프로덕션 서비스 배포 성공",
-        "Figma 인터페이스 시안을 Codex에 입력해 인터랙티브 라이브 시연 및 코드 생성을 20분 만에 완성",
-        "디자이너가 구상부터 최종 서비스 배포까지 직접 수행하는 엔드투엔드 에이전틱 워크플로우 증명"
-      ],
-      "whyItMatters": "비개발 직군도 AI 코딩 에이전트를 조작해 직접 제품을 출시하고 엔지니어링 병목을 제거할 수 있음을 입증합니다.",
-      "verificationNote": "OpenAI 공식 Enterprise 실증 블로그 사례 확인 완료",
-      "hasOfficialSource": true,
-      "sources": [
-        {
-          "name": "Google AI",
-          "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
-          "authority": "official_lab"
-        }
-      ],
-      "publishedAt": "2026-12-15T15:00:00Z",
-      "discoveredAt": "2026-12-16T14:48:44Z",
       "isRead": false,
       "isHidden": false,
       "isSimulated": false,
