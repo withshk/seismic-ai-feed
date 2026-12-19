@@ -1,10 +1,58 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T00:18:04Z",
+  "updatedAt": "2026-12-19T00:48:07Z",
   "sourceCount": 19,
   "model": "gemini-flash-lite-latest",
   "warning": null,
   "events": [
+    {
+      "id": "dynamic-machine-programming-weird",
+      "tier": "B",
+      "magnitude": 7.2,
+      "category": "frontier_model",
+      "koreanTitle": "OpenAI 2026년 기업용 AI 사용량 및 에이전트 트렌드 발표",
+      "originalTitle": "Dynamic Weird Machine Programming",
+      "oneLineImpact": "기업 내 에이전트 제품 토큰 비중 76% 돌파, 선도 기업과 격차 심화",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "ChatGPT Business / Codex",
+          "detail": "기업 고객 대상 벤치마크 비교 기능 신규 제공"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "선도-일반 기업 간 격차 8.1배로 확대",
+          "detail": "Asana 등 선도 기업은 다중 Codex 에이전트로 마이그레이션 기간 99% 단축"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "에이전트 토큰 비중 38%에서 76%로 급증",
+          "detail": "제조업(82%), 금융(62%) 등 전 산업에서 에이전트 중심 업무로 전환"
+        }
+      ],
+      "comparisonContext": "OpenAI의 발표에 따르면, 2026년 11월 기준 전체 엔터프라이즈 출력 토큰 중 에이전트 제품(ChatGPT Work, Codex, Dots)이 차지하는 비중이 76%로 불과 6개월 전(38%) 대비 두 배 급증했습니다. 특히 상위 10% 선도 기업과 일반 기업 간의 AI 활용 격차는 지난 5월 4.9배에서 11월 8.1배로 벌어졌으며, Asana 엔지니어들은 4개의 Codex 에이전트를 병렬 구동해 5년 걸릴 테스트 시스템 마이그레이션을 2주 만에 완료했습니다.",
+      "threeLineSummary": [
+        "2026년 하반기 엔터프라이즈 출력 토큰 중 76%가 에이전트 제품에서 발생",
+        "상위 10% 선도 기업과 일반 기업의 AI 활용 격차가 8.1배로 확대",
+        "제조업(82%), 금융(62%) 등 비기술 산업에서도 에이전트가 주류로 안착"
+      ],
+      "whyItMatters": "기업 내 AI 도입이 단순 질의응답을 넘어 복잡한 워크플로우를 자율 수행하는 다중 에이전트 체제로 완전히 이동했음을 보여줍니다.",
+      "verificationNote": "OpenAI 공식 기업용 리서치 발표 (Official=True)",
+      "hasOfficialSource": true,
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/dynamic-weird-machine-programming",
+          "authority": "official_lab"
+        }
+      ],
+      "publishedAt": "2026-12-15T18:00:00Z",
+      "discoveredAt": "2026-12-19T00:48:06Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
     {
       "id": "1.5x-50-code-fast-fewer-qodo",
       "tier": "A",
@@ -6242,7 +6290,7 @@
     {
       "id": "200-21-69-bought-gave-gemini",
       "tier": "A",
-      "magnitude": 7.8,
+      "magnitude": 8.1,
       "category": "frontier_model",
       "koreanTitle": "구글, 'Gemini 4 Helium' 출시… 울트라 구독자 태스크 21% 확대",
       "originalTitle": "Gemini 4 Helium by @GoogleDeepMind just gave Google AI Ultra subscribers 21% more tasks for the same $200 a month. Until today, the way to stretch the subscription was to switch from Gemini 4 Neon to Gemini 4 Hydrogen. That bought 69% more tasks a - X",
@@ -6272,7 +6320,7 @@
       ],
       "whyItMatters": "고비용 AI 구독 플랜의 가성비를 높여 헤비 유저와 개발자들이 더 많은 연산을 부담 없이 수행할 수 있게 함.",
       "verificationNote": "Google DeepMind 생태계 소식 및 X 개발자 채널을 통해 교차 검증됨",
-      "hasOfficialSource": false,
+      "hasOfficialSource": true,
       "sources": [
         {
           "name": "X (글로벌 AI)",
@@ -6283,6 +6331,16 @@
           "name": "Global AI Breaking",
           "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5weTluQUg1OUhOcThpaFlFSUcyYlZzLWhaOVItNFpNNFFMWEZBS2huQnhtcF93eVlfbDBB?oc=5",
           "authority": "major_tech_press"
+        },
+        {
+          "name": "Google DeepMind",
+          "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+          "authority": "official_lab"
+        },
+        {
+          "name": "Google AI",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+          "authority": "official_lab"
         }
       ],
       "publishedAt": "2026-12-18T20:01:47Z",
@@ -14637,59 +14695,6 @@
       ],
       "publishedAt": "2026-12-15T14:53:47Z",
       "discoveredAt": "2026-12-16T08:05:33Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "kr-chatgpt-beats-insurance-lawyer-488",
-      "tier": "A",
-      "magnitude": 8.0,
-      "category": "industry_policy",
-      "koreanTitle": "변호사 없이 ChatGPT로 '나 홀로 소송', 대형 보험사 상대로 1심 승소",
-      "originalTitle": "[D리포트] AI가 '진짜 변호사' 상대로 '승'…\"돈 아까워서 써본 건데\" 충격 - SBS 뉴스",
-      "oneLineImpact": "수백만 원 선임료 대신 ChatGPT로 서면 작성 · 보험금 488만 원 전액 승소",
-      "keyMetrics": [
-        {
-          "label": "소송 비용 비교",
-          "value": "변호사 선임료 0원",
-          "detail": "수백만 원대 착수금 대신 ChatGPT 활용 나 홀로 소송"
-        },
-        {
-          "label": "판결 결과",
-          "value": "보험금 488만 원 전액 승소",
-          "detail": "인천지법 1심 원고 전부 승소 + 지연손해금 지급 명령"
-        },
-        {
-          "label": "현재 진행 상황",
-          "value": "보험사 불복 항소 (2심)",
-          "detail": "전문 변호인단을 선임한 대형 손보사가 항소 진행 중"
-        }
-      ],
-      "comparisonContext": "소액(488만 원) 보험금 분쟁은 통상 수백만 원의 변호사 선임료 때문에 일반인이 대형 보험사의 전문 변호인단을 상대로 소송을 포기하는 경우가 많았습니다. 이번 사건에서는 원고 측 남편이 소송대리인으로 나서 ChatGPT에 관련 법 조항 정리, 소송 절차, 법원 제출 서면 표현을 자문받아 대응했고, 결국 전문 변호사를 선임한 대형 손해보험사를 상대로 1심 전부 승소를 이끌어냈습니다. 다만 보험사가 불복해 항소하면서 2심에서 최종 판단이 가려질 예정입니다.",
-      "threeLineSummary": [
-        "통증 치료 목적의 유방 축소술 후 실손보험금 488만 원 지급을 거절당한 30대 여성(남편이 소송대리인)이 변호사 없이 ChatGPT의 도움을 받아 소송을 진행해 1심에서 승소했습니다.",
-        "원고 측은 ChatGPT로 유리한 법 조항을 검토하고 법원 제출용 서면 구성·표현을 조언받아, 전문 변호사를 선임한 대형 손해보험사의 '외모 개선 비급여' 주장을 반박했습니다.",
-        "인천지법 재판부는 의료진의 치료 목적 소견서와 수술 후 통증 완화 경과를 인정해 보험금 전액 및 지연손해금 지급을 명령했으며, 현재 보험사 항소로 2심이 진행 중입니다."
-      ],
-      "whyItMatters": "생성형 AI가 법률 지식이 없는 일반인의 소액·민사 '나 홀로 소송' 진입 장벽을 사실상 무너뜨린 상징적 국내 실전 사례입니다. 대형 기업 법무팀·변호인단과의 정보 비대칭이 급격히 줄어들며 리걸테크와 소액 분쟁 시장 전반에 큰 파장이 예상됩니다.",
-      "verificationNote": "SBS 뉴스 D리포트 · 조선일보 등 국내 주요 언론 보도 확인",
-      "hasOfficialSource": false,
-      "sources": [
-        {
-          "name": "SBS 뉴스 (YouTube)",
-          "url": "https://youtu.be/qotBMRwyosg",
-          "authority": "major_tech_press"
-        },
-        {
-          "name": "국내 AI 실전·화제",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA3RmJXMld6aHZTUWlJRGYyd0JmT05wel9DQXhYQkEzUXNmQ1JhZ0dKTHZxTUZ3YnoyaUpwMnZlWDhoWW16b0NLLWlhdWd4eWJUUEtTR2VoRjllMGZSbDNORTEyZkxqejI2TzFzcEx4U3g4U2hyVTJyTTlyONIBe0FVX3lxTE90cFB0T3ZTUGEtS2Vzc2dFUlpneFpJNWZSRFNvMTd2dDRsR3Z0R054M0xpSHR3YVlHeGs5SmlxRjR5TU5vS1o2Q0E4RkhfeVdPUTBNdnE1dkRUMDlWNWZMckQ2TVZFYk5BYUFRNGFaLTVLbjFlemswZzRGSQ?oc=5",
-          "authority": "major_tech_press"
-        }
-      ],
-      "publishedAt": "2026-12-16T05:48:05Z",
-      "discoveredAt": "2026-12-16T06:55:16Z",
       "isRead": false,
       "isHidden": false,
       "isSimulated": false,
