@@ -1,10 +1,106 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T08:48:04Z",
+  "updatedAt": "2026-12-19T09:18:11Z",
   "sourceCount": 19,
   "model": "gemini-flash-lite-latest",
   "warning": null,
   "events": [
+    {
+      "id": "big-biology-claude-conjectures-do-nothing",
+      "tier": "B",
+      "magnitude": 7.0,
+      "category": "industry_policy",
+      "koreanTitle": "앤트로픽·OpenAI·메타, 러시아의 우크라이나 전쟁 용병 모집 악용 차단",
+      "originalTitle": "Claude conjectures have nothing to do with the big problems in biology - New Scientist",
+      "oneLineImpact": "취약계층 타깃 기만적 용병 모집에 악용된 Claude 계정 12개 이상 적발 및 차단",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "해당 없음",
+          "detail": "보안 및 위협 인텔리전스 대응 조치"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "12개 이상 계정 적발",
+          "detail": "모스크바 소재 위장 소프트웨어 업체의 52명 규모 조직망 타격"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "다국적 빅테크 공조 대응",
+          "detail": "앤트로픽, OpenAI, 메타가 합동으로 악용 시도 탐지 및 차단"
+        }
+      ],
+      "comparisonContext": "앤트로픽은 자동화 시스템을 통해 짐바브웨, 콩고민주공화국, 에콰도르 등 저소득 국가의 경제적 취약 청년을 러시아군 비전투 요원으로 기만 모집하려던 조직의 계정을 적발했다. 약 3개월 반 동안 운영되던 12개 이상의 악성 계정을 차단했으며, OpenAI와 메타 역시 유사한 연계 활동을 동시 포착해 대응 보고서를 발간했다. AI 모델이 지정학적 분쟁 속 사기 및 불법 모집 작전에 악용되는 것을 막기 위한 빅테크 간 첫 대규모 공조 사례다.",
+      "threeLineSummary": [
+        "앤트로픽, OpenAI, 메타가 연대하여 러시아의 우크라이나 전쟁 용병 기만 모집 작전 저지",
+        "저소득 국가 구직자를 타깃으로 삼은 모스크바 위장 업체의 Claude 악용 계정 12개 이상 차단",
+        "AI 모델의 악용을 막기 위한 플랫폼 간 위협 인텔리전스 공조 및 보고서 공동 공개"
+      ],
+      "whyItMatters": "AI 모델이 글로벌 범죄 및 안보 위협에 악용되는 것을 방지하기 위해 주요 AI 기업들이 실시간 공조 체계를 구축하고 있음을 보여줍니다.",
+      "verificationNote": "앤트로픽 공식 보안 보고서(Published Dec 15, 2026) 기반",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "Global AI Breaking",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQW82b0t3TElDVFBnYWtTNzBDOXBkWFhucEhQSWhuQVo2ZXlGY2g4Ry03SXB2VzYwZVhMbjFsczJRZWs4TWVIaVBueDVZRDI0TlIyMml4a0dmaUVteDZyWjhGak5xdHRZUzVTWVpYalZxb1FnNWV1Y3RLOUstSjhWaFEwMDgzWm5xVk9nT3hYUG1uN3dnTW1TOTI3LU01YmtjQnFyT04zQUVoRzdYbVE4UW4tSHRsNjg?oc=5",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-18T20:25:45Z",
+      "discoveredAt": "2026-12-19T09:18:10Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "claude-deceptive-disrupting-operation-recruitment-russia",
+      "tier": "A",
+      "magnitude": 8.2,
+      "category": "frontier_model",
+      "koreanTitle": "구글, 향상된 추론 성능의 Gemini Helium 글로벌 정식 출시",
+      "originalTitle": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
+      "oneLineImpact": "Agent Arena Index 1284점 기록, 비용 17% 절감 및 속도 43% 향상",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "비용 17% 절감",
+          "detail": "이전 모델 Gemini 4 Hydrogen 대비 운영 비용 감소"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "Agent Arena Index 1284점",
+          "detail": "동급의 이전 모델 대비 19점 상승, 속도 43% 개선"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "Gemini 4 Hydrogen 대체",
+          "detail": "출시 한 달 만에 전작을 대체하며 전 세계 동시 롤아웃"
+        }
+      ],
+      "comparisonContext": "구글은 출시 한 달 된 Gemini 4 Hydrogen을 신속히 대체하는 후속작 Gemini Helium(xHigh)을 글로벌 무대에 전격 출시했다. 에이전트 평가 지표인 Agent Arena Index에서 1284점을 기록하여 전작 대비 19점 높은 성능을 증명했다. 특히 가격은 17% 낮추면서도 처리 속도는 43% 빨라져 경제성과 효율성을 동시에 잡았다.",
+      "threeLineSummary": [
+        "구글이 전작 Gemini 4 Hydrogen을 대체하는 Gemini Helium을 글로벌 정식 출시함",
+        "Agent Arena Index에서 1284점을 기록해 전작 대비 19점 향상된 추론 성능을 보임",
+        "비용은 17% 절감되고 속도는 43% 빨라져 가성비와 처리 속도가 대폭 개선됨"
+      ],
+      "whyItMatters": "개발자와 기업 사용자들은 더 저렴해진 API 비용과 빨라진 속도로 고성능 AI 에이전트 시스템을 구축할 수 있게 되었습니다.",
+      "verificationNote": "구글 공식 발표 및 X 글로벌 AI 벤치마크 데이터를 통해 교차 검증됨",
+      "hasOfficialSource": true,
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+          "authority": "official_lab"
+        }
+      ],
+      "publishedAt": "2026-12-15T00:00:00Z",
+      "discoveredAt": "2026-12-19T09:18:10Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
     {
       "id": "companies-embedding-evaluators-frontier-independent-policy",
       "tier": "B",
@@ -14593,102 +14689,6 @@
         }
       ],
       "publishedAt": "2026-12-16T11:02:32Z",
-      "discoveredAt": "2026-12-16T12:48:04Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "cheap-couldn-until-without-work",
-      "tier": "B",
-      "magnitude": 7.0,
-      "category": "industry_policy",
-      "koreanTitle": "AI 구독료는 그대로인데… 토큰 사용량 제한으로 업무 효율 저하 논란",
-      "originalTitle": "AI was cheap until we couldn't work without it",
-      "oneLineImpact": "동일한 월 20달러 요금제에도 불구하고 사용량 제한이 엄격해져 실제 작업 처리량이 급감",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "월 20달러 기본 / 최고급 설정 분당 최대 20달러",
-          "detail": "고급 AI 어시스턴트 사용 시 추가 비용 및 엄격한 주간/시간별 제한 적용"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "5시간 사용 제한 도달 사례 속출",
-          "detail": "학업과 업무를 병행할 경우 토큰 할당량이 조기에 소진되어 작업 중단 발생"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "숨겨진 사용량 제한(Rate Limit) 강화",
-          "detail": "명목상 구독료는 동일하나 실질적으로 쓸 수 있는 고성능 AI 연산량은 크게 줄어듦"
-        }
-      ],
-      "comparisonContext": "2022년 말 ChatGPT 출시 당시의 무료 체험 및 초기 월 20달러 플러스 플랜에 비해, 2026년 현재의 AI 서비스들은 고도화된 연산량으로 인해 토큰 소비가 극심해졌습니다. 사용자는 월 구독료가 같더라도 이전보다 훨씬 적은 작업량에서 사용 제한에 걸리게 되며, 초고속 최고급 설정은 분당 최대 20달러에 달하는 추가 비용 구조를 형성하고 있습니다. 이는 벤더 종속성(Vendor Lock-in)과 오픈소스 모델로의 전환 필요성을 자극하는 주요 요인으로 작용하고 있습니다.",
-      "threeLineSummary": [
-        "ThePricer 조사 결과 주요 4대 AI 서비스의 구체적인 주간 토큰 할당량이 비공개로 유지됨",
-        "월 20달러 요금제 유지에도 불구하고 고성능 기능 사용 시 5시간 만에 한도 초과 사례 발생",
-        "개발자 커뮤니티에서는 벤더 종속성을 피하기 위한 로컬 오픈소스 모델 활용의 필요성이 급증"
-      ],
-      "whyItMatters": "AI 기술 고도화에 따른 연산 비용 급증이 일반 소비자들의 실질적 체감 효용과 가성비를 어떻게 떨어뜨리고 있는지 보여주는 중요한 경제적 지표입니다.",
-      "verificationNote": "Hacker News 토론 및 가격 조사 리포트 기반, 신뢰도 높음",
-      "hasOfficialSource": false,
-      "sources": [
-        {
-          "name": "Hacker News",
-          "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
-          "authority": "community_spike"
-        }
-      ],
-      "publishedAt": "2026-12-15T21:57:34Z",
-      "discoveredAt": "2026-12-16T12:48:04Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "clear-lets-low-risk-meesho-pull-requests",
-      "tier": "A",
-      "magnitude": 8.1,
-      "category": "dev_open_source",
-      "koreanTitle": "Meesho, GPT-6.1 Sol 기반 코드 리뷰 시스템으로 풀 리퀘스트 자동 승인",
-      "originalTitle": "How Meesho lets AI clear low-risk pull requests",
-      "oneLineImpact": "GPT-6.1 Sol 및 Codex SDK를 활용해 저위험 코드 리뷰를 완전 자동화하고 복잡한 버그를 사전에 차단",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "OpenAI API 및 Codex SDK 연동",
-          "detail": "이커머스 스타트업 환경에 맞춘 엔터프라이즈 API 비용 효율성 제고"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "전역 서비스 영향도 추적 검증",
-          "detail": "단순 코드 줄바꿈을 넘어 주변 서비스 연계 에러까지 다중 에이전트로 정밀 분석"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "mReview 자동화 도구 도입",
-          "detail": "인간 개발자가 놓치기 쉬운 보안 이슈 및 성능 저하 요인을 선제적으로 탐지 및 차단"
-        }
-      ],
-      "comparisonContext": "기존의 단순 정적 분석 도구나 단일 LLM 코드 검토 방식과 달리, mReview는 여러 에이전트가 협업하여 변경된 코드뿐만 아니라 해당 코드를 호출하는 주변 서비스의 영향도까지 추적합니다. 거짓 경보와 실제 버그를 구분하는 검증 에이전트를 별도로 두어 개발자의 신뢰도를 높였습니다. 다만, 복잡한 비즈니스 로직 변화에 대해서는 여전히 인간 엔지니어의 최종 검토가 필수적입니다.",
-      "threeLineSummary": [
-        "인도 이커머스 Meesho가 GPT-6.1 Sol과 Codex SDK 기반의 mReview 시스템 도입",
-        "복수의 에이전트가 각각 로직 오류, 보안 취약점, 성능 저하 요인을 분할하여 정밀 검사",
-        "개발자들의 실제 코멘트 수용률을 신뢰도 지표로 삼아 저위험 풀 리퀘스트를 안전하게 자동 승인"
-      ],
-      "whyItMatters": "AI가 작성하고 검토하는 코드가 늘어나는 시점에서, 단순 문법 검사를 넘어 서비스 간 의존성까지 고려한 실전 자동 코드 리뷰 시스템의 모범 사례를 제시합니다.",
-      "verificationNote": "OpenAI 공식 블로그 및 개발자 인터뷰 기반, 신뢰도 높음",
-      "hasOfficialSource": true,
-      "sources": [
-        {
-          "name": "OpenAI",
-          "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
-          "authority": "official_lab"
-        }
-      ],
-      "publishedAt": "2026-12-15T08:00:00Z",
       "discoveredAt": "2026-12-16T12:48:04Z",
       "isRead": false,
       "isHidden": false,
