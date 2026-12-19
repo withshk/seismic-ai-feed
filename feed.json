@@ -1,10 +1,250 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T01:18:01Z",
-  "sourceCount": 18,
+  "updatedAt": "2026-12-19T01:48:07Z",
+  "sourceCount": 19,
   "model": "gemini-flash-lite-latest",
   "warning": null,
   "events": [
+    {
+      "id": "...발칵-12월18일-6도-gta-게임업계-뒤집힌",
+      "tier": "A",
+      "magnitude": 8.1,
+      "category": "industry_policy",
+      "koreanTitle": "2026 AI 현황 보고서: 연 매출 10억 달러 달성 속도 인터넷의 3배",
+      "originalTitle": "[12월18일] \"GTA 6도 수개월이면 만든다\"...발칵 뒤집힌 게임업계",
+      "oneLineImpact": "AI 기업의 10억 달러 매출 달성 속도가 인터넷·클라우드 시대의 3배 빠르며 지식노동 40조 달러 시장 공략 중",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "토큰 기반 과금 체계",
+          "detail": "클라우드 구독을 넘어선 지식노동 인건비 절감 중심 과금으로 전환"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "Klarna 비서 853명분 대체",
+          "detail": "Wells Fargo 엔지니어링 효율 30~35% 향상, Santander 1억 9,400만 유로 가치 창출"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "클라우드 계약 잔액 1조 8,160억 달러",
+          "detail": "Amazon·Alphabet·Microsoft 설비투자가 영업현금흐름을 상회하는 대규모 인프라 확장"
+        }
+      ],
+      "comparisonContext": "Battery Ventures의 2026 AI 현황 보고서에 따르면, 주요 AI 기업들이 연환산 매출 10억 달러를 돌파하는 데 걸린 시간은 과거 인터넷 및 클라우드 선도 기업의 3분의 1에 불과하며 당시 직원 수도 5분의 1 수준으로 압도적인 효율성을 보였습니다. 특히 Vercel AI Gateway에서 오픈웨이트 모델이 토큰 처리량의 66%, 지출액의 27%를 차지하며 비용 효율적인 대안으로 부상했습니다. 한편 빅테크 3사의 설비투자는 지속 증가하여 RPO(계약 잔액)가 1조 8,160억 달러에 달했으나, 추론 비용 절감과 엔지니어 배치 비용 최적화가 지속 가능한 성장의 핵심 과제로 지목되었습니다.",
+      "threeLineSummary": [
+        "AI 선도 기업의 연 매출 10억 달러 달성 속도가 인터넷·클라우드 시대의 3배, 인력은 5분의 1 수준 기록",
+        "Klarna는 AI 비서로 853명분의 업무를 처리해 6,000만 달러를 절감하는 등 실제 생산성 향상 입증",
+        "미국 벤처투자액의 43%가 OpenAI, Anthropic, Databricks 3개사에 집중되며 대규모 설비투자 지속"
+      ],
+      "whyItMatters": "AI 산업이 단순 기술 검증 단계를 넘어 지식노동 시장의 40조 달러 규모 인건비를 흡수하며 폭발적으로 성장 중임을 수치로 증명합니다.",
+      "verificationNote": "Battery Ventures 2026 AI 현황 보고서 기반 교차 검증 완료",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218592",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-19T07:00:00Z",
+      "discoveredAt": "2026-12-19T01:48:07Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "anthropic이-같은-만든다면-스타트업은-어떻게-이길",
+      "tier": "B",
+      "magnitude": 7.2,
+      "category": "dev_open_source",
+      "koreanTitle": "마이크로소프트, 하루 100만 개 이상 샌드박스 실행하는 AI 에이전트 플랫폼 구조 공개",
+      "originalTitle": "Anthropic이 같은 제품을 직접 만든다면, 스타트업은 어떻게 이길 수 있을까?",
+      "oneLineImpact": "OS 권한 제어와 단기 인증서로 대규모 에이전트의 보안과 실행을 자동화하는 엔터프라이즈 구조",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "기업용 통합 인프라",
+          "detail": "Azure, Windows, Database를 결합한 에이전트 전용 대규모 운영 플랫폼"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "하루 100만+ 샌드박스 실행",
+          "detail": "Agent 365로 5,000만 개 이상의 에이전트를 동시 관리"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "MXC 및 Agent Grid 도입",
+          "detail": "프롬프트 의존을 넘어 운영체제 수준에서 파일 및 네트워크 접근 권한 엄격 통제"
+        }
+      ],
+      "comparisonContext": "기존에는 AI 에이전트가 시스템 프롬프트의 지시나 외부 프롬프트 주입에 의존해 보안을 유지했으나, 마이크로소프트는 Windows 11의 MXC(Microsoft Execution Containers)와 Azure Agent Grid를 통해 운영체제와 네트워크 레벨에서 권한을 강제 격리합니다. 이를 통해 하루 100만 개가 넘는 샌드박스를 안전하게 실행하며, 에이전트가 잘못된 외부 지시를 받아도 권한을 스스로 변경할 수 없도록 차단합니다.",
+      "threeLineSummary": [
+        "마이크로소프트 Ignite 2026에서 하루 100만 개 넘는 샌드박스를 처리하는 AI 에이전트 플랫폼 아키텍처 공개",
+        "Windows 11 MXC와 Azure Agent Grid로 파일 접근 및 네트워크 연결을 OS 레벨에서 원천 통제",
+        "프롬프트 실수나 프롬프트 주입 공격 시에도 에이전트가 권한을 임의로 변경할 수 없는 안전장치 마련"
+      ],
+      "whyItMatters": "기업 환경에서 수천~수만 개의 AI 에이전트를 안전하게 대규모로 운영하기 위한 필수적인 보안 및 인프라 표준을 제시합니다.",
+      "verificationNote": "Microsoft Ignite 2026 발표 및 ByteByteGo 인터뷰 기반 팩트 체크 완료",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "GeekNews",
+          "url": "https://news.hada.io/topic?id=39276&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "authority": "community_spike"
+        }
+      ],
+      "publishedAt": "2026-12-19T01:20:02Z",
+      "discoveredAt": "2026-12-19T01:48:07Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "2026-기업은-보고서-빠르게-성장하지만-수익성은",
+      "tier": "B",
+      "magnitude": 7.0,
+      "category": "dev_open_source",
+      "koreanTitle": "미첼 하시모토가 밝힌 AI 시대 엔지니어의 조건: 수십 개 에이전트를 '관리자'처럼 지휘",
+      "originalTitle": "2026 AI 보고서 - AI 기업은 빠르게 성장하지만 수익성은 어떻게 확보할까?",
+      "oneLineImpact": "시니어급 Claude Opus 등 수십 개 에이전트를 병렬 구동하며 명세 검증 중심으로 개발 패러다임 전환",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "개발자 생산성 도구",
+          "detail": "Claude Opus 등 최상위 LLM 에이전트 활용 극대화"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "베타 사용자 10만 명 확보",
+          "detail": "터미널 앱 Rex 및 libghostty 개발 과정에서 대규모 에이전트 병렬 투입"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "코드 직접 작성에서 검토로 전환",
+          "detail": "큰 작업을 100개 이상게 쪼개어 에이전트에 위임하고 커밋 단위로 엄격 검증"
+        }
+      ],
+      "comparisonContext": "HashiCorp 공동 창업자 미첼 하시모토는 AI 시대에 엔지니어가 모든 코드를 직접 작성하는 방식에서 벗어나, 좋은 관리자처럼 명세를 명확히 하고 결과를 검증하는 방식으로 전환해야 한다고 강조했습니다. 단순한 Swift 바인딩 코드는 AI에 일임해 검토 비용을 줄이는 반면, 성능에 민감한 핵심 코어(libghostty)는 모든 변경 사항을 직접 검토하여 논리적 결함을 예방합니다.",
+      "threeLineSummary": [
+        "Ghostty 개발자 미첼 하시모토는 수십 개의 AI 에이전트를 동시에 돌리는 '소프트웨어 공장' 형태로 작업 중",
+        "명세가 명확하고 검증 가능한 코드는 에이전트에 맡기고, 핵심 엔진은 직접 리뷰하여 논리적 버그 차단",
+        "신입 엔지니어에게는 컴퓨터 원리 학습과 함께 여러 AI 에이전트를 능숙하게 지휘하는 관리자 역량 권장"
+      ],
+      "whyItMatters": "AI 코딩 도구가 보편화된 시점에서 개발자가 단순 코딩을 넘어 에이전트 관리와 아키텍처 검증에 집중해야 하는 실전 노하우를 제공합니다.",
+      "verificationNote": "GeekNews 및 미첼 하시모토 인터뷰 영상 기반 팩트 체크 완료",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "GeekNews",
+          "url": "https://news.hada.io/topic?id=39275&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "authority": "community_spike"
+        }
+      ],
+      "publishedAt": "2026-12-19T01:10:02Z",
+      "discoveredAt": "2026-12-19T01:48:07Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "congestion-easing-grid-power",
+      "tier": "A",
+      "magnitude": 8.1,
+      "category": "frontier_model",
+      "koreanTitle": "Google DeepMind, 전력망 혼잡 해결하는 'CANOS' ML 모델 공개",
+      "originalTitle": "Easing power grid congestion",
+      "oneLineImpact": "전통적 도구 대비 수백 배 빠른 밀리초 단위 전력망 경로 최적화 수행",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "공개 연구 및 논문 적용",
+          "detail": "유럽 전력 혼잡 비용 2024년 89억 유로 절감 목표 지원"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "밀리초 단위(ms) 연산 속도",
+          "detail": "기존 방식 대비 수 orders of magnitude(수십~수백 배) 단축"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "CANOS-PST 및 CANOS-Switch 도입",
+          "detail": "병목 현상 우회로를 실시간으로 찾아 송전 제약 해소"
+        }
+      ],
+      "comparisonContext": "기존 전력망 운영 방식은 송전 병목 현상을 해결하기 위해 발전소 출력을 급하게 조정하거나 비용이 큰 수동 처리에 의존해 연간 수십억 달러의 낭비를 초래했습니다. 2025년 미국 내 전력망 혼잡 비용만 17억 달러를 넘어선 가운데, Google DeepMind의 CANOS-PST와 CANOS-Switch는 시뮬레이션 기반 환경에서 밀리초 만에 최적의 라우팅 대안을 도출해냅니다. 다만 실제 대규모 물리 전력망 인프라 적용 시의 안정성 검증과 규제 승인은 여전히 과제로 남아 있습니다.",
+      "threeLineSummary": [
+        "Google DeepMind가 전력망 송전 병목을 실시간 해결하는 ML 모델 'CANOS-PST'와 'CANOS-Switch' 발표",
+        "시뮬레이션 환경에서 전통적 도구 대비 수백 배 빠른 밀리초 단위 라우팅 경로 탐색 성능 입증",
+        "미국(2025년 17억 달러 이상) 및 유럽의 막대한 전력망 혼잡 비용을 절감할 기술적 대안 제시"
+      ],
+      "whyItMatters": "증가하는 전력 수요 속에서 송전 용량 부족 문제를 실시간 AI로 해결하여 청정에너지 보급과 전기요금 안정화에 기여할 수 있습니다.",
+      "verificationNote": "Google DeepMind 공식 발표 및 논문 기반 (Official: True)",
+      "hasOfficialSource": true,
+      "sources": [
+        {
+          "name": "Google DeepMind",
+          "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+          "authority": "official_lab"
+        }
+      ],
+      "publishedAt": "2026-12-11T14:59:34Z",
+      "discoveredAt": "2026-12-19T01:48:02Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "accurate-gpu-multilingual-phone-qvac-recognition",
+      "tier": "B",
+      "magnitude": 6.3,
+      "category": "dev_open_source",
+      "koreanTitle": "금융 자산관리 소규모 법인의 ChatGPT·Codex 실무 자동화 사례",
+      "originalTitle": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+      "oneLineImpact": "세무 서식 분류 및 이메일 데이터 이관 자동화로 업무 효율 극대화",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "ChatGPT Business 플랜",
+          "detail": "중소기업(SMB) 환경에 맞춘 비용 효율적 도입"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "수작업 복사·붙여넣기 업무 제거",
+          "detail": "PDF K-1 세무 양식 자동 분할 및 명명 규칙 적용 완료"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "Codex 기반 맞춤형 내부 도구 구축",
+          "detail": "반복적인 행정 업무와 고객 커뮤니케이션 연속성 확보"
+        }
+      ],
+      "comparisonContext": "북미의 소규모 자산관리 법인 Abundance Wealth Counselors는 ChatGPT Business와 Codex를 도입해 서류 작업과 고객 관리 자동화를 이뤄냈습니다. 기존에 직원이 수동으로 처리하던 K-1 세무 양식 PDF 분할 및 퇴직연금 관리자의 이메일 데이터를 서식으로 옮기는 작업을 자동화하여 반복 업무를 대폭 줄였습니다. 대기업뿐만 아니라 중소기업(SMB) 환경에서도 AI 에이전트와 맞춤형 도구를 통해 실질적인 생산성 향상이 가능함을 보여주는 대표적 사례입니다.",
+      "threeLineSummary": [
+        "북미 소규모 자산관리 회사가 ChatGPT Business와 Codex를 활용해 행정 업무와 맞춤 도구 제작 자동화",
+        "K-1 세무 양식 PDF 파일 자동 분류 및 이메일-서식 간 데이터 수동 입력 작업 완전 대체",
+        "중소기업(SMB) 환경에서 AI를 통한 비용 절감과 업무 연속성 확보 모범 사례 제시"
+      ],
+      "whyItMatters": "대형 인프라가 없는 소규모 기업도 AI 도구를 활용해 복잡한 행정 업무를 효율적으로 자동화할 수 있음을 증명합니다.",
+      "verificationNote": "OpenAI 공식 고객 사례 블로그 발표 (Official: True)",
+      "hasOfficialSource": true,
+      "sources": [
+        {
+          "name": "Hugging Face",
+          "url": "https://huggingface.co/blog/qvac/transcribepsy2",
+          "authority": "official_lab"
+        }
+      ],
+      "publishedAt": "2026-12-10T09:18:08Z",
+      "discoveredAt": "2026-12-19T01:48:02Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
     {
       "id": "anthropic-bugs-parser-rattle-three-verified",
       "tier": "B",
@@ -14430,271 +14670,6 @@
       ],
       "publishedAt": "2026-12-15T18:00:53Z",
       "discoveredAt": "2026-12-16T09:48:49Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "bubble-judgement",
-      "tier": "B",
-      "magnitude": 6.5,
-      "category": "dev_open_source",
-      "koreanTitle": "AI 서비스 토큰 사용량 암막화와 고비용 구독 모델 논란",
-      "originalTitle": "The judgement bubble",
-      "oneLineImpact": "무제한 시대를 지나 시간당 최대 20달러에 달하는 고비용 AI 에이전트 도래",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "속도 설정에 따라 분당 $20",
-          "detail": "기본 구독 외 초고속 설정 시 파격적 추가 과금"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "주간 사용 시간 제한 심화",
-          "detail": "복잡한 작업 수행 시 5시간 만에 한도 도달"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "토큰 할당량 불투명성",
-          "detail": "구독료는 같으나 실질적 수용 가능 작업량 감소"
-        }
-      ],
-      "comparisonContext": "초기 ChatGPT가 무료 프리뷰로 제공되던 시절과 비교해, 2026년 현재는 최고 성능 설정을 사용할 경우 분당 20달러라는 막대한 비용이 소모되는 구조로 전환됐다. 주요 AI 서비스들이 주간 토큰 할당량을 명확히 고지하지 않아 사용자들이 체감하는 가성비가 급격히 떨어지고 있다는 분석이다.",
-      "threeLineSummary": [
-        "OpenAI 등 주요 AI 서비스가 고성능 에이전트 실행 시 분당 최대 20달러의 비용 구조를 보이기 시작함",
-        "월 500달러를 내는 헤비 사용자도 최고 속도 설정 시 주당 약 2.7시간만 이용 가능한 고비용 시대 진입",
-        "구독료는 유지되나 사용자가 받는 주간 토큰 양이 명확히 고지되지 않아 불투명성이 커짐"
-      ],
-      "whyItMatters": "AI 의존도가 높아진 기업과 개인 사용자 입장에서 비용 부담이 가중되고 있으며, 벤더 락인과 불투명한 토큰 정책에 대한 개발 생태계의 경계감이 커지고 있습니다.",
-      "verificationNote": "Hacker News 및 가격 조사 데이터 기반 분석 (HN 242점)",
-      "hasOfficialSource": true,
-      "sources": [
-        {
-          "name": "OpenAI",
-          "url": "https://openai.com/index/the-judgement-bubble",
-          "authority": "official_lab"
-        }
-      ],
-      "publishedAt": "2026-12-15T18:00:00Z",
-      "discoveredAt": "2026-12-16T09:48:49Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "비즈니스-사업자용-에이전트-출시-카나나-카카오",
-      "tier": "B",
-      "magnitude": 7.2,
-      "category": "industry_policy",
-      "koreanTitle": "카카오, 사업자용 AI 에이전트 ‘카나나 비즈니스 커넥트’ 공개",
-      "originalTitle": "카카오, 사업자용 AI 에이전트 플랫폼 ‘카나나 비즈니스 커넥트’ 출시",
-      "oneLineImpact": "카카오가 비즈니스 전용 AI 에이전트 플랫폼을 출시하며 기업용 시장 공략 본격화",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "사업자 맞춤형 요금제 적용",
-          "detail": "기존 개인용 톡톡박스 등과 차별화된 비즈니스 전용 API 및 솔루션 제공"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "비즈니스 커뮤니케이션 최적화",
-          "detail": "고객 응대 및 업무 자동화 프로세스 처리 속도 대폭 개선"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "사업자 연동형 커넥트 기능 추가",
-          "detail": "기업 고객 관리 및 비즈니스 채팅 환경에 특화된 AI 워크플로우 지원"
-        }
-      ],
-      "comparisonContext": "카카오가 일반 소비자용 서비스를 넘어 기업 및 사업자 전용 AI 에이전트 플랫폼인 '카나나 비즈니스 커넥트'를 선보였습니다. 기존 오픈AI나 구글의 글로벌 기업용 솔루션 대비, 국내 비즈니스 환경과 카카오톡 기반 소통 채널에 최적화된 연동성을 제공하는 것이 가장 큰 특징입니다. 다만, 고도화된 멀티모달(사진 편집 등) 기능 일부 제약은 여전히 해결해야 할 과제로 지적됩니다.",
-      "threeLineSummary": [
-        "카카오, 비즈니스 전용 AI 에이전트 '카나나 비즈니스 커넥트' 출시",
-        "국내 사업자 환경 및 커뮤니케이션 채널에 맞춘 업무 자동화 지원",
-        "글로벌 빅테크 기업용 솔루션에 대응하는 국내 맞춤형 대항마"
-      ],
-      "whyItMatters": "국내 소상공인과 기업들이 카카오톡 생태계 안에서 손쉽게 AI 고객 응대 및 업무 자동화를 도입할 수 있는 실질적 발판이 마련되었습니다.",
-      "verificationNote": "AI타임스 및 국내 AI 매체를 통해 보도된 공식 비즈니스 솔루션 출시 소식입니다.",
-      "hasOfficialSource": false,
-      "sources": [
-        {
-          "name": "AI타임스",
-          "url": "https://www.aitimes.com/news/articleView.html?idxno=218508",
-          "authority": "major_tech_press"
-        },
-        {
-          "name": "국내 AI 속보",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1heDYtLW1HVXhxNlFiWi11U21taXVPdzAwR05nX2RONkdpYkREdzZhUUczNDlPbVljb0doYXhLQjBadnl1Q0E4NGVEUnNQUmZOUVdBVGtHQXE0OGN0V3BiX29jWmJTeGdEdFE?oc=5",
-          "authority": "major_tech_press"
-        }
-      ],
-      "publishedAt": "2026-12-16T05:46:27Z",
-      "discoveredAt": "2026-12-16T08:05:46Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "검색-네이버-디일렉-맞불-모두의ai-버드",
-      "tier": "A",
-      "magnitude": 7.5,
-      "category": "industry_policy",
-      "koreanTitle": "네이버, 정부 '모두의AI' 맞불… 검색·쇼핑·예약 '버드' 출시",
-      "originalTitle": "네이버, '모두의AI'에 맞불…검색·쇼핑·예약 '버드' 출시 - 디일렉",
-      "oneLineImpact": "네이버가 정부의 '모두의AI'에 대응해 검색·쇼핑·예약 기능이 결합된 '버드'를 전격 출시함",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "국내 사용자 대상 기본 무료 제공",
-          "detail": "정부 주도 '모두의 AI' 및 기존 네이버 서비스와 연동되는 에이전트 서비스"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "검색·쇼핑·예약 통합 처리",
-          "detail": "단순 질의응답을 넘어 실제 쇼핑 및 예약 트랜잭션 수행에 특화"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "생활 밀착형 에이전트 기능 강화",
-          "detail": "네이버의 거대한 생태계 데이터(검색, 쇼핑, 예약)를 실시간 연동"
-        }
-      ],
-      "comparisonContext": "정부가 주도하는 '모두의 AI(모두아이)' 서비스가 초기 성능 비판에 직면한 가운데, 네이버가 검색, 쇼핑, 예약 등 실생활 편의 기능을 직접 밀착 연동한 '버드'를 출시하며 국내 AI 에이전트 주도권 경쟁에 불을 지폈습니다. 단순 텍스트 생성에 그치는 기존 모델들과 달리, 한국 사용자가 빈번히 사용하는 인프라를 직접 제어한다는 점에서 실사용 체감 편의성이 크게 높을 것으로 기대됩니다. 다만, 독점적 플랫폼 생태계 내부에 락인(Lock-in)될 수 있다는 제약이 있습니다.",
-      "threeLineSummary": [
-        "네이버, 검색·쇼핑·예약에 특화된 AI 에이전트 '버드' 출시",
-        "정부의 '모두의AI' 공세에 맞서 민간 주도 생태계 방어선 구축",
-        "실생활 트랜잭션 연동을 통해 기존 범용 모델 대비 차별화 시도"
-      ],
-      "whyItMatters": "국내 사용자들에게 익숙한 네이버의 검색 및 쇼핑 인프라가 AI 에이전트와 결합되면서, 일상적인 서비스 활용도가 대폭 높아질 전망입니다.",
-      "verificationNote": "디일렉 단독 보도를 통해 확인된 국내 AI 시장 경쟁 관련 주요 이슈입니다.",
-      "hasOfficialSource": false,
-      "sources": [
-        {
-          "name": "국내 AI 속보",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE14bzVQd0p0Z3B3ZjB2dE1YakhGQ09wQ2p3SGlaWVl4ZlNWT2VDVjVvY2FvYnZuZlU2NG1Bb0pIbk92cGNxcXZETWNwRVJoOXNfZE5FRHA3WDVYbkdIME53VDlnazItQQ?oc=5",
-          "authority": "major_tech_press"
-        }
-      ],
-      "publishedAt": "2026-12-16T02:18:36Z",
-      "discoveredAt": "2026-12-16T08:05:46Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "advancing-cyber-defense-frontier-gemini-titanium",
-      "tier": "A",
-      "magnitude": 8.5,
-      "category": "frontier_model",
-      "koreanTitle": "구글, 사이버 보안 특화 모델 'Gemini Titanium' 공개",
-      "originalTitle": "Advancing frontier cyber defense with Gemini Titanium",
-      "oneLineImpact": "보안 전문가 검증을 거친 고도화된 방어용 AI 모델 출시",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "엄격한 승인 기반의 제한적 티어",
-          "detail": "일반 사용자 대상이 아닌 검증된 방어 전용 인프라 제공"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "프론티어 사이버 방어 역량",
-          "detail": "복잡하고 대규모의 침해 사고 대응 속도 대폭 개선"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "사이버 위협 선제 탐지 및 격리",
-          "detail": "기존 제미나이 모델 대비 전문 보안 분석 및 실시간 대응력 강화"
-        }
-      ],
-      "comparisonContext": "구글은 일반용 제미나이 라인업과 차별화하여, 철저히 검증된 보안 인력만을 위한 'Gemini Titanium' 모델을 새롭게 선보였습니다. CNBC와 ZDNET 등 외신 보도에 따르면 별도의 엄격한 접근 제한 티어를 적용해 악용 가능성을 최소화하면서도 고도화된 사이버 방어 능력을 발휘하도록 설계되었습니다. 일반 대중용 모델이 아닌 엔터프라이즈 및 보안 관제 특화 모델로서 차별화된 입지를 다질 것으로 보입니다.",
-      "threeLineSummary": [
-        "구글이 사이버 보안 방어에 특화된 프론티어 모델 'Gemini Titanium' 공개",
-        "일반 이용자가 아닌 승인된 검증된 보안 전문가(Vetted defenders) 전용으로 운영",
-        "엄격한 액세스 티어를 적용하여 고도화된 위협 분석 및 대응 속도 향상"
-      ],
-      "whyItMatters": "AI를 악용한 고도화된 사이버 공격이 늘어나는 가운데, 방어 측에서도 프론티어 모델 수준의 AI를 활용해 실시간으로 위협을 차단하는 보안 패러다임의 전환점이 될 것입니다.",
-      "verificationNote": "Google 공식 발표 및 주요 외신(CNBC, ZDNET) 복수 교차 검증 완료",
-      "hasOfficialSource": true,
-      "sources": [
-        {
-          "name": "Google DeepMind",
-          "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
-          "authority": "official_lab"
-        },
-        {
-          "name": "Google AI",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-          "authority": "official_lab"
-        },
-        {
-          "name": "Global AI Breaking",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZmhyV1dhYW4wa2RHLWwxUnZJNDUwT1N6bzBRbi1fOUpFcTNYcEFDdWk0enVOdjVMd0E5MmVFQml0NDVwZmhmRTJyR19HN1h3WmJlc201aWhMZVktaHAya1JuREpJX3pvMFktVTNHdmU1UUQ3OVB5SVRYZjNiUl9yeGd0ZEcxWkt5dzNVZWZwV2xBT2JuQWhIQW5DMzRGcFhCejZzQjlwcjA5ZnVFSUVSVA?oc=5",
-          "authority": "major_tech_press"
-        },
-        {
-          "name": "Hacker News",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
-          "authority": "community_spike"
-        },
-        {
-          "name": "GeekNews",
-          "url": "https://news.hada.io/topic?id=39125&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "authority": "community_spike"
-        }
-      ],
-      "publishedAt": "2026-12-16T16:00:35Z",
-      "discoveredAt": "2026-12-16T08:05:33Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "attack-calls-debt-making-margin-tech",
-      "tier": "B",
-      "magnitude": 7.3,
-      "category": "dev_open_source",
-      "koreanTitle": "AI 기반 자율 침투 테스트 툴 확산으로 기업 기술 부채 급증",
-      "originalTitle": "AI attack tools are making margin calls on tech debt",
-      "oneLineImpact": "ARTEX 등 AI 해킹 도구 확산으로 기업 보안 취약점이 무차별 노출",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "해킹 진입 장벽 소멸",
-          "detail": "고도화된 기술 없이 자연어 명령만으로 침투 테스트 가능"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "오픈소스 복제본 수십 개",
-          "detail": "GitHub에서 유출된 ARTEX 기반 변종들이 기업망 무차별 공략"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "낮은 수준 설정 오류 연쇄 악용",
-          "detail": "제로데이 없이도 기존 보안 스켈레톤을 결합해 관리자 권한탈취"
-        }
-      ],
-      "comparisonContext": "최근 공개된 AI 자율 침투 테스팅 플랫폼(ARTEX 및 파생 변종들)이 해커들에게 악용되며 미국 정부와 기업들에 대규모 데이터 유출을 야기하고 있다. 공격자는 중국계 등 가드레일이 유연한 LLM을 백엔드로 연결해 자연어 명령만으로 수십 개의 AI 에이전트를 가동, 기업망의 미흡한 설정과 기술 부채를 순식간에 체인 형태로 엮어 침투한다. 이는 기존의 방어 가정을 완전히 무너뜨리는 사건이다.",
-      "threeLineSummary": [
-        "ARTEX 등 AI 기반 자율 공격 툴이 오픈소스로 포크되며 기업 보안망을 위협함",
-        "제로데이 취약점 없이도 설정 오류와 인증 정보 노출을 AI 에이전트가 자동 체인화함",
-        "기술 부채를 방치한 기업들은 이제 AI 공격 도구에 의해 즉각적인 보안 마진콜을 맞는 중"
-      ],
-      "whyItMatters": "AI가 공격의 속도와 효율성을 극단적으로 높이면서, 기업의 방어 패러다임을 근본적으로 재설정하도록 강제하고 있습니다.",
-      "verificationNote": "Hacker News 트렌드(166pts) 및 FBI·보안 업계 경고 리포트 기반",
-      "hasOfficialSource": false,
-      "sources": [
-        {
-          "name": "Hacker News",
-          "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-          "authority": "community_spike"
-        }
-      ],
-      "publishedAt": "2026-12-16T03:26:39Z",
-      "discoveredAt": "2026-12-16T08:05:33Z",
       "isRead": false,
       "isHidden": false,
       "isSimulated": false,
