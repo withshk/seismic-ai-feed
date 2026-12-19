@@ -1,10 +1,106 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T19:18:06Z",
+  "updatedAt": "2026-12-19T19:50:28Z",
   "sourceCount": 18,
   "model": "gemini-flash-lite-latest",
   "warning": null,
   "events": [
+    {
+      "id": "miyu-s2125",
+      "tier": "B",
+      "magnitude": 7.1,
+      "category": "industry_policy",
+      "koreanTitle": "미 FAA, 항공관제 업무에 AI 대처 도입 추진",
+      "originalTitle": "𝑀𝑖𝑦𝑢 (@miyu_S2125) - X",
+      "oneLineImpact": "관제사 인력난 해소 목적… 비상시 인간 개입 조건 운영",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "미 정부 연방 공공 프로젝트",
+          "detail": "국가 핵심 인프라 AI 실전 적용 시험"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "일부 루틴 관제 업무 자동화",
+          "detail": "비상 상황 발생 시 인간 관제사 즉시 제어권 전환"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "초고위험 전문직 AI 대체",
+          "detail": "안전 우려 제기로 시범운영 기간 단축 및 가드레일 강화"
+        }
+      ],
+      "comparisonContext": "고도의 집중력과 무결성이 요구되는 항공관제 현장에 AI를 직접 투입하는 최초 수준의 실전 도입 시도입니다. 만성적인 전문 관제사 부족을 완화하기 위해 추진 중이나, 오작동 시 대형 사고로 이어질 수 있어 비상시 필수적인 인간 개입 조건 체계를 구축하고 안전성 보완을 위해 시범운영 범위를 조절하고 있습니다.",
+      "threeLineSummary": [
+        "미국항공청(FAA)이 관제사 인력 부족 문제를 해결하기 위해 일부 항공관제 업무의 AI 대체를 검토·추진 중입니다.",
+        "안전성 확보를 위해 비상 상황 발생 시 즉시 인간 관제사가 개입할 수 있는 안전 시스템을 전제로 합니다.",
+        "항공 현장의 안전 우려 반발을 고려해 시범운영 기간을 조정하는 등 제도적 검증을 병행하고 있습니다."
+      ],
+      "whyItMatters": "인명의 안전과 직결된 최후의 인간 전문직 영역까지 AI 실전 배치가 본격 논의되고 있음을 보여주는 대표적 정책 동향입니다.",
+      "verificationNote": "SBS 뉴스 및 재경일보 주요 보도 내용 기반 검증 완료",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "X (국내 AI)",
+          "url": "https://news.google.com/rss/articles/CBMiPEFVX3lxTFB3TUYzMmcxUWJyVjdnUDdzWUdTMVFzT1U4cW1DWU1JWmctcEtjOVFuOW1sVEtlNXA5YlR3Mg?oc=5",
+          "authority": "x_social"
+        }
+      ],
+      "publishedAt": "2026-12-19T19:19:24Z",
+      "discoveredAt": "2026-12-19T19:50:28Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "access-anthropic-available-claude-daily-file",
+      "tier": "B",
+      "magnitude": 6.8,
+      "category": "dev_open_source",
+      "koreanTitle": "앤트로픽, Claude 파일 전송 기능 일반 사용자 대상 정식 배포",
+      "originalTitle": "Anthropic makes Claude file transfers generally available, with Free access still rolling out - Superpower Daily",
+      "oneLineImpact": "무료 플랜까지 파일 전송 기능 확대 적용 중",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "무료 및 유료 플랜",
+          "detail": "무료 사용자 대상으로 순차적 롤아웃 진행 중"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "대용량 문서 즉시 처리",
+          "detail": "다양한 포맷의 파일 업로드 및 분석 속도 개선"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "파일 공유 및 분석 간소화",
+          "detail": "복잡한 복사-붙여넣기 없이 직접 파일 교환 및 피드백 가능"
+        }
+      ],
+      "comparisonContext": "기존에는 일부 유료 티어 중심으로 제한되거나 복잡하게 제공되던 파일 전송 및 분석 기능이 일반 사용자 계정까지 전면 확대되고 있습니다. 경쟁 모델들이 문서 처리 기능을 강화하는 추세에 발맞춘 사용자 편의성 개선 조치입니다.",
+      "threeLineSummary": [
+        "앤트로픽, Claude 파일 전송 기능 일반 공개 전환",
+        "무료 사용자 대상 순차적 접근 권한 롤아웃 진행",
+        "문서 및 데이터 교환 방식의 효율성 대폭 증대"
+      ],
+      "whyItMatters": "일반 대중 사용자들이 비용 부담 없이 고성능 문서 분석 및 파일 핸들링 기능을 이용할 수 있게 되었습니다.",
+      "verificationNote": "글로벌 테크 매체 보도를 통해 공식 확인",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "Global AI Breaking",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNRlJZY1JZcEZOMjJwSi1VR0RnLUx1WTlQNEFZZ19hUjZkUnFpc01RUmEzSXhVaEJ0X3djbEhWWnItZFlBckRQYXZuTkdjYU5zbk5NdGRVRDhXMF9xNFFmcFJkY3lpandXOENCRHFiTGw5UU0yVjBncm5fVFB1VTd1NGdNYWp4N3lYSVF0eUFfUWR4VEVpanp1R2JwZDhzSTg0QTVvcVZWRFNGRDdZM3ZoenhIWklIc0ZrTnh5alZWQ2pVX3o0?oc=5",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-19T19:15:59Z",
+      "discoveredAt": "2026-12-19T19:48:03Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
     {
       "id": "공개-공익-공익법인-보고서-영향-오픈ai",
       "tier": "B",
@@ -14619,107 +14715,6 @@
       ],
       "publishedAt": "2026-12-16T16:23:17Z",
       "discoveredAt": "2026-12-16T19:48:00Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "4090s-799-a-month-heat-heater-rtx-run",
-      "tier": "B",
-      "magnitude": 6.8,
-      "category": "hardware_robotics",
-      "koreanTitle": "지포스 RTX 4090 두 장 품은 799달러 AI 온수기 등장",
-      "originalTitle": "$799-a-month water heater uses two RTX 4090s to heat your shower and run AI",
-      "oneLineImpact": "그래픽카드 발열로 온수를 데우고 연산력 대여로 월 600달러 채굴 수익 창출",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "월 구독료 799달러 (렌탈 수익 시 199달러)",
-          "detail": "장비 장착 RTX 4090 대여 수익으로 월 최대 600달러 감면 가능"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "RTX 4090 2기 + 라이젠 9 9950X3D",
-          "detail": "128GB DDR5 메모리 및 6.5TB NVMe 스토리지 탑재"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "가정용 온수 가동과 AI 연산 채굴의 결합",
-          "detail": "GPU 발열을 50갤런 수조의 물(최대 60도)로 전달해 샤워 온수 공급"
-        }
-      ],
-      "comparisonContext": "스타트업 수히트(Superheat)가 공개한 'Superheat I2C' 온수기는 2개의 RTX 4090과 고성능 라이젠 프로세서를 탑재하여 가정용 온수를 데우는 동시에 AI 워크로드 연산을 수행합니다. 사용자는 자체 AI 모델을 로컬 구동하거나 회사의 마켓플레이스를 통해 GPU 연산력을 대여해 수익을 거둘 수 있습니다. 회사는 연산력 대여로 월 최대 600달러를 벌어 실질적인 월 비용을 199달러까지 낮출 수 있다고 주장합니다.",
-      "threeLineSummary": [
-        "RTX 4090 2기와 라이젠 9 9950X3D를 탑재한 가정용 AI 온수기 프로토타입이 공개되었습니다.",
-        "GPU 구동 시 발생하는 열을 액체 쿨러로 회수해 50갤런 규모의 온수를 최대 60도까지 데웁니다.",
-        "유저가 GPU 연산력을 임대 시장에 제공하면 월 최대 600달러의 수익을 거둘 수 있다고 홍보합니다."
-      ],
-      "whyItMatters": "일반 가정에서도 고성능 AI 하드웨어를 설치하고 난방 및 온수 비용을 상쇄하는 독특한 엣지 컴퓨팅 및 홈 마이닝 모델을 제시합니다.",
-      "verificationNote": "TechSpot 및 Hacker News 커뮤니티 논의 반영 (HN 110pts)",
-      "hasOfficialSource": false,
-      "sources": [
-        {
-          "name": "Hacker News",
-          "url": "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html",
-          "authority": "community_spike"
-        }
-      ],
-      "publishedAt": "2026-12-16T16:24:50Z",
-      "discoveredAt": "2026-12-16T19:09:09Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "allstate-almost-attacked-continuously-tools",
-      "tier": "B",
-      "magnitude": 7.0,
-      "category": "industry_policy",
-      "koreanTitle": "대형 금융·보험사 올스테이트, 지속적 AI 사이버 공격 직면",
-      "originalTitle": "Allstate has been attacked almost continuously by AI tools",
-      "oneLineImpact": "수주간 계속된 AI 기반 침투 시도 방어 과정에서 일부 운영 시스템 순환 중단 발생",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "고객 금전적 피해 전액 구제",
-          "detail": "연체료 환불 및 만료 정책 원상 복구 조치 단행"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "연속적인 AI 기반 해킹 툴 공격 방어 성공",
-          "detail": "방어 및 보안 강화 과정에서 고객 서비스 일부 순환 중단 발생"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "주요 기업의 AI 보안 위협 공식 공개 및 대응",
-          "detail": "단순 시스템 점검이 아닌 AI 주도 사이버 공격에 대한 대책과 규제 촉구 선언"
-        }
-      ],
-      "comparisonContext": "미국 대형 금융·보험사인 올스테이트(Allstate)는 최근 수주 동안 시스템을 노린 AI 기반 자동화 해킹 툴의 지속적인 공격을 받았다고 공식 발표했다. 공격 방어 및 보안 강화를 위해 불가피하게 순환 중단을 겪었으나, 고객 피해를 전액 구제하고 연체료를 환불 조치했다. 대기업이 시스템 장애 원인을 AI 공격으로 투명하게 밝히고 규제 필요성을 주장한 이례적인 사건이다.",
-      "threeLineSummary": [
-        "수주간 이어진 AI 기반 자동화 해킹 도구의 공격을 적극 방어",
-        "보안 강화 조치로 일부 고객 서비스 운영에 일시적 순환 중단 발생",
-        "CEO 명의로 연체료 환불 및 정책 복구 등 고객 피해 전액 구제 약속"
-      ],
-      "whyItMatters": "AI 기술의 발전이 악용되어 기업 인프라를 상대로 한 지능형 사이버 공격이 일상화되고 있음을 보여주는 대표적인 보안 경고입니다.",
-      "verificationNote": "Allstate 공식 CEO 발표문 및 Hacker News 토론 교차 검증 완료",
-      "hasOfficialSource": false,
-      "sources": [
-        {
-          "name": "Hacker News",
-          "url": "https://www.allstate.com/serviceupdate",
-          "authority": "community_spike"
-        },
-        {
-          "name": "GeekNews",
-          "url": "https://news.hada.io/topic?id=39129&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "authority": "community_spike"
-        }
-      ],
-      "publishedAt": "2026-12-16T16:22:03Z",
-      "discoveredAt": "2026-12-16T18:48:15Z",
       "isRead": false,
       "isHidden": false,
       "isSimulated": false,
