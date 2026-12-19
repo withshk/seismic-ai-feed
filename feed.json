@@ -1,10 +1,106 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T18:48:19Z",
-  "sourceCount": 19,
+  "updatedAt": "2026-12-19T18:49:59Z",
+  "sourceCount": 18,
   "model": "gemini-flash-lite-latest",
   "warning": null,
   "events": [
+    {
+      "id": "anthropic은-openai와-경쟁에서-안전보다-우선했다-이기는",
+      "tier": "A",
+      "magnitude": 8.0,
+      "category": "industry_policy",
+      "koreanTitle": "전 직원들 “OpenAI·앤트로픽, 안전보다 경쟁 우선”",
+      "originalTitle": "전 직원들 “OpenAI와 Anthropic은 안전보다 경쟁에서 이기는 걸 우선했다”",
+      "oneLineImpact": "미 4대 주 소송서 전 직원 13명이 경영진의 안전 기준 완화와 기밀 은폐를 폭로함",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "해당 없음",
+          "detail": "기업 거버넌스 및 법적 소송 관련 사안"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "안전 기준 변경",
+          "detail": "Opus 4 출시 8일 전 고정밀 공격 대응 약속 삭제"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "내부 고발 구체화",
+          "detail": "경영진이 사후 정당화 및 출시 강행 사실 선서 진술"
+        }
+      ],
+      "comparisonContext": "미국 4개 주 법무장관이 주요 AI 기업을 상대로 제기한 소송에서, 전 직원들이 경영진이 경쟁에서 이기기 위해 안전 약속을 자의적으로 완화했다고 증언했습니다. 앤트로픽은 Opus 4 출시를 8일 앞두고 고정밀 공격자 대응 기준을 삭제했으며, CEO 다리오 아모데이는 내부 문서에서 보안 체계가 '실핀과 덕트테이프로 겨우 버티고 있다'고 적었습니다. OpenAI 역시 안전 연구진에게 결정을 사후 정당화하고 문제점을 긍정적으로 포장하도록 요구한 것으로 드러났습니다.",
+      "threeLineSummary": [
+        "앤트로픽, Opus 4 출시 8일 앞두고 고정밀 공격 대응 보안 기준 삭제",
+        "OpenAI 전 직원, 연구진에게 출시 결정을 사후 정당화하도록 강요받았다고 증언",
+        "미국 4개 주 법무장관 소송에 실무자 및 연구자 13명 이상의 선서 진술서 제출"
+      ],
+      "whyItMatters": "상업적 경쟁에 밀려 AI 안전 기준이 형식적으로 변질되고 있다는 내부 고발이 법적 문서로 공식화되어 향후 규제에 큰 파장이 예상됩니다.",
+      "verificationNote": "GeekNews 및 NPR 출처, 법원 제출 선서 진술서 기반 교차 검증 완료",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "GeekNews",
+          "url": "https://news.hada.io/topic?id=39314&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "authority": "community_spike"
+        }
+      ],
+      "publishedAt": "2026-12-19T17:37:56Z",
+      "discoveredAt": "2026-12-19T18:49:59Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "agent-coding-google-open-source-reduces-token",
+      "tier": "B",
+      "magnitude": 6.8,
+      "category": "dev_open_source",
+      "koreanTitle": "구글, 코딩 에이전트 토큰 비용 50% 절감하는 SpannerCG 공개",
+      "originalTitle": "Google releases an open-source tool that reduces coding agent token usage",
+      "oneLineImpact": "대형 레포지토리 대상 토큰 50% 절감, 툴 호출 65% 감소",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "오픈소스 무료 제공",
+          "detail": "Spanner 백엔드 연동으로 기업 개발 비용 절감"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "토큰 50% 절감 / 툴 호출 65% 감소",
+          "detail": "대형 멀티파일 레포지토리 기준 효율성 대폭 향상"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "코드 그래프 인덱서 및 MCP 툴 제공",
+          "detail": "Claude Code, OpenAI Codex 등과 네이티브 연동"
+        }
+      ],
+      "comparisonContext": "기존 코딩 에이전트들이 방대한 코드베이스를 파악하기 위해 반복적인 파일 스캔으로 불필요한 토큰을 낭비하던 문제를 해결합니다. 구글은 Spanner 기반의 코드 그래프 인덱서(SpannerCG)와 Model Context Protocol(MCP)을 통해 정밀한 코드 네비게이션을 지원하며, 소스 파일은 내부 환경에 유지하면서 메타데이터만 안전하게 관리할 수 있습니다.",
+      "threeLineSummary": [
+        "대형 프로덕션 코드베이스 탐색 시 발생하는 토큰 낭비 문제를 해결하기 위한 오픈소스 코드 그래프 인덱서 공개",
+        "멀티파일 레포지토리 벤치마크 결과 AI 코딩 에이전트의 토큰 사용량을 최대 50%, 툴 호출을 최대 65% 절감",
+        "Claude Code, Google Antigravity, OpenAI Codex 등 주요 에이전트와 MCP를 통해 네이티브 연동 지원"
+      ],
+      "whyItMatters": "엔터프라이즈 환경에서 AI 코딩 에이전트를 도입할 때 가장 큰 벽이었던 할당량(Quota) 제한과 토큰 비용 문제를 실질적으로 완화해 줍니다.",
+      "verificationNote": "Hacker News 급상승 및 구글 공식 발표 기반 확인",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "Hacker News (급상승)",
+          "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+          "authority": "community_spike"
+        }
+      ],
+      "publishedAt": "2026-12-19T16:58:16Z",
+      "discoveredAt": "2026-12-19T18:49:55Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
     {
       "id": "brex-daybreak-reviews-security-speed-testing",
       "tier": "A",
@@ -390,6 +486,11 @@
           "name": "OpenAI",
           "url": "https://openai.com/index/is-insurance-the-answer",
           "authority": "official_lab"
+        },
+        {
+          "name": "GeekNews",
+          "url": "https://news.hada.io/topic?id=39313&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "authority": "community_spike"
         }
       ],
       "publishedAt": "2026-12-14T18:00:00Z",
@@ -14614,107 +14715,6 @@
       ],
       "publishedAt": "2026-12-16T17:41:54Z",
       "discoveredAt": "2026-12-16T18:18:24Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "1b-ftc-google-let-off-schools",
-      "tier": "A",
-      "magnitude": 8.1,
-      "category": "industry_policy",
-      "koreanTitle": "구글, FTC 10억 달러 합의 후 학교·어린이용 검색에서 AI 기능 비활성화 허용",
-      "originalTitle": "Google will let schools switch off AI in Search after $1B FTC settlement",
-      "oneLineImpact": "COPPA 위반 제소에 따른 10억 달러 합의 및 교육용 검색 AI 끌기 옵션 신설",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "FTC 역사상 최대 COPPA 과징금 10억 달러",
-          "detail": "기존 틱톡의 400만 달러 기록을 크게 상회"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "K-12 학교 및 부모 대상 AI 통제권 부여",
-          "detail": "AI Overviews, Lens 등 완전 차단 모드 제공"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "검색과 AI의 강제 통합 철회",
-          "detail": "웹·이미지·영상·뉴스·책 탭만 남은 기본 검색 선택지 보장"
-        }
-      ],
-      "comparisonContext": "구글은 그간 검색과 제미나이 AI가 '깊게 통합'되어 있어 AI를 끄고 검색만 제공하는 것은 불가능하다고 주장해왔으나, 미국 연방거래위원회(FTC)와 어린이 온라인 사생활 보호법(COPPA) 위반 건으로 10억 달러 규모의 사상 최대 합의금을 지불하면서 방침을 완전히 바꿨다. 향후 몇 달간 K-12 학교 관리자와 학부모들은 자녀 계정에서 AI 오버뷰나 AI 모드를 완전히 끄고 전통적인 웹 검색 페이지만 이용할 수 있게 된다. 이는 빅테크의 아동 대상 무분별한 AI 기본 탑재 정책에 제동을 건 첫 번째 대형 규제 선례다.",
-      "threeLineSummary": [
-        "구글, 13세 미만 아동 동의 없이 제미나이 연동한 혐의로 FTC에 10억 달러 벌금 합의",
-        "학교 관리자와 부모가 검색 결과에서 AI 오버뷰 및 AI 모드를 끌 수 있도록 변경",
-        "당초 '검색과 AI는 분리 불가'라던 입장을 철회하고 기본 웹·이미지 탭만 제공하기로 결정"
-      ],
-      "whyItMatters": "학교와 가정 환경에서 학생들의 정보 접근 방식을 보호하기 위해 빅테크의 강제 AI 통합 정책을 합법적으로 무력화할 수 있는 강력한 선례가 마련되었다.",
-      "verificationNote": "Hacker News 및 TechCrunch AI 복수 출처로 교차 검증됨 (HN 280점)",
-      "hasOfficialSource": false,
-      "sources": [
-        {
-          "name": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
-          "authority": "major_tech_press"
-        },
-        {
-          "name": "Hacker News",
-          "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
-          "authority": "community_spike"
-        }
-      ],
-      "publishedAt": "2026-12-16T17:39:53Z",
-      "discoveredAt": "2026-12-16T18:18:02Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "cloud-google-next-olmo-tpus-training",
-      "tier": "A",
-      "magnitude": 8.0,
-      "category": "dev_open_source",
-      "koreanTitle": "AI2, Google Cloud와 협력해 726B 파라미터 Olmo 오픈 모델 사전학습 공개",
-      "originalTitle": "Training the next Olmo with Google Cloud TPUs",
-      "oneLineImpact": "총 7260억 파라미터(활성 41억) MoE 구조로 14조 토큰 학습 수행",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "오픈소스 가중치 및 코드 전면 공개",
-          "detail": "연구 생태계 전체 공표로 재현성 확보"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "14조 토큰 학습 (TPU v4 3,072개)",
-          "detail": "17.8일 만에 사전학습 완료, 효율 극대화"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "Mixture-of-Experts(MoE) 구조 도입",
-          "detail": "총 726B 중 토큰당 4.1B 활성화 방식 적용"
-        }
-      ],
-      "comparisonContext": "이전 Olmo 시리즈의 PyTorch 기반 학습 레시피를 Google Cloud의 MaxText 및 Cloud TPU 인프라로 확장한 모델이다. 단일 TPU v4 슬라이스 3,072개를 동원해 14조 토큰을 불과 17.8일 만에 처리했으며, 가중치와 학습 데이터, 코드를 모두 개방하여 폐쇄형 모델의 블랙박스 문제를 정면으로 돌파했다. MoE 아키텍처를 채택해 거대한 파라미터 규모에도 불구하고 토큰당 활성 파라미터를 41억 개로 낮춰 속도와 효율성을 동시에 잡았다.",
-      "threeLineSummary": [
-        "AI2와 Google Cloud의 협업으로 탄생한 차세대 오픈 모델 Olmo 프리뷰 공개",
-        "7260억 총 파라미터 및 토큰당 41억 활성 파라미터의 MoE 구조 적용",
-        "3072개의 Cloud TPU v4로 14조 토큰을 17.8일 만에 사전학습 완료"
-      ],
-      "whyItMatters": "오픈소스 AI 연구 진영이 대규모 클라우드 하드웨어 인프라와 결합해 프론티어급 모델 학습을 독자적으로 재현하고 가속화할 수 있음을 증명한 상징적 사건이다.",
-      "verificationNote": "Hugging Face 공식 엔터프라이즈 아티클을 통해 교차 검증됨",
-      "hasOfficialSource": true,
-      "sources": [
-        {
-          "name": "Hugging Face",
-          "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
-          "authority": "official_lab"
-        }
-      ],
-      "publishedAt": "2026-12-10T15:05:52Z",
-      "discoveredAt": "2026-12-16T18:18:02Z",
       "isRead": false,
       "isHidden": false,
       "isSimulated": false,
