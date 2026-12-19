@@ -1,10 +1,58 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T13:48:17Z",
-  "sourceCount": 19,
+  "updatedAt": "2026-12-19T14:18:04Z",
+  "sourceCount": 18,
   "model": "gemini-flash-lite-latest",
   "warning": null,
   "events": [
+    {
+      "id": "browser-diffusers.js-generation-image-local-music",
+      "tier": "B",
+      "magnitude": 6.8,
+      "category": "dev_open_source",
+      "koreanTitle": "브라우저에서 직접 구동하는 로컬 생성형 AI, Diffusers.js 공개",
+      "originalTitle": "Introducing Diffusers.js: local image, video and music generation in your browser",
+      "oneLineImpact": "웹 브라우저 내에서 이미지, 비디오, 음악을 로컬로 생성 가능한 Diffusers.js 출시",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "오픈소스 무료 제공",
+          "detail": "웹 브라우저 환경에서 별도 API 비용 없이 로컬 실행 가능"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "ACE-Music 4B 모델 등 지원",
+          "detail": "Hugging Face 기반의 최신 텍스트 투 오디오/이미지 경량 모델 통합"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "클라우드 서버 의존성 제거",
+          "detail": "설치 과정 없이 프론트엔드 환경에서 멀티모달 콘텐츠 생성 가능"
+        }
+      ],
+      "comparisonContext": "기존에는 멀티모달 콘텐츠 생성을 위해 무거운 서버 구축이나 유료 API 호출이 필수적이었으나, Diffusers.js는 브라우저 내부에서 직접 작동하여 개발 접근성을 크게 높였다. 다만 클라이언트 기기 사양에 따라 생성 속도가 제한될 수 있는 성능적 한계가 존재한다.",
+      "threeLineSummary": [
+        "Hugging Face 기반 Diffusers.js 브라우저 오픈소스 공개",
+        "텍스트 기반 이미지, 비디오, 음악의 로컬 생성 지원",
+        "ACE-Music 등 4B 파라미터 규모의 모델 연동 가능"
+      ],
+      "whyItMatters": "프론트엔드 개발자들이 별도의 서버 인프라 구축 없이도 웹 앱 내에서 AI 멀티모달 생성 기능을 구현할 수 있는 새로운 길을 열어줍니다.",
+      "verificationNote": "Hugging Face 공식 릴리스 정보 기반으로 검증됨",
+      "hasOfficialSource": true,
+      "sources": [
+        {
+          "name": "Hugging Face",
+          "url": "https://huggingface.co/blog/diffusersjs",
+          "authority": "official_lab"
+        }
+      ],
+      "publishedAt": "2026-12-15T00:00:00Z",
+      "discoveredAt": "2026-12-19T14:18:00Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
     {
       "id": "2년-ms-단축-앞당겨...빅테크-양자내성암호-위협에",
       "tier": "B",
@@ -14657,54 +14705,6 @@
       ],
       "publishedAt": "2026-12-10T13:59:25Z",
       "discoveredAt": "2026-12-16T14:48:44Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "adobe-generative-let-lightroom-off-photoshop",
-      "tier": "B",
-      "magnitude": 6.7,
-      "category": "industry_policy",
-      "koreanTitle": "아도비, 포토샵·라이트룸 내 생성형 AI 기능 비활성화 옵션 도입",
-      "originalTitle": "Adobe will let Photoshop and Lightroom users turn off generative AI",
-      "oneLineImpact": "창작자 반발 수용해 Generative Fill 등 생성형 도구 끄기 토글 추가",
-      "keyMetrics": [
-        {
-          "label": "적용 버전",
-          "value": "포토샵 28.1 / 라이트룸 16.1",
-          "detail": "데스크톱 및 웹 버전 크리에이티브 클라우드에 우선 배포"
-        },
-        {
-          "label": "비활성화 대상",
-          "value": "Generative Fill 등 3종",
-          "detail": "생성 채우기·제거·확장 기능 일괄 끄기 설정"
-        },
-        {
-          "label": "유지 기능",
-          "value": "비생성형 AI 마스킹",
-          "detail": "피사체 자동 선택 등 기존 픽셀 분석 AI는 유지"
-        }
-      ],
-      "comparisonContext": "기존 소프트웨어 버전에서는 생성형 AI 기능이 일률적으로 강제 설정되어 프리랜서 작가나 뉴스 사진가들이 작품의 무결성 및 라이선스 증명에 어려움을 겪었습니다. 이번 업데이트는 설정 메뉴의 클릭 한 번으로 Generative Fill 등의 도구를 완벽히 꺼둘 수 있게 하며, 픽셀 생성과 무관한 피사체 선택 AI 기능은 유지하여 원본 작업 환경을 보장합니다.",
-      "threeLineSummary": [
-        "아도비, 포토샵 28.1 및 라이트룸 16.1 설정에 '생성형 AI 비활성화' 토글 옵션 공식 탑재",
-        "생성 채우기, 생성 확장, 생성 제거 등 픽셀을 임의로 만드는 도구를 일괄 비활성화 가능",
-        "사진 작가 및 크리에이터의 AI 무단 편집 오인 및 상업적 라이선스 우려에 대한 정밀 대응"
-      ],
-      "whyItMatters": "AI 도입 무한 경쟁 속에서 무결성과 저작권 검증이 필수적인 전문 편집자들에게 선택권을 제공한 실질적 정책 변화입니다.",
-      "verificationNote": "TechCrunch 보도 및 Adobe 공식 릴리스 데이터 확인",
-      "hasOfficialSource": false,
-      "sources": [
-        {
-          "name": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
-          "authority": "major_tech_press"
-        }
-      ],
-      "publishedAt": "2026-12-16T14:00:00Z",
-      "discoveredAt": "2026-12-16T14:19:05Z",
       "isRead": false,
       "isHidden": false,
       "isSimulated": false,
