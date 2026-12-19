@@ -1,10 +1,58 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T08:36:17Z",
+  "updatedAt": "2026-12-19T08:48:04Z",
   "sourceCount": 19,
   "model": "gemini-flash-lite-latest",
   "warning": null,
   "events": [
+    {
+      "id": "companies-embedding-evaluators-frontier-independent-policy",
+      "tier": "B",
+      "magnitude": 6.8,
+      "category": "industry_policy",
+      "koreanTitle": "앤트로픽, 프론티어 AI 안전성 검증을 위한 독립 평가단 의무화 정책 제안",
+      "originalTitle": "Policy principles for embedding independent evaluators in frontier AI companies",
+      "oneLineImpact": "외부 독립 평가 조직(IVO)을 기업 내부에 상주시켜 안전성을 검증하는 법제화 촉구",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "해당 없음",
+          "detail": "정책 및 거버넌스 제안 사안"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "METR 팀 내부에 임베디드",
+          "detail": "실제 앤트로픽 내부 연구실에 외부 평가단 상주 운영 중"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "정부와 외부의 투명한 감시",
+          "detail": "개발사 자체 검증을 넘어선 제3자 실증 기반 안전망 구축 추진"
+        }
+      ],
+      "comparisonContext": "앤트로픽은 프론티어 AI 모델의 치명적 리스크를 통제하기 위해 개발사의 자체 주장만 믿지 말고 독립적인 외부 평가 조직(IVO)을 기업 내부에 상주시켜야 한다고 공식 제안했다. 이미 METR 팀의 연구원들을 내부 안전 팀과 유사한 권한으로 임베디드 시킨 경험을 바탕으로, 2027년까지 관련 법안 통과를 입법부에 촉구하고 있다.",
+      "threeLineSummary": [
+        "앤트로픽이 프론티어 AI 기업 내 독립 평가단(IVO) 상주 의무화를 촉구함",
+        "실제 METR 평가 팀을 내부 연구 환경에 이미 투입해 검증 프로세스를 실험 중임",
+        "정부가 기업 내부의 안전 관리 실태를 객관적이고 실증적으로 파악할 수 있는 법제화 요구"
+      ],
+      "whyItMatters": "빅테크 주도의 폐쇄적 AI 안전 검증 체계에서 벗어나 외부 전문가에 의한 실질적이고 투명한 감시 체계로 전환되는 변곡점이 될 수 있습니다.",
+      "verificationNote": "Anthropic 공식 정책 블로그에 게시된 공인된 안전성 거버넌스 가이드라인",
+      "hasOfficialSource": true,
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+          "authority": "official_lab"
+        }
+      ],
+      "publishedAt": "2026-12-15T00:00:00Z",
+      "discoveredAt": "2026-12-19T08:48:03Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
     {
       "id": "...증류-glm-닮아-버전보다-이전-정황",
       "tier": "B",
@@ -14641,54 +14689,6 @@
         }
       ],
       "publishedAt": "2026-12-15T08:00:00Z",
-      "discoveredAt": "2026-12-16T12:48:04Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "claude-deceptive-disrupting-operation-recruitment-russia",
-      "tier": "B",
-      "magnitude": 6.8,
-      "category": "industry_policy",
-      "koreanTitle": "앤트로픽·오픈AI·메타, 러시아의 우크라이나전 용병 위장 모집 작전 차단",
-      "originalTitle": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
-      "oneLineImpact": "소프트웨어 회사로 위장한 모스크바 조직이 Claude 등을 악용해 취약국 구직자를 기만하려던 네트워크 적발",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "플랫폼 악용 방지 보안 시스템 공동 대응",
-          "detail": "앤트로픽, 오픈AI, 메타의 위협 인텔리전스 팀 공조 조사"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "3.5개월간 활동한 계정 12개 이상 및 52인 조직 적발",
-          "detail": "짐바브웨, 콩고민주공화국, 에콰도르 등 저소득국 구직자 타겟팅"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "AI 기반 글로벌 기만적 채용 작전 무력화",
-          "detail": "비전투 요원(운전기사, 배관공 등)으로 위장해 러시아군 입대를 유도하던 수법 차단"
-        }
-      ],
-      "comparisonContext": "이번 사건은 단일 플랫폼의 보안 탐지를 넘어 앤트로픽, OpenAI, 메타 등 주요 AI 및 소셜 플랫폼 기업들이 합동으로 위협 인텔리전스를 공유하여 글로벌 기만 작전을 분쇄한 모범 사례입니다. 모스크바에 등록된 위장 소프트웨어 회사가 52명의 인력을 동원해 경제적으로 취약한 개발도상국 구직자들을 대상으로 Claude 등 프론티어 AI를 활용해 정교한 스피어 피싱 및 채용 사기를 벌였습니다. 각사는 유사 사기 패턴을 조기에 감지하고 차단하기 위해 세부 운영 데이터를 전격 공개했습니다.",
-      "threeLineSummary": [
-        "앤트로픽 자동 시스템이 사용 정책을 위반한 계정을 포착한 후 심층 조사 착수",
-        "러시아군 용병 모집을 위한 위장 법인이 아프리카 및 남미의 저소득국 구직자 대상 공작 수행",
-        "앤트로픽, OpenAI, 메타가 긴밀히 공조하여 악성 계정 네트워크를 동시에 차단하고 리포트 공개"
-      ],
-      "whyItMatters": "프론티어 AI 모델이 지정학적 분쟁 속에서 사이버 심리전이나 기만적 인력 채용 수단으로 악용될 위험을 방지하기 위한 빅테크 간 공조의 중요성을 보여줍니다.",
-      "verificationNote": "Anthropic 공식 보안 블로그 발표 내용, 신뢰도 높음",
-      "hasOfficialSource": true,
-      "sources": [
-        {
-          "name": "Anthropic",
-          "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
-          "authority": "official_lab"
-        }
-      ],
-      "publishedAt": "2026-12-15T00:00:00Z",
       "discoveredAt": "2026-12-16T12:48:04Z",
       "isRead": false,
       "isHidden": false,
