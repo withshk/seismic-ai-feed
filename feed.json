@@ -1,10 +1,58 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T16:48:15Z",
-  "sourceCount": 18,
+  "updatedAt": "2026-12-19T17:18:01Z",
+  "sourceCount": 19,
   "model": "gemini-flash-lite-latest",
   "warning": null,
   "events": [
+    {
+      "id": "correct.-everywhere.-faster.-tokenizers-v1.0.0",
+      "tier": "B",
+      "magnitude": 6.8,
+      "category": "dev_open_source",
+      "koreanTitle": "앤트로픽 제외 라이선스 'MITNC-1.0' 공개",
+      "originalTitle": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+      "oneLineImpact": "앤트로픽의 AI 연구 제한 조치에 반발해 등장한 배포 라이선스",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "오픈소스 무료",
+          "detail": "MIT 라이선스 조건 준용"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "해당 없음",
+          "detail": "코드 및 데이터 공유 제한용"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "특정 기업 배포 차단",
+          "detail": "Anthropic PBC 및 계열사 전면 제외"
+        }
+      ],
+      "comparisonContext": "기존의 MIT 라이선스와 동일하게 자유로운 사용을 보장하지만, 최근 공개 연구 사전 학습 제한 조치를 발표한 앤트로픽과 그 계열사만 명시적으로 제외하는 독점적 성격의 오픈소스 라이선스다. 법적 집행력에 대해서는 개발자 커뮤니티 내에서 의견이 갈리고 있다.",
+      "threeLineSummary": [
+        "앤트로픽이 최신 Opus 모델부터 공개 연구자의 LLM 사전 학습 연구를 제한한 것에 대한 반발로 등장함.",
+        "코드, 리서치, 벤치마크 등에서 Anthropic PBC 및 관련 파이프라인만 제외하고 자유로운 이용 허용.",
+        "법적 집행력에 대한 논란이 있으나 개발자들의 의도와 불만을 명확히 드러내는 수단으로 작용 중."
+      ],
+      "whyItMatters": "주요 AI 기업들의 폐쇄적 연구 기조에 맞서 오픈소스 생태계가 라이선스를 통해 대응하려는 새로운 시도를 보여준다.",
+      "verificationNote": "Hacker News 급상승 및 다수 개발자 소스 기반 교차 확인",
+      "hasOfficialSource": true,
+      "sources": [
+        {
+          "name": "Hugging Face",
+          "url": "https://huggingface.co/blog/tokenizers-v1-release",
+          "authority": "official_lab"
+        }
+      ],
+      "publishedAt": "2026-12-16T00:00:00Z",
+      "discoveredAt": "2026-12-19T17:18:01Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
     {
       "id": "face-hugging-memo-series",
       "tier": "A",
@@ -14666,54 +14714,6 @@
         }
       ],
       "publishedAt": "2026-12-16T16:43:58Z",
-      "discoveredAt": "2026-12-16T15:48:15Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "공개...곡-구글-리리아-먼저-부분-설계하고",
-      "tier": "B",
-      "magnitude": 6.9,
-      "category": "frontier_model",
-      "koreanTitle": "구글, 음악 AI '리리아 4' 공개…곡 전체 설계 후 수정",
-      "originalTitle": "구글, 음악 AI '리리아 4' 공개...곡 전체 먼저 설계하고 부분 수정",
-      "oneLineImpact": "전체 곡 구조를 먼저 설계한 뒤 세부 요소를 수정하는 방식으로 생성 품질 혁신",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "구글 AI 생태계 연동",
-          "detail": "기존 생성형 미디어 툴과 유사한 접근 방식 적용"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "구조화된 곡 생성",
-          "detail": "단순 이어붙이기 방식 대비 일관성 및 완성도 대폭 향상"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "전역 설계 후 부분 편집",
-          "detail": "음악의 기승전결을 유지하면서 특정 마디만 정밀 수정 가능"
-        }
-      ],
-      "comparisonContext": "기존의 음악 AI 모델들이 파편화된 프롬프트를 무작위로 이어붙이던 방식과 달리, '리리아 4'는 트랙 전체의 아키텍처를 먼저 설계한 후 세부 파트를 조율한다. 이를 통해 곡 전체의 흐름과 장르적 일관성이 크게 높아졌으며, 창작자가 원하는 부분만 정밀하게 수정할 수 있는 편집 편의성을 제공한다. 상용 음악 제작 툴과의 실전 연동성이 한층 강화된 모습이다.",
-      "threeLineSummary": [
-        "구글, 차세대 음악 생성 AI '리리아 4' 정식 공개",
-        "곡 전체 구조를 먼저 설계한 뒤 부분적으로 수정하는 아키텍처 도입",
-        "기존 모델 대비 곡의 일관성과 실무 편집 편의성 대폭 개선"
-      ],
-      "whyItMatters": "단순한 멜로디 생성을 넘어 실제 작곡 및 프로덕션 워크플로우에 활용할 수 있는 구조적 완성도를 보여줍니다.",
-      "verificationNote": "글로벌 AI 미디어 및 공식 발표 내용 기반 확인",
-      "hasOfficialSource": false,
-      "sources": [
-        {
-          "name": "AI타임스",
-          "url": "https://www.aitimes.com/news/articleView.html?idxno=218517",
-          "authority": "major_tech_press"
-        }
-      ],
-      "publishedAt": "2026-12-16T15:32:41Z",
       "discoveredAt": "2026-12-16T15:48:15Z",
       "isRead": false,
       "isHidden": false,
