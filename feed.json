@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T21:18:13Z",
-  "sourceCount": 18,
+  "updatedAt": "2026-12-19T21:48:01Z",
+  "sourceCount": 19,
   "model": "gemini-flash-lite-latest",
   "warning": null,
   "events": [
@@ -3506,7 +3506,7 @@
     {
       "id": "32-495-amd-deepseek-flash-max",
       "tier": "A",
-      "magnitude": 8.0,
+      "magnitude": 8.1,
       "category": "frontier_model",
       "koreanTitle": "구글, 제미나이 4 헬륨(xHigh) 출시로 에이전트 인덱스 1284점 달성",
       "originalTitle": "AMD Ryzen AI Max+ PRO 495 runs DeepSeek V4.1 Flash at 32 tok/s - AI Weekly",
