@@ -1,10 +1,202 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T01:48:07Z",
+  "updatedAt": "2026-12-19T02:18:07Z",
   "sourceCount": 19,
   "model": "gemini-flash-lite-latest",
   "warning": null,
   "events": [
+    {
+      "id": "100mw급-대응-데이터센터-송전선-수요-없이",
+      "tier": "B",
+      "magnitude": 6.5,
+      "category": "industry_policy",
+      "koreanTitle": "켄텍, 송전선 증설 없이 AI 데이터센터 100MW급 용량 확보 추진",
+      "originalTitle": "AI 데이터센터 전력 수요 대응…켄텍, 송전선 증설 없이 100MW급 용량 확보 추진",
+      "oneLineImpact": "송전선 인프라 증설 한계를 극복하고 AI 데이터센터 전력 수요 대응 돌파구 마련",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "100MW급 대규모 전력",
+          "detail": "신규 송전선 건설 비용 및 시간 대폭 절감 기대"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "송전선 증설 제로",
+          "detail": "기존 인프라 활용 효율성 극대화"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "AI 데이터센터 전력난 해소",
+          "detail": "전력 병목 현상으로 인한 입지 제약 완화"
+        }
+      ],
+      "comparisonContext": "급증하는 AI 데이터센터 전력 수요로 인해 전력망 포화와 송전선 건설 지연이 전 세계적인 병목 현상으로 대두된 가운데, 켄텍(한국에너지공과대학교)이 송전선 추가 증설 없이 100MW급 전력 용량을 확보하는 방안을 추진한다. 이는 기존 전력 인프라의 물리적 한계를 우회하여 데이터센터 구축 속도를 획기적으로 단축할 수 있는 대안으로 평가받는다.",
+      "threeLineSummary": [
+        "AI 데이터센터의 최대 걸림돌인 전력 및 송전선 부족 문제 대응",
+        "송전선 증설 없이 100MW급 대용량 전력 확보 모델 추진",
+        "데이터센터 부지 선정 및 구축 기간의 물리적 제약 완화 기여"
+      ],
+      "whyItMatters": "전력난으로 인해 국내외 AI 데이터센터 확충이 지연되는 상황에서 인프라 비용을 아끼고 신속하게 AI 연산 자원을 늘릴 수 있는 실효성 있는 인프라 대책이 될 수 있다.",
+      "verificationNote": "AI타임스 국내 AI/인프라 보도 기사",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218584",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-19T09:10:00Z",
+      "discoveredAt": "2026-12-19T02:18:07Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "claude에서-gn-mcp-naver-mcp-show-네이버",
+      "tier": "B",
+      "magnitude": 6.8,
+      "category": "dev_open_source",
+      "koreanTitle": "Claude에서 네이버 메일·캘린더를 쓰는 MCP 서버 등장",
+      "originalTitle": "Show GN: naver-mcp - Claude에서 네이버 메일 · 캘린더 · 지도를 쓰는 MCP 서버",
+      "oneLineImpact": "개인 네이버 계정의 메일 검색과 캘린더 일정을 Claude Desktop에서 원클릭으로 연동",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "오픈소스 무료",
+          "detail": "GitHub을 통해 누구나 자유롭게 활용 가능"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "최근 1,000통 메일 검색 지원",
+          "detail": "IMAP 및 CalDAV 표준 프로토콜 활용"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "Claude Desktop 원클릭 확장",
+          "detail": "메일 발송 및 일정 삭제는 기본 차단하여 안전성 확보"
+        }
+      ],
+      "comparisonContext": "기존에는 네이버 검색 API나 NAVER WORKS용 MCP만 존재하여 개인 사용자가 네이버 메일과 캘린더를 직접 다루기 어려웠으나, 본 MCP 서버는 IMAP, CalDAV, Maps 등 네이버의 공식 오픈 규격을 활용해 개인 업무 연동성을 크게 높였다. 특히 Claude Desktop에서 .mcpb 파일을 더블클릭하는 원클릭 설치를 지원해 접근성을 극대화했다. 다만 편지함당 최근 1,000통까지만 조회 가능하며 IMAP OR 검색의 한계로 제목·보낸사람·내용 검색 결과를 조합하는 방식을 썼다.",
+      "threeLineSummary": [
+        "Claude Desktop에서 네이버 메일 읽기 및 캘린더 일정 조회·등록 가능",
+        "설치 파일(.mcpb) 더블클릭 후 애플리케이션 비밀번호 입력으로 간편 연동",
+        "보안을 위해 메일 발송과 일정 삭제 기능은 기본적으로 비활성화 처리"
+      ],
+      "whyItMatters": "국내 사용자 비중이 높은 네이버 개인 메일과 캘린더 서비스를 글로벌 AI 에이전트인 Claude와 직접 연결할 수 있어 한국 사용자들의 실무 생산성이 크게 향상될 것으로 기대된다.",
+      "verificationNote": "GeekNews 커뮤니티 개발자 직접 기여 오픈소스 프로젝트",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "GeekNews",
+          "url": "https://news.hada.io/topic?id=39286&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "authority": "community_spike"
+        }
+      ],
+      "publishedAt": "2026-12-19T02:06:23Z",
+      "discoveredAt": "2026-12-19T02:18:07Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "chatgpt-codex-dots-firm-puts-small",
+      "tier": "B",
+      "magnitude": 7.0,
+      "category": "dev_open_source",
+      "koreanTitle": "단일 CPU 코어에서 0.76밀리초 만에 다음 토큰 예측 성공",
+      "originalTitle": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "oneLineImpact": "하이브리드 메모리 구조로 단일 CPU 코어에서 0.76ms 속도와 48mJ 전력 소비 달성",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "추론당 48mJ 전력 소모",
+          "detail": "기존 순수 Transformer 모델(74mJ) 대비 35% 이상 에너지 절감"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "0.76밀리초 및 정확도 0.333",
+          "detail": "동일 크기 순수 모델(1.19ms, 0.251) 대비 속도와 정확도 모두 우위"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "결정 트리와 최근접 이웃 검색 결합",
+          "detail": "8,370만 개의 숨겨진 상태를 활용하는 하이브리드 메모리 아키텍처 도입"
+        }
+      ],
+      "comparisonContext": "Antal van den Bosch 연구진이 arXiv에 발표한 논문에 따르면, 결정 트리와 8,370만 개의 숨겨진 상태 메모리를 결합한 하이브리드 구조를 통해 단일 CPU 코어에서 0.76밀리초 만에 다음 토큰을 예측할 수 있다. 다만 전체 메모리 작동을 위해 최대 18GB의 램이 필요하다는 물리적 제약이 존재한다.",
+      "threeLineSummary": [
+        "결정 트리와 최근접 이웃 검색 기반의 하이브리드 다음 토큰 예측 모델 공개",
+        "단일 CPU 코어에서 0.76ms 속도, 48mJ 전력으로 구동 가능",
+        "전체 메모리 구동 시 18GB RAM이 필요하다는 하드웨어적 제약 존재"
+      ],
+      "whyItMatters": "고가의 GPU 없이도 저전력 CPU 환경에서 초고속 언어 모델 추론이 가능해져 엣지 컴퓨팅 발전 가능성을 열었습니다.",
+      "verificationNote": "arXiv 논문(2612.28930) 및 Hacker News 개발자 토론 기반 분석",
+      "hasOfficialSource": true,
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+          "authority": "official_lab"
+        }
+      ],
+      "publishedAt": "2026-12-18T00:00:00Z",
+      "discoveredAt": "2026-12-19T02:18:03Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "bubble-judgement",
+      "tier": "B",
+      "magnitude": 6.8,
+      "category": "industry_policy",
+      "koreanTitle": "소규모 금융 자산관리 법인의 ChatGPT·Codex 실무 자동화 사례",
+      "originalTitle": "The judgement bubble",
+      "oneLineImpact": "Abundance Wealth Counselors, AI로 세무 서류 분류 및 고객 관리 자동화",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "ChatGPT Business 활용",
+          "detail": "SMB(중소기업) 맞춤형 AI 도입으로 행정 업무 부담 대폭 절감"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "PDF 세무 양식 자동 분할 및 이메일 입력",
+          "detail": "직원들이 수동으로 복사·붙여넣기 하던 반복 업무 완전 자동화"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "맞춤형 도구 제작 및 맥락 유지",
+          "detail": "Codex를 활용한 커스텀 툴 빌드 및 AI 어시스턴트를 통한 업무 연속성 확보"
+        }
+      ],
+      "comparisonContext": "북미의 소규모 금융 자산관리 법인인 Abundance Wealth Counselors가 ChatGPT Business와 Codex를 도입해 서류 작업과 행정 업무를 자동화한 사례를 공개했다. K-1 세무 양식 PDF 분할, 퇴직연금 관리자 이메일 데이터 이관 등을 자동화하여 직원들의 수작업 오류를 줄이고 생산성을 높였다.",
+      "threeLineSummary": [
+        "중소 규모 금융 법인의 ChatGPT Business 및 Codex 실무 도입 사례 공유",
+        "세무 서류 PDF 자동 분할 및 이메일-폼 데이터 이관 업무 자동화",
+        "반복 행정 업무를 제거하고 자산관리 컨설팅 본질에 집중할 수 있는 환경 구축"
+      ],
+      "whyItMatters": "대기업뿐만 아니라 소규모 자산관리 법인에서도 AI를 통해 핵심 실무를 완전 자동화할 수 있음을 보여주는 실전 가이드입니다.",
+      "verificationNote": "OpenAI 공식 기업 사례 발표 내용 기반",
+      "hasOfficialSource": true,
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/the-judgement-bubble",
+          "authority": "official_lab"
+        }
+      ],
+      "publishedAt": "2026-12-15T18:00:00Z",
+      "discoveredAt": "2026-12-19T02:18:03Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
     {
       "id": "...발칵-12월18일-6도-gta-게임업계-뒤집힌",
       "tier": "A",
@@ -6626,7 +6818,7 @@
     {
       "id": "200-21-69-bought-gave-gemini",
       "tier": "A",
-      "magnitude": 8.1,
+      "magnitude": 8.2,
       "category": "frontier_model",
       "koreanTitle": "구글, 'Gemini 4 Helium' 출시… 울트라 구독자 태스크 21% 확대",
       "originalTitle": "Gemini 4 Helium by @GoogleDeepMind just gave Google AI Ultra subscribers 21% more tasks for the same $200 a month. Until today, the way to stretch the subscription was to switch from Gemini 4 Neon to Gemini 4 Hydrogen. That bought 69% more tasks a - X",
@@ -14473,203 +14665,6 @@
       ],
       "publishedAt": "2026-12-16T09:02:12Z",
       "discoveredAt": "2026-12-16T09:48:59Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "개인용-메타-뮤즈-에이전트-윈도우-조작",
-      "tier": "A",
-      "magnitude": 7.8,
-      "category": "frontier_model",
-      "koreanTitle": "메타, 개인용 AI 에이전트 '뮤즈' 윈도우 앱 출시… PC 직접 조작",
-      "originalTitle": "메타, 개인용 AI 에이전트 '뮤즈' 윈도우 앱 출시...PC 직접 조작",
-      "oneLineImpact": "메타가 윈도우용 PC 직접 조작 에이전트 '뮤즈'를 출시하며 데스크톱 자동화 경쟁 가속화",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "윈도우 앱 무료 제공",
-          "detail": "기존 메타 AI 생태계 연동 기반 무료 이용 가능"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "데스크톱 UI 직접 제어",
-          "detail": "사용자 명령에 따라 마우스와 키보드 입력 직접 수행"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "OS 레벨 PC 조작",
-          "detail": "웹 브라우저를 넘어 윈도우 앱 환경까지 에이전트 영역 확장"
-        }
-      ],
-      "comparisonContext": "구글의 맥용 제미나이 컴퓨터 제어 기능과 유사하게 메타 역시 윈도우 OS 환경에서 직접 화면을 보고 PC를 조작하는 에이전트 '뮤즈'를 선보였다. 기존 챗봇 형태를 넘어 사용자의 실제 업무 환경인 OS 내부로 AI가 침투하는 강력한 경쟁 구도를 형성했다. 다만 실무 환경에서의 보안 및 오작동 방지 한계는 여전히 검증이 필요하다.",
-      "threeLineSummary": [
-        "메타가 개인용 AI 에이전트 '뮤즈'의 윈도우 전용 애플리케이션을 공식 출시함",
-        "AI가 사용자 대신 윈도우 OS 환경에서 직접 화면을 인식하고 마우스·키보드를 조작함",
-        "구글의 맥 컴퓨터 제어 기능에 이어 OS 전용 AI 에이전트 경쟁이 본격화됨"
-      ],
-      "whyItMatters": "데스크톱 환경에서 AI가 단순 텍스트 생성을 넘어 직접 프로그램을 실행하고 제어하는 실전 에이전트 시대로 진입하고 있음을 보여줍니다.",
-      "verificationNote": "AI타임스 및 국내 AI 속보 복수 매체 보도 완료",
-      "hasOfficialSource": false,
-      "sources": [
-        {
-          "name": "AI타임스",
-          "url": "https://www.aitimes.com/news/articleView.html?idxno=218506",
-          "authority": "major_tech_press"
-        },
-        {
-          "name": "국내 AI 속보",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5vMHVBQkJGVXEtTDRUMWFPTzJxVDBaeGQxbjNYUWxUS3laMnVNWjEyNV9QTjhzNjdOcW5PQlpDRTc3S0JTd0ZBeGVpYzlBY0JjTzYzWVpsWm1vZVYzZnhxNy1VZFBMcnBZU3c?oc=5",
-          "authority": "major_tech_press"
-        }
-      ],
-      "publishedAt": "2026-12-16T08:44:06Z",
-      "discoveredAt": "2026-12-16T09:48:59Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "0.018초-공개-내리는-만에-모델-에이전트용",
-      "tier": "A",
-      "magnitude": 7.6,
-      "category": "frontier_model",
-      "koreanTitle": "엔비디아, 0.018초 만에 판단 내리는 에이전트용 오픈 모델 공개",
-      "originalTitle": "엔비디아, 0.018초 만에 판단 내리는 에이전트용 오픈 모델 공개",
-      "oneLineImpact": "0.018초 만에 초고속 판단을 내리는 에이전트용 오픈 모델을 엔비디아가 전격 공개",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "오픈 모델 제공",
-          "detail": "개발자 및 기업 생태계 활용 가능한 오픈 소스/웨이트 형태"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "0.018초 응답 속도",
-          "detail": "기존 거대 언어모델 대비 극도로 단축된 추론 레이턴시"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "초저지연 에이전트 구동",
-          "detail": "실시간 상호작용이 필수적인 로보틱스 및 에이전트 시스템에 최적화"
-        }
-      ],
-      "comparisonContext": "기존 대형 파운데이션 모델들은 복잡한 추론 과정으로 인해 응답 시간이 수 초 이상 소요되었으나, 엔비디아가 공개한 이번 모델은 0.018초라는 혁신적인 속도로 판단을 내린다. 실시간 반응이 요구되는 자율주행, 로보틱스, 초고속 에이전트 제어 분야에서 기존 모델들의 속도 한계를 극복할 대안으로 평가받는다.",
-      "threeLineSummary": [
-        "엔비디아가 단 0.018초 만에 의사결정을 내리는 에이전트 전용 오픈 모델을 공개함",
-        "기존 대형 모델의 치명적인 약점이었던 추론 지연 시간을 극단적으로 단축함",
-        "실시간 반응이 필수인 로보틱스와 실전 AI 에이전트 개발 생태계에 큰 파장을 미칠 전망"
-      ],
-      "whyItMatters": "지연 시간에 민감한 실시간 AI 에이전트와 로봇 제어 분야에서 개발자들이 즉시 활용할 수 있는 강력한 초저지연 도구가 확보되었습니다.",
-      "verificationNote": "AI타임스 단독 보도 기반",
-      "hasOfficialSource": false,
-      "sources": [
-        {
-          "name": "AI타임스",
-          "url": "https://www.aitimes.com/news/articleView.html?idxno=218520",
-          "authority": "major_tech_press"
-        }
-      ],
-      "publishedAt": "2026-12-16T08:34:40Z",
-      "discoveredAt": "2026-12-16T09:48:59Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "8시간-90-공개...-과학자-구글-대화",
-      "tier": "B",
-      "magnitude": 6.8,
-      "category": "industry_policy",
-      "koreanTitle": "구글, AI 활용 실태 공개… \"과학자 주 8시간 절약·대화 90%는 업무 무관\"",
-      "originalTitle": "구글, AI 활용 실태 공개...\"과학자 주 8시간 절약·대화 90%는 업무와 무관\"",
-      "oneLineImpact": "구글 내부 AI 활용 조사 결과 과학자는 주 8시간 절약했으나 대화의 90%는 업무 외 용도",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "내부 임직원 데이터 분석",
-          "detail": "구글 사내 AI 도입 및 활용 패턴 리포트"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "주당 8시간 업무 시간 단축",
-          "detail": "특히 과학·연구직군에서 높은 생산성 향상 입증"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "실제 업무 vs 사적 활용 괴리",
-          "detail": "생산성 혁신과 동시에 일상적·유희적 활용 비중이 매우 높음 확인"
-        }
-      ],
-      "comparisonContext": "기업들이 AI 도입을 통한 천문학적 생산성 향상을 주장하는 가운데, 구글의 내부 데이터는 명과 암을 동시에 보여준다. 연구·과학 직군에서는 주당 8시간이라는 구체적 시간 절약 효과가 나타났지만, 전체 AI 대화의 90%는 업무와 직접 관련이 없는 사적 용도로 쓰였다. 이는 향후 기업용 AI 가이드라인 수립에 중요한 시사점을 제공한다.",
-      "threeLineSummary": [
-        "구글이 사내 임직원들의 AI 활용 실태를 분석한 공식 데이터와 리포트를 공개함",
-        "과학자 직군은 AI를 통해 주당 평균 8시간의 업무 시간을 절약하는 효과를 거둠",
-        "전체 대화의 90%가 업무 외 용도로 나타나 실무 도입과 일상 활용의 괴리를 보여줌"
-      ],
-      "whyItMatters": "기업들이 AI 도입 효과를 평가할 때 환상에서 벗어나 실제 업무 효율과 임직원의 실사용 패턴을 객관적으로 점검할 수 있는 기준이 됩니다.",
-      "verificationNote": "AI타임스 단독 보도 기반",
-      "hasOfficialSource": false,
-      "sources": [
-        {
-          "name": "AI타임스",
-          "url": "https://www.aitimes.com/news/articleView.html?idxno=218524",
-          "authority": "major_tech_press"
-        }
-      ],
-      "publishedAt": "2026-12-16T08:05:47Z",
-      "discoveredAt": "2026-12-16T09:48:59Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "brings-in-context-kumo-labs-language-learning-llms",
-      "tier": "B",
-      "magnitude": 6.8,
-      "category": "dev_open_source",
-      "koreanTitle": "Go 프로젝트, 거대 SDK가 바이너리 크기에 미치는 영향 지적",
-      "originalTitle": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
-      "oneLineImpact": "OpenAI와 Anthropic SDK 때문에 Go 바이너리가 75MB 폭증",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "오픈소스 개발 이슈",
-          "detail": "API 연동 시 과도한 빌드 용량 문제 지적"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "바이너리 용량 75MB 증가",
-          "detail": "기본 LLM 호출에 불필요한 코드 포함"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "대형 SDK 코드 구조 비판",
-          "detail": "Go 링커의 사각지대와 자동 생성 코드의 한계"
-        }
-      ],
-      "comparisonContext": "AWS 등의 다른 대형 API SDK와 비교해도 AI 프론티어 기업들의 SDK는 빌드 크기와 복잡도가 지나치게 크다는 개발자 불만이 제기됐다. Go 언어의 죽은 코드 제거(Dead-code elimination) 기능이 대규모로 자동 생성된 SDK 코드 구조 속에서는 제대로 작동하지 않는 한계를 드러냈다.",
-      "threeLineSummary": [
-        "한 개발자가 Go 프로젝트에 OpenAI 및 Anthropic SDK를 도입하자 바이너리가 75MB 증가했다고 폭로함",
-        "자동 생성된 방대한 코드 구조와 Go 링커의 한계로 인해 불필요한 코드가 제거되지 않음",
-        "가벼운 API 호출에 대형 SDK를 강제하는 현행 AI 개발 생태계의 비효율성을 지적함"
-      ],
-      "whyItMatters": "간단한 LLM 연동만 필요한 개발자들도 거대 SDK를 강제로 탑재해야 하는 현실적 제약을 보여주며, 가벼운 대안 SDK나 표준화된 인터페이스의 필요성을 시사합니다.",
-      "verificationNote": "Hacker News 개발자 토론 및 상세 기술 포스팅 교차 확인 (HN 217점)",
-      "hasOfficialSource": true,
-      "sources": [
-        {
-          "name": "Hugging Face",
-          "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
-          "authority": "official_lab"
-        }
-      ],
-      "publishedAt": "2026-12-15T18:00:53Z",
-      "discoveredAt": "2026-12-16T09:48:49Z",
       "isRead": false,
       "isHidden": false,
       "isSimulated": false,
