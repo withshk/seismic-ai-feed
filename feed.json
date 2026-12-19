@@ -1,10 +1,58 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T22:05:18Z",
-  "sourceCount": 18,
+  "updatedAt": "2026-12-19T22:18:01Z",
+  "sourceCount": 19,
   "model": "gemini-flash-lite-latest",
   "warning": null,
   "events": [
+    {
+      "id": "cancel-claude-keep-open-research",
+      "tier": "B",
+      "magnitude": 6.8,
+      "category": "industry_policy",
+      "koreanTitle": "앤트로픽 연구 제한 반발 'MIT + No Claude' 라이선스 등장",
+      "originalTitle": "Cancel Claude and Keep AI Research Open",
+      "oneLineImpact": "앤트로픽의 사전 학습 연구 차단 조치에 맞서 개발자들이 독자 오픈소스 라이선스 배포",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "오픈소스 무료 적용",
+          "detail": "기존 MIT 라이선스 체계에 특정 모델 제한 조항 결합"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "해당 없음 (정책 라이선스)",
+          "detail": "모델 성능 무관 오픈소스 생태계 보호 목적"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "Anthropic 모델 종속 거부",
+          "detail": "AI 연구 폐쇄화 흐름에 대항하는 개발자 연대 형성"
+        }
+      ],
+      "comparisonContext": "앤트로픽이 최근 차세대 모델 등에서 LLM 사전 학습 관련 연구를 제한하는 조치를 발표하자, 이에 반발한 개발자들이 일명 'No Claude' 라이선스를 공개했다. 기존 MIT 라이선스에 앤트로픽 모델의 생태계 독점을 견제하는 조항을 추가한 형태로, AI 연구의 개방성을 지키기 위한 오픈소스 진영의 강경한 대응을 보여준다.",
+      "threeLineSummary": [
+        "앤트로픽의 연구 제한 조치 직후 개발자 중심 반발 확산",
+        "MIT 라이선스 기반의 'No Claude' 조항 포함 오픈소스 공개",
+        "폐쇄형 AI 랩들의 정책에 맞선 개발 생태계의 자구책 마련"
+      ],
+      "whyItMatters": "프론티어 AI 기업들의 폐쇄적 정책과 오픈소스 연구 생태계 간의 갈등이 구체적인 라이선스 분쟁 형태로 가시화되고 있음을 시사합니다.",
+      "verificationNote": "Hacker News 급상승 토론 및 MLQ.ai 보도를 통해 교차 검증",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "Hacker News (급상승)",
+          "url": "https://dumpclaude.com/",
+          "authority": "community_spike"
+        }
+      ],
+      "publishedAt": "2026-12-19T21:29:21Z",
+      "discoveredAt": "2026-12-19T22:18:00Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
     {
       "id": "걸렸고-과부하에-동료-망가졌다-심사는-학술대회는",
       "tier": "B",
@@ -14642,74 +14690,6 @@
       ],
       "publishedAt": "2026-12-17T07:00:00Z",
       "discoveredAt": "2026-12-16T22:18:01Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "meet-skydive",
-      "tier": "S",
-      "magnitude": 9.1,
-      "category": "frontier_model",
-      "koreanTitle": "OpenAI, 생각의 속도로 작동하는 컴퓨터 제어 인터페이스 'Skydive' 공개",
-      "originalTitle": "Meet Skydive",
-      "oneLineImpact": "기존 컴퓨터 제어 기능보다 10배 이상 빠른 속도로 데스크톱 작업을 자동화",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "Pro($20/월 이상), Business Premium",
-          "detail": "macOS ChatGPT 데스크톱 앱에서 우선 제공, Windows 및 EEA 지역은 순차 확대 예정"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "기존 대비 10배 이상 속도 향상",
-          "detail": "GPT-6 모델 패밀리의 정렬 및 정확도 혁신을 바탕으로 복잡한 작업을 실시간 수행"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "음성 및 텍스트로 화면 제어",
-          "detail": "화면 위에 그래픽을 오버레이하여 시각적으로 피드백을 제공하고 실시간 개입 가능"
-        }
-      ],
-      "comparisonContext": "기존의 ChatGPT 컴퓨터 제어 기능과 비교해 속도가 10배 이상 빨라져 아이디어 구상 속도에 맞춰 작업이 진행된다. macOS 데스크톱 앱을 통해 화면을 직접 인식하고 클릭, 타이핑 등 복잡한 데스크톱 네비게이션을 수행하며 사용자가 언제든 방향을 수정할 수 있다. 현재 유럽경제지역, 영국, 스위스를 제외한 전 세계 Pro 및 Business Premium 사용자에게 배포 중이다.",
-      "threeLineSummary": [
-        "OpenAI는 생각의 속도로 컴퓨터를 조작하는 신규 인터페이스 'Skydive'를 macOS ChatGPT 앱에 출시",
-        "GPT-6 모델 패밀리 기반으로 기존 컴퓨터 제어 기능 대비 10배 이상 빠른 속도와 향상된 정확도 제공",
-        "음성이나 텍스트 지시로 화면을 실시간 인식하고 클릭·타이핑을 수행하며 언제든 수동 개입 가능"
-      ],
-      "whyItMatters": "단순 텍스트 생성을 넘어 사용자의 데스크톱 환경을 직접 조작하는 에이전트의 실용성이 대폭 강화되었으며, 멀티모달 상호작용의 속도 한계를 극복함.",
-      "verificationNote": "OpenAI 공식 블로그 및 데스크톱 앱 업데이트 발표를 통해 교차 검증됨",
-      "hasOfficialSource": true,
-      "sources": [
-        {
-          "name": "OpenAI",
-          "url": "https://openai.com/index/meet-skydive",
-          "authority": "official_lab"
-        },
-        {
-          "name": "Hacker News",
-          "url": "https://github.com/saadkamal/opensky",
-          "authority": "community_spike"
-        },
-        {
-          "name": "Google DeepMind",
-          "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
-          "authority": "official_lab"
-        },
-        {
-          "name": "GeekNews",
-          "url": "https://news.hada.io/topic?id=39246&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "authority": "community_spike"
-        },
-        {
-          "name": "The Verge AI",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
-          "authority": "major_tech_press"
-        }
-      ],
-      "publishedAt": "2026-12-14T18:00:00Z",
-      "discoveredAt": "2026-12-16T22:17:57Z",
       "isRead": false,
       "isHidden": false,
       "isSimulated": false,
