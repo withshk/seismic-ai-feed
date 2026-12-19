@@ -1,10 +1,106 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T18:18:00Z",
+  "updatedAt": "2026-12-19T18:48:19Z",
   "sourceCount": 19,
   "model": "gemini-flash-lite-latest",
   "warning": null,
   "events": [
+    {
+      "id": "brex-daybreak-reviews-security-speed-testing",
+      "tier": "A",
+      "magnitude": 8.0,
+      "category": "dev_open_source",
+      "koreanTitle": "구글, 코딩 에이전트 토큰 사용량 50% 줄이는 SpannerCG 공개",
+      "originalTitle": "How Brex is testing Daybreak to speed up security reviews",
+      "oneLineImpact": "MCP 기반 코드 그래프 인덱서로 토큰 비용 및 툴 호출 횟수 대폭 절감",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "오픈소스 무료 공개",
+          "detail": "Spanner 기반 코딩 에이전트 토큰 비용 절감"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "토큰 최대 50% 감소",
+          "detail": "툴 호출 횟수도 최대 65% 감소"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "SpannerCG(스패너 코드 그래프)",
+          "detail": "Claude Code, Google Antigravity 등과 MCP 연동"
+        }
+      ],
+      "comparisonContext": "대규모 다중 파일 저장소에서 AI 코딩 에이전트가 비효율적인 파일 스캔을 반복하며 겪는 토큰 한계(Token Wall) 문제를 해결한다. SpannerCG는 정확한 코드 내비게이션과 영향 분석을 지원하여 토큰 사용량을 절반으로 줄이며, 소스 파일은 내부 환경에 유지하고 메타데이터만 Spanner에 저장한다.",
+      "threeLineSummary": [
+        "대규모 프로덕션 코드베이스에서 에이전트의 비효율적 파일 스캔 반복으로 인한 토큰 낭비 방지",
+        "SpannerCG 오픈소스 인덱서를 통해 토큰 사용량 최대 50%, 툴 호출 횟수 최대 65% 절감",
+        "Model Context Protocol(MCP)을 통해 Claude Code, Google Antigravity 등과 네이티브 연동"
+      ],
+      "whyItMatters": "엔터프라이즈 환경에서 AI 코딩 에이전트를 도입할 때 발목을 잡던 할당량(Quota) 제한과 토큰 비용 문제를 직접적으로 완화해 준다.",
+      "verificationNote": "Google 공식 발표 및 오픈소스 코드 기반 확인 (Official: False, Hacker News 급상승)",
+      "hasOfficialSource": true,
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+          "authority": "official_lab"
+        }
+      ],
+      "publishedAt": "2026-12-16T00:00:00Z",
+      "discoveredAt": "2026-12-19T18:48:19Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "amazon-buckets-copy-face-hugging-petabyte-scale",
+      "tier": "B",
+      "magnitude": 7.0,
+      "category": "dev_open_source",
+      "koreanTitle": "OpenAI, 기업용 사이버 보안 도구 스위트 'Daybreak' 테스트 공개",
+      "originalTitle": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+      "oneLineImpact": "Brex 등 엔터프라이즈 기업이 애플리케이션 보안 검토 속도 향상에 활용",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "엔터프라이즈 프라이버시 보장",
+          "detail": "고객 데이터 미학습(No training on data) 정책 적용"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "오탐(False alarm) 감소",
+          "detail": "숙련된 엔지니어가 복잡한 조사에 더 집중 가능"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "AI가 제안하고 인간이 검토",
+          "detail": "애플리케이션 보안 코드 검토 워크플로우 자동화"
+        }
+      ],
+      "comparisonContext": "개발자가 코드를 배포하는 속도에 맞춰 보안 검토 속도를 따라잡기 위해 도입된 OpenAI의 새로운 사이버 보안 도구 스위트이다. 기업용 데이터 보안 및 유지 제어 요구 사항을 충족하며, 오탐을 줄여 엔지니어가 실제 보안 취약점에 집중하도록 돕는다.",
+      "threeLineSummary": [
+        "OpenAI의 사이버 보안 도구 스위트 'Daybreak'를 금융사 Brex 등이 애플리케이션 보안 테스트에 도입",
+        "오탐을 대폭 줄여 숙련된 보안 엔지니어가 복잡한 취약점 조사에 집중할 수 있도록 지원",
+        "기업 데이터 유지 제어 및 학습 방지(No training) 옵션을 제공하여 엔터프라이즈 보안성 강화"
+      ],
+      "whyItMatters": "기업 환경에서 LLM 기반 보안 에이전트가 실제 코드 감사 및 애플리케이션 보안 검토 워크플로우에 어떻게 통합되는지 보여주는 대표적 사례다.",
+      "verificationNote": "OpenAI 공식 블로그 발표 내용 기반 (Official: True)",
+      "hasOfficialSource": true,
+      "sources": [
+        {
+          "name": "Hugging Face",
+          "url": "https://huggingface.co/blog/hf-s3ream",
+          "authority": "official_lab"
+        }
+      ],
+      "publishedAt": "2026-12-11T00:00:00Z",
+      "discoveredAt": "2026-12-19T18:48:19Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
     {
       "id": "advancing-arm-hardware-standard",
       "tier": "A",
@@ -14619,102 +14715,6 @@
       ],
       "publishedAt": "2026-12-10T15:05:52Z",
       "discoveredAt": "2026-12-16T18:18:02Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "kvm-remote와-ubiquiti-unifi-공개-관리",
-      "tier": "B",
-      "magnitude": 7.0,
-      "category": "hardware_robotics",
-      "koreanTitle": "Ubiquiti, 원격 관리 플랫폼 UniFi Remote 및 하드웨어 KVM 공개",
-      "originalTitle": "Ubiquiti, 원격 관리 플랫폼 UniFi Remote와 하드웨어 KVM 공개",
-      "oneLineImpact": "추가 라이선스 비용 없이 4K 원격 제어와 BIOS 수준 관리 지원",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "추가 라이선스 비용 없음",
-          "detail": "별도 앱 구독료 없이 기본 플랫폼 내 통합 제공"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "4K 원격 영상 지원",
-          "detail": "HDMI 및 USB-C 기반 고화질 원격 제어"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "하드웨어 KVM 및 BIOS 제어",
-          "detail": "운영체제 부팅 불가 시에도 하드웨어 레벨 관리 가능"
-        }
-      ],
-      "comparisonContext": "기존 유료 원격 데스크톱 솔루션들과 달리 별도의 라이선스 비용 없이 UniFi Site Manager 내에서 Mac과 Windows 시스템을 통합 원격 관리할 수 있습니다. 특히 PoE 기반 하드웨어 KVM을 통해 OS 부팅 불능 상태에서도 BIOS 수준에서 키보드와 마우스를 직접 제어할 수 있는 점이 차별점입니다.",
-      "threeLineSummary": [
-        "Ubiquiti가 화면 공유, 원격 데스크톱, 하드웨어 KVM을 통합한 UniFi Remote를 공개했습니다.",
-        "추가 라이선스 비용 없이 제로 트러스트 기반의 안전한 멀티 사이트 원격 관리를 지원합니다.",
-        "PoE 기반 하드웨어 KVM으로 4K 영상 및 BIOS 수준의 하드웨어 제어가 가능합니다."
-      ],
-      "whyItMatters": "시스템 관리자들이 별도 비용 부담 없이 복수의 원격 시스템을 하드웨어 레벨에서 안전하게 제어할 수 있는 강력한 인프라 도구를 확보했습니다.",
-      "verificationNote": "GeekNews 및 공식 블로그 출처를 통해 검증된 기술 인프라 소식입니다.",
-      "hasOfficialSource": false,
-      "sources": [
-        {
-          "name": "GeekNews",
-          "url": "https://news.hada.io/topic?id=39123&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "authority": "community_spike"
-        }
-      ],
-      "publishedAt": "2026-12-16T16:32:07Z",
-      "discoveredAt": "2026-12-16T17:48:40Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "개발-도박-불법사이트-사업-성착취-참여",
-      "tier": "B",
-      "magnitude": 6.8,
-      "category": "industry_policy",
-      "koreanTitle": "플랜티넷, 성착취·도박 불법사이트 추적 AI 개발 사업 참여",
-      "originalTitle": "플랜티넷, 성착취·도박 불법사이트 추적 AI 개발 사업 참여",
-      "oneLineImpact": "플랜티넷이 불법사이트 추적 AI 개발에 참여하여 유해 콘텐츠 대응력 강화",
-      "keyMetrics": [
-        {
-          "label": "적용 대상",
-          "value": "불법 사이트 실시간 추적",
-          "detail": "성착취물 및 불법 도박 사이트 대상"
-        },
-        {
-          "label": "기술 방식",
-          "value": "AI 기반 자동 탐지",
-          "detail": "수동 탐지 방식 대비 대응 속도 대폭 단축"
-        },
-        {
-          "label": "기대 효과",
-          "value": "유해 콘텐츠 차단 효율화",
-          "detail": "사각지대 없는 모니터링 체계 구축"
-        }
-      ],
-      "comparisonContext": "기존의 수동 신고 및 단속 방식에 비해 AI를 활용한 자동 탐지 기술을 도입함으로써 불법 성착취물 및 도박 사이트의 유통 속도를 능동적으로 추적하고 차단할 수 있는 체계를 마련했습니다. 국내 웹 환경의 보안과 유해 콘텐츠 정화에 실질적인 기여를 할 것으로 기대됩니다.",
-      "threeLineSummary": [
-        "플랜티넷이 성착취·도박 등 불법사이트 추적 AI 개발 사업에 본격 참여합니다.",
-        "AI 자동 탐지 기술을 통해 지능화되는 불법 웹사이트를 신속하게 추적합니다.",
-        "기존 수동 단속 방식의 한계를 보완하고 유해 콘텐츠 대응 효율성을 높입니다."
-      ],
-      "whyItMatters": "국내 네트워크 보안 및 유해 콘텐츠 차단 분야에서 AI가 실질적인 사회 안전망 구축 도구로 활용되는 대표적 사례입니다.",
-      "verificationNote": "AI타임스 보도를 통해 확인된 국내 보안·AI 정책 동향입니다.",
-      "hasOfficialSource": false,
-      "sources": [
-        {
-          "name": "AI타임스",
-          "url": "https://www.aitimes.com/news/articleView.html?idxno=218522",
-          "authority": "major_tech_press"
-        }
-      ],
-      "publishedAt": "2026-12-16T16:26:23Z",
-      "discoveredAt": "2026-12-16T17:48:40Z",
       "isRead": false,
       "isHidden": false,
       "isSimulated": false,
