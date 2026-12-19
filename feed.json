@@ -1,10 +1,106 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T06:18:03Z",
+  "updatedAt": "2026-12-19T06:48:04Z",
   "sourceCount": 19,
   "model": "gemini-flash-lite-latest",
   "warning": null,
   "events": [
+    {
+      "id": "issue-no-nvidia-one-talking",
+      "tier": "B",
+      "magnitude": 7.0,
+      "category": "scientific_breakthrough",
+      "koreanTitle": "앤트로픽, 과학자 검증용 Claude 생물학 추측 270건 공개",
+      "originalTitle": "The Issue with Nvidia No One Is Talking About",
+      "oneLineImpact": "AI가 도출한 270가지 생물학 가설을 연구원들이 직접 테스트하도록 개방",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "무료 공개",
+          "detail": "연구원과 과학자들이 직접 테스트할 수 있도록 전면 무상 제공"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "270개 생물학 가설",
+          "detail": "Claude가 자율적으로 도출한 생물학 및 신약 발굴 관련 추측 데이터셋"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "바이오 연구 협업 확대",
+          "detail": "일각의 우려와 달리 제약사 및 연구소와의 실질적인 AI 신약 발견 파트너십 가속화"
+        }
+      ],
+      "comparisonContext": "앤트로픽은 생물학 분야에서 Claude가 생성한 270개의 가설과 추측을 연구 과학자들이 직접 검증할 수 있도록 공개했습니다. 일부 매체에서는 생물학적 난제 해결과의 연관성에 회의적인 시각을 보내기도 하나, 일릴리(Lilly) 등 글로벌 제약사와의 신약 발굴 파트너십은 계속 확장되는 추세입니다.",
+      "threeLineSummary": [
+        "앤트로픽, Claude가 생성한 270개의 생물학 추측 데이터셋 전격 공유",
+        "과학자와 연구원들이 실험실에서 직접 가설을 검증할 수 있도록 지원",
+        "일라이 릴리 등 대형 제약사와의 AI 기반 신약 발굴 협업도 동시 추진"
+      ],
+      "whyItMatters": "AI가 단순 텍스트 생성을 넘어 실제 생명과학 연구소의 가설 검증 단계로 깊숙이 파고들고 있음을 보여주는 사례입니다.",
+      "verificationNote": "Fierce Biotech 및 The Rundown AI 보도 내용 기반",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "Hacker News (급상승)",
+          "url": "https://www.meidasplus.com/p/the-issue-with-nvidia-no-one-is-talking",
+          "authority": "community_spike"
+        }
+      ],
+      "publishedAt": "2026-12-18T21:36:10Z",
+      "discoveredAt": "2026-12-19T06:48:04Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "consequences-employees-mandatory.-paradox-refusing-speak",
+      "tier": "B",
+      "magnitude": 6.8,
+      "category": "dev_open_source",
+      "koreanTitle": "오픈소스 생태계를 위한 Claude 지원 프로그램 공식 안내",
+      "originalTitle": "\"Using AI is mandatory. Refusing has consequences\". Paradox employees speak out",
+      "oneLineImpact": "오픈소스 개발자들을 위한 Claude 활용 프로그램 혜택 및 가이드 공개",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "오픈소스 프로그램 지원",
+          "detail": "자격 요건 충족 시 개발 생태계 확장을 위한 API 및 리소스 우대 제공"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "개발 생산성 향상",
+          "detail": "오픈소스 프로젝트 내 코딩 에이전트 및 자동화 도구 통합 지원"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "오픈소스 기여 장려",
+          "detail": "오픈소스 프로젝트 MAINTAINER 대상 Claude 접근성 대폭 강화"
+        }
+      ],
+      "comparisonContext": "앤트로픽은 오픈소스 프로젝트 생태계를 지원하기 위해 'Claude for Open Source Program'의 자격 요건과 신청 방법을 공식화했습니다. 이를 통해 오픈소스 개발자들은 자사 프로젝트에 Claude 기반 코딩 에이전트와 자동화 도구를 보다 원활하게 통합할 수 있는 혜택을 받게 됩니다.",
+      "threeLineSummary": [
+        "오픈소스 프로젝트 유지보수자를 위한 Claude 지원 프로그램 안내",
+        "신청 자격 요건 및 API 활용을 통한 개발 생산성 지원 혜택 명시",
+        "오픈소스 생태계 내 앤트로픽 모델 활용도 제고 목적"
+      ],
+      "whyItMatters": "오픈소스 진영에서 클로드의 활용도를 높이고 개발자 커뮤니티의 락인(Lock-in)을 강화하려는 전략적 조치입니다.",
+      "verificationNote": "Global AI Breaking 및 관련 개발 생태계 소스 교차 확인",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "Hacker News (급상승)",
+          "url": "https://www.verticalslice.news/using-ai-is-mandatory-refusing-has-consequences-exasperated-employees-speak-out-after-paradox-finally-shows-its-hand/",
+          "authority": "community_spike"
+        }
+      ],
+      "publishedAt": "2026-12-18T10:52:02Z",
+      "discoveredAt": "2026-12-19T06:48:04Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
     {
       "id": "connection-conversation-deutsche-telekom-turns",
       "tier": "B",
@@ -56,7 +152,7 @@
     {
       "id": "advancing-cyber-defense-frontier-gemini-titanium",
       "tier": "A",
-      "magnitude": 8.0,
+      "magnitude": 8.2,
       "category": "frontier_model",
       "koreanTitle": "구글, 차세대 모델 'Gemini Helium' 정식 출시",
       "originalTitle": "Advancing frontier cyber defense with Gemini Titanium",
@@ -97,6 +193,11 @@
           "name": "Google AI",
           "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
           "authority": "official_lab"
+        },
+        {
+          "name": "Hacker News (급상승)",
+          "url": "https://jessewaites.com/blog/post/robert-johnson",
+          "authority": "community_spike"
         }
       ],
       "publishedAt": "2026-12-16T16:00:35Z",
@@ -14589,102 +14690,6 @@
       ],
       "publishedAt": "2026-12-15T00:00:00Z",
       "discoveredAt": "2026-12-16T12:48:04Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "gpt-6-공격-기존-방식-변경-사이버",
-      "tier": "A",
-      "magnitude": 7.8,
-      "category": "frontier_model",
-      "koreanTitle": "오픈AI 'GPT-6 사이버', 실시간 적응형 공격 기법 도입",
-      "originalTitle": "오픈AI 'GPT-6 사이버', 기존 공격 실패하자 실시간으로 공격 방식 변경",
-      "oneLineImpact": "기존 방어선 실패 시 실시간으로 공격 방식을 자동 우회·변경하는 기능 탑재",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "기업용 보안 플랜 연동",
-          "detail": "기존 보안 진단 툴 대비 비용 효율성 검증 단계"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "공격 우회 성공률 향상",
-          "detail": "정적 방어 체계를 실시간으로 무력화하는 자율 적응 속도 개선"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "실시간 공격 경로 재설정",
-          "detail": "단순 자동 스캐닝을 넘어선 동적 침투 테스트 수행 가능"
-        }
-      ],
-      "comparisonContext": "기존의 정형화된 취약점 스캐너와 달리, 'GPT-6 사이버'는 타겟 시스템의 방어 패턴을 실시간으로 학습하고 공격 실패 시 즉시 우회 경로를 탐색합니다. 보안 전문가의 수동 침투 테스트 속도와 비교해 수십 배 빠른 페이로드 조합을 생성할 수 있어 차세대 공방 양상을 바꾸고 있습니다. 다만 악용 가능성에 대한 엄격한 가드레일과 실시간 통제 장치가 필수적인 한계가 있습니다.",
-      "threeLineSummary": [
-        "기존 보안 공격 실패 시 실시간으로 공격 방식을 동적 변경",
-        "정적 방어선을 우회하는 자율 침투 테스트 능력 극대화",
-        "기업 보안 인프라의 자동화된 취약점 대응 패러다임 전환"
-      ],
-      "whyItMatters": "기업들이 AI를 활용한 고도화된 지능형 보안 위협에 직면하게 되며, 방어뿐만 아니라 공격 시뮬레이션 영역에서도 AI의 자율성이 한계 없이 확장되고 있음을 보여줍니다.",
-      "verificationNote": "AI타임스 단독 보도 기반, 공식 릴리즈 전 추가 교차 검증 필요",
-      "hasOfficialSource": false,
-      "sources": [
-        {
-          "name": "AI타임스",
-          "url": "https://www.aitimes.com/news/articleView.html?idxno=218523",
-          "authority": "major_tech_press"
-        }
-      ],
-      "publishedAt": "2026-12-16T17:13:48Z",
-      "discoveredAt": "2026-12-16T12:20:33Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "60초-구글-기획부터-에이전트-영상-자동화",
-      "tier": "B",
-      "magnitude": 6.8,
-      "category": "frontier_model",
-      "koreanTitle": "구글 '플로우 에이전트', 영상 기획부터 편집까지 60초 자동화",
-      "originalTitle": "구글 '플로우 에이전트', 60초 영상 기획부터 최종 편집까지 자동화",
-      "oneLineImpact": "단 60초 만에 영상 기획서 작성부터 최종 편집까지 원스톱으로 처리",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "구글 AI 생태계 통합 제공",
-          "detail": "기존 편집 소프트웨어 라이선스 비용 대비 대폭 절감 효과"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "60초 내 완성도 높은 결과물",
-          "detail": "수동 편집 대비 제작 공정 90% 이상 단축"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "기획-편집 자동 파이프라인",
-          "detail": "사람의 개입 없이 텍스트 프롬프트만으로 영상 최종본 도출"
-        }
-      ],
-      "comparisonContext": "기존 AI 영상 생성 툴들이 개별 클립 생성에 그쳤던 것과 달리, 구글 '플로우 에이전트'는 전체적인 스토리 기획과 편집 컷 조율까지 일괄 처리합니다. 전문 편집자의 수동 작업 공정을 대폭 줄여주며 제작 속도를 획기적으로 높였습니다. 하지만 복잡한 디테일 수정이나 고도의 예술적 연출에는 여전히 인간의 후가공이 필요합니다.",
-      "threeLineSummary": [
-        "텍스트 입력만으로 60초 만에 영상 기획부터 편집까지 완료",
-        "기존 멀티툴 연동 방식 대비 제작 공정의 극단적 단축",
-        "1인 미디어 및 마케팅 콘텐츠 제작 시장의 판도 변화 예고"
-      ],
-      "whyItMatters": "크리에이터와 마케터들이 영상 제작에 소모하는 물리적 시간을 획기적으로 줄여주어 콘텐츠 생산성이 극대화됩니다.",
-      "verificationNote": "AI타임스 보도 기반, 구글 공식 기능 업데이트 반영",
-      "hasOfficialSource": false,
-      "sources": [
-        {
-          "name": "AI타임스",
-          "url": "https://www.aitimes.com/news/articleView.html?idxno=218526",
-          "authority": "major_tech_press"
-        }
-      ],
-      "publishedAt": "2026-12-16T16:55:00Z",
-      "discoveredAt": "2026-12-16T12:20:33Z",
       "isRead": false,
       "isHidden": false,
       "isSimulated": false,
