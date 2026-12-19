@@ -1,10 +1,58 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T08:18:02Z",
+  "updatedAt": "2026-12-19T08:36:17Z",
   "sourceCount": 19,
   "model": "gemini-flash-lite-latest",
   "warning": null,
   "events": [
+    {
+      "id": "...증류-glm-닮아-버전보다-이전-정황",
+      "tier": "B",
+      "magnitude": 6.8,
+      "category": "frontier_model",
+      "koreanTitle": "중국 키미·GLM, 앤트로픽 클로드 무단 증류 정황 포착",
+      "originalTitle": "\"중국 키미·GLM, 이전 버전보다 클로드 더 닮아\"...증류 정황 포착",
+      "oneLineImpact": "키미 K3와 GLM-5.3이 앤트로픽 클로드 페이블 5와 유사한 문체와 답변 패턴을 보여 무단 증류 의혹 제기",
+      "keyMetrics": [
+        {
+          "label": "분석 대상",
+          "value": "미·중·프랑스 AI 모델 131개",
+          "detail": "에포크 AI가 각 모델의 답변 패턴을 대규모로 교차 비교함"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "이전 버전 대비 문체 유사성 급증",
+          "detail": "자사 이전 모델들과는 확연히 다른 클로드 특유의 서술 방식을 모방한 정황 포착"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "대형 모델 출력 데이터 무단 활용",
+          "detail": "오픈소스 및 타사 플래그십 모델의 지식 증류 관행에 대한 규제 압박 심화"
+        }
+      ],
+      "comparisonContext": "독립 연구기관 에포크 AI의 분석 결과, 중국의 대표적 AI인 '키미 K3'와 'GLM-5.3'이 이전 세대 모델과 달리 앤트로픽의 '클로드 페이블 5'와 유사한 답변 문체를 형성하는 것으로 나타났다. 미국 정부가 중국 기업들의 AI 모델 무단 증류 의혹을 제기한 직후 나온 조사 결과여서 업계의 파장이 예상된다. 대형 모델의 답변 데이터를 기반으로 후발 주자들이 학습 비용을 대폭 절감하는 증류 관행에 제동이 걸릴 가능성이 높다.",
+      "threeLineSummary": [
+        "에포크 AI가 미·중·프랑스 AI 모델 131개의 답변을 비교 분석한 결과 공개",
+        "중국 키미 K3 및 GLM-5.3이 앤트로픽 클로드 페이블 5와 유사한 문체 확인",
+        "미국 정부의 무단 증류 의혹 제기 속에서 독립 연구기관이 실제 유사성 포착"
+      ],
+      "whyItMatters": "후발 AI 모델들이 글로벌 플래그십 모델의 출력을 무단 증류하는 관행이 객관적 데이터로 드러나면서 향후 모델 라이선스 및 데이터 사용 규제에 큰 영향을 미칠 전망입니다.",
+      "verificationNote": "AI타임스 단독 보도 및 에포크 AI 연구 결과 인용, 교차 검증 진행 중",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218631",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-19T17:34:39Z",
+      "discoveredAt": "2026-12-19T08:36:17Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
     {
       "id": "issue-no-nvidia-one-talking",
       "tier": "B",
@@ -14637,54 +14685,6 @@
         {
           "name": "Anthropic",
           "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
-          "authority": "official_lab"
-        }
-      ],
-      "publishedAt": "2026-12-15T00:00:00Z",
-      "discoveredAt": "2026-12-16T12:48:04Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "companies-embedding-evaluators-frontier-independent-policy",
-      "tier": "B",
-      "magnitude": 6.5,
-      "category": "industry_policy",
-      "koreanTitle": "앤트로픽, 프론티어 AI 기업 내 독립 외부 평가자(IVO) 의무화 정책 제안",
-      "originalTitle": "Policy principles for embedding independent evaluators in frontier AI companies",
-      "oneLineImpact": "기업 자체 검증을 넘어 내부 보안 직원 수준의 접근권을 가진 독립 평가 기관의 법제화 촉구",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "프론티어 AI 안전성 검증을 위한 7대 원칙 발표",
-          "detail": "정부와 독립 기구의 상시 현장 접근성 보장 추진"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "METR 팀의 앤트로픽 내부 임베디드 평가 적용 중",
-          "detail": "극단적 위험(Catastrophic Risks) 사전 차단을 위한 실증적 데이터 확보"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "기업 독점적 안전 검증 체계의 한계 돌파",
-          "detail": "정부와 규제 기관이 투명하게 검증할 수 있는 법적 가드라인 마련 요구"
-        }
-      ],
-      "comparisonContext": "현재 전 세계에서 소수의 프론티어 AI 모델 개발사만이 존재하며, 정부는 이들이 위험을 제대로 통제하고 있는지 외부에서 직접 관측하기 어려운 한계가 있습니다. 앤트로픽은 지난 6월과 9월의 정책 프레임워크 제안에 이어, 실제 METR 같은 독립 평가 조직(IVO) 소속 전문가들이 기업 내부 사원과 유사한 수준의 권한으로 모델을 상시 검증하는 '임베디드 평가(Embedded Evaluation)' 원칙 7가지를 발표했습니다. 영업 비밀과 보안을 유지하면서도 사회적 신뢰를 확보하기 위한 2027년 입법 추진을 목표로 하고 있습니다.",
-      "threeLineSummary": [
-        "앤트로픽이 프론티어 모델의 치명적 위험을 감시하기 위한 7대 독립 평가 정책 원칙 공개",
-        "개발사의 자체 주장에만 의존하지 않고 독립된 외부 검증 조직(IVO)의 사내 밀착 평가 의무화",
-        "정부의 가시성 확보와 투명성 제고를 위해 2027년 관련 법제화 통과 강력 촉구"
-      ],
-      "whyItMatters": "초거대 AI 모델의 안전성 검증을 민간 기업의 자율에만 맡기지 않고, 제도권 내의 독립된 외부 감시망과 결합하려는 중요한 정책적 전환점입니다.",
-      "verificationNote": "Anthropic 공식 정책 블로그 발표 내용, 신뢰도 높음",
-      "hasOfficialSource": true,
-      "sources": [
-        {
-          "name": "Anthropic",
-          "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
           "authority": "official_lab"
         }
       ],
