@@ -1,10 +1,111 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T13:18:03Z",
+  "updatedAt": "2026-12-19T13:48:17Z",
   "sourceCount": 19,
   "model": "gemini-flash-lite-latest",
   "warning": null,
   "events": [
+    {
+      "id": "2년-ms-단축-앞당겨...빅테크-양자내성암호-위협에",
+      "tier": "B",
+      "magnitude": 6.8,
+      "category": "industry_policy",
+      "koreanTitle": "MS, AI 시대 보안 위협 대응해 양자내성암호 전환 2년 앞당겨",
+      "originalTitle": "MS, AI 위협에 양자내성암호 전환 2년 앞당겨...빅테크 잇따라 일정 단축",
+      "oneLineImpact": "마이크로소프트가 AI 기반 보안 위협에 대응하여 양자내성암호(PQC) 전환 일정을 2년 단축",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "보안 인프라 대규모 투자",
+          "detail": "기존 암호 체계 전면 개편 비용 발생"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "양자 컴퓨팅·AI 공격 방어",
+          "detail": "미래 잠재적 암호화 해독 위협에 선제 대응"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "전환 일정 2년 단축",
+          "detail": "빅테크 전반의 보안 로드맵 가속화 계기 마련"
+        }
+      ],
+      "comparisonContext": "고도화된 AI 기술과 양자 컴퓨팅의 발달로 기존 암호 체계가 무력화될 위험이 커짐에 따라, 마이크로소프트를 비롯한 주요 빅테크들이 보안 인프라 고도화 일정을 대폭 앞당기고 있다. 이번 조치는 AI가 초래할 수 있는 잠재적 보안 리스크에 선제적으로 방어벽을 구축하기 위한 것이다.",
+      "threeLineSummary": [
+        "마이크로소프트가 AI 및 양자 위협에 대응해 양자내성암호(PQC) 전환을 2년 단축",
+        "빅테크 기업들이 보안 인프라 개편 및 암호화 체계 고도화 일정을 잇따라 앞당기는 중",
+        "고도화된 AI의 사이버 공격 가능성에 대비한 선제적 보안 조치 강화"
+      ],
+      "whyItMatters": "AI 기술 발전과 함께 증가하는 사이버 보안 위협에 맞춰 기업들의 인프라 보안 기준이 한 단계 더 높아지는 계기가 됩니다.",
+      "verificationNote": "AI타임스 단독 출처이나 기술 인프라 동향으로 신뢰도 높음",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218646",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-19T20:22:01Z",
+      "discoveredAt": "2026-12-19T13:48:17Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "닷츠-스카이다이브-오픈ai-윈도우로-통화-확대...애플워치선",
+      "tier": "A",
+      "magnitude": 7.8,
+      "category": "frontier_model",
+      "koreanTitle": "오픈AI, 스카이다이브 윈도우 확대로 실시간 AI 비서 경쟁 격화",
+      "originalTitle": "오픈AI, '스카이다이브' 윈도우로 확대...애플워치선 '닷츠'와 통화",
+      "oneLineImpact": "오픈AI가 '스카이다이브'를 윈도우 환경으로 확대하고 애플워치 연동을 강화",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "기존 구독 플랜 내 포함",
+          "detail": "추가 비용 없이 멀티플랫폼 지원 확대"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "실시간 음성·시각 응답",
+          "detail": "지연 시간 대폭 단축된 실시간 비서 기능"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "윈도우 및 애플워치 지원",
+          "detail": "맥에 이어 윈도우 OS 및 웨어러블 기기까지 사용성 확장"
+        }
+      ],
+      "comparisonContext": "기존 맥 환경 중심에서 윈도우 OS와 애플워치('닷츠' 통화 등)로 플랫폼 지원을 대폭 넓혔다. 구글의 실시간 AI 비서 공세에 대응하여 멀티모달 접근성을 강화한 것이 특징이며, 일상 기기 전반에서 끊김 없는 음성 및 시각 인터랙션을 제공한다.",
+      "threeLineSummary": [
+        "오픈AI의 '스카이다이브' 지원 플랫폼이 윈도우 OS까지 공식 확대됨",
+        "애플워치에서의 '닷츠' 연동을 통한 통화 기능 등 웨어러블 연동 강화",
+        "구글 등 빅테크 간 실시간 멀티모달 AI 비서 주도권 경쟁이 심화됨"
+      ],
+      "whyItMatters": "데스크톱과 웨어러블 전반에서 오픈AI의 실시간 AI 비서를 OS 제약 없이 활용할 수 있게 되어 일상적인 작업 효율이 크게 향상됩니다.",
+      "verificationNote": "AI타임스 및 국내 AI 속보 복수 출처로 확인됨",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218643",
+          "authority": "major_tech_press"
+        },
+        {
+          "name": "국내 AI 속보",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE12MlAtaDFKZXZobTU3U013TnhmUEJqZl9wUkVpZTNkZ1NtTndNWFlQT2txVGIzempYMWhnLVN0OGlmZ0o5dU1IOTU1V2lOS1NSblR2R2lrUERoZkNrZk10RG0wV0ZZLWZHeEE?oc=5",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-19T18:31:38Z",
+      "discoveredAt": "2026-12-19T13:48:17Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
     {
       "id": "40-claude-grok-million-per-shattered.io",
       "tier": "B",
@@ -14603,102 +14704,6 @@
         }
       ],
       "publishedAt": "2026-12-16T14:00:00Z",
-      "discoveredAt": "2026-12-16T14:19:05Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "browser-diffusers.js-generation-image-local-music",
-      "tier": "B",
-      "magnitude": 7.1,
-      "category": "dev_open_source",
-      "koreanTitle": "허깅페이스, 브라우저 온디바이스 생성 AI 'Diffusers.js' 공개",
-      "originalTitle": "Introducing Diffusers.js: local image, video and music generation in your browser",
-      "oneLineImpact": "서버 비용 없이 웹브라우저에서 이미지·음악·비디오 직접 로컬 생성",
-      "keyMetrics": [
-        {
-          "label": "구동 환경",
-          "value": "클라이언트 웹브라우저",
-          "detail": "서버 비용 0원 및 프라이버시 완벽 보호"
-        },
-        {
-          "label": "지원 모델",
-          "value": "ACE-Music 등 4B 파라미터",
-          "detail": "40억 매개변수 음악 생성 모델 라이브러리 포함"
-        },
-        {
-          "label": "기술 기반",
-          "value": "WebGPU 연산 최적화",
-          "detail": "기존 백엔드 API 호출 방식 대비 인프라 부담 완화"
-        }
-      ],
-      "comparisonContext": "기존에는 웹 애플리케이션에서 이미지나 음악을 생성하려면 고가의 GPU 클라우드 서버 API를 호출해야 했으나, Diffusers.js는 WebGPU를 활용해 사용자의 브라우저 내에서 직접 모델을 구동합니다. 4B 규모의 음악 생성 모델(ACE-Music Turbo) 등을 웹 서비스에 바로 이식할 수 있어 서버 호출 비용을 획기적으로 줄여줍니다.",
-      "threeLineSummary": [
-        "허깅페이스, 브라우저 단에서 온디바이스 AI 생성을 지원하는 'Diffusers.js' 라이브러리 발표",
-        "WebGPU 기술을 기반으로 별도 서버 호출 없이 4B 규모의 음악 및 이미지 생성 모델 동작",
-        "웹 개발자가 클라우드 인프라 구축 없이 고품질 생성형 AI 기능을 서비스에 내장 가능"
-      ],
-      "whyItMatters": "고비용 API 서버 인프라 없이도 웹 서비스 사용자 기기의 연산 자원만으로 실시간 AI 생성을 구현할 수 있어 개별 개발자의 서비스 구축 비용이 획기적으로 낮아집니다.",
-      "verificationNote": "Hugging Face 공식 발표 및 오픈소스 리포지토리 확인",
-      "hasOfficialSource": true,
-      "sources": [
-        {
-          "name": "Hugging Face",
-          "url": "https://huggingface.co/blog/diffusersjs",
-          "authority": "official_lab"
-        }
-      ],
-      "publishedAt": "2026-12-15T00:00:00Z",
-      "discoveredAt": "2026-12-16T14:19:05Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "across-build-codex-mixi-software-teams",
-      "tier": "B",
-      "magnitude": 6.4,
-      "category": "dev_open_source",
-      "koreanTitle": "일본 MIXI, OpenAI Codex로 비개발자 프로토타입 1주일 만에 제작",
-      "originalTitle": "How teams across MIXI build software with Codex",
-      "oneLineImpact": "Codex 기반 업무 자동화로 비개발 부서의 자가 소프트웨어 제작 현실화",
-      "keyMetrics": [
-        {
-          "label": "도입 도구",
-          "value": "OpenAI Codex 연동",
-          "detail": "ChatGPT Enterprise 전사 확대 적용 후 Codex 내재화"
-        },
-        {
-          "label": "소요 시간",
-          "value": "센서 제어 1주일 완성",
-          "detail": "코딩 경험이 없던 일반 직원이 로봇 프로토타입 완수"
-        },
-        {
-          "label": "적용 분야",
-          "value": "게임 검수 및 사내 도구",
-          "detail": "법무·HR·경영진 전반의 자율 툴 구축 사례 확장"
-        }
-      ],
-      "comparisonContext": "기존에는 비개발 부서가 내부 도구를 만들기 위해 엔지니어링팀의 우선순위 배정을 기다려야 했으나, Codex 도입 이후 모바일 게임 자동 플레이 테스트부터 대화형 로봇 Romi의 센서 제어까지 비전문가가 직접 코드를 작성·테스트하고 있습니다. 단순 대화형 AI 질문을 넘어 업무용 파트너로서 코딩 에이전트의 활용도를 입증했습니다.",
-      "threeLineSummary": [
-        "일본 IT 기업 MIXI, OpenAI Codex를 활용한 사내 소프트웨어 개발 프로세스 전환 사례 발표",
-        "개발 경험이 전혀 없던 직원이 상용 로봇 Romi의 센서 테스트 프로그램을 단 1주일 만에 구축",
-        "법무·HR 등 비엔지니어링 팀이 업무 자동화용 자체 소프트웨어를 구축하고 전사에 공유"
-      ],
-      "whyItMatters": "코딩 에이전트가 현업 개발자의 생산성 보조를 넘어 비개발자의 소프트웨어 제작 주도권을 실질적으로 현실화하고 있음을 보여줍니다.",
-      "verificationNote": "OpenAI Official 고객 사례(Case Study) 발표 데이터 확인",
-      "hasOfficialSource": true,
-      "sources": [
-        {
-          "name": "OpenAI",
-          "url": "https://openai.com/business/customer-stories/mixi-codex",
-          "authority": "official_lab"
-        }
-      ],
-      "publishedAt": "2026-12-14T00:00:00Z",
       "discoveredAt": "2026-12-16T14:19:05Z",
       "isRead": false,
       "isHidden": false,
