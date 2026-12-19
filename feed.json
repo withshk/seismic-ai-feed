@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T21:48:01Z",
-  "sourceCount": 19,
+  "updatedAt": "2026-12-19T22:05:18Z",
+  "sourceCount": 18,
   "model": "gemini-flash-lite-latest",
   "warning": null,
   "events": [
@@ -481,6 +481,16 @@
           "name": "Hacker News (급상승)",
           "url": "https://twitter.com/Jwestrob/status/2133940936669581496",
           "authority": "community_spike"
+        },
+        {
+          "name": "Global AI Breaking",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQU25qRGVRVTF4UnVEQ3FiR1h4U2NiUmxLNkRyTkdjZ3I1SWhhb3NCTHk2UGQ4WDBSR1VUb28yc3c2VkwxUUhZWGwzTERrb3N1RmpXODhkSi1fanpMQnhPX25LeXI5czhKM3A3MkEyRHBJamNneHY4SUtvZEpGMUlOU3hFbDdOVlFsZEV3X2JycHdOeUpYTzh3a2dtZHhIa1hHb1BLNjVtaWZIaENJZlhsZjZn?oc=5",
+          "authority": "major_tech_press"
+        },
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+          "authority": "major_tech_press"
         }
       ],
       "publishedAt": "2026-12-19T18:51:14Z",
