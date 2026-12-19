@@ -1,10 +1,58 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T12:48:00Z",
+  "updatedAt": "2026-12-19T13:18:03Z",
   "sourceCount": 19,
   "model": "gemini-flash-lite-latest",
   "warning": null,
   "events": [
+    {
+      "id": "40-claude-grok-million-per-shattered.io",
+      "tier": "B",
+      "magnitude": 6.8,
+      "category": "frontier_model",
+      "koreanTitle": "Grok 대 Claude 토큰 가격 비교 분석",
+      "originalTitle": "Grok vs Claude: $2/$6 vs $8/$40 Per Million Tokens - shattered.io",
+      "oneLineImpact": "Grok과 Claude의 백만 토큰당 가격 비교 공개",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "$2/$6 대 $8/$40 (백만 토큰당)",
+          "detail": "Grok이 입력/출력 토큰 기준 Claude 대비 훨씬 저렴한 가격 책정"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "각 사 프론티어 모델 기준",
+          "detail": "비용 대비 성능 효율성 측면에서 가격 경쟁력 부각"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "API 사용자 비용 부담 완화",
+          "detail": "고성능 AI 도입 시 비용 효율적인 대안 제시"
+        }
+      ],
+      "comparisonContext": "shattered.io 분석에 따르면 Grok의 API 가격은 백만 토큰당 입력 $2, 출력 $6 수준인 반면, Claude는 입력 $8, 출력 $40로 책정되어 있어 가격 차이가 뚜렷하다. 고비용 구조의 Claude 대비 Grok이 API 비용 절감을 원하는 개발자들에게 매력적인 대안으로 작용할 수 있음을 보여준다. 다만 벤치마크 성능별 실질적인 가성비 평가는 추가 검증이 필요하다.",
+      "threeLineSummary": [
+        "Grok API 가격은 백만 토큰당 입력 $2 / 출력 $6 기록",
+        "Claude API 가격은 백만 토큰당 입력 $8 / 출력 $40로 확인",
+        "개발자 비용 절감을 위한 주요 프론티어 모델 간 가격 경쟁 심화"
+      ],
+      "whyItMatters": "API를 대규모로 활용하는 개발자와 기업에게 토큰당 단가는 예산에 직접적인 영향을 미치므로 중요한 선택 지표가 됩니다.",
+      "verificationNote": "shattered.io 웹진 단독 보도 기반 분석",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "Global AI Breaking",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdU5Cc1I1TGhsNDhCdTZRZDlWNzI0M1J2WXpkTGk3VWQwNUp2NnJyTGxRNV9OVUJ6YjFOTE9XaVZra0RBbzhrd3F3U1Y0X0NuTGp4SURSS2kxN0dxZV9Wc0M0QWNsMVNsVzFwWGlZMV9DYjRjRUFtekU5TGtzOXd6WTBvamF5aUpjMzQ4cHo3RHY0aW9WMnVtN2RpaG4?oc=5",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-19T13:11:09Z",
+      "discoveredAt": "2026-12-19T13:18:02Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
     {
       "id": "anthropic-block-claude-exempting-labs-own",
       "tier": "B",
@@ -14652,54 +14700,6 @@
       ],
       "publishedAt": "2026-12-14T00:00:00Z",
       "discoveredAt": "2026-12-16T14:19:05Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "구글-맥용-무료-유즈-제공...한국도-제미나이",
-      "tier": "A",
-      "magnitude": 8.0,
-      "category": "frontier_model",
-      "koreanTitle": "구글, 맥용 제미나이 '컴퓨터 제어' 무료 제공...국내도 포함",
-      "originalTitle": "구글, 맥용 제미나이 '컴퓨터 유즈' 무료 제공...한국도 포함",
-      "oneLineImpact": "구글이 맥용 제미나이 '컴퓨터 제어' 기능을 무료로 한국 포함 전 세계에 개방했습니다.",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "무료",
-          "detail": "별도 추가 비용 없이 맥(Mac) 사용자 전원 대상 무료 제공"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "OS 레벨 자동화",
-          "detail": "키보드와 마우스를 직접 조작하는 에이전트 성능 구현"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "맥 화면 직접 제어",
-          "detail": "사용자가 시키지 않아도 브라우저와 앱을 오가며 복잡한 워크플로우 수행"
-        }
-      ],
-      "comparisonContext": "기존 유료 플랜이나 경쟁사의 제한된 에이전트 기능과 달리, 맥 환경에서 OS를 직접 통제하는 '컴퓨터 제어' 기능을 전면 무료로 풀었습니다. 한국 사용자도 즉시 이용할 수 있어 데스크톱 자동화 진입 장벽이 대폭 낮아졌습니다. 다만 복잡한 다중 앱 연동 시 간헐적인 조작 지연이나 오동작 제약이 존재합니다.",
-      "threeLineSummary": [
-        "구글이 맥용 제미나이 '컴퓨터 제어' 기능을 한국 포함 글로벌 시장에 무료 출시함",
-        "사용자의 키보드 입력과 마우스 클릭을 모사해 맥 OS 내부 앱들을 직접 조작함",
-        "별도의 유료 구독 추가 없이 데스크톱 업무 자동화를 즉시 경험할 수 있게 됨"
-      ],
-      "whyItMatters": "개발자나 일반 사용자가 맥에서 반복하던 수동 웹 서핑 및 파일 정리 작업을 AI 에이전트가 완벽히 대체하여 업무 생산성을 극대화합니다.",
-      "verificationNote": "AI타임스 보도 단독 출처이나 공식 출시 내용 포함",
-      "hasOfficialSource": false,
-      "sources": [
-        {
-          "name": "AI타임스",
-          "url": "https://www.aitimes.com/news/articleView.html?idxno=218505",
-          "authority": "major_tech_press"
-        }
-      ],
-      "publishedAt": "2026-12-16T17:50:39Z",
-      "discoveredAt": "2026-12-16T13:48:16Z",
       "isRead": false,
       "isHidden": false,
       "isSimulated": false,
