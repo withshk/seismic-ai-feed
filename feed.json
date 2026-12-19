@@ -1,10 +1,58 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T03:48:13Z",
+  "updatedAt": "2026-12-19T04:18:12Z",
   "sourceCount": 17,
   "model": "gemini-flash-lite-latest",
   "warning": null,
   "events": [
+    {
+      "id": "audio-blog-comics-gemini-immersive-learn",
+      "tier": "B",
+      "magnitude": 6.8,
+      "category": "dev_open_source",
+      "koreanTitle": "Gemini Notebook, 몰입형 오디오 개요 및 만화 기능 추가",
+      "originalTitle": "More ways to learn with Immersive Audio Overviews and comics in Gemini Notebook - Workspace Updates Blog",
+      "oneLineImpact": "문서 학습 도구인 Gemini Notebook에 멀티모달 학습 기능 대거 탑재",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "기존 Workspace 사용자 제공",
+          "detail": "추가 비용 없이 Notebook 기능 업그레이드"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "오디오 및 만화 형태 변환",
+          "detail": "텍스트 자료의 시청각 학습 효율성 극대화"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "Immersive Audio Overviews 도입",
+          "detail": "복잡한 노트를 오디오와 만화 콘텐츠로 자동 시각화"
+        }
+      ],
+      "comparisonContext": "구글이 Gemini Notebook에 새로운 멀티모달 학습 기능인 'Immersive Audio Overviews'와 만화 생성 기능을 추가했습니다. 사용자가 업로드한 방대한 문서를 단순히 요약하는 것을 넘어, 몰입형 오디오 브리핑과 만화 형식의 시각 자료로 자동 변환하여 학습 효율을 높여줍니다.",
+      "threeLineSummary": [
+        "Gemini Notebook에 몰입형 오디오 오버뷰 및 만화 생성 기능 업데이트",
+        "문서 기반의 텍스트 요약을 넘어선 멀티모달 학습 경험 제공",
+        "복잡한 연구 자료나 학습 노트를 직관적인 오디오 및 시각 자료로 전환"
+      ],
+      "whyItMatters": "연구원, 학생, 개발자 등 방대한 문서를 다루는 사용자들이 더욱 직관적이고 빠르게 정보를 습득할 수 있는 환경이 조성되었습니다.",
+      "verificationNote": "Google Workspace Updates 공식 블로그 공지 확인",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "Global AI Breaking",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQMko2QXdUX1BHeVJkY095ZGRmakNzY2stdExyZXlnZmFtRUNJejFaT2RvTkEzRXp0b1FXS3FlVmw2YUdiVnR5emI4QnBJeUVzNkVjQmpkOWRlZDlQeDhQMmRzdTJsQVk5a25yNnBjVnRrZm5Jd2tIaGVMOEhMVHB5Y0pHTkpXNVJrRFd2VFh5Z1NHSDUxTHJ3Q2g3em9HNEU2clZEanRwYjhFZXVtbmZ5M1JFNVJNUzZTWW5MSFVhSUdpaEFWcGxYellid0JNNHZ5R3c?oc=5",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-19T04:07:30Z",
+      "discoveredAt": "2026-12-19T04:18:12Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
     {
       "id": "expanding-research-safeguards",
       "tier": "A",
@@ -14631,54 +14679,6 @@
         }
       ],
       "publishedAt": "2026-12-16T00:00:00Z",
-      "discoveredAt": "2026-12-16T11:03:10Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "co-production-evolving-generation-lyria-music",
-      "tier": "A",
-      "magnitude": 7.7,
-      "category": "frontier_model",
-      "koreanTitle": "구글, 5분 음악 생성 'Lyria 4' 및 초저가 모델 공개",
-      "originalTitle": "Lyria 4: Evolving music generation into co-production",
-      "oneLineImpact": "100만 토큰당 0.10달러 모델과 5분 음원 생성 API 동시 탑재",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "100만 토큰당 $0.10",
-          "detail": "Gemini Decision 2 기준 파격적 추론 비용"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "의사결정 벤치마크 1위",
-          "detail": "Artificial Analysis Decision Index 공동 1위"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "최대 5분 전곡 생성",
-          "detail": "Gemini API, AI Studio, Flow Music에 정식 적용"
-        }
-      ],
-      "comparisonContext": "기존 음악 생성 모델들이 30초 내외의 단편적인 멜로디 생성에 집중되었던 것과 달리, Lyria 4는 최대 5분 길이의 완곡 및 코프로덕션 환경을 지원합니다. 동시에 공개된 Gemini Decision 2는 입력 100만 토큰당 0.10달러라는 압도적인 가성비로 벤치마크 정상에 올랐습니다.",
-      "threeLineSummary": [
-        "구글 딥마인드가 음악 생성 및 코프로덕션 모델 'Lyria 4'를 Gemini API 및 Flow Music에 정식 출시함",
-        "최대 5분 길이의 완곡 생성을 지원하며 창작자 툴로서의 완성도를 크게 높임",
-        "함께 출시된 Gemini Decision 2는 100만 토큰당 $0.10의 비용으로 의사결정 벤치마크 1위를 기록함"
-      ],
-      "whyItMatters": "음악 창작자들은 긴 호흡의 음원 프로덕션을 AI와 협업할 수 있게 되었으며, AI 개발자들은 초저비용 고성능 의사결정 모델을 서비스에 즉시 적용할 수 있습니다.",
-      "verificationNote": "Google DeepMind 및 공식 API 발표 데이터 교차 확인 완료",
-      "hasOfficialSource": true,
-      "sources": [
-        {
-          "name": "Google DeepMind",
-          "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
-          "authority": "official_lab"
-        }
-      ],
-      "publishedAt": "2026-12-15T18:01:30Z",
       "discoveredAt": "2026-12-16T11:03:10Z",
       "isRead": false,
       "isHidden": false,
