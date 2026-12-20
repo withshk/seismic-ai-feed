@@ -1,10 +1,58 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T04:18:01Z",
-  "sourceCount": 18,
+  "updatedAt": "2026-12-20T04:48:10Z",
+  "sourceCount": 17,
   "model": "gemini-flash-lite-latest",
   "warning": null,
   "events": [
+    {
+      "id": "1500km-검증-광주-무인차-바꾸려면-실증",
+      "tier": "B",
+      "magnitude": 6.5,
+      "category": "industry_policy",
+      "koreanTitle": "광주 AI 자율주행 실증 확대, 구역 변경 시 1500km 검증",
+      "originalTitle": "광주 AI 자율주행 실증 확대…무인차 운행구역 바꾸려면 1500km 추가 검증",
+      "oneLineImpact": "광주광역시 자율주행 무인차 운행구역 변경에 1500km 추가 검증 필요",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "실증 사업 예산 적용",
+          "detail": "지자체 주도 AI 자율주행 테스트베드 운영"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "추가 검증 거리 1,500km",
+          "detail": "기존 주행 데이터 외 신규 구역 안전성 검증 기준"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "무인차 운행구역 확장 절차 강화",
+          "detail": "안전성 확보를 위한 물리적 실증 요건 구체화"
+        }
+      ],
+      "comparisonContext": "기존 자율주행 실증 구역에서 새로운 구역으로 확장할 때 요구되는 안전 검증 절차가 강화되었다. 무인차의 사고 예방과 기술 신뢰성을 높이기 위해 1500km에 달하는 추가 주행 검증을 의무화한 것이 특징이다. 상용화 단계로 나아가기 위한 규제 준수와 실전 데이터 확보의 중요성을 보여준다.",
+      "threeLineSummary": [
+        "광주 AI 자율주행 실증 사업 운행구역 변경 기준 발표",
+        "신규 구역 적용 시 1500km 추가 주행 검증 필수",
+        "무인차 안전성 확보 및 지자체 중심 실증 데이터 강화"
+      ],
+      "whyItMatters": "국내 자율주행 AI 및 무인차 서비스가 실제 도로 환경에서 안전성을 검증하고 상용화 구역을 넓히는 데 필수적인 규제 및 테스트 기준을 제시한다.",
+      "verificationNote": "AI타임스 단독 출처 기반, 추가 교차 검증 필요",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218588",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-20T09:25:00Z",
+      "discoveredAt": "2026-12-20T04:48:10Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
     {
       "id": "...ui-걸림돌-공개-기술-기존-답변",
       "tier": "A",
@@ -4658,6 +4706,11 @@
           "name": "Google DeepMind",
           "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
           "authority": "official_lab"
+        },
+        {
+          "name": "Hacker News",
+          "url": "https://compute.cheap/models/deepseek-v4-1-flash",
+          "authority": "community_spike"
         }
       ],
       "publishedAt": "2026-12-19T20:00:26Z",
@@ -14667,54 +14720,6 @@
       ],
       "publishedAt": "2026-12-16T23:02:25Z",
       "discoveredAt": "2026-12-17T02:17:56Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "29일-단독-도전장-뮤즈-버드에-에이전트",
-      "tier": "A",
-      "magnitude": 8.0,
-      "category": "frontier_model",
-      "koreanTitle": "카카오, 신규 AI 에이전트 '하츠' 29일 공개",
-      "originalTitle": "[단독] 카카오 AI 에이전트 '하츠' 29일 출격…피클·뮤즈·버드에 도전장 - 전자신문",
-      "oneLineImpact": "카카오가 독자 AI 에이전트 '하츠'를 출시하며 국내 AI 경쟁 합류",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "추후 공개",
-          "detail": "공식 출시일 이후 요금제 확정 예정"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "국내 특화 에이전트 성능",
-          "detail": "피클·뮤즈·버드 등 경쟁 모델과 맞대결 예상"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "카카오 생태계 연동 AI 에이전트",
-          "detail": "국내 사용자 맞춤형 서비스 제공 목표"
-        }
-      ],
-      "comparisonContext": "카카오가 새롭게 선보이는 '하츠'는 기존에 출시된 다양한 국내외 AI 에이전트들과 경쟁을 예고하고 있습니다. 구체적인 벤치마크와 가격 정책은 29일 공식 출시와 함께 공개될 예정이며, 카카오 플랫폼과의 연동성이 주요 차별점이 될 것입니다.",
-      "threeLineSummary": [
-        "카카오 AI 에이전트 '하츠' 29일 출격",
-        "피클, 뮤즈, 버드 등 주요 AI 모델들과 경쟁 예고",
-        "국내 사용자 기반 생태계 연동 서비스 강화 예상"
-      ],
-      "whyItMatters": "국내 대표 플랫폼 기업인 카카오가 독자 AI 에이전트를 선보이면서 국내 AI 서비스 생태계의 경쟁이 한층 더 치열해질 전망입니다.",
-      "verificationNote": "단독 보도를 통해 공식 출시 일정 확인됨",
-      "hasOfficialSource": false,
-      "sources": [
-        {
-          "name": "국내 AI 속보",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBMVlJsZjlSd1F3RlpCay1ldzFYMTVERXlyUklpYjNlU2lQaVNIeWVGTWhIOEVCSVprWDJJeGlOaEVNdV9HSnRqSW9lYXJfZw?oc=5",
-          "authority": "major_tech_press"
-        }
-      ],
-      "publishedAt": "2026-12-17T01:25:56Z",
-      "discoveredAt": "2026-12-17T01:47:57Z",
       "isRead": false,
       "isHidden": false,
       "isSimulated": false,
