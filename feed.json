@@ -1,10 +1,58 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T23:11:20Z",
-  "sourceCount": 22,
+  "updatedAt": "2026-12-20T23:21:17Z",
+  "sourceCount": 19,
   "model": "gemini-flash-lite-latest",
   "warning": null,
   "events": [
+    {
+      "id": "diffusion-discrete-joint",
+      "tier": "A",
+      "magnitude": 8.0,
+      "category": "dev_open_source",
+      "koreanTitle": "이산 확산 모델 병렬 생성 한계 극복한 JoDD 공개",
+      "originalTitle": "Joint Discrete Diffusion",
+      "oneLineImpact": "단 100k 파라미터 헤드로 기존 대비 1.9배 처리량 및 수학·코드 정확도 동시 달성",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "오픈소스 (ICLR 2027 채택)",
+          "detail": "추가 학습 없이 기존 프로즌 백본에 약 100k 파라미터 헤드 부착"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "스텝 수 절반 단축 (1.9배 처리량)",
+          "detail": "iLLaDA 등 4개 프로즌 백본에서 네이티브 디코딩 능가"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "토큰 간 종속성 강화",
+          "detail": "리빌-올(reveal-all) 학습으로 수학·코드 영역에서도 성능 유지"
+        }
+      ],
+      "comparisonContext": "기존 이산 확산 언어 모델은 여러 토큰을 병렬 생성할 때 각 토큰을 독립적으로 샘플링하여 저단계 스텝에서 품질이 급격히 떨어지는 한계가 있었습니다. Andreas Bjerregaard와 Ole Winther가 발표한 JoDD(Joint Discrete Diffusion)는 선형 체인 조건부 무작위장(CRF) 헤드를 결합해 이 문제를 해결했습니다. 4개의 프로즌 백본(iLLaDA, Dream, MDLM, Duo)에서 단 10만 개의 파라미터만 추가하고도 절반의 스텝으로 1.9배 높은 처리량을 보여주었습니다.",
+      "threeLineSummary": [
+        "저단계 스텝에서 품질 저하를 겪던 이산 확산 모델의 토큰 간 종속성 문제 해결",
+        "iLLaDA, Dream, MDLM, Duo 백본에서 100k 파라미터 헤드로 1.9배 처리량 달성",
+        "리빌-올 학습 방식을 도입해 수학 및 코드 생성 태스크에서도 정확도 유지"
+      ],
+      "whyItMatters": "텍스트 병렬 생성 시 고질적이었던 샘플링 품질 저하 문제를 최소한의 파라미터 추가로 해결하여, 대형 언어 모델의 추론 속도를 극적으로 높일 수 있는 오픈소스 기반을 제공합니다.",
+      "verificationNote": "arXiv 정식 논문 등록 및 ICLR 2027 채택 완료, 코드 공개",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "arXiv AI/CL",
+          "url": "https://arxiv.org/abs/2612.29437v1",
+          "authority": "research_paper"
+        }
+      ],
+      "publishedAt": "2026-12-17T18:59:35Z",
+      "discoveredAt": "2026-12-20T23:21:17Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
     {
       "id": "anthropic-biology-claude-discoveries-scientists-test",
       "tier": "A",
