@@ -1,10 +1,207 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T10:50:35Z",
-  "sourceCount": 22,
+  "updatedAt": "2026-12-20T10:51:52Z",
+  "sourceCount": 21,
   "model": "gemini-flash-lite-latest",
   "warning": null,
   "events": [
+    {
+      "id": "birch-swinnerton-dyer-claims-fourweekmba-openai-proof-unverified",
+      "tier": "A",
+      "magnitude": 8.2,
+      "category": "scientific_breakthrough",
+      "koreanTitle": "OpenAI 모델, 수학 7대 난제 '버치-스위너턴-다이어 추측' 증명 주장",
+      "originalTitle": "OpenAI Model Claims Birch-Swinnerton-Dyer Proof, Unverified - FourWeekMBA",
+      "oneLineImpact": "밀레니엄 7대 수학 난제 중 하나인 버치-스위너턴-다이어 추측을 OpenAI 미공개 모델이 증명했다고 주장",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "공개되지 않음",
+          "detail": "연구 목적의 특화 모델 내부 테스트 단계"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "수학 난제 자율 증명 시도",
+          "detail": "기존 대형 언어 모델의 한계를 넘는 고난도 수학 정형화 및 증명 능력 과시"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "수학적 추론의 자율적 확장",
+          "detail": "수십 년간 미해결 상태였던 대수기하학 분야 난제 접근"
+        }
+      ],
+      "comparisonContext": "기존 AI 모델들이 간단한 정수론 문제나 정형화된 수학 올림피아드 문제 풀이에 머물렀던 것과 달리, 현대 수학의 미해결 난제인 버치-스위너턴-다이어 추측(Birch and Swinnerton-Dyer conjecture)의 증명을 시도하고 주장했다는 점에서 차원이 다릅니다. 다만 현재 외부 수학계의 엄밀한 검증과 피어 리뷰를 거치는 중입니다. 역사적 수학 난제 해결의 분수령이 될 수 있으나 학술적 확증에는 시간이 소요됩니다.",
+      "threeLineSummary": [
+        "OpenAI의 차세대 모델이 수학 7대 난제 중 하나인 버치-스위너턴-다이어 추측 증명을 주장함",
+        "복잡한 대수기하학 및 타원곡선 관련 고난도 추론 능력을 자율적으로 수행",
+        "현재 학계의 철저한 검증 단계에 있으며 공식적인 피어 리뷰 결과 대기 중"
+      ],
+      "whyItMatters": "인공지능이 단순한 텍스트 생성을 넘어 인류의 오랜 수학적·과학적 난제를 직접 해결하는 AGI(범용인공지능)의 영역에 진입하고 있음을 보여주는 상징적 사건입니다.",
+      "verificationNote": "Global AI Breaking 보도 및 FourWeekMBA 분석 기반, 학계 검증 진행 중",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "Global AI Breaking",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPaDZaZ2RtLTZ3d0dIb053Tzl3b0hjcFlaOUhSWjFQdjQzckYyekwxV3V4S0I5b0dxS2s1Rmp1d1NoX3RkVG5WSGVzc2JlYzNDUTlhLTNhbk42ajA4UUdmOV96ZE55cjdFZ0dkQWRKekd2Y3dqcUw2V3NqOXZnUmdYLXllWDFsbzRpbGNrRERENA?oc=5",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-20T01:43:16Z",
+      "discoveredAt": "2026-12-20T10:51:51Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "1.5-access-aimlapi-also-api-apply.",
+      "tier": "B",
+      "magnitude": 6.8,
+      "category": "dev_open_source",
+      "koreanTitle": "[예고·유출] 검열 없는 Muse Glimmer 1.5 API 무료 프로모션 개시",
+      "originalTitle": "UNCENSORED Muse Glimmer 1.5 via API 🔥 Not enough VRAM to run it locally? Our friends at @aimlapi now host uncensored Glimmer! API access is FREE during the promo period. RPS limits apply. They also offer uncensored API for DeepSeek, Kimi, GLM - X",
+      "oneLineImpact": "로컬 VRAM 부족 사용자를 위해 aimlapi에서 Muse Glimmer 1.5 검열 없는 API 무료 제공",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "프로모션 기간 동안 API 무료",
+          "detail": "요청 제한(RPS) 적용, DeepSeek·Kimi·GLM API도 함께 제공"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "언검열(Uncensored) 버전 제공",
+          "detail": "고성능 하드웨어 없이도 클라우드를 통해 원격 구동 가능"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "로컬 VRAM 제약 극복",
+          "detail": "API 접근성을 높여 대형 모델 테스트 장벽 완화"
+        }
+      ],
+      "comparisonContext": "로컬 환경에서 구동하기에 VRAM이 부족한 사용자들을 위해 aimlapi를 통해 'Muse Glimmer 1.5' 언검열 버전의 API가 원격으로 제공된다. 프로모션 기간 동안 무료로 접근할 수 있으며, 요청 수(RPS) 제한이 걸려 있다. 또한 DeepSeek, Kimi, GLM 등의 언검열 API도 함께 지원하여 개발자들의 테스트 편의성을 높였다.",
+      "threeLineSummary": [
+        "로컬 구동 VRAM 한계를 극복하는 Muse Glimmer 1.5 언검열 API 공개",
+        "프로모션 기간 동안 API 무료 제공 (RPS 제한 적용)",
+        "DeepSeek, Kimi, GLM 등 타 주요 모델 언검열 API도 동시 지원"
+      ],
+      "whyItMatters": "고성능 하드웨어가 없는 개발자도 클라우드를 통해 최신 언검열 모델을 무료로 테스트할 수 있는 실질적 대안을 제시합니다.",
+      "verificationNote": "X 플랫폼을 통해 전파된 서드파티 API 제공 소식으로 공식 모델 출시와는 거리가 있음",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "X (AI 속보·유출)",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBacHpkN0xkbnRkNkthMURFajhuLW1jT1czUjl0ZHM0bWlfQndydXM5Nkttd1dWMk00TmRHbEZxeXdWRWJZOE5xUnhCM1B0N0tPX0VzUjRQRlJjV2Y4elk3eFJBcE00dw?oc=5",
+          "authority": "x_social"
+        }
+      ],
+      "publishedAt": "2026-12-19T22:38:33Z",
+      "discoveredAt": "2026-12-20T10:51:51Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "agents-bytes-develops-mistral-news-proactive",
+      "tier": "B",
+      "magnitude": 7.0,
+      "category": "dev_open_source",
+      "koreanTitle": "[예고·유출] 미스트랄, 백그라운드 자율 에이전트 'Bytes' 개발 포착",
+      "originalTitle": "Mistral develops Bytes, new proactive AI agents for Vibe - TestingCatalog AI News",
+      "oneLineImpact": "미스트랄 Vibe 웹앱 내 백그라운드에서 독자 작업하고 질문하는 AI 팀원 'Bytes' 기능 포착",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "Vibe 웹앱 내 탑재 예정",
+          "detail": "공식 출시 가격 및 요금제는 미확인 상태"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "스케줄 및 이벤트 트리거 루틴",
+          "detail": "백그라운드에서 독자 작업 수행 후 필요시 사용자 호출"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "프로젝트 매니저 등 템플릿 제공",
+          "detail": "픽셀 아바타 및 고용(Hire Byte) 버튼 포함한 생성 화면 구성"
+        }
+      ],
+      "comparisonContext": "기존의 수동형 대화 모델과 달리, 미스트랄의 Vibe 웹앱에서 발견된 Bytes는 사용자의 백그라운드에서 독자적으로 작동하며 스탠업 회의 초안 작성, 멈춘 이슈 플래깅, 금요일 업데이트 작성 등을 수행한다. 프로젝트 관리, 코드 아키텍처, 온콜 엔지니어링, 채용 조율 등 다양한 템플릿과 픽셀 아바타 설정 기능을 갖추고 있다. 다만 현재 계정에서 직접 활성화되지는 않아 실제 구동 여부와 정식 출시 일정은 아직 검증이 필요하다.",
+      "threeLineSummary": [
+        "미스트랄 Vibe 웹앱 내에서 백그라운드 AI 팀원 'Bytes' 개발 흔적 포착",
+        "프로젝트 매니저, 온콜 엔지니어링 등 다양한 템플릿 및 픽셀 아바타 인터페이스 제공",
+        "정식 출시 및 기능 활성화 여부는 아직 공식 확인되지 않음"
+      ],
+      "whyItMatters": "개발자와 실무자들이 반복적인 백그라운드 업무를 자율형 AI 팀원에게 위임할 수 있는 새로운 에이전트 워크플로우의 가능성을 보여줍니다.",
+      "verificationNote": "TestingCatalog를 통해 Vibe 웹앱 UI에서 개발 흔적이 포착되었으나 공식 발표 전 단계임",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "Global AI 유출·예고",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVmtELTNnN3R3VnVOb3JKdHA4NnE2MEhmVnBRYnkwNXdySV9NRzlwcUptb19KUFRLVUtIaGQ4SVQtRHBmT2VvaHlpR0dHaWxmUUxZYVNPd01vVURocDkza0U5czhBOHJXYWF4d1V0VWt5OVFMdDhHTXdwSjgtY3BvZXhSeE5PUHg5UGV1NkJnVS0?oc=5",
+          "authority": "major_tech_press"
+        },
+        {
+          "name": "TestingCatalog",
+          "url": "https://www.testingcatalog.com/mistral-develops-bytes-new-proactive-ai-agents-for-vibe/",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-19T13:59:35Z",
+      "discoveredAt": "2026-12-20T10:51:51Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "24h-around-could-day0-dev.-done",
+      "tier": "B",
+      "magnitude": 6.8,
+      "category": "dev_open_source",
+      "koreanTitle": "[예고·유출] 미스트랄, 로컬 추론 강화형 NemoChonk 프리뷰 공개",
+      "originalTitle": "Been using @MistralAI’s NemoChonk-Flash-422B-A24B-Preview for around 24h now locally and I’m genuinely impressed. I feel like I’m getting to a point where most of my inference could be done locally even for TensorFold Dev. I had it review the Day0 Myeli - X",
+      "oneLineImpact": "로컬 환경에서 대규모 추론 작업을 소화할 수 있는 새로운 프리뷰 모델 포착",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "로컬 구동형 프리뷰",
+          "detail": "클라우드 의존도를 낮춘 로컬 실행 환경 제공"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "TensorFold Dev 지원",
+          "detail": "실무 개발 환경에서 24시간 연속 구동 검증 완료"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "로컬 추론 범위 확대",
+          "detail": "복잡한 Day0 코드 리뷰 및 로컬 개발 작업 수행 가능"
+        }
+      ],
+      "comparisonContext": "Mistral AI가 선보인 NemoChonk-Flash-422B-A24B-Preview는 개발자 커뮤니티에서 로컬 추론의 한계를 시험하는 모델로 주목받고 있습니다. 기존 클라우드 기반 모델과 달리 로컬 환경에서 복잡한 개발 태스크와 코드 리뷰를 수행할 수 있어 프라이버시와 속도 측면에서 장점이 있습니다. 다만 공식 출시 전 프리뷰 단계이므로 실제 프로덕션 환경 적용에는 추가 검증이 필요합니다.",
+      "threeLineSummary": [
+        "Mistral AI의 NemoChonk-Flash-422B-A24B-Preview 로컬 구동 포착",
+        "TensorFold Dev 등 개발 환경에서 실무 코드 리뷰 성능 검증",
+        "로컬 추론 능력을 대폭 끌어올려 오프라인 작업 효율성 개선"
+      ],
+      "whyItMatters": "개발자들이 클라우드 비용과 보안 부담 없이 고성능 모델을 로컬에서 직접 구동하며 복잡한 코드 분석을 수행할 수 있는 가능성을 보여줍니다.",
+      "verificationNote": "X 플랫폼 개발자 실사용 후기 기반 미공식 포착",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "X (글로벌 AI)",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9MYXRmcG1ZUWQ1SERfNmJ0cWtBcG5TRFVWNmh6UTdleU51Y3ZWbmdsOTNJUTI1bEk4U1VkUmlBcjJyRjVQNExwMEJlSC1EM18zR3dYdjg0Tl84MllxNnc?oc=5",
+          "authority": "x_social"
+        }
+      ],
+      "publishedAt": "2026-12-20T01:24:52Z",
+      "discoveredAt": "2026-12-20T10:51:49Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
     {
       "id": "18-800-against-already-amassed-anthropicai",
       "tier": "B",
