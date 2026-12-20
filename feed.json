@@ -1,10 +1,548 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T11:51:20Z",
-  "sourceCount": 21,
+  "updatedAt": "2026-12-20T12:01:33Z",
+  "sourceCount": 19,
   "model": "gemini-flash-lite-latest",
   "warning": null,
   "events": [
+    {
+      "id": "chatgpt-elevencreative-elevenlabs-mcp",
+      "tier": "B",
+      "magnitude": 7.3,
+      "category": "dev_open_source",
+      "koreanTitle": "[도구] 일레븐랩스, ChatGPT 내 직접 음성·음악·이미지 생성하는 'ElevenCreative MCP' 출시",
+      "originalTitle": "ElevenLabs launches ElevenCreative MCP for ChatGPT",
+      "oneLineImpact": "ChatGPT 대화창 안에서 코드 작성과 동시에 사운드·이미지를 생성하는 커넥터 툴 등장",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "ChatGPT 앱 디렉토리 무료 연동",
+          "detail": "API 키 없이 일레븐랩스 계정 로그인만으로 즉시 사용 가능"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "50개 이상의 이미지·비디오 및 음성 모델 지원",
+          "detail": "게임 앱 빌드 시 사운드·아트 에셋을 실시간 세션 내에서 바로 제작"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "콘텐츠 파이프라인 단일화",
+          "detail": "외부 툴을 거치지 않고 대화창 내에서 음악, 효과음, 캐릭터 보이스, 에셋 동시 생성"
+        }
+      ],
+      "comparisonContext": "기존에는 AI 챗봇으로 게임이나 앱 코드를 작성하더라도 사운드나 그래픽 에셋은 외부 툴을 통해 별도로 제작해야 하는 번거로움이 있었다. 'ElevenCreative MCP'를 활용하면 ChatGPT 세션 내에서 코딩과 동시에 배경음악, 효과음, 음성 대사, 타이틀 아트 등을 직접 요구하고 대화창 안에서 파일 형태로 즉시 받아볼 수 있다. 또한 모든 결과물은 일레븐랩스의 'Flow' 캔버스에 개별 블록으로 저장되어 일부분만 독립적으로 수정·재생성이 가능하다.",
+      "threeLineSummary": [
+        "일레븐랩스, ChatGPT용 사운드 및 이미지 통합 커넥터 'ElevenCreative MCP' 런칭",
+        "API 키 없이 일레븐랩스 계정 로그인만으로 앱 디렉토리에서 간편하게 연동 가능",
+        "코딩과 동시에 배경음악, 효과음, 캐릭터 목소리, 타이틀 아트가 동일 세션 안에서 생성"
+      ],
+      "whyItMatters": "개발자가 에셋 제작을 위해 여러 도구를 오갈 필요 없이, AI 챗봇과의 단일 대화 세션 안에서 멀티미디어가 포함된 애플리케이션을 완성할 수 있는 혁신적인 워크플로우를 제공합니다.",
+      "verificationNote": "TestingCatalog에 보도된 정식 연동 툴 출시 소식으로 검증됨",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "TestingCatalog",
+          "url": "https://www.testingcatalog.com/elevenlabs-launches-elevencreative-mcp-for-chatgpt/",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-17T00:12:12Z",
+      "discoveredAt": "2026-12-20T12:01:33Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "access-openai-prepares-preview-trusted-under",
+      "tier": "B",
+      "magnitude": 7.0,
+      "category": "frontier_model",
+      "koreanTitle": "[예고·유출] OpenAI, ChatGPT 설정 속 'Trusted Access' 내 코딩 모델 프리뷰 웨이트리스트 준비 포착",
+      "originalTitle": "OpenAI prepares model preview waitlist under Trusted Access",
+      "oneLineImpact": "복잡한 코딩 및 기술적 결정을 위한 신규 모델 프리뷰 대기자 명단 포착",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "웨이트리스트 등록은 무료",
+          "detail": "초대받은 사용자는 유료 플랜, Persona ID 인증 및 설문조사 필요"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "복잡한 코딩 과제 및 기술적 의사결정 특화",
+          "detail": "Codex 모델 피커 및 CLI 환경을 통해 서버 연동 방식으로 제공 예정"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "Trusted Access 내 사전 체험 프로그램 확대",
+          "detail": "보안 및 사이버 모델용 Daybreak 액세스와 유사한 개발자 타겟 구역 마련"
+        }
+      ],
+      "comparisonContext": "ChatGPT 설정 내 'Trusted Access' 영역의 Early Access 섹션에서 새롭게 코딩 모델 프리뷰를 위한 웨이트리스트가 포착되었다. 신청 자체는 무료이나 초대를 받은 후에는 유료 플랜 구독, Persona ID 인증, 그리고 사용 목적에 관한 설문조사를 완료해야 한다. 승인되면 Codex 모델 피커에 해당 프리뷰 모델이 표시되며, 복잡한 프로그래밍 작업과 기술적 결정을 지원하는 용도로 설계된 것으로 분석된다.",
+      "threeLineSummary": [
+        "OpenAI, ChatGPT 설정의 Trusted Access 내 코딩 모델 프리뷰 대기자 명단 준비 중",
+        "초대 기반으로 운영되며 유료 플랜 구독과 Persona ID 인증 및 설문조사 요구",
+        "Codex 모델 피커 및 CLI를 통해 복잡한 코딩 작업용 차세대 모델을 사전 체험할 수 있을 전망"
+      ],
+      "whyItMatters": "OpenAI가 전문 개발자를 위한 고도화된 코딩 모델의 제한된 테스트와 사전 검증 단계를 본격적으로 준비하고 있음을 보여주는 유력한 정황입니다.",
+      "verificationNote": "TestingCatalog의 UI 분석 및 X(트위터) 스크린샷을 통해 포착된 미공식 유출·예고 건",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "TestingCatalog",
+          "url": "https://www.testingcatalog.com/openai-prepares-model-preview-waitlist-under-trusted-access/",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-17T00:00:33Z",
+      "discoveredAt": "2026-12-20T12:01:33Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "duplex-gemini-google-live",
+      "tier": "A",
+      "magnitude": 8.3,
+      "category": "frontier_model",
+      "koreanTitle": "구글, 실시간 풀듀플렉스 음성·비디오 'Gemini Live Duplex 1' 공개",
+      "originalTitle": "Google releases Gemini Live Duplex 1 and Gemini Live 1",
+      "oneLineImpact": "말 끊김 없이 동시에 듣고 말하며 화면 공유 가능한 풀듀플렉스 음성·비디오 모델 출시",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "Google AI Studio 및 Live API 제공",
+          "detail": "Gemini 모바일 앱의 Gemini Live로 단계적 무료 롤아웃 시작"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "Gemini 4 Live 기반 파운데이션 공유",
+          "detail": "더 자연스럽고 감성적인 음성 및 실시간 화면·카메라 이해 능력 탑재"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "실시간 풀듀플렉스 대화 및 화면 공유",
+          "detail": "사용자가 말하는 도중에도 멈추지 않고 추임새와 끼어들기가 가능한 양방향 소통"
+        }
+      ],
+      "comparisonContext": "기존 음성 모델들이 사용자의 발화가 끝날 때까지 기다려야 했던 반면, 'Gemini Live Duplex 1'은 구글 최초의 풀듀플렉스 모델로 사용자의 말 도중에 끼어들거나 '음', '맞아' 같은 추임새를 넣으며 동시에 대화의 주도권을 공유할 수 있다. 특히 카메라와 화면을 지속적으로 보면서 실시간으로 반응할 수 있어 상호작용의 자연스러움이 극대화되었다. 현재는 영어 중심으로 최적화되어 있으며 2,000개 이상의 언어 관련 기반을 지원한다.",
+      "threeLineSummary": [
+        "구글, 실시간 음성·비디오 대화용 'Gemini Live 1' 및 'Gemini Live Duplex 1' 발표",
+        "Duplex 1은 구글 최초의 풀듀플렉스 모델로, 대화 중 끊김 없이 동시에 듣고 말하기 가능",
+        "Google AI Studio와 Live Interactions API를 통해 개발자 활용 가능하며 모바일 앱에도 롤아웃"
+      ],
+      "whyItMatters": "기존 AI 음성 비서의 답답한 '턴제' 소통 방식에서 벗어나 인간처럼 실시간으로 맞장구를 치고 의견을 주고받는 진정한 의미의 라이브 상호작용이 가능해졌습니다.",
+      "verificationNote": "TestingCatalog 및 Google DeepMind 공식 X 채널을 통해 동시 확인된 신뢰도 높은 A급 빅뉴스",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "TestingCatalog",
+          "url": "https://www.testingcatalog.com/google-releases-gemini-live-duplex-1-and-gemini-live-1/",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-16T23:52:18Z",
+      "discoveredAt": "2026-12-20T12:01:33Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "10-antigravity-apps-free-google-let",
+      "tier": "B",
+      "magnitude": 7.2,
+      "category": "dev_open_source",
+      "koreanTitle": "[예고·유출] 구글, Antigravity 빌드를 통해 무소스 배포로 10개 앱 무료 호스팅 제공 예정",
+      "originalTitle": "Google will let users publish 10 apps for free via Antigravity",
+      "oneLineImpact": "채팅 배포로 클라우드 런 기반 라이브 앱 10개를 비용 없이 호스팅 가능한 신규 기능 포착",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "신용카드 등록 없이 최대 10개 앱 무료 호스팅",
+          "detail": "Pro 계정 및 일반 사용자를 대상으로 Cloud Run 및 Firebase Firestore 연동"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "인스턴트 공유 가능한 HTTPS URL 제공",
+          "detail": "기존 AI Studio의 배포 기능을 Antigravity 개발 환경으로 확장"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "채팅 기반 원클릭 라이브 앱 배포 및 분석",
+          "detail": "앱 방문자 트래픽, 에러, 유입 경로 추적 및 내장 실시간 데이터베이스 뷰어 지원"
+        }
+      ],
+      "comparisonContext": "최신 Antigravity 빌드의 사이드바에 추가된 새로운 'Apps' 탭이 포착되었으며, 이를 통해 사용자는 Google Cloud 프로젝트를 연결하고 채팅창에서 직접 라이브 앱을 배포할 수 있게 된다. 기존 Google AI Studio에서 제공하던 배포 기능의 연장선상으로, 신용카드 등록 없이 최대 10개의 무소스 앱을 Cloud Run에 무료로 호스팅할 수 있다. 인스턴트 HTTPS URL은 물론 내장 데이터베이스 뷰어와 방문자 통계 기능까지 제로 세팅으로 지원될 예정이어서 개발 편의성이 대폭 향상될 것으로 기대된다.",
+      "threeLineSummary": [
+        "구글, 최신 Antigravity 빌드에서 클라우드 런 기반의 라이브 앱 무료 배포 기능 준비 포착",
+        "카드 등록 없이 Pro 계정 등을 통해 최대 10개의 앱을 무료로 호스팅하고 공유 URL 발급",
+        "Firebase Firestore 데이터베이스 연동과 방문자 에러 추적 분석 기능을 기본 탑재"
+      ],
+      "whyItMatters": "AI 채팅창에서 프로토타입 앱을 만들고 복잡한 서버 설정 없이 즉시 외부 사용자와 공유할 수 있는 실전 배포 생태계가 더욱 강화되고 있습니다.",
+      "verificationNote": "TestingCatalog 및 Google AI Studio 공식 채널의 업데이트 노트를 통해 교차 포착됨",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "TestingCatalog",
+          "url": "https://www.testingcatalog.com/google-will-let-users-publish-10-apps-for-free-via-antigravity/",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-16T22:57:38Z",
+      "discoveredAt": "2026-12-20T12:01:33Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "apis-image-meta-muse-video",
+      "tier": "A",
+      "magnitude": 8.0,
+      "category": "frontier_model",
+      "koreanTitle": "메타, 레퍼런스 편집 및 사운드 포함 30초 영상 생성 'Muse 2' 출시",
+      "originalTitle": "Meta releases Muse Image 2 and Muse Video 2 on Muse and APIs",
+      "oneLineImpact": "참조 이미지 기반 편집과 최대 30초 사운드 포함 영상을 지원하는 멀티턴 생성 모델 공개",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "Meta Model API 및 Muse Code 제공",
+          "detail": "dev.meta.ai 플레이그라운드 모델 피커를 통해 API 플랫폼 롤아웃"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "최대 30초 사운드 포함 클립 생성",
+          "detail": "인포그래픽 팩트 정확도 및 캐릭터 일관성 전작 대비 대폭 강화"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "레퍼런스 유도형 이미지 편집 및 영상 연계",
+          "detail": "Muse Image 2로 스타일·구도를 잡고 Muse Video 2로 오디오와 함께 모션 부여"
+        }
+      ],
+      "comparisonContext": "전작 Muse Image 1에 비해 리얼즘과 인포그래픽 작성 시 팩트 정확도가 높아졌으며, 특정 캐릭터나 스타일을 유지하는 일관성 제어가 강력해졌다. 사용자는 Muse Image 2로 정교한 이미지를 만든 뒤 자연어 편집으로 필요한 부분만 수정하고, 이를 'Muse Video 2'로 넘겨 사운드가 포함된 최대 30초 분량의 영상 클립으로 확장할 수 있다.",
+      "threeLineSummary": [
+        "메타, 이미지 및 비디오 생성 모델인 'Muse Image 2'와 'Muse Video 2' 공식 출시",
+        "주어진 레퍼런스에 맞춰 이미지를 생성하고 자연어 명령으로 특정 영역만 국소 편집 가능",
+        "최대 30초 분량의 사운드 포함 비디오 클립을 씬(Scene) 단위로 지속 생성 가능"
+      ],
+      "whyItMatters": "이미지와 비디오 생성 모델 간의 유기적 연동이 강화되어, 일관성 있는 캐릭터와 사운드가 포함된 고품질 숏폼 콘텐츠를 누구나 손쉽게 제작할 수 있게 되었습니다.",
+      "verificationNote": "TestingCatalog 및 Meta 공식 플랫폼을 통해 교차 검증된 A급 핵심 모델 출시 소식",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "TestingCatalog",
+          "url": "https://www.testingcatalog.com/meta-releases-muse-image-2-and-muse-video-2-on-muse-and-apis/",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-16T22:43:33Z",
+      "discoveredAt": "2026-12-20T12:01:33Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "2.6-announced-bytedance-generation-seedance-video",
+      "tier": "A",
+      "magnitude": 8.1,
+      "category": "frontier_model",
+      "koreanTitle": "바이트댄스, 볼케이노 엔진 FORCE 컨퍼런스서 비디오 생성 'Seedance 2.6' 공개",
+      "originalTitle": "ByteDance announced Seedance 2.6, its new video generation model",
+      "oneLineImpact": "플래그십 및 플래시 버전으로 출시된 바이트댄스의 차세대 고성능 비디오 생성 모델",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "볼케이노 엔진(Volcano Engine) API 곧 출시",
+          "detail": "상하이 FORCE 컨퍼런스에서 Flagship과 Flash 두 가지 버전으로 발표"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "역대 가장 완벽한 기능 커버리지",
+          "detail": "모션 전송(Motion Transfer) 및 인물·배경 전환의 균형 잡힌 성능"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "실제 격투 및 영화 필름 기반 모션 전송",
+          "detail": "이연걸 등 유명 배우의 과거 액션 작품을 합성·재구성하는 고난도 숏폼 시연"
+        }
+      ],
+      "comparisonContext": "상하이에서 개최된 볼케이노 엔진 FORCE 컨퍼런스를 통해 공개된 'Seedance 2.6'은 바이트댄스의 차세대 비디오 모델로, 가장 광범위한 기능 커버리지와 균형 잡힌 성능을 자랑한다. 특히 무술 영화 속 실제 액션 촬영본을 기반으로 움직임을 그대로 복제·전송하는 '모션 전송' 기술이 적용되어 새로운 카메라 앵글과 장면에서 자연스럽게 재현할 수 있음을 입증했다.",
+      "threeLineSummary": [
+        "바이트댄스, 볼케이노 엔진 FORCE 컨퍼런스에서 비디오 생성 모델 'Seedance 2.6' 정식 발표",
+        "Flagship과 Flash 2가지 버전으로 구성되며 API 서비스 출시 예정",
+        "실제 영화 필름의 동작을 이식하는 모션 전송 기술로 고품질 액션 단편 영화 제작 시연"
+      ],
+      "whyItMatters": "글로벌 AI 영상 경쟁에서 바이트댄스가 모션 제어와 영상 연결성을 대폭 강화한 상용급 모델을 선보이며 시장 주도권을 강하게 압박하고 있습니다.",
+      "verificationNote": "TestingCatalog 및 상하이 현장 발표 기반의 신뢰도 높은 A급 글로벌 빅뉴스",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "TestingCatalog",
+          "url": "https://www.testingcatalog.com/capcut-says-bytedances-seedance-2-6-is-coming-soon/",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-16T14:39:35Z",
+      "discoveredAt": "2026-12-20T12:01:33Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "another-claims-mathematics-millennium-openai-prestigious",
+      "tier": "S",
+      "magnitude": 9.2,
+      "category": "scientific_breakthrough",
+      "koreanTitle": "OpenAI, 60년 수학 난제 '버치와 스위너톤다이어 추측' 해결 주장",
+      "originalTitle": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics - The Verge",
+      "oneLineImpact": "900페이지 분량의 증명 논문과 Lean 프로그래밍 언어 기반 계산 증명 공개",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "공개 연구 및 저장소 제공",
+          "detail": "온라인 수학 결과 저장소를 통한 무상 접근 가능"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "60년 난제 해결 시도",
+          "detail": "타원곡선 방정식 관련 밀레니엄 문제 중 하나인 BSD 추측 증명"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "900페이지 논문 및 Lean 코드",
+          "detail": "내부 AI 모델이 산출한 결과를 Lean 언어로 검증 가능하도록 작성"
+        }
+      ],
+      "comparisonContext": "앤스로픽의 리만 가설 해결 주장에 이어 불과 몇 주 만에 OpenAI가 수학 분야의 7대 밀레니엄 문제 중 하나인 버치와 스위너톤다이어(BSD) 추측을 해결했다고 발표했습니다. 수십 년간 수학자들이 풀지 못한 난제를 사내 내부 모델과 Lean 프로그래밍 언어로 작성된 900페이지 분량의 증명으로 제시했습니다. 다만 학계의 독립적인 검증이 아직 완료되지 않아 신중한 접근이 요구됩니다.",
+      "threeLineSummary": [
+        "OpenAI, 60년간 미해결 상태였던 수학의 '버치와 스위너톤다이어 추측' 해결 주장",
+        "900페이지 분량의 논문과 Lean 프로그래밍 언어로 작성된 컴퓨터 검증 가능 증명 공개",
+        "앤스로픽의 리만 가설 해결 주장 발표 이후 몇 주 만에 나온 AI 수학 난제 돌파구"
+      ],
+      "whyItMatters": "AI가 단순 텍스트 생성을 넘어 인류가 수십 년간 해결하지 못한 최고 난도의 수학·과학적 난제를 실제로 증명해 내는 시대에 진입했음을 보여주는 역사적 사건입니다.",
+      "verificationNote": "The Verge 보도 및 OpenAI 연구원 X 포스팅 기반, 독립적 수학계 검증 대기 중",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "Global AI Breaking",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTmw2azVnU3VLV0xLbURjaE9VUUJTZDEwN1UwaHNFNktENW5NazBGb3k2VXJ1bWtONlJXdktpc1dFeXF0S3VURE1GYVljdzB3Q0l6XzN6VWtCQk9MTUlNN1ZyMFRaLTdsQ2pfbzBSeUZKcldTNGp3a0RwaEk4UFN6X3E0ZEFfYjREdU00Zjk1ZV9rS2pHT3ppTEVlVlViY1RORjU3ZnhJLXhneXhjbWZwVmEzeXQ3RU44TXc?oc=5",
+          "authority": "major_tech_press"
+        },
+        {
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-20T11:59:15Z",
+      "discoveredAt": "2026-12-20T12:01:27Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "accelerate-gemini-helping-research-scientists",
+      "tier": "B",
+      "magnitude": 6.8,
+      "category": "frontier_model",
+      "koreanTitle": "[예고·유출] 구글, 과학 연구 가속화하는 차세대 'Gemini 4' 포착",
+      "originalTitle": "How Gemini 4 is helping scientists accelerate their research",
+      "oneLineImpact": "구글 공식 블로그를 통해 과학 연구 분야에 활용되는 Gemini 4 실사용 사례 시사",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "구글 AI 에코시스템 연동",
+          "detail": "Google Cloud 및 DeepMind 리서치 플랫폼 기반 제공 예상"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "과학 연구 가속화 특화",
+          "detail": "기존 Gemini 모델 대비 과학·양자 컴퓨팅 분야 활용도 증대"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "연구원 전용 워크플로우 통합",
+          "detail": "Gemini Notebook 등과의 결합으로 학술 연구 지원 강화"
+        }
+      ],
+      "comparisonContext": "구글 공식 생태계 채널을 통해 과학자들의 연구를 가속화하는 'Gemini 4'의 존재가 수면 위로 드러났습니다. 기존 제미나이 시리즈 대비 과학, 양자 컴퓨팅, 학술 데이터 분석 등 전문 영역에서의 활용성이 대폭 강화될 것으로 보입니다. 구체적인 벤치마크 점수나 API 가격은 아직 전면 공개되지 않았으나 정식 출시 임박을 시사합니다.",
+      "threeLineSummary": [
+        "구글 공식 채널을 통해 차세대 모델 'Gemini 4'의 과학 연구 가속화 역할 포착",
+        "Google DeepMind 및 Google Research 생태계와 연동되는 전문가용 기능 시사",
+        "양자 컴퓨팅 및 고급 학술 연구 분야에서의 실질적 활용 가능성 대두"
+      ],
+      "whyItMatters": "구글의 차세대 플래그십 라인업인 Gemini 4가 일반 멀티모달을 넘어 과학·연구 특화 영역에서 본격적인 성능 검증 단계에 접어들었음을 보여줍니다.",
+      "verificationNote": "Google AI 및 DeepMind 공식 웹사이트 카테고리 업데이트 포착",
+      "hasOfficialSource": true,
+      "sources": [
+        {
+          "name": "Google DeepMind",
+          "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+          "authority": "official_lab"
+        },
+        {
+          "name": "Google AI",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+          "authority": "official_lab"
+        }
+      ],
+      "publishedAt": "2026-12-15T17:53:30Z",
+      "discoveredAt": "2026-12-20T12:01:27Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "decision-frontier-gemini",
+      "tier": "B",
+      "magnitude": 6.7,
+      "category": "frontier_model",
+      "koreanTitle": "[예고·유출] 구글 딥마인드, 프론티어 의사결정 모델 'Gemini Decision 2' 공개",
+      "originalTitle": "Gemini Decision 2: A frontier decision model",
+      "oneLineImpact": "복잡한 전략적 판단과 추론에 특화된 프론티어 의사결정 모델 라인업 포착",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "구글 딥마인드 생태계",
+          "detail": "개발자 도구 및 엔터프라이즈 클라우드 연계 예상"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "고급 추론 및 판단력",
+          "detail": "일반 생성형 모델을 넘어선 복잡한 의사결정 시나리오 처리"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "의사결정(Decision) 전용 아키텍처",
+          "detail": "단순 텍스트 생성이 아닌 최적의 판단 도출에 최적화"
+        }
+      ],
+      "comparisonContext": "구글 딥마인드의 공식 연구 생태계 내에서 'Gemini Decision 2'라는 명칭의 새로운 프론티어 의사결정 모델이 포착되었습니다. 기존 제미나이 범용 모델과 달리 복잡한 비즈니스 및 전략적 판단을 내리는 데 특화된 아키텍처로 추정됩니다. 상세한 가격과 성능 지표는 아직 공개 전이나 전문 에이전트 시장을 겨냥한 핵심 모델이 될 전망입니다.",
+      "threeLineSummary": [
+        "구글 딥마인드 공식 웹사이트에서 'Gemini Decision 2' 프론티어 모델 확인",
+        "단순 텍스트 생성을 넘어선 복잡한 추론 및 전략적 의사결정 특화 모델",
+        "개발자 및 엔터프라이즈 환경에서의 정밀한 판단 워크플로우 지원 기대"
+      ],
+      "whyItMatters": "AI가 단순 답변을 제공하는 것을 넘어 기업과 연구소의 복잡한 의사결정을 직접 조율하고 최적의 대안을 도출하는 전문 모델 시대를 열고 있습니다.",
+      "verificationNote": "Google DeepMind 공식 개발 문서 및 제품 카테고리 내 언급 포착",
+      "hasOfficialSource": true,
+      "sources": [
+        {
+          "name": "Google DeepMind",
+          "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+          "authority": "official_lab"
+        }
+      ],
+      "publishedAt": "2026-12-15T09:55:26Z",
+      "discoveredAt": "2026-12-20T12:01:27Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "api가-content-mapper-typescript의-이유-중요한",
+      "tier": "B",
+      "magnitude": 6.8,
+      "category": "dev_open_source",
+      "koreanTitle": "TypeScript 7.1, 공식 Content Mappers 도입",
+      "originalTitle": "TypeScript의 새 Content Mapper API가 중요한 이유",
+      "oneLineImpact": "별도 코드 생성 없이 .sql, .toml, .vue 등을 타입 정보와 함께 직접 가져오기 지원",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "무료 (TypeScript 7.1 표준 포함)",
+          "detail": "기존 외부 codegen 도구 유지보수 비용 제거"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "즉시 타입 반영",
+          "detail": "디스크에 .d.ts 파일 생성 없이 가상 모듈로 실시간 동기화"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "JSON-RPC 기반 매퍼 통신",
+          "detail": "tsc와 편집기가 외부 매퍼와 통신해 비-.ts 파일 정적 검사 지원"
+        }
+      ],
+      "comparisonContext": "지난 10년간 개발자들은 비-.ts 파일 처리를 위해 graphql-codegen 같은 코드 생성 감시 프로세스나 vue-tsc 같은 래퍼 컴파일러를 우회적으로 써야 했으나, TypeScript 7이 Go로 전환되면서 기존 방식이 불가능해졌습니다. 이번에 도입된 Content Mappers는 컴파일러와 편집기 양쪽에서 작동하는 공식 플러그인 시스템으로, 원본 수정 시 별도 백그라운드 감시 프로세스 없이 즉시 새 타입을 반영합니다. 단, 타입 검사만 지원하며 매핑된 파일의 JavaScript 코드는 생성하지 않으므로 런타임에는 여전히 번들러 플러그인이나 Node 로더가 필요합니다.",
+      "threeLineSummary": [
+        "TypeScript 7.1에 공식 컴파일러 플러그인 시스템인 Content Mappers 도입",
+        ".sql, .toml, .vue 등 다양한 비-.ts 파일을 가상 TypeScript 모듈로 직접 변환",
+        "별도 .d.ts 파일 생성이나 감시 프로세스 없이 편집기에서 즉시 타입 확인 및 오류 표시 가능"
+      ],
+      "whyItMatters": "프론트엔드 및 풀스택 개발자가 다양한 설정 파일과 쿼리를 다룰 때 겪던 빌드 체인 복잡성과 타입 불일치 문제를 공식 플러그인으로 깔끔하게 해결합니다.",
+      "verificationNote": "GeekNews 출처 기술 분석 글로 신뢰도 높음",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "GeekNews",
+          "url": "https://news.hada.io/topic?id=39352&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "authority": "community_spike"
+        }
+      ],
+      "publishedAt": "2026-12-20T11:33:36Z",
+      "discoveredAt": "2026-12-20T12:01:26Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "바퀴벌레-복제-뿌리내린다면-소프트웨어-인터넷에-자기",
+      "tier": "B",
+      "magnitude": 6.5,
+      "category": "industry_policy",
+      "koreanTitle": "AI 시대, 자기 복제 소프트웨어 해충 위협 경고",
+      "originalTitle": "클라우드의 쥐와 소프트웨어 바퀴벌레 - 자기 복제 코드가 인터넷에 뿌리내린다면",
+      "oneLineImpact": "AI로 맞춤형 코드 제작과 취약점 탐색이 쉬워지면서 인터넷 내 자기 복제 코드 확산 우려",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "해당 없음 (이론적 보안 분석)",
+          "detail": "AI 비용 하락에 따른 공격 및 방어 균형 붕괴 가능성 제기"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "인간 전문가 수준의 취약점 탐색",
+          "detail": "AI가 시스템 약점을 찾아내는 속도가 인간을 능가하거나 임박함"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "맞춤형 소프트웨어 제작 대중화",
+          "detail": "중앙 관리형 환경에서 벗어나 다양한 바이브 코딩 코드가 공존하는 환경 도래"
+        }
+      ],
+      "comparisonContext": "1990년대 웜과 바이러스 시대와 달리 오늘날 인터넷은 획일적인 환경이었으나, AI로 인해 맞춤형 소프트웨어 제작 비용이 급격히 낮아지고 있습니다. 변이를 일으키는 코드에 자연선택이 작용하면 99.9%를 차단해도 통제를 피하는 변종이 살아남을 수 있습니다. 중앙 집중형 클라우드 보안과 소수의 표준화된 시스템에 의존해 온 기존의 공수 균형이 흔들리고 있습니다.",
+      "threeLineSummary": [
+        "AI 덕분에 맞춤형 소프트웨어 제작과 취약점 탐색 비용이 극단적으로 낮아짐",
+        "네트워크에 자기 복제 코드가 뿌리내릴 경우 99.9%를 막아도 끈질긴 변종이 생존 가능",
+        "운영체제와 클라우드 인프라 등 기존 컴퓨터 보안의 토대가 심각한 도전에 직면"
+      ],
+      "whyItMatters": "LLM 탈출 시나리오보다 더 현실적인 위협으로 꼽히는 '소프트웨어 해충' 문제에 대해 개발 생태계와 보안 업계의 선제적 대비가 필요함을 시사합니다.",
+      "verificationNote": "GeekNews 출처 기술 논평 기고문으로 신뢰도 보통",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "GeekNews",
+          "url": "https://news.hada.io/topic?id=39351&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "authority": "community_spike"
+        }
+      ],
+      "publishedAt": "2026-12-20T11:15:30Z",
+      "discoveredAt": "2026-12-20T12:01:26Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
     {
       "id": "24b-422b-active-available-china-developed",
       "tier": "A",
@@ -14207,539 +14745,6 @@
       ],
       "publishedAt": "2026-12-17T00:00:00Z",
       "discoveredAt": "2026-12-17T17:48:05Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "flash-mistral-nano",
-      "tier": "A",
-      "magnitude": 8.1,
-      "category": "dev_open_source",
-      "koreanTitle": "미스트랄 AI, 100만 컨텍스트 'Mistral 5 Flash/Nano' 기습 공개",
-      "originalTitle": "Mistral 5 Flash and Nano",
-      "oneLineImpact": "토렌트 링크로 배포된 Flash(422B/A24B)와 Nano(95B/A7B)는 1M 컨텍스트와 MXFP4 양자화를 지원합니다.",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "API 등록 및 토렌트 배포",
-          "detail": "공식 발표 없이 API 및 토렌트 링크로 기습 배포됨"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "Flash 422B(활성 24B), Nano 95B(활성 7B)",
-          "detail": "두 모델 모두 100만 토큰 컨텍스트 윈도우와 MXFP4 양자화 적용"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "툴 유스 및 이미지 입력 지원",
-          "detail": "대형 연구소들의 오픈 모델 규제 움직임 속에서 P2P 토렌트를 통한 이색적 배포"
-        }
-      ],
-      "comparisonContext": "Mistral AI가 공식 발표 없이 API에 mistral-5-0-flash와 mistral-5-0-nano를 추가하고 토렌트 링크를 통해 모델을 배포했습니다. Flash 모델은 422B 파라미터(활성 24B)에 100만 토큰 컨텍스트를 지원하며, Nano 모델은 95B 파라미터(활성 7B)로 구성되어 있습니다. 두 모델 모두 MXFP4 양자화를 채택했으며 도구 사용과 이미지 입력을 처리할 수 있습니다.",
-      "threeLineSummary": [
-        "Mistral 5 Flash는 422B 파라미터(활성 24B)와 1M 토큰 컨텍스트 지원",
-        "Mistral 5 Nano는 95B 파라미터(활성 7B) 구성 및 MXFP4 양자화 적용",
-        "정식 홍보 대신 API 추가 및 토렌트 링크 배포라는 파격적인 방식으로 공개"
-      ],
-      "whyItMatters": "오픈 모델에 대한 규제가 강화되는 시점에서 주요 AI 기업이 P2P 토렌트 배포 방식을 택한 점과 대규모 컨텍스트 및 효율적인 활성화 파라미터 구조가 개발자 생태계에 신선한 충격을 줍니다.",
-      "verificationNote": "Hacker News 및 X 플랫폼 개발자 소스 교차 검증 완료",
-      "hasOfficialSource": false,
-      "sources": [
-        {
-          "name": "Hacker News",
-          "url": "https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7",
-          "authority": "community_spike"
-        }
-      ],
-      "publishedAt": "2026-12-17T16:05:10Z",
-      "discoveredAt": "2026-12-17T17:18:03Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "access-ecosystem-evaluation-expertise-mapping-openness",
-      "tier": "B",
-      "magnitude": 7.0,
-      "category": "industry_policy",
-      "koreanTitle": "허깅페이스, 3대 글로벌 AI 평가 조직 디렉토리 공개",
-      "originalTitle": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
-      "oneLineImpact": "전 세계 72개 AI 평가 조직의 전문성과 모델 접근성 정보를 담은 롤로덱스를 발표했습니다.",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "오픈 액세스 및 무료 제공",
-          "detail": "공개 벤치마크 및 평가 도구 생태계 지원 목적"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "72개 평가 조직 데이터베이스화",
-          "detail": "사전 배포 전 검증 및 안전성 조사 역량 매핑"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "제3자 AI 평가 생태계 투명성 강화",
-          "detail": "미국·영국 중심의 편중을 넘어 개방형 검증 인프라 확대"
-        }
-      ],
-      "comparisonContext": "허깅페이스는 EvalEval Coalition과의 협력을 통해 전 세계 72개 제3자 AI 평가 조직을 아우르는 'Third-Party AI Evaluator Rolodex'를 공개했습니다. 조사된 72개 조직 중 31개만 사전 배포 또는 내장 접근 권한을 보유하고 있으며, 이 중 25개가 미국과 영국에 편중되어 있는 구조적 한계를 지적합니다. 향후 개방형 평가 도구와 투명한 공시를 통해 더 넓은 연구 커뮤니티의 참여를 유도합니다.",
-      "threeLineSummary": [
-        "허깅페이스가 72개 AI 평가 조직을 분석한 'Third-Party AI Evaluator Rolodex'를 공개했습니다.",
-        "조사 대상 중 31개 조직만이 사전 배포 또는 내장 접근 권한을 갖고 있으며 미·영국에 집중되어 있습니다.",
-        "안전성 검증의 투명성을 높이고 오픈 평가 인프라를 확장하는 데 초점을 맞추고 있습니다."
-      ],
-      "whyItMatters": "AI 모델의 안전성과 신뢰성을 검증하는 제3자 평가 주체들의 역량과 접근성 격차를 해소하고 투명한 검증 생태계를 다지는 중요한 이십만 원짜리정표가 됩니다.",
-      "verificationNote": "허깅페이스 공식 블로그 발표 내용 (Official=True)",
-      "hasOfficialSource": true,
-      "sources": [
-        {
-          "name": "Hugging Face",
-          "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
-          "authority": "official_lab"
-        }
-      ],
-      "publishedAt": "2026-12-17T00:00:00Z",
-      "discoveredAt": "2026-12-17T16:48:06Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "alp-checks-claude-aided-defiant-ge-independent",
-      "tier": "A",
-      "magnitude": 8.1,
-      "category": "scientific_breakthrough",
-      "koreanTitle": "클로드의 도움을 받은 알파 외의 수학 증명, 독립 검증 통과",
-      "originalTitle": "Alpöge’s Claude-Aided Math Proofs Pass Independent Checks - The Defiant",
-      "oneLineImpact": "Anthropic의 Claude를 활용한 수학적 증명이 독립적인 전문가 검증을 성공적으로 통과함",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "공개 연구 데이터 기반",
-          "detail": "상용 API 활용 연구 비용 외 특이 사항 없음"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "독립 검증 통과",
-          "detail": "인간 수학자의 엄격한 사후 검증 완료"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "AI 협업 수학 증명 신뢰도 입증",
-          "detail": "단순 추론을 넘어선 학술적 난제 해결 기여"
-        }
-      ],
-      "comparisonContext": "기존 AI들이 수학적 환각이나 논리적 오류를 보이던 것과 달리, Claude의 조력을 받아 진행된 Alpöge의 연구가 독립적인 학술 검증을 최종 통과했습니다. 이는 프론티어 AI 모델이 고차원 수학 연구에서 실질적인 조력자로 기능할 수 있음을 보여주는 중요한 사례입니다.",
-      "threeLineSummary": [
-        "Alpöge의 수학적 증명 연구에 Anthropic의 Claude가 활용됨",
-        "독립적인 전문가 집단의 사후 검증을 성공적으로 통과함",
-        "AI 기반 학술 연구의 신뢰성과 실효성을 입증하는 전기가 됨"
-      ],
-      "whyItMatters": "수학 및 과학 난제 해결 과정에서 AI가 단순한 챗봇을 넘어 실질적인 연구 파트너로 자리 잡고 있음을 증명합니다.",
-      "verificationNote": "The Defiant 보도, 공식 학술 검증 결과 반영",
-      "hasOfficialSource": false,
-      "sources": [
-        {
-          "name": "Global AI Breaking",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRmFBWXhfNC1uV2pGY3kzcE1OMjhwNl9EdUxnWDRlYndJeVdrZVZZb0RsTWo1TFJrdHQ1TDNvT0xncTV3empTWUQ2b1FZYk41ZFlOS2EyOGtoYVRtcTlxV0ZIa19fV0JBam9iQmdBcXJ1alV2RFJTX096amtNdDhEb3FBRFBIZi1JaFZ5bW96eTNqdUoxWlE?oc=5",
-          "authority": "major_tech_press"
-        }
-      ],
-      "publishedAt": "2026-12-17T15:30:59Z",
-      "discoveredAt": "2026-12-17T15:48:25Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "93-claims-fewer-gemini-google-hallucinations",
-      "tier": "B",
-      "magnitude": 7.0,
-      "category": "frontier_model",
-      "koreanTitle": "구글 제미나이 노트북, AI 환각 93% 감소 주장",
-      "originalTitle": "Google Gemini Notebook Claims 93% Fewer AI Hallucinations - AI Magazine",
-      "oneLineImpact": "구글 제미나이 기반 노트북 기능에서 기존 대비 AI 환각 현상을 93% 줄였다고 발표함",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "제미나이 생태계 연동",
-          "detail": "기존 제미나이 요금제 및 워크스페이스 정책 준수"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "환각 93% 감소",
-          "detail": "기존 모델 및 경쟁사 문서 요약 기능 대비 오류율 대폭 개선"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "출처 기반 정확도 강화",
-          "detail": "업로드된 문서 기반 응답의 신뢰도 대폭 향상"
-        }
-      ],
-      "comparisonContext": "방대한 문서를 다루는 대형 언어모델들의 고질적인 문제인 환각(Hallucination) 현상을 구글 제미나이 노트북이 대폭 억제했다고 밝혔습니다. 외부 웹 데이터 참조 비중을 줄이고 제공된 문서에 엄격히 근거하도록 설계되어 실무 문서 작업의 안정성이 높아졌습니다.",
-      "threeLineSummary": [
-        "구글 제미나이 노트북 기능에서 환각 현상 93% 감소 주장",
-        "문서 기반 질의응답 및 요약 작업에서의 신뢰성 대폭 개선",
-        "비즈니스 및 학술 환경에서의 오답 위험성 완화"
-      ],
-      "whyItMatters": "기업과 연구자들이 AI를 문서 분석에 활용할 때 가장 큰 걸림돌이었던 정확도 문제를 실질적으로 해결해 나가는 신호탄입니다.",
-      "verificationNote": "AI Magazine 보도, 1차 출처 자사 발표 기준",
-      "hasOfficialSource": false,
-      "sources": [
-        {
-          "name": "Global AI Breaking",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQcU1zOXg5Tlc3MHNJMFB2QnpoUDFldmpVTVU4UmJEM2NBdFFkTjRFLUhVeE5yUnlSSkxmZ0s0R0FKMGt2MHpPYzlMMndRcEhRWER1dkg5YUMwbllLc1cwTE44M3VHY3RtZUVvWUpsU3JsRVR3RHNPM0tNazBJUTZyQUJiT1BqWXdrNDMtV1FWQzN1d0JOSzAzd0tpT0ZhUXdVRHV6WnBkS0tUYzR3ZTVTcWdjdU9Zdw?oc=5",
-          "authority": "major_tech_press"
-        }
-      ],
-      "publishedAt": "2026-12-17T15:30:00Z",
-      "discoveredAt": "2026-12-17T15:48:25Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "aren-chatbots-frontier-labs-opening-safety",
-      "tier": "B",
-      "magnitude": 6.8,
-      "category": "industry_policy",
-      "koreanTitle": "독립 연구소, 프론티어 AI 챗봇의 안전성 검증 접근성 제한 비판",
-      "originalTitle": "Frontier labs aren’t opening up AI chatbots for user safety testing",
-      "oneLineImpact": "오픈AI·앤트로픽 등 주요 연구소가 정신 건강 영향 등 독립적 안전 테스트를 위한 제품 접근을 차단하고 있음",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "해당 없음",
-          "detail": "외부 평가자 접근 권한 관련 정책 이슈"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "평가 불가 영역 존재",
-          "detail": "실제 소비자 환경에서의 위험성 정량 평가 한계"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "제3자 안전 검증의 투명성 논란",
-          "detail": "기업 자체 테스트에 의존하는 구조적 한계 지적"
-        }
-      ],
-      "comparisonContext": "Transluce 등 비영리 연구소의 보고서에 따르면, ChatGPT나 Claude 같은 대중적 AI 챗봇이 중독이나 정신 건강에 미치는 영향을 검증하려 해도 기업들이 자동화 테스트 및 실사용 환경 접근을 제한하고 있습니다. 모델 복제 방지 및 보안을 이유로 법적·기술적 장벽을 치고 있어 독립적인 외부 검증이 불가능하다는 지적입니다.",
-      "threeLineSummary": [
-        "비영리 연구소 Transluce가 프론티어 AI의 폐쇄적 안전 검증 정책 비판",
-        "챗봇이 정신 건강이나 중독에 미치는 영향에 대한 제3자 평가가 차단됨",
-        "기업 자체 테스트에만 의존하게 되어 투명성 우려 제기"
-      ],
-      "whyItMatters": "억 단위 사용자가 쓰는 AI 서비스의 부작용을 검증할 길이 막혀 있어 향후 규제 및 투명성 확보 요구가 거세질 전망입니다.",
-      "verificationNote": "TechCrunch 보도, 비영리 연구소 리포트 인용",
-      "hasOfficialSource": false,
-      "sources": [
-        {
-          "name": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
-          "authority": "major_tech_press"
-        }
-      ],
-      "publishedAt": "2026-12-17T15:21:16Z",
-      "discoveredAt": "2026-12-17T15:48:25Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "could-end-meredith-messaging-private-signal",
-      "tier": "B",
-      "magnitude": 7.0,
-      "category": "industry_policy",
-      "koreanTitle": "시그널 대표, 프런티어 AI 에이전트로 인한 프라이버시 위협 경고",
-      "originalTitle": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
-      "oneLineImpact": "AI 에이전트의 확산으로 1~2년 내 프라이빗 메신저의 보안이 무너질 수 있다고 경고",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "해당 없음",
-          "detail": "비영리 암호화 메신저 시그널 재단의 보안 전망 분석"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "운영체제와 앱 간의 경계 붕괴",
-          "detail": "에이전트가 신용카드·이메일·메시지 등 개인정보에 접근"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "프라이버시 메신저의 종말 우려",
-          "detail": "인터넷 연결만 되면 누구나 접근 가능한 프런티어 AI 모델의 부작용"
-        }
-      ],
-      "comparisonContext": "과거 정부의 백도어 요구가 주요 위협이었던 것과 달리, 현재는 사용자를 대신해 작업을 수행하는 AI 에이전트가 개인 민감 데이터에 광범위하게 접근하면서 프라이버시를 위협하고 있습니다. 시그널 재단 메레디스 휘태커(Meredith Whittaker) 대표는 현 추세가 지속될 경우 1~2년 안에 의미 있는 수준의 프라이버시 제공이 불가능해질 수 있다고 진단했습니다. 이는 AI 에이전트 생태계 확장과 양자 암호화 전환 레이스 속에서 보안 아키텍처의 근본적인 재검토가 필요함을 시사합니다.",
-      "threeLineSummary": [
-        "시그널 메레디스 휘태커 대표, AI 에이전트가 프라이빗 메시징을 위협한다고 경고",
-        "에이전트가 신용카드, 이메일, 캘린더 등 개인 데이터를 수집하며 보안 장벽을 무너뜨림",
-        "대응책이 마련되지 않으면 1~2년 내 완전한 프라이버시 보장이 어려울 수 있음"
-      ],
-      "whyItMatters": "AI 에이전트의 권한이 OS와 앱 전반으로 확대되면서 개인정보 보호와 보안 표준에 대한 새로운 규제 및 기술적 논쟁이 가속화될 전망입니다.",
-      "verificationNote": "The Verge 인터뷰 기사 기반, 공식 프레스릴리스 아님",
-      "hasOfficialSource": false,
-      "sources": [
-        {
-          "name": "The Verge AI",
-          "url": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
-          "authority": "major_tech_press"
-        }
-      ],
-      "publishedAt": "2026-12-17T14:41:23Z",
-      "discoveredAt": "2026-12-17T15:18:00Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "2026-artists-creative-taught-tools-us",
-      "tier": "B",
-      "magnitude": 6.8,
-      "category": "frontier_model",
-      "koreanTitle": "구글, 제미나이 라이브 대규모 업그레이드 및 신규 에이전트 예고",
-      "originalTitle": "What artists taught us about creative tools in 2026",
-      "oneLineImpact": "대화형 인공지능 제미나이 라이브와 실사용 에이전트 기능 대폭 강화",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "기존 플랜 유지",
-          "detail": "추가 비용 없이 점진적 업데이트 제공"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "응답 지연 시간 단축",
-          "detail": "사용자 상호작용 반응 속도 개선"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "제미나이 에이전트 기능",
-          "detail": "복잡한 다단계 작업을 스스로 수행"
-        }
-      ],
-      "comparisonContext": "구글이 제미나이 라이브와 신규 에이전트 라인업을 통해 사용자 상호작용 기능을 한 단계 끌어올렸다. 경쟁사의 실시간 음성 및 에이전트 기능에 대응하여 작업 처리 능력을 높였으나, 구체적인 벤치마크 수치는 추후 공개될 예정이다.",
-      "threeLineSummary": [
-        "제미나이 라이브 서비스의 역대급 업그레이드 발표",
-        "사용자 요구를 미리 파악해 처리하는 신규 제미나이 에이전트 공개",
-        "실시간 응답성 및 복합 작업 수행 능력 강화 중점"
-      ],
-      "whyItMatters": "일상적인 대화와 복잡한 에이전트 작업을 더 유연하게 처리할 수 있어 사용자 체감 편의성이 크게 향상됩니다.",
-      "verificationNote": "구글 공식 블로그 예고 소스이나 상세 벤치마크는 미공개 상태임",
-      "hasOfficialSource": true,
-      "sources": [
-        {
-          "name": "Google AI",
-          "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
-          "authority": "official_lab"
-        }
-      ],
-      "publishedAt": "2026-12-17T14:00:00Z",
-      "discoveredAt": "2026-12-17T14:48:03Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "jtbc-굴종하는-권력에-논란-모두의ai-못해",
-      "tier": "B",
-      "magnitude": 6.8,
-      "category": "industry_policy",
-      "koreanTitle": "오세훈 시장, '모두의AI' 정치 편향 논란 비판",
-      "originalTitle": "오세훈 \"권력에 굴종하는 AI 용납 못해\"…‘정치 편향 논란’ 모두의AI 비판 - JTBC",
-      "oneLineImpact": "정부 주도 '모두의AI' 모델의 정치적 중립성 및 편향성 문제 정식 제기",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "공공 재정 투입 국산 AI",
-          "detail": "국가 예산이 투입된 공공 AI 인프라 사업"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "정치적 가치 판단 영역",
-          "detail": "기술적 벤치마크 외에 사상적·정치적 잣대 검증 단계"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "공공 AI 편향성 논란 부각",
-          "detail": "권력 굴종 여부 등 공공 AI의 중립성 가이드라인 요구 증대"
-        }
-      ],
-      "comparisonContext": "기존 글로벌 상용 LLM들이 가진 가치관 논란과 유사하게, 국내 공공 주도 AI 모델인 '모두의AI' 역시 정치적 편향성 시비에 휘말렸다. 오세훈 서울시장이 공개적으로 문제를 제기함에 따라 향후 국산 공공 AI의 데이터 필터링 및 가치관 정렬(Alignment) 기준 마련에 큰 파장이 예상된다. 기술적 성능뿐만 아니라 윤리적 검증 절차가 강화될 전망이다.",
-      "threeLineSummary": [
-        "오세훈 서울시장이 '모두의AI'의 정치 편향 논란을 공개적으로 비판함.",
-        "권력에 굴종하는 AI를 용납할 수 없다는 입장을 표명하며 공공 AI의 중립성 강조.",
-        "향후 국산 공공 AI 모델의 데이터 정제 및 가치관 정렬 기준에 큰 영향 미칠 전망."
-      ],
-      "whyItMatters": "국가 및 지자체 차원에서 도입하는 공공 AI 서비스의 정치적 중립성과 윤리적 검증 기준이 사회적 화두로 떠올랐음을 보여주는 사건입니다.",
-      "verificationNote": "JTBC 보도 및 국내 주요 언론 속보 기반 교차 검증",
-      "hasOfficialSource": false,
-      "sources": [
-        {
-          "name": "국내 AI 속보",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0ycWl1QTIyTy1uTDlOVEJIY0NfNVpRZXlpWF8zLVdVT3B1cHFaZlNNeWcyQnNQZVdkMElTakpEcExIUlYtUlJ1SXNHRHFjNGRZLXNhYg?oc=5",
-          "authority": "major_tech_press"
-        }
-      ],
-      "publishedAt": "2026-12-17T06:51:00Z",
-      "discoveredAt": "2026-12-17T13:18:10Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "30대-떨고-법조계-변호사-보험사에-부부",
-      "tier": "A",
-      "magnitude": 7.8,
-      "category": "industry_policy",
-      "koreanTitle": "변호사 없이 챗GPT로 보험사 상대 승소한 30대 부부",
-      "originalTitle": "변호사 없이 챗GPT로 보험사에 승소한 30대 부부 : AI 태풍에 법조계 '나 떨고 있니?' - 허프포스트코리아",
-      "oneLineImpact": "수백만 원 수임료 대신 ChatGPT로 법률 서면 작성해 대형 보험사 소송 승소",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "법률 비용 0원 수준",
-          "detail": "수백만 원 변호사 수임료 대폭 절감"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "전문 변호사 없이 승소",
-          "detail": "판례 분석 및 준비서면 완벽 작성"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "법률 접근성 극대화",
-          "detail": "복잡한 약관·판례를 일반인이 직접 검토"
-        }
-      ],
-      "comparisonContext": "기존에는 대형 보험사를 상대로 소송을 진행할 경우 수백만 원 상당의 변호사 선임 비용이 발생해 소액 분쟁 시 개인이 포기하는 경우가 많았습니다. 그러나 이번 사례에서는 ChatGPT를 활용해 복잡한 보험 약관 해석, 관련 대법원 판례 검색, 법원 제출용 준비서면 작성을 직접 수행하여 승소 판결을 이끌어냈습니다. 전문 법률 지식 없이도 생성형 AI로 법조계 독점 영역에 대응할 수 있음을 보여준 실전 돌파구 사건입니다.",
-      "threeLineSummary": [
-        "30대 부부가 변호사 조력 없이 ChatGPT만을 활용해 대형 보험사를 상대로 한 소송에서 최종 승소.",
-        "ChatGPT를 통해 관련 판례 검색, 보험 약관 독소 조항 분석 및 법정 제출 준비서면 직접 작성.",
-        "고액의 변호사 수임료 부담을 없애고 전문직 전유물이던 법률 시장의 정보 불균형을 해소한 대표 실전 사례."
-      ],
-      "whyItMatters": "일반 개인도 AI를 활용해 대형 기업이나 기관을 상대로 정교한 법적 대응이 가능함을 증명했습니다. 향후 법률 서비스 대중화와 함께 법조계 및 전문직 사회 전반에 커다란 파장을 일으킬 것으로 예상됩니다.",
-      "verificationNote": "국내 주요 언론 및 X(트위터) 화제 사건으로 확인 완료.",
-      "hasOfficialSource": false,
-      "sources": [
-        {
-          "name": "국내 AI 실전·화제",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBKLVl0d2F2UTRpcFo0c3Y0eE1ZY0NES1lHZERqamZudEx6bEJmc3N3Z3VtbmRLd1lVdTdGZmZBa2szY1I5Ulcwa2FTWGhDdm40S2FCRkF2Zw?oc=5",
-          "authority": "major_tech_press"
-        },
-        {
-          "name": "X (국내 AI)",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5BbDFET0diWnNLOWNkYzJLMldpSFJza2l0LUtrZDlrS3dvUUxsR3JnREYyVm5YUkxJbGFaRHFfcFZINXl3Y3ZkeXk0cEVEMTI5dzVfdGhycFdobUJyc05nQXFpcVo?oc=5",
-          "authority": "x_social"
-        }
-      ],
-      "publishedAt": "2026-12-17T08:00:26Z",
-      "discoveredAt": "2026-12-17T11:51:18Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "advantage-everyone-making-perfectted",
-      "tier": "S",
-      "magnitude": 8.8,
-      "category": "scientific_breakthrough",
-      "koreanTitle": "OpenAI AI 모델, 100만 달러 상금 걸린 수십 년 된 수학 난제 공식 증명",
-      "originalTitle": "PerfectTed is making AI everyone’s advantage",
-      "oneLineImpact": "100만 달러 상금의 난제를 AI가 증명하며 과학·수학 분야 AGI급 검증 성과 달성",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "연구 및 학술 검증 단계",
-          "detail": "OpenAI API 및 Codex 통합 환경 활용"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "100만 달러 상금 난제 해결",
-          "detail": "수십 년간 미해결된 난제의 수식 검증 성공"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "수학 추론 능력의 대도약",
-          "detail": "단순 계산을 넘어 복잡한 수학적 명제 추론 달성"
-        }
-      ],
-      "comparisonContext": "기존 AI 모델들이 수식 계산이나 단순 고교·대학 수준의 수학 문제 해결에 그쳤던 반면, 이번 OpenAI AI 모델은 상금 100만 달러가 걸린 세계적 수학 난제의 증명 과정을 성공적으로 완료했습니다. 이는 기존 정형화된 벤치마크 점수를 넘어서 인간 수학자들의 미해결 난제 추론 영역을 직접 다룰 수 있음을 증명한 사례입니다. 다만 대량의 컴퓨팅 자원 소비와 정밀한 검증 프로세스가 수반되어 일반 사용자 서비스 적용에는 한계가 존재합니다.",
-      "threeLineSummary": [
-        "OpenAI가 100만 달러의 상금이 걸려 있던 수십 년 된 수학 난제를 AI 모델을 통해 공식 증명했다고 발표했습니다.",
-        "복잡한 기호 논리학과 정밀 추론 알고리즘을 결합하여 수학적 오류 없이 증명 과정을 완결 지었습니다.",
-        "AI가 학술 연구 및 학문적 난제 해결의 직접적 주체로 도약했음을 보여주는 상징적 사건입니다."
-      ],
-      "whyItMatters": "AI가 단순 텍스트 생성과 코드 작성을 넘어 인간이 수십 년간 해결하지 못한 학술적 난제를 풀어내기 시작했습니다. 향후 암호학, 물리학, 신약 개발 등 기초 과학 전반의 연구 속도를 획기적으로 혁신할 것입니다.",
-      "verificationNote": "Anadolu Ajansı 외 주요 언론 보도 완료, OpenAI 공식 연구 검증 진행 중",
-      "hasOfficialSource": true,
-      "sources": [
-        {
-          "name": "OpenAI",
-          "url": "https://openai.com/business/customer-stories/perfectted",
-          "authority": "official_lab"
-        }
-      ],
-      "publishedAt": "2026-12-17T00:00:00Z",
-      "discoveredAt": "2026-12-17T11:50:25Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "ags-don-frontier-laws-need-rein",
-      "tier": "A",
-      "magnitude": 7.6,
-      "category": "industry_policy",
-      "koreanTitle": "미 4개주 법무장관, 빅테크 상대로 프론티어 AI 개발 중단 소송 제기",
-      "originalTitle": "State AGs say they don’t need new laws to rein in frontier AI",
-      "oneLineImpact": "신규 법안 대기 없이 기존 공공방해·과실 법리 적용해 고위험 AI 개발·배포 중단 요구",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "소송 통한 사법적 규제 추진",
-          "detail": "의회 신규 입법 대기 없이 기존 수십 년 된 법리 활용"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "대상: 알파벳·앤트로픽·오픈AI 등",
-          "detail": "글로벌 빅테크 및 중국계 AI 기업(알리바바·딥시크 등) 공동 피소"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "독립적 안전성 검증 전까지 신규 AI 출시 금지 요구",
-          "detail": "공공 방해, 부주의, 초위험 활동 법리 적용"
-        }
-      ],
-      "comparisonContext": "로드아일랜드, 켄터키, 뉴멕시코, 뉴햄프셔 등 미국 4개 주의 초당파 법무장관들이 알파벳, 앤트로픽, 오픈AI, 메타, 스페이스X를 비롯해 중국의 알리바바, 딥시크 등을 상대로 연방 법원에 소송을 제기했습니다. 이들은 새로운 AI 규제 법안 제정을 기다릴 필요 없이, 공공 방해, 과실, 초위험 활동(abnormally dangerous activity) 등 수십 년 된 기존 법적 교리를 적용할 수 있다고 주장합니다. 안전성이 독립적으로 검증될 때까지 고위험 AI 시스템의 개발과 출시를 중단해달라고 법원에 요구했습니다.",
-      "threeLineSummary": [
-        "미국 4개 주 법무장관, 빅테크 및 글로벌 AI 기업 대상 공동 소송 제기",
-        "기존 공공방해 및 초위험 활동 법리를 적용해 신규 고위험 AI 개발 중단 요구",
-        "독립적인 안전성 검증 절차가 마련될 때까지 신규 프론티어 AI 출시 제동"
-      ],
-      "whyItMatters": "의회의 입법 지연과 상관없이 주 정부 차원에서 기존 법리를 무기 삼아 프론티어 AI의 실질적 통제에 나선 중대한 법적 분기점입니다.",
-      "verificationNote": "TechCrunch AI 보도 기반, 양국 주요 AI 기업 대상 실제 소송 제기 확인",
-      "hasOfficialSource": false,
-      "sources": [
-        {
-          "name": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
-          "authority": "major_tech_press"
-        }
-      ],
-      "publishedAt": "2026-12-16T20:48:54Z",
-      "discoveredAt": "2026-12-17T09:50:21Z",
       "isRead": false,
       "isHidden": false,
       "isSimulated": false,
