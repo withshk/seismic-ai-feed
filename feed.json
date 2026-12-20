@@ -1,10 +1,106 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T20:51:19Z",
-  "sourceCount": 19,
+  "updatedAt": "2026-12-20T21:01:17Z",
+  "sourceCount": 21,
   "model": "gemini-flash-lite-latest",
   "warning": null,
   "events": [
+    {
+      "id": "강남구-서울-서프라이즈뉴스-윤리지침-자치구-제정",
+      "tier": "B",
+      "magnitude": 6.8,
+      "category": "industry_policy",
+      "koreanTitle": "강남구, 서울 자치구 최초 AI 활용 윤리지침 훈령 제정",
+      "originalTitle": "강남구, 서울 자치구 최초 ‘AI 활용 윤리지침’ 훈령 제정 - 서프라이즈뉴스",
+      "oneLineImpact": "서울 자치구 최초로 행정 업무 내 AI 활용 기준을 명확히 규정",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "해당 없음",
+          "detail": "공공 행정 지침 제정 사안임"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "행정 투명성 강화",
+          "detail": "업무 효율성 및 윤리적 기준 마련"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "AI 윤리지침 훈령 제정",
+          "detail": "서울 자치구 중 최초로 제도적 틀 구축"
+        }
+      ],
+      "comparisonContext": "기존 자치구들이 명확한 규정 없이 AI를 도입하던 것과 달리, 강남구가 최초로 훈령을 제정하여 행정 전반의 AI 활용 투명성과 책임성을 높였다. 실무 단계에서의 부작용을 예방하고 공공 신뢰를 확보하는 기준이 될 것으로 기대된다.",
+      "threeLineSummary": [
+        "서울 자치구 최초로 AI 활용 윤리지침 훈령 제정",
+        "행정 업무 내 AI 도입 시 안전성과 투명성 확보",
+        "공공 부문 AI 활용의 제도적 모범 사례 구축"
+      ],
+      "whyItMatters": "지자체 차원의 AI 도입이 늘어나는 시점에서 행정 신뢰도와 윤리적 기준을 세우는 중요한 선례가 된다.",
+      "verificationNote": "단독 소스 기반 공식 정책 보도",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "국내 AI 실전·화제",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8wZzlwaWFGdS1QNWVQd0RiU2FDZlhBcDUzUEpRZWpCMV9MWXhRWVQxajZURnQtZWxSZzhET0tmZTV6czRxcEdLYUlQT2UzNENrazNiQ18tSW1UbTh2OE1RT2VNWlNWbWEyWjdsNHp3?oc=5",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-20T20:35:47Z",
+      "discoveredAt": "2026-12-20T21:01:17Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "92-경향신문-노동부-단독-모호-상담원",
+      "tier": "B",
+      "magnitude": 6.5,
+      "category": "industry_policy",
+      "koreanTitle": "고용노동부 상담원 92%, 정부 AI 전화 지침 '모호' 지적",
+      "originalTitle": "[단독]AI 키우는 정부, AI 전화 차단할 수 있을까···노동부 상담원 92% “지침 모호” - 경향신문",
+      "oneLineImpact": "노동부 상담원 92%가 AI 전화 차단 관련 정부 지침이 모호하다고 응답",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "해당 없음",
+          "detail": "공공 노동 정책 및 지침 관련 사안"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "상담원 응답률 92%",
+          "detail": "지침의 모호성 체감 비율"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "AI 전화 대응 혼선",
+          "detail": "현장 노동자들의 제도 개선 요구 증대"
+        }
+      ],
+      "comparisonContext": "정부가 AI 도입 및 확산을 추진하는 과정에서 현장 실무자들을 위한 가이드라인이 턱없이 부족하다는 지적이 제기됐다. 특히 고용노동부 상담원의 92%가 AI 전화 차단 등의 상황에서 지침이 모호하다고 답해 행정 공백과 혼란이 우려된다.",
+      "threeLineSummary": [
+        "고용노동부 상담원 92%가 AI 전화 관련 정부 지침의 모호함 지적",
+        "AI 기술 확산 속도에 비해 현장 대응 가이드라인은 미흡",
+        "노동 현장의 혼란 방지를 위한 구체적 규정 마련 시급"
+      ],
+      "whyItMatters": "공공 부문의 급격한 AI 도입 과정에서 발생하는 현장의 목소리를 반영하고 보완책 마련을 촉구하는 계기가 된다.",
+      "verificationNote": "경향신문 단독 보도 기반",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "국내 AI 속보",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBYdTlYVlBIOEk0cDF5NDh1MWNRWWpfZmdTeE5HakNodnBzRXJ2cUlEUGl5REh5XzZ2YTlNZ2Jna1B6YVkzeDBpWjFrR0FWblNSdEFkVWNHVFN2d9IBX0FVX3lxTFBMclJCSy1RSHB5aHVZWmlZR2JzdXBELUduNDkyTWJ1bjRGSzVWY1J0QjYyUHBzaExYc3k0a0NValRsS25mOWJ0VW1LaWhRTF9iQ0FjVm10UnpRd1Y1UktB?oc=5",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-20T20:00:00Z",
+      "discoveredAt": "2026-12-20T21:01:17Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
     {
       "id": "center-congress-data-law-massive-meta",
       "tier": "B",
@@ -14589,102 +14685,6 @@
       ],
       "publishedAt": "2026-12-18T16:47:10Z",
       "discoveredAt": "2026-12-18T12:18:31Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "200억-거부...개인정보-매각-업체에-유출-제시한",
-      "tier": "B",
-      "magnitude": 6.8,
-      "category": "industry_policy",
-      "koreanTitle": "캐릭터닷AI, 개인정보 유출 우려로 중국계 매각 거부",
-      "originalTitle": "캐릭터닷AI, 200억 더 제시한 중국계 업체에 매각 거부...개인정보 유출 차단",
-      "oneLineImpact": "Character.AI가 200억 원 더 높은 인수가를 제시한 중국계 업체의 제안을 개인정보 보호를 이유로 거절",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "200억 원 추가 제안 거절",
-          "detail": "금전적 이익보다 데이터 보안 및 프라이버시 우선 선택"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "사용자 데이터 보호 강화",
-          "detail": "국경 간 데이터 이전 및 보안 리스크 선제 차단"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "AI 기업 M&A에서의 보안 기준 부각",
-          "detail": "단순 인수 금액보다 이용자 개인정보 보호가 핵심 쟁점으로 대두"
-        }
-      ],
-      "comparisonContext": "일부 AI 스타트업들이 고액의 인수 제안에 무조건 응하는 것과 달리, 캐릭터닷AI는 더 높은 금액을 포기하면서까지 사용자 데이터의 안전을 택했습니다. 이는 AI 서비스에서 개인정보 보호와 국가 간 데이터 보안 규제가 기업 매각 및 파트너십 결정에 결정적인 요인으로 작용하고 있음을 보여줍니다.",
-      "threeLineSummary": [
-        "중국계 업체의 200억 원 더 높은 인수 제안을 공식 거부",
-        "개인정보 유출 방지 및 사용자 데이터 보안 유지를 최우선 가치로 표방",
-        "글로벌 AI 업계의 M&A 시장에서 보안과 컴플라이언스의 중요성 재확인"
-      ],
-      "whyItMatters": "AI 서비스 이용자들의 개인정보가 글로벌 자본 논리에 의해 어떻게 다뤄지는지 보여주는 상징적 사례로, 향후 보안 기준의 척도가 됩니다.",
-      "verificationNote": "AI타임스 보도 기반, 업계 M&A 동향 반영",
-      "hasOfficialSource": false,
-      "sources": [
-        {
-          "name": "AI타임스",
-          "url": "https://www.aitimes.com/news/articleView.html?idxno=218623",
-          "authority": "major_tech_press"
-        }
-      ],
-      "publishedAt": "2026-12-18T15:49:49Z",
-      "discoveredAt": "2026-12-18T12:18:31Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "acknowledges-customers-incident-mercor-paused-projects",
-      "tier": "B",
-      "magnitude": 6.8,
-      "category": "industry_policy",
-      "koreanTitle": "AI 데이터 레이블링 스타트업 Mercor, 보안 사고 후 고객사 프로젝트 일시 중단 확인",
-      "originalTitle": "Mercor acknowledges customers paused projects after security incident",
-      "oneLineImpact": "CEO 브렌단 푸디, 11월 말 발생한 보안 사고로 일부 인프라 영향 및 고객사 프로젝트 임시 중단 공식 인정",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "프로젝트 일시 정지 후 재개",
-          "detail": "Google, OpenAI, Anthropic 등 주요 실리콘밸리 고객사 영향"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "24시간 내 사고 봉쇄 주장",
-          "detail": "고객사 데이터 유출 여부는 명확히 밝히지 않은 채 이번 주 내 재개 목표"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "AI 데이터 파이프라인 보안 점검",
-          "detail": "실리콘밸리 핵심 AI 공급망의 보안 취약점 대두 및 긴급 리스크 관리"
-        }
-      ],
-      "comparisonContext": "Forbes 등의 보도로 Google, OpenAI, Anthropic 등이 Mercor와의 협업을 일시 중단했다는 사실이 알려진 가운데, CEO가 직접 인프라의 제한적 보안 사고를 시인했습니다. 데이터 유출 여부에 대한 명확한 해명은 부족하지만 이번 주 내 프로젝트 재개를 목표로 보안 검토를 진행 중입니다.",
-      "threeLineSummary": [
-        "Mercor CEO 브렌단 푸디, 최근 보안 사고로 일부 인프라 영향 및 프로젝트 일시 중단 확인",
-        "Google, Anthropic, OpenAI 등이 연루되었으며 일부 고객사는 프로젝트를 잠시 보류함",
-        "사고는 24시간 내 격리되었으며 이번 주 내 대부분의 프로젝트가 재개될 예정"
-      ],
-      "whyItMatters": "AI 모델 학습과 데이터 공급을 담당하는 핵심 인프라 업체의 보안 사고가 빅테크 전반의 프로젝트 일정에 타격을 줄 수 있음을 보여줍니다.",
-      "verificationNote": "TechCrunch AI 및 Forbes 보도 내용 기반",
-      "hasOfficialSource": false,
-      "sources": [
-        {
-          "name": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
-          "authority": "major_tech_press"
-        }
-      ],
-      "publishedAt": "2026-12-17T20:58:38Z",
-      "discoveredAt": "2026-12-18T12:18:21Z",
       "isRead": false,
       "isHidden": false,
       "isSimulated": false,
