@@ -1,10 +1,154 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T10:39:00Z",
-  "sourceCount": 22,
+  "updatedAt": "2026-12-20T10:40:46Z",
+  "sourceCount": 21,
   "model": "gemini-flash-lite-latest",
   "warning": null,
   "events": [
+    {
+      "id": "16형-3.5-990g-ai도-ces서-lg전자",
+      "tier": "B",
+      "magnitude": 6.8,
+      "category": "hardware_robotics",
+      "koreanTitle": "LG전자, CES서 '엑사원 3.5' 탑재 990g 노트북 공개",
+      "originalTitle": "LG전자, CES서 990g 16형 노트북 공개...'엑사원 3.5' 기반 온디바이스 AI도 탑재 - 이코노뉴스",
+      "oneLineImpact": "온디바이스 AI 성능을 강화한 990g 무게의 16형 신형 노트북 최초 공개",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "미공개",
+          "detail": "CES 현장 공개 모델로 상세 가격 추후 발표 예정"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "엑사원 3.5 온디바이스 탑재",
+          "detail": "로컬 환경에서 구동되는 경량화 인공지능 성능 제공"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "990g 초경량 16형 폼팩터",
+          "detail": "대화면과 고성능 온디바이스 AI 기능을 동시에 구현"
+        }
+      ],
+      "comparisonContext": "기존 온디바이스 AI 노트북 대비 16형 대화면을 유지하면서도 990g대의 무게를 달성해 휴대성을 극대화했다. LG의 자체 파운데이션 모델인 엑사원 3.5를 탑재하여 클라우드 연결 없이 기기 자체적으로 AI 연산을 처리한다. 구체적인 NPU 성능이나 메모리 스펙은 공식 출시 시점에 확정될 예정이다.",
+      "threeLineSummary": [
+        "LG전자가 CES에서 990g 무게의 16형 신형 노트북을 공개함",
+        "자체 AI 모델인 '엑사원 3.5' 기반 온디바이스 AI 기능을 탑재함",
+        "클라우드 연결 없이 기기 자체에서 AI 연산 처리가 가능함"
+      ],
+      "whyItMatters": "인터넷 연결이 불안정한 환경이나 보안이 중요한 업무 공간에서도 로컬 엑사원 모델을 통해 빠르고 안전하게 AI 기능을 활용할 수 있게 됩니다.",
+      "verificationNote": "국내 AI 속보 단일 출처 보도이나 공식 행사 발표 내용임",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "국내 AI 속보",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBST0F6dEsyQmpPRG5uOFZaZ1RGM0p5bk1xcERKb1lfWVV0WmZNZThUd3FBdTNCdjBqamk2aGNybEs3S1lfQ2RNcmhhU3F3eW1mSTdtcG95X2ppR3ZxTUxOYnNaQnhYLVNWcnFaYWFjbw?oc=5",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-20T10:20:00Z",
+      "discoveredAt": "2026-12-20T10:40:46Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "0.92-19-282-55-across-analysis",
+      "tier": "A",
+      "magnitude": 8.2,
+      "category": "frontier_model",
+      "koreanTitle": "구글, 차세대 'Gemini Helium' 글로벌 정식 출시",
+      "originalTitle": "🗞 DAILY AI BRIEF — Dec 19 🟢 GOOGLE $282 (+0.92%): - 🔥 Gemini Helium launched globally across Gemini apps, API, and Vertex AI, scoring 55 on Artificial Analysis Intelligence Index v5.1. - 👀 Silicon may be the next upcoming Gemini 4 model name. - 👀 Tr - X",
+      "oneLineImpact": "Gemini Helium 전 세계 출시 및 Artificial Analysis 55점 기록",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "Gemini 앱·API·Vertex AI 전격 적용",
+          "detail": "공식 채널을 통한 글로벌 동시 서비스 전개"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "Artificial Analysis v5.1 55점 획득",
+          "detail": "지표 기준 성능 입증"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "Gemini Helium 생태계 통합",
+          "detail": "개발자 및 일반 사용자 환경 전반에 반영"
+        }
+      ],
+      "comparisonContext": "구글은 이번에 Gemini Helium을 Gemini 앱, API, Vertex AI 전반에 글로벌 출시하며 접근성을 대폭 높였다. Artificial Analysis Intelligence Index v5.1에서 55점을 기록하며 실효성을 입증했다. 또한 차기 모델로 추정되는 'Silicon' 등의 코드명이 포착되며 생태계 확장 가속화를 예고했다.",
+      "threeLineSummary": [
+        "Gemini Helium 모델이 Gemini 앱, API, Vertex AI를 통해 글로벌 출시됨",
+        "Artificial Analysis Intelligence Index v5.1에서 55점 기록",
+        "후속 모델 코드명으로 추정되는 'Silicon' 등이 함께 포착됨"
+      ],
+      "whyItMatters": "구글의 새로운 AI 라인업이 실전 서비스에 본격 도입되면서 개발자와 사용자 선택지가 넓어졌습니다.",
+      "verificationNote": "글로벌 AI 일일 브리프 소스 및 X 플랫폼 다중 채널 포착",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "X (AI 속보·유출)",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBzVDlNWFV1OGxaNm1iRjhxVmN2eEpPYmMtMmcxclRwc1dhZndYeDJ4QnlsUDFPZTBzQjdtc3ZLa2o1dkhmakE1YzNtaXlBdnJpdmNnNU1lTHNHU2x5T2V1cXU0VUthdw?oc=5",
+          "authority": "x_social"
+        }
+      ],
+      "publishedAt": "2026-12-19T09:14:09Z",
+      "discoveredAt": "2026-12-20T10:40:46Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "built-chatgpt-intelligent-ui",
+      "tier": "A",
+      "magnitude": 8.0,
+      "category": "frontier_model",
+      "koreanTitle": "OpenAI, 질문 맞춤형 시각 인터페이스 'Intelligent UI' 도입",
+      "originalTitle": "How we built Intelligent UI in ChatGPT",
+      "oneLineImpact": "텍스트 한계를 넘어 질문에 맞는 다이어그램과 대화형 도구를 실시간 생성하는 응답 시스템 공개",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "ChatGPT 기본 플랜 통합",
+          "detail": "기존 대화형 응답 구조 내 서버 컴파일러와 클라이언트 런타임 적용"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "실시간 시각화 및 도구 빌드",
+          "detail": "텍스트 설명만 제공하던 기존 방식 대비 복잡한 개념 직관적 전달 강화"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "맞춤형 UI 및 인터랙티브 요소 생성",
+          "detail": "질문 의도에 맞춰 다이어그램을 그리거나 사용자가 직접 조작할 수 있는 도구 구축"
+        }
+      ],
+      "comparisonContext": "OpenAI는 출시 이후 4년간 주로 텍스트 중심으로 답변을 제공하던 한계를 극복하기 위해 새로운 응답 시스템인 Intelligent UI를 구축했다. 모델이 어려운 개념을 이해하면 다이어그램을 그리거나, 사용자가 취할 행동을 돕는 도구를 직접 만들 수 있도록 서버단 컴파일러와 클라이언트 런타임을 대대적으로 개편했다. 이를 통해 대화의 네이티브한 속도를 유지하면서도 시각적 소통 형식이 대폭 확장되었다.",
+      "threeLineSummary": [
+        "OpenAI는 ChatGPT에 질문 맞춤형 시각 인터페이스를 제공하는 'Intelligent UI' 시스템을 구축함",
+        "서버단 컴파일러, 클라이언트 런타임, 플랫폼 네이티브 렌더러를 도입하여 응답 스택을 대대적으로 개편함",
+        "단순 텍스트 출력을 넘어 다이어그램 생성과 상호작용 가능한 도구 제작이 가능해짐"
+      ],
+      "whyItMatters": "사용자가 복잡한 개념이나 과제를 수행할 때 텍스트 답변에 의존하지 않고, 즉시 시각 자료와 조작 가능한 도구를 얻을 수 있어 생산성과 이해도가 크게 향상됩니다.",
+      "verificationNote": "OpenAI 공식 엔지니어링 블로그를 통해 발표된 공식 기능입니다.",
+      "hasOfficialSource": true,
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/how-we-built-intelligent-ui",
+          "authority": "official_lab"
+        }
+      ],
+      "publishedAt": "2026-12-18T08:00:00Z",
+      "discoveredAt": "2026-12-20T10:40:44Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
     {
       "id": "1.55-1214-bits-close-confirm-deepseek",
       "tier": "A",
@@ -500,102 +644,6 @@
       ],
       "publishedAt": "2026-12-20T06:18:17Z",
       "discoveredAt": "2026-12-20T09:18:02Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "bureau-farm-farmers-support-u.s.-work",
-      "tier": "B",
-      "magnitude": 6.8,
-      "category": "industry_policy",
-      "koreanTitle": "a16z 마틴 카사도: AI 사이버 보안 위협은 과장됐다",
-      "originalTitle": "Our work with the Farm Bureau to support U.S. farmers",
-      "oneLineImpact": "AI 해커 대두에도 누구나 최고 방어자가 되어 보안 리스크는 충분히 통제 가능",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "보안 인프라 투자 지속",
-          "detail": "대형 AI 랩들의 수십억 달러 개발 자금 투입"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "공격과 방어의 동시 고도화",
-          "detail": "AI로 인해 누구나 세계 최고의 해커가 될 수 있는 동시에 최고의 방어자도 가능"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "사이버 보안 리스크에 대한 시각 전환",
-          "detail": "초기 인터넷 시대보다 경제적 피해나 통제 불능 위험이 현저히 낮음"
-        }
-      ],
-      "comparisonContext": "초기 인터넷 시대에는 수백억 달러의 경제적 피해가 발생했던 것과 달리, AI 시대의 보안 위협은 양방향 기술 발전으로 인해 충분히 방어 가능하다는 분석입니다. CISO들이 공포에 떨고 있으나 공격 도구만큼 방어 도구 역시 강력해져 산업계가 잘 대처할 수 있다고 전망합니다.",
-      "threeLineSummary": [
-        "AI가 세계 최고의 해커를 만들고 있으나 동시에 세계 최고의 방어자도 양성 중",
-        "초기 인터넷 시대와 달리 현재 AI 보안 위협은 충분히 통제 가능한 수준",
-        "보안 책임자들의 과도한 공포와 달리 산업계의 방어 역량은 충분히 갖춰져 있음"
-      ],
-      "whyItMatters": "보안 업계의 과도한 공포감을 완화하고, AI 방어 에이전트와 도구를 통한 실질적인 공방 패러다임의 변화를 시사합니다.",
-      "verificationNote": "TechCrunch 단독 인터뷰 기반 공식 팩트",
-      "hasOfficialSource": true,
-      "sources": [
-        {
-          "name": "Google AI",
-          "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
-          "authority": "official_lab"
-        }
-      ],
-      "publishedAt": "2026-12-10T16:00:00Z",
-      "discoveredAt": "2026-12-20T08:18:29Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "around-countries-expanding-languages-playground-world.",
-      "tier": "S",
-      "magnitude": 9.5,
-      "category": "scientific_breakthrough",
-      "koreanTitle": "OpenAI 내부 모델, 60년 만에 밀레니엄 난제 'BSD 추측' 해결 제시",
-      "originalTitle": "Playground is expanding to more countries and languages around the world.",
-      "oneLineImpact": "7대 수학 난제 중 하나인 버치 및 스위너턴다이어 추측에 대한 해결안 최초 제안",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "비공개 내부 연구 모델",
-          "detail": "공식 상용화 플랜 미정, 연구원 한정 접근"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "60년 미해결 수학 난제 접근",
-          "detail": "타원곡선의 유리수 해와 L-함수의 관계 규명 시도"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "고급 수학적 증명 생성 능력",
-          "detail": "단순 연산을 넘어 순수 수학 난제 영역으로 AI 추론 확장"
-        }
-      ],
-      "comparisonContext": "기존 AI 모델들은 벤치마크 시험이나 코딩 보조 수준에 머물렀으나, 이번 성과는 100만 달러 상금이 걸린 7대 밀레니엄 문제 중 하나인 '버치 및 스위너턴다이어(BSD) 추측'의 해결 실마리를 제시했다는 점에서 차원이 다릅니다. 다만 암호학적 파괴력이나 비트코인 보안 무력화와는 무관하며, 순수 수학적 영역의 증명 능력 도약으로 평가받습니다. 검증 과정과 구체적 증명 논문에 대한 학계의 추가 검토가 필요한 상태입니다.",
-      "threeLineSummary": [
-        "OpenAI 내부 모델이 60년 동안 미해결 상태였던 BSD 추측의 해결안을 제안함",
-        "밀레니엄 문제 7개 중 하나로 타원곡선과 L-함수 간의 깊은 연관성을 다룸",
-        "비트코인 암호 체계 해독과는 무관하며 순수 수학 분야의 혁신적 진전임"
-      ],
-      "whyItMatters": "AI가 단순 텍스트 생성을 넘어 인류가 풀지 못한 수학적 난제의 영역까지 침투했음을 증명하는 역사적 사건입니다.",
-      "verificationNote": "글로벌 AI 매체 및 X를 통해 확산 중이나 공식 논문 및 외부 수학자 검증 대기 중",
-      "hasOfficialSource": true,
-      "sources": [
-        {
-          "name": "Google AI",
-          "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
-          "authority": "official_lab"
-        }
-      ],
-      "publishedAt": "2026-12-10T17:00:00Z",
-      "discoveredAt": "2026-12-20T07:48:00Z",
       "isRead": false,
       "isHidden": false,
       "isSimulated": false,
