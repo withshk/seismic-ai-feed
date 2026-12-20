@@ -1,10 +1,106 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T05:47:56Z",
+  "updatedAt": "2026-12-20T06:15:47Z",
   "sourceCount": 19,
   "model": "gemini-flash-lite-latest",
   "warning": null,
   "events": [
+    {
+      "id": "100-200-chatgpt-claude-compared-pricing",
+      "tier": "B",
+      "magnitude": 6.8,
+      "category": "frontier_model",
+      "koreanTitle": "Claude vs ChatGPT 플랜 비교: $100 및 $200 요금제 분석",
+      "originalTitle": "Claude Pricing vs ChatGPT: $100 and $200 Tiers Compared - shattered.io",
+      "oneLineImpact": "Claude와 ChatGPT의 고가 구독 플랜($100~$200) 구성 및 혜택 비교",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "$100 / $200 월 구독",
+          "detail": "양대 파이터의 고가 플랜 기능 차별화 비교 분석"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "고급 에이전트 작업",
+          "detail": "전문가 및 파워유저 대상 확장된 사용량 제공"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "티어별 리소스 분할",
+          "detail": "기업 및 헤비 유저를 위한 상위 요금제 가치 검증"
+        }
+      ],
+      "comparisonContext": "OpenAI와 앤트로픽이 제공하는 프리미엄 티어인 $100 및 $200 요금제 구조를 비교하여 각 모델의 에이전트 및 연산 할당량을 대조합니다. 단순 API 비용을 넘어 헤비 유저가 체감하는 비용 대비 성능 효율을 조명합니다.",
+      "threeLineSummary": [
+        "Claude와 ChatGPT의 $100 및 $200 요금제 기능 비교 분석",
+        "파워 유저 및 개발자를 위한 고가 플랜 리소스 할당량 대조",
+        "구독 모델별 비용 대비 체감 성능 차이 집중 조명"
+      ],
+      "whyItMatters": "고비용 AI 구독 플랜을 활용하는 헤비 유저와 개발자들이 예산 대비 최적의 모델을 선택하는 데 도움을 줍니다.",
+      "verificationNote": "다수 웹 커뮤니티 가격 비교 분석 기반",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "Global AI Breaking",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPckdNOENQSEd0T0FZSzBLMWQ4MU9qUmJ5T0R2bGZhcFlOSFRETGlCN2MyZTRWY1lUMjR4aXZ6clVhNnBjMTI5akRfdTJhUWNWR0M1dnVNQW43aG5EUC1BSlhaUmVfMDFidmZ6RERvUjVydm9WQzJZZWdwMGFFbEVlNGFNeUJ4MjNOQjNiMExn?oc=5",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-20T05:13:17Z",
+      "discoveredAt": "2026-12-20T06:15:47Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "action-david-dealroom-department-dystopian-every",
+      "tier": "B",
+      "magnitude": 7.1,
+      "category": "industry_policy",
+      "koreanTitle": "데이비드 삭스: 사전 승인 연방 AI 부서는 디스토피아",
+      "originalTitle": "A federal AI department that pre-approves every model would be dystopian, and a winner-take-all superintelligence monopoly would warrant government action, says David Sacks - Dealroom",
+      "oneLineImpact": "연방 AI 사전 승인 제도의 위험성과 독점 규제에 대한 업계 우려 제기",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "해당 없음",
+          "detail": "정책 및 규제 관련 논평"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "규제 영향력",
+          "detail": "국가별 AI 사전 승인 제도의 부작용 지적"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "규제 기조 비판",
+          "detail": "승자독식 슈퍼인텔리전스 독점에 대한 정부 개입 촉구"
+        }
+      ],
+      "comparisonContext": "모든 AI 모델을 사전 승인하는 연방 부서 신설은 디스토피아적 결과를 낳을 수 있다고 지적합니다. 동시에 승자독식 구조의 초지능 독점 체제에 대해서는 정부의 적절한 조치가 필요하다고 강조하며 균형 있는 규제 방향을 제시합니다.",
+      "threeLineSummary": [
+        "모든 모델을 사전 승인하는 연방 AI 부서 신설에 대한 비판 제기",
+        "승자독식 슈퍼인텔리전스 독점 체제에 대한 정부 개입 필요성 언급",
+        "지나친 사전 규제가 오픈소스 및 기술 혁신을 저해할 우려 지적"
+      ],
+      "whyItMatters": "향후 글로벌 AI 규제 방향과 오픈소스 생태계에 미칠 정책적 파장을 가늠하는 데 중요한 시각을 제공합니다.",
+      "verificationNote": "업계 전문가 인터뷰 및 딜룸 소스 기반",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "Global AI Breaking",
+          "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxPWFpUX0tiMXNvaFpFdjBLcTZUZGxHUElfV0dER3lqRjgtN2NJemoxay1zQTBQVVRnY1NhUWpPMlk3dFlpbV9Fcnpqb1o2RXVLbldxWkoyazBpX3otRFBsSlQ3RmNRdUt4ZXoyMFBkS0pidlpuTDFtUk14NlQwbDRKQnBPR1dpNG5La1dBXzVLaFU5WFIza1prOVFmRUxfUURHTXV0YWMtcmhwckt1NWloZ0hPNVQ2SGZ5N1pLOGlRRDhadGhoUW4tb1dmaF9kY1BfNXVIMFNwQ3FpOG1PLWVsRHZXalEydTM2ODNiX2VQazdMV3lOSU5tZjFrMTdhMk9lbGtPT3JLekgzZk1Na0l1VlpqM0RxdUplZXRGYVNuV2poS1dJaEtFMmMxNy0?oc=5",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-20T04:12:41Z",
+      "discoveredAt": "2026-12-20T06:15:47Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
     {
       "id": "biggest-blog.google-gemini-live-upgrade-yet",
       "tier": "A",
@@ -14624,102 +14720,6 @@
       ],
       "publishedAt": "2026-12-10T14:00:00Z",
       "discoveredAt": "2026-12-17T02:48:00Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "60종-ax-공무원이-만든-본격화-전남광주",
-      "tier": "B",
-      "magnitude": 6.8,
-      "category": "industry_policy",
-      "koreanTitle": "전남광주, 공무원이 직접 개발한 행정 AI 프로그램 60종 도입",
-      "originalTitle": "공무원이 직접 만든 AI 프로그램 60종…전남광주, 행정 AX 본격화",
-      "oneLineImpact": "지자체 공무원들이 직접 AI 행정 프로그램을 60종 구축해 업무 효율 극대화",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "자체 개발 및 실증",
-          "detail": "외부 고비용 솔루션 도입 대신 내부 역량 활용"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "행정 AX 업무 적용",
-          "detail": "단순 반복 행정 업무 자동화 처리"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "맞춤형 행정 AI 60종",
-          "detail": "현업 실무자가 직접 기획·구축한 실전 AI 도입"
-        }
-      ],
-      "comparisonContext": "기존의 일괄 도입형 상용 소프트웨어와 달리, 지자체 공무원들이 행정 현장의 특수성을 반영해 직접 AI 프로그램을 제작·적용했다는 점에서 차별화된다. 비용 절감과 함께 현업 밀착형 업무 혁신이 가능하다는 장점이 있으나, 지속적인 유지보수 및 보안 검증 체계는 과제로 남는다.",
-      "threeLineSummary": [
-        "전남광주 지역에서 공무원이 직접 제작한 AI 프로그램 60종 공개",
-        "행정 영역의 AX(AI 전환) 가속화 및 맞춤형 업무 자동화 추진",
-        "외부 솔루션 의존도를 낮추고 실무 중심의 실증 과제 확대"
-      ],
-      "whyItMatters": "지자체 차원에서 AI를 단순 도입하는 것을 넘어 실무자가 직접 행정 AX를 주도하는 모범 사례가 될 수 있습니다.",
-      "verificationNote": "AI타임스 보도 기준 단일 소스이나 지자체 공식 행정 AX 추진 사항임.",
-      "hasOfficialSource": false,
-      "sources": [
-        {
-          "name": "AI타임스",
-          "url": "https://www.aitimes.com/news/articleView.html?idxno=218531",
-          "authority": "major_tech_press"
-        }
-      ],
-      "publishedAt": "2026-12-17T11:05:48Z",
-      "discoveredAt": "2026-12-17T02:18:00Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "3종-4배-급증-디일렉-매출-시놀로지",
-      "tier": "B",
-      "magnitude": 6.5,
-      "category": "hardware_robotics",
-      "koreanTitle": "시놀로지, 한국 영상보안 매출 4배 급증에 AI 카메라 3종 추가 출시",
-      "originalTitle": "시놀로지, 한국 영상보안 매출 4배 급증…AI 카메라 3종 추가 출시 - 디일렉",
-      "oneLineImpact": "한국 시장 매출 4배 급증에 힘입어 신규 AI 카메라 3종 전격 투입",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "하드웨어+소프트웨어",
-          "detail": "기존 스토리지 연계형 AI 보안 패키지 강화"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "매출 4배 성장",
-          "detail": "한국 영상보안 시장 내 가파른 점유율 확대"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "AI 카메라 3종 추가",
-          "detail": "지능형 영상 분석 및 보안 감시 기능 고도화"
-        }
-      ],
-      "comparisonContext": "기존 범용 보안 카메라 대비 온프레미스 스토리지(NAS)와 완벽히 결합된 AI 분석 기능을 제공하며, 한국 시장의 폭발적인 수요에 맞춰 라인업을 확장했다. 고가의 클라우드 구독형 보안 솔루션 대비 데이터 유출 우려가 적고 비용 효율적이다.",
-      "threeLineSummary": [
-        "시놀로지 한국 영상보안 매출 전년 대비 4배 급증 기록",
-        "현장 감시 및 분석 성능이 강화된 AI 카메라 3종 신규 출시",
-        "스토리지 기반 지능형 보안 인프라 구축 수요 적극 공략"
-      ],
-      "whyItMatters": "국내 영상보안 시장에서 AI 기반 엣지 컴퓨팅 및 온프레미스 보안 솔루션의 실질적 수요 증가를 보여주는 지표입니다.",
-      "verificationNote": "디일렉 보도 기준 시놀로지코리아 공식 출시 및 실적 발표 내용 반영.",
-      "hasOfficialSource": false,
-      "sources": [
-        {
-          "name": "국내 AI 속보",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9UX0RaYmwtMnY2Uzk0WUdiSmR6SklYcHpXbVZsOEk1YzBaRjVxUmxNRVkwME5oTDItOG5jUmh2RXpOTXpiR2d1ekZkR0cxdU9sS0lQOWNaVnJaUVlqQXF3MlFCOEROZw?oc=5",
-          "authority": "major_tech_press"
-        }
-      ],
-      "publishedAt": "2026-12-17T02:07:39Z",
-      "discoveredAt": "2026-12-17T02:18:00Z",
       "isRead": false,
       "isHidden": false,
       "isSimulated": false,
