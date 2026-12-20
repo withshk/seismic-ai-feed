@@ -1,10 +1,58 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T16:21:33Z",
+  "updatedAt": "2026-12-20T16:31:18Z",
   "sourceCount": 22,
   "model": "gemini-flash-lite-latest",
   "warning": null,
   "events": [
+    {
+      "id": "hn-show-깊이-따라-링크를-브라우저",
+      "tier": "B",
+      "magnitude": 6.8,
+      "category": "dev_open_source",
+      "koreanTitle": "무한 캔버스 웹 탐색 브라우저 'Canvas Browser' 공개",
+      "originalTitle": "Show HN: 링크를 따라 깊이 파고드는 웹 브라우저",
+      "oneLineImpact": "탭 대신 캔버스 위에서 웹페이지를 자유롭게 배치하며 심층 조사를 돕는 실험적 브라우저 출시",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "초기 버전 무료",
+          "detail": "사이드 프로젝트로 개발되어 현재 무료로 공개됨"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "Swift 및 Rust 기반",
+          "detail": "macOS 앱은 Swift, 캔버스 엔진은 Rust, 웹 렌더링은 Chromium 사용"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "무한 캔버스 UI 도입",
+          "detail": "Option+클릭으로 원본 옆에 새 페이지 생성, 전체 경로 한눈에 확인 가능"
+        }
+      ],
+      "comparisonContext": "기존의 선형적인 탭 나열 방식과 달리 무한 캔버스 위에 웹페이지를 배치하고 크기와 위치를 자유롭게 조절할 수 있도록 설계되었습니다. 탭을 단순히 줄이는 것보다 '왜 그 탭을 열었는지' 기억하는 데 초점을 맞추었으며, 스페이스바를 눌러 일반 브라우저처럼 집중 모드로 전환할 수 있습니다. 현재 초기 버전으로 macOS 15 이상을 지원하는 Apple Silicon Mac에서만 실행 가능합니다.",
+      "threeLineSummary": [
+        "탭 대신 무한 캔버스 위에 웹페이지를 배치해 탐색 경로를 한눈에 파악하는 브라우저입니다.",
+        "macOS 앱은 Swift, 캔버스 엔진은 Rust, 렌더링은 Chromium을 사용해 구현되었습니다.",
+        "현재 macOS 15 이상의 Apple Silicon Mac 환경에서 초기 무료 버전으로 이용할 수 있습니다."
+      ],
+      "whyItMatters": "복잡한 심층 조사나 리서치 과정에서 기존 탭 관리의 한계를 극복하고 탐색의 맥락을 시각적으로 유지할 수 있는 새로운 UI 대안을 제시합니다.",
+      "verificationNote": "GeekNews Show HN에 등록된 개발자의 직접 오픈소스 프로젝트 공개 소스임.",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "GeekNews",
+          "url": "https://news.hada.io/topic?id=39360&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "authority": "community_spike"
+        }
+      ],
+      "publishedAt": "2026-12-20T15:40:25Z",
+      "discoveredAt": "2026-12-20T16:31:16Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
     {
       "id": "a16z-building-casado-he-his-martin",
       "tier": "B",
@@ -14647,54 +14695,6 @@
       ],
       "publishedAt": "2026-12-18T02:01:55Z",
       "discoveredAt": "2026-12-18T02:18:07Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "뉴스톱-무사히어로-산재-안전관리자-이엠엑스-잡는",
-      "tier": "B",
-      "magnitude": 6.8,
-      "category": "industry_policy",
-      "koreanTitle": "이엠엑스, 산재 예방 위한 AI 안전관리자 '무사히어로' 출시",
-      "originalTitle": "산재 잡는 AI 안전관리자, 이엠엑스 '무사히어로' 출시 - 뉴스톱",
-      "oneLineImpact": "산업 현장 안전사고 예방을 위한 특화 AI 솔루션 도입 가속화",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "B2B 맞춤형 견적",
-          "detail": "산업 현장별 도입 비용 상이"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "실시간 위험 감지",
-          "detail": "현장 안전 징후 모니터링 정확도 제고"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "AI 기반 자동 안전 관리",
-          "detail": "기존 인력 중심 모니터링 한계 보완"
-        }
-      ],
-      "comparisonContext": "이엠엑스가 선보인 '무사히어로'는 산업 현장의 산재를 예방하기 위한 AI 안전관리 솔루션이다. 기존의 사람 중심 안전 점검 방식에서 벗어나 실시간 AI 모니터링을 통해 위험 요소를 조기에 발견하도록 지원한다.",
-      "threeLineSummary": [
-        "이엠엑스, AI 안전관리자 '무사히어로' 출시",
-        "산업 현장 실시간 위험 감지 및 산재 예방",
-        "B2B 환경에 맞춘 특화 AI 솔루션 확장"
-      ],
-      "whyItMatters": "제조 및 건설 현장 등 위험한 작업 환경에서 AI를 활용한 실질적인 안전 관리 체계를 구축할 수 있다.",
-      "verificationNote": "국내 매체를 통해 보도된 B2B 특화 AI 솔루션 출시 소식",
-      "hasOfficialSource": false,
-      "sources": [
-        {
-          "name": "국내 AI 속보",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5QWGJXRzR1VnNUaWxMNFlLWExLdnFPd2JDUGJLQ0hxVzY4TTNpY1JUci1Va0M5MDJweks4ZVNTQ1ZMbnF3Q3VzVGMyX1dGTGRiU293aW9TczVpZ3RzYUE?oc=5",
-          "authority": "major_tech_press"
-        }
-      ],
-      "publishedAt": "2026-12-18T02:05:14Z",
-      "discoveredAt": "2026-12-18T02:17:19Z",
       "isRead": false,
       "isHidden": false,
       "isSimulated": false,
