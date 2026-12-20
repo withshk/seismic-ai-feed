@@ -1,10 +1,58 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T21:31:19Z",
-  "sourceCount": 21,
+  "updatedAt": "2026-12-20T21:41:33Z",
+  "sourceCount": 22,
   "model": "gemini-flash-lite-latest",
   "warning": null,
   "events": [
+    {
+      "id": "디지털-수채화-엽서",
+      "tier": "B",
+      "magnitude": 6.8,
+      "category": "dev_open_source",
+      "koreanTitle": "Claude 활용 웹 기반 디지털 수채화 엽서 프로젝트 공개",
+      "originalTitle": "디지털 수채화 엽서",
+      "oneLineImpact": "Claude의 창의력을 활용해 수채화 질감과 미세한 움직임을 구현한 웹 프로젝트 등장",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "무료 웹 브라우저 체험",
+          "detail": "별도의 유료 구독 없이 웹에서 즉시 접속 및 체험 가능"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "실시간 시점 전환 및 수채화 렌더링",
+          "detail": "paper grain 및 pigment 설정 조절 기능 포함"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "인터랙티브 디지털 아트 구현",
+          "detail": "Claude 기반의 창의적 구현으로 시점 회전 및 사운드 조화 제공"
+        }
+      ],
+      "comparisonContext": "기존의 정적인 고화질 명화 뷰어(Artvee 등)나 일반적인 2D 디지털 아트북과 달리, 사용자가 시점을 자유롭게 돌리며 수채화 질감과 미세한 움직임, 사운드를 함께 즐길 수 있는 인터랙티브 웹 프로젝트다. Hacker News 커뮤니티 등에서 시점 필터와 수채화 질감의 조화에 대해 다양한 피드백이 오가고 있으며, AI를 활용한 창의적 웹 개발 사례로 주목받고 있다. 다만 일부 사용자는 화면 공간 필터로 인해 시점을 돌릴 때 수채화 느낌이 다소 깨지는 현상이나 방향 감각 저하 등의 한계를 지적하기도 했다.",
+      "threeLineSummary": [
+        "Claude의 창의력을 활용하여 수채화 엽서 구도와 움직임을 구현한 웹사이트 공개",
+        "브라우저에서 자유로운 시점 전환과 수채화 질감(paper grain, pigment) 설정 지원",
+        "Hacker News 등에서 인터랙티브한 시각 효과와 창의적 활용성에 대해 호평 획득"
+      ],
+      "whyItMatters": "개발자 및 크리에이터들에게 대형 언어 모델과 최신 웹 기술이 결합하여 구현할 수 있는 인터랙티브 디지털 아트의 새로운 가능성을 보여준다.",
+      "verificationNote": "GeekNews 및 Hacker News 커뮤니티 토론 내용을 기반으로 크로스 체크됨.",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "GeekNews",
+          "url": "https://news.hada.io/topic?id=39369&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "authority": "community_spike"
+        }
+      ],
+      "publishedAt": "2026-12-20T19:38:18Z",
+      "discoveredAt": "2026-12-20T21:41:33Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
     {
       "id": "4.9-anthropic-due-grok-january-month.",
       "tier": "B",
@@ -14632,54 +14680,6 @@
       ],
       "publishedAt": "2026-12-18T09:50:47Z",
       "discoveredAt": "2026-12-18T15:18:55Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "virtualbox-개발자들-검토-전직-포크-프로젝트",
-      "tier": "B",
-      "magnitude": 6.8,
-      "category": "dev_open_source",
-      "koreanTitle": "전직 개발자들, Oracle VirtualBox 오픈소스 포크 검토",
-      "originalTitle": "전직 VirtualBox 개발자들, 프로젝트 포크 검토",
-      "oneLineImpact": "VirtualBox 개발 종료 우려 속 전직 개발자들이 새 이름으로 포크 추진",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "무료 오픈소스 유지",
-          "detail": "핵심 기능은 기존 오픈소스 패키지에 포함"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "20년 가상화 노하우",
-          "detail": "QEMU 등 대안에 만족하지 못한 사용자를 위한 지속 개발"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "커뮤니티 중심 유지보수",
-          "detail": "독점 확장 팩에는 Intel PXE ROM과 OCI 연동만 잔존"
-        }
-      ],
-      "comparisonContext": "Oracle의 VirtualBox 개발 종료 가능성이 제기되면서 전직 개발자들이 커뮤니티 주도 포크 계획을 검토하고 있습니다. 대다수 사용자가 필요로 하는 기능은 이미 오픈소스 패키지에 포함되어 있어 향후 지속적인 개발이 기대됩니다. 독점 확장 팩에는 Intel PXE ROM과 OCI 연동 기능만 남아 있는 상태입니다.",
-      "threeLineSummary": [
-        "전직 VirtualBox 핵심 개발자들이 GitHub 개인 성명을 통해 포크 검토 의명 표명",
-        "대다수 사용자에게 필요한 기능은 이미 오픈소스 패키지에 포함",
-        "독점 확장 팩에는 Intel PXE ROM과 OCI 연동 기능만 남음"
-      ],
-      "whyItMatters": "20년간 사용되어 온 대표적 가상화 도구의 생태계가 유지될 수 있는 중요한 분수령입니다.",
-      "verificationNote": "개발자 개인 성명 및 Phoronix 보도를 통해 교차 검증됨",
-      "hasOfficialSource": false,
-      "sources": [
-        {
-          "name": "GeekNews",
-          "url": "https://news.hada.io/topic?id=39225&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "authority": "community_spike"
-        }
-      ],
-      "publishedAt": "2026-12-18T11:01:06Z",
-      "discoveredAt": "2026-12-18T14:48:25Z",
       "isRead": false,
       "isHidden": false,
       "isSimulated": false,
