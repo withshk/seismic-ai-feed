@@ -1,10 +1,202 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T13:21:17Z",
-  "sourceCount": 19,
+  "updatedAt": "2026-12-20T13:31:20Z",
+  "sourceCount": 20,
   "model": "gemini-flash-lite-latest",
   "warning": null,
   "events": [
+    {
+      "id": "a16z-apocalypse-casado-fear-martin-security",
+      "tier": "B",
+      "magnitude": 6.8,
+      "category": "industry_policy",
+      "koreanTitle": "a16z 마틴 카사도: AI 사이버 보안 재앙은 과장되었다",
+      "originalTitle": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+      "oneLineImpact": "AI가 최고의 해커를 만들지만 누구나 최고의 방어자도 될 수 있어 보안 리스크는 낮음",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "해당 없음",
+          "detail": "투자사 관점의 거시적 산업 분석 리포트 성격"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "사이버 보안 리스크: 낮음",
+          "detail": "초기 인터넷 시절 수십억 달러 피해와 달리 AI는 방어 역량도 함께 급상승함"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "방어 주도권 균형",
+          "detail": "공격 기술 고도화만큼 AI 기반 방어 시스템 구축 비용과 난이도도 대폭 낮아짐"
+        }
+      ],
+      "comparisonContext": "안드로센 호로위츠(a16z)의 파트너이자 국방부 분산 컴퓨팅 및 보안 전문가 출신인 마틴 카사도는 현재 기업들이 우려하는 AI 사이버 보안 위협이 과장되었다고 진단했다. 초기 인터넷 도입기에는 수십억 달러의 경제적 피해가 발생했으나, AI 시대에는 방어자 역시 동일한 고성능 도구를 활용할 수 있어 산업계가 충분히 통제 가능하다는 입장이다. 단기적 해킹 증가세에도 불구하고 장기적 방어 생태계가 빠르게 성숙하고 있음을 강조했다.",
+      "threeLineSummary": [
+        "a16z의 스타 투자자 마틴 카사도가 AI 사이버 보안 위협은 과장되었으며 통제 가능하다고 진단함",
+        "AI로 인해 공격 능력이 극대화되는 동시에 방어 능력 또한 누구나 최고 수준으로 끌어올릴 수 있음",
+        "초기 인터넷 시대와 달리 산업계가 이미 보안 위협을 방어할 준비가 잘 갖춰져 있다는 분석임"
+      ],
+      "whyItMatters": "AI 도입으로 인한 보안 공포감이 과도하게 확산된 상황에서, 최고 수준의 기술 투자자와 보안 전문가가 방어 생태계의 우위를 점쳤다는 점에서 업계의 과도한 불안을 진정시키는 시각을 제공합니다.",
+      "verificationNote": "TechCrunch 인터뷰 기반 공식 오피니언 리포트",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-18T23:43:27Z",
+      "discoveredAt": "2026-12-20T13:31:20Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "ambitions-appetite-collide-deep-india-risk",
+      "tier": "B",
+      "magnitude": 6.5,
+      "category": "industry_policy",
+      "koreanTitle": "인도 딥테크 벤처 생태계의 한계와 미국 이탈 가속화",
+      "originalTitle": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+      "oneLineImpact": "인도 딥테크 투자 규모 31억 달러 기록했으나, 현지 VC의 전문성 부족으로 실리콘밸리 이전 증가",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "딥테크 투자 31억 달러",
+          "detail": "전년 대비 전체 투자금 38% 증가했으나 펀딩 라운드 수는 42% 감소"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "첫 투자 유치 53% 급감",
+          "detail": "초기 딥테크 스타트업이 자금을 확보한 건수는 84건으로 대폭 축소됨"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "스타트업 미국 본사 이전",
+          "detail": "현지 투자자의 기술 이해도 부족과 실리콘밸리 검증 선호로 인한 이탈"
+        }
+      ],
+      "comparisonContext": "인도 정부가 딥테크 생태계 육성에 수십억 달러를 쏟아붓고 있으나, 현지 벤처캐피털(VC)들의 위험 회피 성향과 기술 이해도 부족으로 인해 스타트업들이 본사를 미국으로 옮기고 있다. 회로기판 설계 AI를 개발하는 'Copperhead'의 창업자 안미슈 초우한의 사례처럼, 현지 투자자들이 PCB가 무엇인지도 모르는 경우가 비일비재해 초기 투자 라운드의 53%가 감소했다. 결과적으로 자금이 상위 10개 대형 라운드에만 쏠리는 양극화가 심화되고 있다.",
+      "threeLineSummary": [
+        "인도의 2026년 딥테크 총 투자금은 31억 달러로 증가했으나 초기 펀딩 라운드 수는 42% 감소함",
+        "현지 VC들의 낮은 기술 이해도와 실리콘밸리 검증 선호 현상으로 스타트업의 미국 이탈이 가속화됨",
+        "PCB 설계 AI 스타트업 등 고도화된 기술 기업들이 자금난을 견디지 못하고 해외로 빠져나가는 중임"
+      ],
+      "whyItMatters": "글로벌 AI 및 딥테크 혁신이 특정 지역의 자본 및 인프라 집중도에 따라 어떻게 좌우되는지 보여주는 생태계 지표로, 개발도상국 딥테크 스타트업들의 구조적 한계를 드러냅니다.",
+      "verificationNote": "TechCrunch 단독 보도 및 트락슨(Tracxn) 2026 보고서 인용",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-18T01:02:00Z",
+      "discoveredAt": "2026-12-20T13:31:20Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "공개-로보틱스-로봇신문-오픈소스-프레임워크-피지컬",
+      "tier": "B",
+      "magnitude": 6.8,
+      "category": "hardware_robotics",
+      "koreanTitle": "호라이즌 로보틱스, 피지컬 AI 오픈소스 '홀로월드' 공개",
+      "originalTitle": "中 호라이즌 로보틱스, 피지컬 AI 오픈소스 프레임워크 ‘홀로월드’ 공개 - 로봇신문",
+      "oneLineImpact": "피지컬 AI 개발을 위한 오픈소스 프레임워크 홀로월드 최초 공개",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "오픈소스 무료 공개",
+          "detail": "개발자 생태계 확장을 위한 무료 개방"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "피지컬 AI 최적화",
+          "detail": "로봇 제어 및 센서 통합 시뮬레이션 지원"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "오픈소스 프레임워크",
+          "detail": "로봇 및 피지컬 AI 개발 진입장벽 완화"
+        }
+      ],
+      "comparisonContext": "중국 호라이즌 로보틱스가 피지컬 AI 개발을 지원하는 오픈소스 프레임워크 '홀로월드를 공개했습니다. 기존 상용 로봇 개발 솔루션 대비 접근성을 높였으며, 로봇 제어와 시뮬레이션 연동 성능을 강화한 것이 특징입니다. 다만 실전 현장 적용 가능성에 대해서는 추가 검증이 필요합니다.",
+      "threeLineSummary": [
+        "호라이즌 로보틱스, 피지컬 AI 오픈소스 프레임워크 '홀로월드' 공개",
+        "로봇 개발 및 센서 통합 시뮬레이션 지원",
+        "개발자 생태계 확장을 위한 오픈소스 정책 채택"
+      ],
+      "whyItMatters": "피지컬 AI와 로봇 공학 분야의 개발자들이 비용 부담 없이 활용할 수 있는 새로운 오픈소스 도구가 확보되었습니다.",
+      "verificationNote": "로봇신문 보도를 통해 확인된 단일 출처 소식임",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "국내 AI 속보",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE14MHdhRTBwZzZFNC1zZTM2cW16TDd3NG95b1NPcXprMEN6aTczVWR5VjRxU1RjRldPakNZbWlfNnpxNHkyNk5wVC1yR19VejI2X0hGblgzYnNKVGhGSzBCUVpXT0lFazd5QlA4Yg?oc=5",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-20T12:44:48Z",
+      "discoveredAt": "2026-12-20T13:31:18Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "ces서-lg이노텍-공개-라이센스뉴스-로봇-모듈",
+      "tier": "B",
+      "magnitude": 6.7,
+      "category": "hardware_robotics",
+      "koreanTitle": "LG이노텍, CES서 로봇용 피지컬 AI 센서 통합 모듈 첫선",
+      "originalTitle": "LG이노텍, CES서 피지컬 AI 솔루션 공개…로봇 카메라·센서 통합 모듈 첫선 - 라이센스뉴스",
+      "oneLineImpact": "로봇 카메라와 센서를 하나로 통합한 피지컬 AI 솔루션 공개",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "CES 공개 제품",
+          "detail": "B2B 로봇 제조사 대상 솔루션"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "통합 모듈 탑재",
+          "detail": "카메라와 센서의 유기적 연동 성능 강화"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "하드웨어 통합",
+          "detail": "로봇용 피지컬 AI 하드웨어 솔루션 다변화"
+        }
+      ],
+      "comparisonContext": "LG이노텍이 CES를 통해 로봇 카메라와 센서를 결합한 피지컬 AI 통합 모듈을 최초로 공개했습니다. 기존 개별 부품 단위의 공급에서 벗어나, AI 자율주행 및 로봇 제어에 최적화된 하드웨어 통합 솔루션을 제시한 것이 차별점입니다.",
+      "threeLineSummary": [
+        "LG이노텍, CES에서 피지컬 AI 솔루션 및 로봇 센서 통합 모듈 공개",
+        "로봇 카메라와 고성능 센서를 결합해 자율주행 및 인식률 향상",
+        "B2B 로봇 하드웨어 시장을 겨냥한 전략적 제품"
+      ],
+      "whyItMatters": "로봇 및 피지컬 AI 하드웨어 인프라에서 국내 기업의 센서 통합 기술력을 가늠할 수 있는 중요한 이정표입니다.",
+      "verificationNote": "라이센스뉴스 보도를 통해 확인된 단일 출처 소식임",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "국내 AI 속보",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBHdzNfZUpBcFFsSDh4UHEybUZrdks0eWM1WVZNZ3VCLUt6aHotTURTQ21FMlVlM3JscnZuNXhtdGIwbWNKdzYwZ2wyY2VTRVVaSm90UEZXRms0MUlfNU5fQjM1ZXE1U3dVZjFJ?oc=5",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-20T11:27:22Z",
+      "discoveredAt": "2026-12-20T13:31:18Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
     {
       "id": "biomedicine-embeddinggemma",
       "tier": "B",
@@ -14528,198 +14720,6 @@
       ],
       "publishedAt": "2026-12-17T16:40:13Z",
       "discoveredAt": "2026-12-17T20:18:20Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "ai-found-anthropic-around-biology-claude-conjectures",
-      "tier": "B",
-      "magnitude": 7.3,
-      "category": "industry_policy",
-      "koreanTitle": "미 상무부, 불법 유입 중국산 AI 칩 원격 차단 추진",
-      "originalTitle": "Claude Conjectures: Anthropic Opens AI-Found Biology Ideas to Lab Testing - Around Prague",
-      "oneLineImpact": "수출 통제 회피 방지 위해 소프트웨어 기반 벽돌화 도입",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "규제 대상 고성능 GPU 전면 적용",
-          "detail": "엔비디아 등 칩 제조사에 관련 소프트웨어 의무화"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "실시간 위치 추적 및 원격 잠금",
-          "detail": "중국 영토 진입 시 칩 기능 완전 정지(Brick)"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "하드웨어 수준의 지오펜싱 보안",
-          "detail": "밀수 및 우회 공급망 원천 차단 시도"
-        }
-      ],
-      "comparisonContext": "하워드 루트닉 미 상무장관은 상원 청문회에서 수출 통제 대상인 고성능 AI 칩이 밀수를 통해 중국으로 유입되는 것을 막기 위해 강력한 규제안을 추진하겠다고 밝혔다. 칩 제조사 소프트웨어에 GPS와 유사한 지오펜싱 기능을 탑재하여, 제한 구역인 중국에 도달할 경우 칩을 원격으로 무력화(Brick)하는 방안이 한 달 내로 마련될 예정이다. 이는 기존 엔비디아의 클라우드 추적 소프트웨어(Fleet Intelligence)보다 훨씬 강도 높은 조치다.",
-      "threeLineSummary": [
-        "미 상무부, 중국 밀수 방지 위해 수출 제한 AI 칩 원격 차단(Brick) 규칙 추진",
-        "엔비디아 등 칩 제조사 소프트웨어에 위치 추적 및 자동 잠금 기능 의무화 방침",
-        "한 달 내 구체적 규정 발표 예정, 기존 감사 시스템보다 강력한 제재 수단"
-      ],
-      "whyItMatters": "글로벌 AI 반도체 공급망과 미·중 기술 패권 경쟁에 있어 하드웨어 제어 수준을 한 단계 끌어올리는 규제적 변곡점입니다.",
-      "verificationNote": "TechCrunch 단독 보도 및 상원 청문회 증언 기반",
-      "hasOfficialSource": false,
-      "sources": [
-        {
-          "name": "Global AI Breaking",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPa0hOU3ZKZVI2SDVsWTlBWjgwZ1NpRmxPUVhxQnZjeS1uTFJ0ZUdaNUZXTFBpQXVOdE1kaS1heWFRRGFiWGdlU18yMDV6SlpiNDg4RmJ0WGN1NlcwZ25KRWZ6Ympvc2lzNGJlbmQ4ZnlwUjRLSW9PbVZuNU1UaXBFTjUxRTdMVjBFeUlUTDhaZGI3NWV2T3VxSHhKU3FvTjJQajdTN3pRZEZqaG8?oc=5",
-          "authority": "major_tech_press"
-        }
-      ],
-      "publishedAt": "2026-12-17T19:40:46Z",
-      "discoveredAt": "2026-12-17T20:18:05Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "3배로-동시-동영상-메타-모델-생성",
-      "tier": "B",
-      "magnitude": 6.8,
-      "category": "frontier_model",
-      "koreanTitle": "메타, 이미지·동영상 생성 모델 동시 공개...속도 3배 향상",
-      "originalTitle": "메타, 이미지·동영상 생성 모델 동시 출시...영상 생성 시간 3배로",
-      "oneLineImpact": "멀티모달 생성 모델 동시 출시로 기존 대비 동영상 생성 속도 3배 개선",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "추후 공개 예정",
-          "detail": "기존 메타 생성 모델 플랫폼 연동 정책 유지 예상"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "생성 속도 3배 향상",
-          "detail": "이전 모델 및 동종 업계 경쟁 모델 대비 대폭 단축된 렌더링 시간"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "이미지·동영상 동시 생성",
-          "detail": "두 가지 모달리티를 통합 처리하여 작업 효율 극대화"
-        }
-      ],
-      "comparisonContext": "메타가 새롭게 선보인 이미지 및 동영상 동시 생성 모델은 기존 모델에 비해 비디오 렌더링 및 생성 속도를 약 3배까지 끌어올렸다. 단일 파이프라인에서 이미지와 영상을 동시에 처리할 수 있어 콘텐츠 크리에이터들의 작업 지연을 대폭 줄인 것이 특징이다.",
-      "threeLineSummary": [
-        "메타, 이미지와 동영상을 동시에 생성하는 신규 멀티모달 모델 전격 공개",
-        "영상 생성 시간을 기존 대비 3배 단축하여 실시간 작업 효율성 강화",
-        "크리에이터 생태계를 겨냥한 고성능 멀티모달 미디어 생성 기능 탑재"
-      ],
-      "whyItMatters": "영상 콘텐츠 제작 시 가장 큰 병목 현상이었던 렌더링 속도가 3배 빨라지면서, 실무에서 AI 미디어 생성 도구의 활용도가 한층 높아질 것으로 기대됩니다.",
-      "verificationNote": "AI타임스 보도 기반 (Official: False, 단일 소스이나 공식 발표 내용)",
-      "hasOfficialSource": false,
-      "sources": [
-        {
-          "name": "AI타임스",
-          "url": "https://www.aitimes.com/news/articleView.html?idxno=218551",
-          "authority": "major_tech_press"
-        }
-      ],
-      "publishedAt": "2026-12-17T18:08:27Z",
-      "discoveredAt": "2026-12-17T19:48:16Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "3분-공개...1초-만에-모델-변경-생성하는",
-      "tier": "B",
-      "magnitude": 6.7,
-      "category": "frontier_model",
-      "koreanTitle": "알리바바, 3분 이상 실시간 영상 생성 월드 모델 공개",
-      "originalTitle": "알리바바, 3분 이상 실시간 영상 생성하는 월드 모델 공개...1초 만에 장면 변경",
-      "oneLineImpact": "1초 만에 장면 변경이 가능한 3분 장기 일관성 실시간 영상 월드 모델",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "기업용 API 및 클라우드 연동",
-          "detail": "알리바바 클라우드 생태계 내 제공 예상"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "3분 이상 장기 영상 생성",
-          "detail": "기존 수초 단위 영상 생성의 한계를 넘어선 연속성 확보"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "1초 만에 실시간 장면 전환",
-          "detail": "월드 모델 기반 물리 법칙 및 공간 일관성 유지 강화"
-        }
-      ],
-      "comparisonContext": "기존 AI 동영상 생성 모델들이 수초 안팎의 짧은 클립 생성에 그쳤던 반면, 알리바바의 새 월드 모델은 3분 이상의 긴 영상을 일관성 있게 생성한다. 특히 1초 만에 장르나 배경 장면을 급격히 변경할 수 있어 물리 시뮬레이션 및 메타버스 콘텐츠 제작 능력을 대폭 끌어올렸다.",
-      "threeLineSummary": [
-        "알리바바, 3분 이상의 긴 러닝타임과 공간 일관성을 유지하는 월드 모델 발표",
-        "단 1초 만에 장면과 배경을 실시간으로 전환하는 고속 생성 기능 제공",
-        "물리적 법칙을 이해하고 시뮬레이션하는 월드 모델의 상용화 가능성 타진"
-      ],
-      "whyItMatters": "단편적인 영상 생성을 넘어 장편 영상과 실시간 인터랙티브 환경을 구축할 수 있는 월드 모델의 기술적 진보를 보여줍니다.",
-      "verificationNote": "AI타임스 보도 기반 (Official: False)",
-      "hasOfficialSource": false,
-      "sources": [
-        {
-          "name": "AI타임스",
-          "url": "https://www.aitimes.com/news/articleView.html?idxno=218578",
-          "authority": "major_tech_press"
-        }
-      ],
-      "publishedAt": "2026-12-17T17:49:17Z",
-      "discoveredAt": "2026-12-17T19:48:16Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "2700억원-2대에-도난-미국서-상당-실린",
-      "tier": "B",
-      "magnitude": 6.5,
-      "category": "hardware_robotics",
-      "koreanTitle": "미국서 도난당한 2,700억 원 상당 엔비디아 AI 칩 전량 회수",
-      "originalTitle": "미국서 도난 트럭 2대에 실린 2700억원 상당 엔비디아 칩 회수",
-      "oneLineImpact": "대규모 트럭 탈취 사건으로 유출된 고가 엔비디아 AI 가속기 전량 압수",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "시가 약 2,700억 원",
-          "detail": "최신 엔비디아 고성능 AI 칩 대량 물량 보안 사고"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "최첨단 AI 인프라 자산",
-          "detail": "글로벌 AI 데이터센터 핵심 반도체 공급망 타격 방지"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "AI 물리적 보안 이슈 대두",
-          "detail": "고가 하드웨어 운송 및 물류 보안 시스템 강화 계기"
-        }
-      ],
-      "comparisonContext": "AI 인프라의 핵심인 엔비디아 가속기 칩이 실내 물류 과정에서 트럭 채로 도난당하는 사상 초유의 사건이 발생했으나, 미국 수사 당국의 공조로 2,700억 원어치에 달하는 물량이 전량 회수되었다. 공급망 차원의 물리적 보안 리스크를 여실히 드러낸 사건이다.",
-      "threeLineSummary": [
-        "도난 트럭 2대에 실려 유출되었던 2,700억 원 상당의 엔비디아 AI 칩 회수 완료",
-        "첨단 AI 반도체 공급망을 노린 대규모 물리적 범죄 조직 소탕",
-        "글로벌 AI 하드웨어 자산 운송 및 보안 관리 체계의 중요성 환기"
-      ],
-      "whyItMatters": "소프트웨어 성능 경쟁을 넘어 AI 하드웨어 인프라 자체의 물리적 보안과 공급망 안정성이 얼마나 중요한지 보여주는 대표적 사건입니다.",
-      "verificationNote": "AI타임스 보도 기반 (Official: False)",
-      "hasOfficialSource": false,
-      "sources": [
-        {
-          "name": "AI타임스",
-          "url": "https://www.aitimes.com/news/articleView.html?idxno=218581",
-          "authority": "major_tech_press"
-        }
-      ],
-      "publishedAt": "2026-12-17T17:34:09Z",
-      "discoveredAt": "2026-12-17T19:48:16Z",
       "isRead": false,
       "isHidden": false,
       "isSimulated": false,
