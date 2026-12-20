@@ -1,10 +1,58 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T12:31:18Z",
-  "sourceCount": 20,
+  "updatedAt": "2026-12-20T12:41:21Z",
+  "sourceCount": 22,
   "model": "gemini-flash-lite-latest",
-  "warning": null,
+  "warning": "글로벌 트랙 오류: Expecting ':' delimiter: line 39 column 22 (char 1512)",
   "events": [
+    {
+      "id": "din-넣은-디네-직물-칩을-컴퓨터",
+      "tier": "B",
+      "magnitude": 6.5,
+      "category": "hardware_robotics",
+      "koreanTitle": "나바호족 장인, 1967년 전압 조정기 칩 LM100 직물로 재현",
+      "originalTitle": "컴퓨터 칩을 짜 넣은 화려한 디네(Diné) 직물",
+      "oneLineImpact": "세계 최초 단일 칩 전압 조정기 LM100 내부 구조를 1,000배 확대로 양모 직물 구현",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "해당 없음",
+          "detail": "예술 작품으로 상용 제품 아님"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "1,000배 확대 구현",
+          "detail": "실리콘 다이 한 변 0.038인치 기준"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "반도체와 전통 직조 결합",
+          "detail": "트랜지스터 12개 LM100 내부 회로 완벽 시각화"
+        }
+      ],
+      "comparisonContext": "과거 1994년 인텔 Pentium 프로세서 직물(330만 개 트랜지스터) 작업에 이어, 이번에는 1967년에 출시된 세계 최초 단일 칩 전압 조정기 LM100의 내부 구조를 1,000배 확대로 양모에 담았다. 아닐린 염료와 한 가닥짜리 양모실을 사용하여 현미경으로 본 실리콘 칩의 선명한 색상과 금속 배선을 정교하게 재현한 것이 특징이다. 전통 나바호 직조 기법과 초창기 반도체 역사를 결합한 독창적인 예술적 시도다.",
+      "threeLineSummary": [
+        "4대째 나바호족 직조 장인 Marilou Schultz가 1967년형 LM100 칩 구조를 직물로 제작",
+        "실리콘 다이 크기 0.038인치의 약 1,000배 비율로 41¾ × 38인치 크기 완성",
+        "아닐린 염료와 한 가닥 양모실을 사용하여 금속 배선과 회로의 세밀한 선을 재현"
+      ],
+      "whyItMatters": "반도체 기술의 발전사와 원주민 전통 문화가 결합된 독특한 사례로, 기술의 내부 구조를 아날로그 예술로 승화시키는 과정을 보여준다.",
+      "verificationNote": "GeekNews 단일 출처 (Official: False)",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "GeekNews",
+          "url": "https://news.hada.io/topic?id=39349&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "authority": "community_spike"
+        }
+      ],
+      "publishedAt": "2026-12-20T10:34:06Z",
+      "discoveredAt": "2026-12-20T12:41:21Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
     {
       "id": "boom-digital-free-gemini-plans-plus",
       "tier": "B",
@@ -47,59 +95,6 @@
         }
       ],
       "publishedAt": "2026-12-20T12:12:42Z",
-      "discoveredAt": "2026-12-20T12:31:18Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "another-claims-mathematics-millennium-openai-prestigious",
-      "tier": "S",
-      "magnitude": 9.2,
-      "category": "scientific_breakthrough",
-      "koreanTitle": "OpenAI, 60년 미해결 수학 난제 '버치-스위너턴다이어 추측' 해결 주장",
-      "originalTitle": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics - The Verge",
-      "oneLineImpact": "900페이지 분량의 수학적 증명 및 Lean 프로그래밍 언어로 작성된 계산 증명 공개",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "비공개 (연구 발표)",
-          "detail": "공식 논문 및 온라인 리포지토리 업데이트 형태"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "수학 7대 난제 중 하나 해결",
-          "detail": "수십 년간 수학자들이 풀지 못한 타원곡선 방정식 관련 난제 도전"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "사내 미공개 AI 모델 활용 증명",
-          "detail": "Lean 프로그래밍 언어를 통한 기계 검증 가능한 900페이지 원고 제시"
-        }
-      ],
-      "comparisonContext": "앤스로픽이 리만 가설 증명을 주장한 지 불과 몇 주 만에 OpenAI가 밀레니엄 7대 난제 중 하나인 버치-스위너턴다이어(BSD) 추측의 해결을 주장하며 AI의 수학 난제 해결 경쟁이 격화되고 있습니다. 이번 발표는 60년 동안 수학계의 미제였던 타원곡선 방정식 문제를 다루고 있으며, 사내 미공개 내부 모델과 Lean 프로그래밍 언어로 작성된 900페이지 규모의 계산 증명을 포함하고 있습니다. 다만, 과거 대다수 AI 연구 발표와 마찬가지로 학계의 독립적인 교차 검증은 아직 거치지 않은 상태입니다.",
-      "threeLineSummary": [
-        "OpenAI가 60년간 풀리지 않은 수학 7대 난제 중 하나인 '버치-스위너턴다이어 추측' 해결을 주장했습니다.",
-        "사내 미공개 내부 모델이 참여한 900페이지 분량의 원고와 Lean 언어 기반 계산 증명을 공개했습니다.",
-        "앤스로픽의 리만 가설 증명 주장에 이어 수학계에서 AI의 영향력이 급격히 확대되고 있습니다."
-      ],
-      "whyItMatters": "AI가 단순 텍스트 생성을 넘어 인류가 수십 년간 해결하지 못한 최고 수준의 수학적 난제를 증명하는 단계에 진입했음을 보여주는 역사적 사건입니다. 단, 학계의 철저한 검증이 완료되기 전까지는 신중한 접근이 필요합니다.",
-      "verificationNote": "The Verge 보도 및 OpenAI 연구원의 X 포스팅 기반 (공식 학계 검증 대기 중)",
-      "hasOfficialSource": false,
-      "sources": [
-        {
-          "name": "Global AI Breaking",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTmw2azVnU3VLV0xLbURjaE9VUUJTZDEwN1UwaHNFNktENW5NazBGb3k2VXJ1bWtONlJXdktpc1dFeXF0S3VURE1GYVljdzB3Q0l6XzN6VWtCQk9MTUlNN1ZyMFRaLTdsQ2pfbzBSeUZKcldTNGp3a0RwaEk4UFN6X3E0ZEFfYjREdU00Zjk1ZV9rS2pHT3ppTEVlVlViY1RORjU3ZnhJLXhneXhjbWZwVmEzeXQ3RU44TXc?oc=5",
-          "authority": "major_tech_press"
-        },
-        {
-          "name": "The Verge AI",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
-          "authority": "major_tech_press"
-        }
-      ],
-      "publishedAt": "2026-12-20T11:59:15Z",
       "discoveredAt": "2026-12-20T12:31:18Z",
       "isRead": false,
       "isHidden": false,
