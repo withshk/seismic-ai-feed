@@ -1,10 +1,111 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T13:01:48Z",
-  "sourceCount": 15,
+  "updatedAt": "2026-12-20T13:11:17Z",
+  "sourceCount": 22,
   "model": "gemini-flash-lite-latest",
   "warning": null,
   "events": [
+    {
+      "id": "another-claims-mathematics-millennium-openai-prestigious",
+      "tier": "S",
+      "magnitude": 9.2,
+      "category": "scientific_breakthrough",
+      "koreanTitle": "OpenAI, 수학 난제 '빌의 추측' 및 밀레니엄 문제 해결 주장",
+      "originalTitle": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics - The Verge",
+      "oneLineImpact": "60년 난제 '버치와 스위너턴다이어 추측'을 900페이지 분량 증명",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "비공개 내부 모델 활용",
+          "detail": "공식 API나 유료 요금제 출시 여부 미정"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "900페이지 수학 논문 및 Lean 코드",
+          "detail": "타원곡선 방정식 관련 60년 미해결 난제 정조준"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "자동 기계정리 언어(Lean) 검증",
+          "detail": "인간 수학자들의 검증 작업 착수 상태"
+        }
+      ],
+      "comparisonContext": "최근 앤스로픽이 리만 가설 증명을 주장한 데 이어, OpenAI가 밀레니엄 문제 중 하나인 버치와 스위너턴다이어 추측을 해결했다고 발표했다. 내부 모델이 생성한 900페이지 분량의 원고와 Lean 프로그래밍 언어로 작성된 컴퓨터 검증 가능 증명을 제시했다. 다만 학계의 독립적인 교차 검증은 아직 거치지 않아 공식 확정에는 시간이 소요될 전망이다.",
+      "threeLineSummary": [
+        "OpenAI, 60년간 미해결 상태였던 수학의 난제 '버치와 스위너턴다이어 추측' 해결 주장",
+        "내부 미공개 AI 모델이 작성한 900페이지 분량의 원고 및 Lean 프로그래밍 증명 코드 공개",
+        "앤스로픽의 리만 가설 증명 주장에 이어 AI의 수학 난제 해결 경쟁 본격화"
+      ],
+      "whyItMatters": "AI가 단순 텍스트 생성을 넘어 수학계의 수십 년 된 난제들을 실제로 풀어나가는 역사적 전환점을 보여주며, 학계와의 협업 방식에 큰 충격을 주고 있다.",
+      "verificationNote": "The Verge 보도 및 OpenAI 과학자 X 포스트 기반, 독립적 학술 검증은 아직 미완료 상태",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "Global AI Breaking",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTmw2azVnU3VLV0xLbURjaE9VUUJTZDEwN1UwaHNFNktENW5NazBGb3k2VXJ1bWtONlJXdktpc1dFeXF0S3VURE1GYVljdzB3Q0l6XzN6VWtCQk9MTUlNN1ZyMFRaLTdsQ2pfbzBSeUZKcldTNGp3a0RwaEk4UFN6X3E0ZEFfYjREdU00Zjk1ZV9rS2pHT3ppTEVlVlViY1RORjU3ZnhJLXhneXhjbWZwVmEzeXQ3RU44TXc?oc=5",
+          "authority": "major_tech_press"
+        },
+        {
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-20T11:59:15Z",
+      "discoveredAt": "2026-12-20T13:11:17Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "global-post-election-report",
+      "tier": "B",
+      "magnitude": 6.8,
+      "category": "industry_policy",
+      "koreanTitle": "OpenAI, 2026 글로벌 선거 보고서 공개: 주간 활성 사용자 10억명 돌파",
+      "originalTitle": "Global post-election report",
+      "oneLineImpact": "선거 기간 오남용 방지 및 투표자 지원 성과 발표, 주간 활성 사용자 약 10억명 증가",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "공식 보고서 (무료 공개)",
+          "detail": "글로벌 선거 대응 및 안전 투자 내역 공개"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "주간 활성 사용자 약 10억 명 증가",
+          "detail": "선거 기간 도입된 툴 통합 및 에이전트 워크플로우 반영"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "정치적 중립 및 오남용 방지",
+          "detail": "정치적 중립성 유지 및 선거 보안 능력 강화 조치 강조"
+        }
+      ],
+      "comparisonContext": "OpenAI는 투표자 지원, 오남용 차단, 방어자 지원이라는 3대 목표를 중심으로 2026년 글로벌 선거 대응 성과를 발표했다. 투표 이후 2년 동안 ChatGPT의 주간 활성 사용자가 약 10억 명 가량 증가했으며, 향상된 추론 및 코딩 능력을 바탕으로 안전 대책을 강화했다고 밝혔다. 산업계, 정부, 시민사회와의 협력을 통한 선거 보안의 중요성을 강조했다.",
+      "threeLineSummary": [
+        "OpenAI, 2026년 글로벌 선거 대응 성과 담은 'Global post-election report' 발표",
+        "선거 기간 동안 투표자 지원, 오남용 차단, 방어자 지원에 집중",
+        "투표 이후 2년간 주간 활성 사용자가 약 10억 명 증가하며 프론티어 모델 급성장"
+      ],
+      "whyItMatters": "AI 모델의 급격한 성능 향상과 대규모 사용자 유입 속에서 선거 공정성과 보안을 지키기 위한 기업의 대응 방향을 확인할 수 있습니다.",
+      "verificationNote": "OpenAI 공식 블로그 공지 (Official: True)",
+      "hasOfficialSource": true,
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/global-post-election-report",
+          "authority": "official_lab"
+        }
+      ],
+      "publishedAt": "2026-12-17T17:00:00Z",
+      "discoveredAt": "2026-12-20T13:11:16Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
     {
       "id": "anthropic-block-traffic-websites",
       "tier": "B",
@@ -47,54 +148,6 @@
         }
       ],
       "publishedAt": "2026-12-20T12:37:23Z",
-      "discoveredAt": "2026-12-20T13:01:48Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "another-claims-mathematics-millennium-openai-prestigious",
-      "tier": "A",
-      "magnitude": 8.2,
-      "category": "scientific_breakthrough",
-      "koreanTitle": "OpenAI, 60년 난제 '버치 및 스위너톤다이어 추측' 해결 주장",
-      "originalTitle": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
-      "oneLineImpact": "OpenAI가 수학의 7대 난제 중 하나인 버치 및 스위너톤다이어 추측을 해결했다고 발표했습니다.",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "미공개 (내부 모델 활용)",
-          "detail": "연구 목적으로 내부 계산 모델 사용"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "900페이지 분량의 증명서",
-          "detail": "Lean 프로그래밍 언어로 작성된 기계 검증 가능 증명"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "60년 미해결 난제 접근",
-          "detail": "타원곡선 방정식 관련 수학적 난제 해결 시도"
-        }
-      ],
-      "comparisonContext": "최근 앤스로픽의 리만 가설 해결 주장에 이어, OpenAI가 수학의 또 다른 난제인 '버치 및 스위너톤다이어 추측'을 900페이지 분량의 논문과 Lean 언어 증명 코드로 공개했다. 다만 아직 독립적인 학계의 공식 검증은 거치지 않은 상태로, AI가 수학 연구의 지형을 근본적으로 바꾸고 있음을 보여준다.",
-      "threeLineSummary": [
-        "OpenAI, 60년간 미해결 상태였던 수학 7대 난제 중 하나인 버치 및 스위너톤다이어 추측 해결 주장",
-        "900페이지 규모의 방대한 연구 매뉴얼과 Lean 프로그래밍 언어로 작성된 연산 증명 코드 포함",
-        "앤스로픽의 리만 가설 주장 이후 몇 주 만에 제기된 성과이나, 독립적인 학계의 검증은 아직 필요"
-      ],
-      "whyItMatters": "AI가 단순한 텍스트 생성을 넘어 수학계의 수십 년 된 난제들을 연달두고 정밀 해결해 나아가며, 과학적 발견의 주체로서 자리 잡고 있음을 증명합니다.",
-      "verificationNote": "The Verge AI 단독 보도 및 OpenAI 연구원의 X 포착, 독립적 학계 검증 대기 중",
-      "hasOfficialSource": false,
-      "sources": [
-        {
-          "name": "The Verge AI",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
-          "authority": "major_tech_press"
-        }
-      ],
-      "publishedAt": "2026-12-20T11:59:15Z",
       "discoveredAt": "2026-12-20T13:01:48Z",
       "isRead": false,
       "isHidden": false,
@@ -14666,54 +14719,6 @@
         }
       ],
       "publishedAt": "2026-12-17T18:29:37Z",
-      "discoveredAt": "2026-12-17T19:20:30Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "android-apps-ios-lets-lovable-native",
-      "tier": "B",
-      "magnitude": 6.8,
-      "category": "dev_open_source",
-      "koreanTitle": "노코드 AI 빌더 '러버블', 네이티브 iOS·안드로이드 앱 빌드 기능 출시",
-      "originalTitle": "Lovable now lets you vibe-code native iOS and Android apps",
-      "oneLineImpact": "웹 앱을 넘어 프롬프트 기반으로 스토어 배포용 네이티브 모바일 앱 개발 지원",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "모든 구독 플랜에서 이용 가능",
-          "detail": "추가 과금 없이 네이티브 앱 빌드 기능 전체 제공"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "원스톱 모바일 앱 개발",
-          "detail": "프롬프트 생성부터 백엔드, 테스트, 앱스토어 제출까지 통합"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "모바일 앱 스토어 배포 지원",
-          "detail": "기존 웹 앱을 네이티브 앱으로 전환하거나 처음부터 모바일 앱 제작 가능"
-        }
-      ],
-      "comparisonContext": "노코드 AI 플랫폼 러버블이 기존 웹 애플리케이션 중심에서 벗어나 iOS 및 안드로이드 네이티브 모바일 앱 빌드 기능을 전면 도입했다. 리플릿(Replit) 등 경쟁 플랫폼과의 경쟁이 심화되는 가운데, 사용자는 프롬프트 입력만으로 백엔드 설정과 앱스토어 제출 과정까지 원스톱으로 처리할 수 있다.",
-      "threeLineSummary": [
-        "러버블, 웹 애플리케이션 제작을 넘어 네이티브 iOS 및 안드로이드 앱 개발 기능 출시",
-        "모든 구독 플랜 사용자가 프롬프트 기반으로 앱스토어 배포용 소프트웨어 제작 가능",
-        "백엔드 설정, 자체 테스트, 앱스토어 제출 등 복잡한 절차를 단일 인터페이스로 통합"
-      ],
-      "whyItMatters": "프로그래밍이나 디자인 지식이 없는 일반인도 아이디어만으로 네이티브 모바일 앱을 만들어 스토어에 배포할 수 있는 길이 넓어졌습니다.",
-      "verificationNote": "TechCrunch 보도 기반, 공식 발표 확인",
-      "hasOfficialSource": false,
-      "sources": [
-        {
-          "name": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
-          "authority": "major_tech_press"
-        }
-      ],
-      "publishedAt": "2026-12-17T18:09:35Z",
       "discoveredAt": "2026-12-17T19:20:30Z",
       "isRead": false,
       "isHidden": false,
