@@ -1,10 +1,154 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T13:11:17Z",
-  "sourceCount": 22,
+  "updatedAt": "2026-12-20T13:21:17Z",
+  "sourceCount": 19,
   "model": "gemini-flash-lite-latest",
   "warning": null,
   "events": [
+    {
+      "id": "biomedicine-embeddinggemma",
+      "tier": "B",
+      "magnitude": 7.0,
+      "category": "frontier_model",
+      "koreanTitle": "구글, 바이오메디컬 특화 임베딩 모델 'EmbeddingGemma' 공개",
+      "originalTitle": "Introducing EmbeddingGemma for Biomedicine",
+      "oneLineImpact": "생명과학 및 바이오메디컬 연구를 위한 특화 임베딩 모델 공식 출시",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "공식 발표 및 연구 도구 제공",
+          "detail": "구글 딥마인드 및 리서치 생태계 연동"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "바이오메디컬 도메인 특화",
+          "detail": "의학 및 생물학 논문·데이터 임베딩 최적화"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "의학·생명과학 분야 전용 임베딩 지원",
+          "detail": "범용 모델 대비 전문 바이오 데이터 처리 능력 강화"
+        }
+      ],
+      "comparisonContext": "구글 딥마인드와 구글 리서치가 바이오메디컬 분야에 특화된 새로운 임베딩 모델 'EmbeddingGemma'를 공개했습니다. 일반적인 범용 임베딩 모델과 달리 생명과학 및 의학 분야의 복잡한 텍스트와 데이터를 정밀하게 처리할 수 있도록 설계되었습니다. 이를 통해 제약, 바이오 연구소, 의료 AI 개발 등에서 더 정확한 검색과 분석이 가능해집니다.",
+      "threeLineSummary": [
+        "구글 딥마인드 및 리서치에서 바이오메디컬 전용 임베딩 모델 출시",
+        "의학 및 생명과학 논문·데이터 처리에 최적화된 전문 성능 제공",
+        "의료 및 제약 AI 연구 생태계의 데이터 분석 정확도 향상"
+      ],
+      "whyItMatters": "의학 및 바이오 연구원들이 대규모 문헌과 데이터를 AI로 더 정확하게 분석하고 검색할 수 있는 강력한 기초 도구가 마련되었습니다.",
+      "verificationNote": "Google AI 공식 블로그 발표 (Official: True)",
+      "hasOfficialSource": true,
+      "sources": [
+        {
+          "name": "Google AI",
+          "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+          "authority": "official_lab"
+        }
+      ],
+      "publishedAt": "2026-12-17T17:00:00Z",
+      "discoveredAt": "2026-12-20T13:21:17Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "1017.-105-1214-3.25-49-5.2",
+      "tier": "A",
+      "magnitude": 8.0,
+      "category": "frontier_model",
+      "koreanTitle": "DeepSeek V4.1 Flash 출시, 오픈웨이트 성능 SOTA 등극",
+      "originalTitle": "So I tested DeepSeek V4.1 Flash 1214 on real work. 2 repos, 105 replanted bugs. Find and fix what you can. A big jump from 1017. At max it scores 49 for $3.25, ties GPT-6.2 Sol (xhigh) and Fable 5.2 (xhigh). It's now the best open-weights model I've tested. T - X",
+      "oneLineImpact": "실무 리포 테스트에서 49점 기록, API 비용 $3.25로 GPT-6.2 Sol 등과 동등한 성능 입증",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "$3.25 (API 기준)",
+          "detail": "이전 버전(1017) 대비 대폭 향상된 가성비 제공"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "최대 점수 49점 기록",
+          "detail": "GPT-6.2 Sol (xhigh) 및 Fable 5.2 (xhigh)와 성능 타이 기록"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "실무 리포지토리 버그 수정 능력 대폭 향상",
+          "detail": "105개의 리플랜트된 버그 테스트 통과"
+        }
+      ],
+      "comparisonContext": "DeepSeek V4.1 Flash 1214는 이전 1017 버전 대비 리포지토리 실무 테스트에서 엄청난 도약을 이뤄냈습니다. 최대 성능에서 49점을 기록하며 GPT-6.2 Sol 및 Fable 5.2의 최고(xhigh) 등급과 어깨를 나란히 합니다. API 가격 $3.25로 동급 프론티어 모델 수준의 성능을 제공하여 오픈웨이트 모델 중 최고 수준의 가성비를 보여줍니다.",
+      "threeLineSummary": [
+        "실무 리포지토리 2개와 버그 105개 테스트에서 최대 49점 기록",
+        "API 비용 $3.25로 GPT-6.2 Sol 및 Fable 5.2와 성능 동등",
+        "이전 1017 버전 대비 확실한 성능 점프를 보여준 최고 오픈웨이트 모델"
+      ],
+      "whyItMatters": "고비용의 상용 프론티어 모델과 맞먹는 성능을 훨씬 저렴한 오픈웨이트 모델로 누릴 수 있어 개발자들의 비용 부담을 크게 낮춰줍니다.",
+      "verificationNote": "X 실무 개발자 테스트 기반 (Official: False, 단일 소스 유출)",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "X (AI 속보·유출)",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1JdjhHOU9RSW5zdlZIbl9LYzFrNFZuUWZaVG51a3JpVDljYzhRdXp4RUVQSUdjLWhQQnVqbml4elJaRzluSWdidm45a0VVVXJxeFVBUHZBV3pIcXpkeEpLZQ?oc=5",
+          "authority": "x_social"
+        }
+      ],
+      "publishedAt": "2026-12-14T15:42:03Z",
+      "discoveredAt": "2026-12-20T13:21:17Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "gn-pyroad-show-사이트-초등학생용-파이썬",
+      "tier": "B",
+      "magnitude": 6.8,
+      "category": "dev_open_source",
+      "koreanTitle": "초등학생용 브라우저 기반 파이썬 학습 플랫폼 'pyRoad'",
+      "originalTitle": "Show GN: pyRoad - 초등학생용 파이썬 학습 사이트",
+      "oneLineImpact": "Pyodide를 활용해 설치 없이 브라우저에서 직접 파이썬 코딩과 게임형 퀘스트 학습 제공",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "베타 기간 무료 참여코드 제공",
+          "detail": "카드 등록 없이 참여코드로 한 달간 전체 콘텐츠 이용 가능"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "브라우저 내 실시간 파이썬 구동",
+          "detail": "Pyodide 기반으로 별도 설치 없이 모바일 및 PC에서 즉시 실행"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "블록 코딩에서 텍스트 코딩으로의 가교",
+          "detail": "퀘스트 및 튜터 캐릭터 '파이뱀'을 통한 혼자 학습 환경 구축"
+        }
+      ],
+      "comparisonContext": "기존의 복잡한 개발환경 설치가 필요한 초보자용 강의나 단순 블록 코딩 도구와 달리, 브라우저 환경에서 직접 텍스트 코딩을 실행하고 퀘스트 형태로 학습할 수 있도록 개선되었습니다. AI 코딩 시대에 기초 텍스트 코딩 이해도를 높이기 위한 목적을 가집니다. 다만 현재는 베타 테스트 단계로 세부 커리큘럼과 사용성이 지속해서 보강되고 있습니다.",
+      "threeLineSummary": [
+        "초등학생(4~6학년) 대상의 브라우저 기반 파이썬 학습 사이트 공개",
+        "Pyodide 엔진을 활용해 별도 프로그램 설치 없이 파이썬 코드 실행 가능",
+        "게임형 퀘스트 및 튜터 캐릭터 힌트 제공으로 혼자서도 단계별 학습 지원"
+      ],
+      "whyItMatters": "AI가 코드를 대신 작성해 주는 시대에도 올바른 결과 판단을 위한 기초 코딩 역량이 중요해진 시점에서, 어린이들이 텍스트 코딩에 쉽게 진입할 수 있는 실용적 학습 도구를 제시합니다.",
+      "verificationNote": "GeekNews 개발자 직접 공유 게시글 기반으로 신뢰도 높음",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "GeekNews",
+          "url": "https://news.hada.io/topic?id=39353&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "authority": "community_spike"
+        }
+      ],
+      "publishedAt": "2026-12-20T12:48:29Z",
+      "discoveredAt": "2026-12-20T13:21:16Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
     {
       "id": "another-claims-mathematics-millennium-openai-prestigious",
       "tier": "S",
@@ -14576,150 +14720,6 @@
       ],
       "publishedAt": "2026-12-17T17:34:09Z",
       "discoveredAt": "2026-12-17T19:48:16Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "1심-488만-jtbc-맞섰다-명령-변호사",
-      "tier": "A",
-      "magnitude": 8.0,
-      "category": "industry_policy",
-      "koreanTitle": "변호사 쓴 대형 보험사 상대로 ChatGPT로 맞서 소송 승소",
-      "originalTitle": "변호사 선임한 보험사에 챗GPT로 맞섰다…1심, 488만 원 지급 명령 - JTBC",
-      "oneLineImpact": "법률 대리인 없이 ChatGPT를 활용해 보험사를 상대로 1심 승소 이끌어내",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "ChatGPT 이용 비용",
-          "detail": "고액의 변호사 선임 비용 대비 압도적인 비용 절감 효과 실현"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "실전 법률 대응",
-          "detail": "전문 법률 대리인의 서면 공세에 맞서 논리적 반박 서면 작성 성공"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "일반인의 법적 접근성",
-          "detail": "AI를 통한 전문적 법률 문서 작성 및 논리 구성 능력 입증"
-        }
-      ],
-      "comparisonContext": "기존에는 수백만 원에서 수천만 원의 수수료를 내고 변호사를 선임해야 했던 보험 소송에서, 개인이 ChatGPT를 적극 활용해 전문 변호사 집단의 법적 공방에 대응하고 1심 승소(488만 원 지급 명령)를 이끌어냈다. 일반 인프라만으로도 전문직 영역의 실전 장벽을 낮출 수 있음을 보여준 대표적 사건이다.",
-      "threeLineSummary": [
-        "변호사를 선임한 대형 보험사를 상대로 개인이 ChatGPT를 활용해 소송 제기",
-        "법률 대리인의 공세에 맞서는 반박 논리와 문서를 AI로 직접 작성",
-        "법원 1심에서 원고 일부 승소 및 488만 원 지급 명령 판결 획득"
-      ],
-      "whyItMatters": "법률 비용 부담 때문에 소송을 포기했던 일반인들이 AI를 무기로 삼아 대형 기업의 법무팀이나 전문 변호사에 맞설 수 있는 실전적 가능성을 보여준 역사적인 판결입니다.",
-      "verificationNote": "국내 주요 언론 보도를 통해 1심 판결 결과가 공식 확인됨.",
-      "hasOfficialSource": false,
-      "sources": [
-        {
-          "name": "국내 AI 실전·화제",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE83cC10U3kycW45bVMzTzM5UEY0Ulc0aWIxREZtVzVndGw5VlIwcFFxbzVzMXQya1BQZEM5Z3VtUkhvYm1xQ0JaeWtYMDZtTUdJQ3c?oc=5",
-          "authority": "major_tech_press"
-        }
-      ],
-      "publishedAt": "2026-12-17T17:01:41Z",
-      "discoveredAt": "2026-12-17T19:48:16Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "apps-claude-dictate-other-text-use",
-      "tier": "B",
-      "magnitude": 7.0,
-      "category": "frontier_model",
-      "koreanTitle": "앤트로픽, '클로드' 데스크톱 앱에 실시간 음성 받아쓰기 '퀵 라이트' 베타 도입",
-      "originalTitle": "You can use Claude to dictate text in other apps and websites now",
-      "oneLineImpact": "윈도우·맥·리눅스 타 앱에서 단축키로 음성 입력 및 드래프트 자동 생성 지원",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "무료, 프로, 맥스, 울트라 전용",
-          "detail": "모든 구독 플랜 사용자가 추가 비용 없이 이용 가능"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "실시간 음성-텍스트 변환",
-          "detail": "터미널 및 비밀번호 필드를 제외한 거의 모든 앱과 웹사이트에서 작동"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "타 앱 직접 텍스트 입력 기능",
-          "detail": "클로드 앱을 거치지 않고 이메일 초안 등 타사 앱에 음성으로 직접 입력"
-        }
-      ],
-      "comparisonContext": "기존에는 클로드 앱 내에서만 텍스트를 받아쓰거나 복사해야 했으나, 새롭게 도입된 '퀵 라이트' 베타 기능을 통해 윈도우, 맥, 리눅스의 거의 모든 데스크톱 앱에서 단축키 하나로 음성 입력이 가능해졌다. 오디오는 저장되지 않으며 모델 학습에도 사용되지 않아 프라이버시가 강화되었다.",
-      "threeLineSummary": [
-        "윈도우, 맥, 리눅스 데스크톱 앱에서 단축키로 클로드 음성 받아쓰기 사용 가능",
-        "이메일 초안 등 거의 모든 외부 앱과 웹사이트에서 작동하며 초안 자동 생성 단축키도 제공",
-        "무료부터 울트라 플랜까지 전 사용자에게 제공되며 오디오는 저장 및 학습에 쓰이지 않음"
-      ],
-      "whyItMatters": "데스크톱 환경 전반에서 AI 음성 입력과 초안 작성이 매끄럽게 연동되어 생산성이 크게 향상됩니다.",
-      "verificationNote": "The Verge 보도 기반, 공식 기능 출시 확인",
-      "hasOfficialSource": false,
-      "sources": [
-        {
-          "name": "The Verge AI",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
-          "authority": "major_tech_press"
-        }
-      ],
-      "publishedAt": "2026-12-17T18:38:15Z",
-      "discoveredAt": "2026-12-17T19:20:30Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "aim-china-dominance-mistral-open-takes",
-      "tier": "A",
-      "magnitude": 8.0,
-      "category": "dev_open_source",
-      "koreanTitle": "미스트랄, 오픈웨이트 신모델 '미스트랄 나노' 및 '플래시 5' 전격 공개",
-      "originalTitle": "Mistral takes aim at China’s open AI dominance with two new models",
-      "oneLineImpact": "플래시 5는 딥시크 V4.1 플래시와 동등하며, 7배 큰 키미 K3.1에 근접한 성능 기록",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "오픈웨이트 (비용 효율성 극대화)",
-          "detail": "키미 대비 7배 작은 파라미터로 기업용 비용 절감 제공"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "Flash 5: 아마존 Ergo 능가",
-          "detail": "Nano는 Claude Haiku 5.5와 동등하며 Inkling 2 Small을 6배 적은 파라미터로 압도"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "어텐션 메커니즘 개선",
-          "detail": "장문 처리 및 에이전틱 시퀀스에 최적화된 새로운 아키텍처 도입"
-        }
-      ],
-      "comparisonContext": "프랑스 AI 스타트업 미스트랄이 출시한 미스트랄 나노는 표준 프론티어 모델의 10분의 1 크기이면서도 앤트로픽 Claude Haiku 5.5 수준의 성능을 낸다. 미스트랄 플래시 5는 딥시크 V4.1 플래시와 성능이 맞먹으며, 아마존의 Ergo 모델을 지능 지수에서 앞질렀다. 특히 422B 파라미터로 7배 더 큰 콩샤오(Moonshot)의 키미 K3.1을 바짝 뒤쫓으며 높은 가성비를 제공한다.",
-      "threeLineSummary": [
-        "미스트랄이 엔비디아와 공동 사전 훈련한 오픈웨이트 모델 '미스트랄 나노'와 '플래시 5' 발표",
-        "플래시 5는 딥시크 V4.1 플래시와 동등하며 아마존 Ergo 모델을 지능 지수에서 추월",
-        "미스트랄 나노는 클로드 하이쿠 5.5 수준의 성능을 내며 대규모 문서 분석 등 고빈도 작업에 최적화"
-      ],
-      "whyItMatters": "개발자와 기업은 훨씬 더 가볍고 저렴한 오픈웨이트 모델을 통해 고성능 에이전트와 문서 분석 시스템을 구축할 수 있게 되었습니다.",
-      "verificationNote": "TechCrunch 단독 보도 기반, 공식 발표 팩트 검증 완료",
-      "hasOfficialSource": false,
-      "sources": [
-        {
-          "name": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
-          "authority": "major_tech_press"
-        }
-      ],
-      "publishedAt": "2026-12-17T18:29:37Z",
-      "discoveredAt": "2026-12-17T19:20:30Z",
       "isRead": false,
       "isHidden": false,
       "isSimulated": false,
