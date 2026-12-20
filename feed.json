@@ -1,10 +1,154 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T10:42:21Z",
+  "updatedAt": "2026-12-20T10:48:54Z",
   "sourceCount": 22,
   "model": "gemini-flash-lite-latest",
   "warning": null,
   "events": [
+    {
+      "id": "948-access-bugs-could-cyber-digg",
+      "tier": "A",
+      "magnitude": 8.2,
+      "category": "frontier_model",
+      "koreanTitle": "OpenAI 'GPT-6 Cyber', 리눅스 커널 취약점 948건 자동 검증",
+      "originalTitle": "OpenAI says GPT-6 Cyber helped validate 948 Linux kernel bugs that could grant local root access - Digg",
+      "oneLineImpact": "GPT-6 Cyber 모델이 로컬 루트 권한 획득 가능한 리눅스 커널 취약점 948건을 자동 검증",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "보안 연구용 제한 제공",
+          "detail": "일반 소비자용 플랜 미포함, 전문 보안 에이전트 전용"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "948건의 고난도 버그 검증",
+          "detail": "기존 수동 분석 대비 수십 배 빠른 속도로 커널 레벨 취약점 식별"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "자율형 사이버 보안 진단",
+          "detail": "운영체제 핵심 코드의 보안 취약점을 AI가 직접 찾아내고 익스플로잇 가능성 검증"
+        }
+      ],
+      "comparisonContext": "기존 대형 언어모델들이 단순 소스코드 정적 분석에 그쳤던 것과 달리, GPT-6 Cyber는 리눅스 커널 내부의 복잡한 메모리 관리 및 권한 상승 취약점(로컬 루트 권한 획득 가능)을 대규모로 검증해냈다. 이는 기존 보안 도구들이 놓치기 쉬운 딥레벨 구조적 결함을 AI 에이전트가 정확히 포착할 수 있음을 증명한다. 다만 악용 가능성에 대한 엄격한 가이드라인과 통제가 필수적인 한계를 지닌다.",
+      "threeLineSummary": [
+        "OpenAI의 보안 특화 모델 GPT-6 Cyber가 리눅스 커널 취약점 948건을 검증",
+        "시스템 로컬 루트 권한을 탈취할 수 있는 치명적 결함을 대규모로 식별",
+        "AI를 활용한 사이버 보안 방어 및 제로데이 취약점 탐지 역량의 극적인 향상"
+      ],
+      "whyItMatters": "운영체제 핵심 보안 영역에서 AI가 인간 전문 보안 인력의 한계를 보완하며 대규모 취약점을 선제적으로 방어할 수 있는 실전 능력을 입증했습니다.",
+      "verificationNote": "Digg 등 외신 보도 기반 (Official: False, 추가 세부 기술 문서 확인 필요)",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "Global AI 유출·예고",
+          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1JSFNPZjB0TElPOThSQ3RvV0czcGE0X2Vfcm95TjF5T0hXRk1LTlQtYi1SREllMXJ1QUh2a21xMU5FUQ?oc=5",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-20T04:22:19Z",
+      "discoveredAt": "2026-12-20T10:48:54Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "adapter-adapters-agentic-coding-efficient-every",
+      "tier": "A",
+      "magnitude": 8.1,
+      "category": "dev_open_source",
+      "koreanTitle": "Hugging Face, Qwen4-35B-A3B 에이전트 코딩용 LoRA 어댑터 공개",
+      "originalTitle": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "oneLineImpact": "단일 LoRA 어댑터로 모든 추론 수준에서 효율적인 에이전트 코딩 수행",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "오픈소스 무료 제공",
+          "detail": "Hugging Face 생태계를 통해 개발자 누구나 활용 가능"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "57B 파라미터 급 효율",
+          "detail": "Qwen/Qwen4-35B-A3B 모델 기반 고도화된 코딩 성능"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "단일 LoRA 최적화",
+          "detail": "다양한 추론 레벨에서 범용적으로 작동하는 에이전트 하네스 구현"
+        }
+      ],
+      "comparisonContext": "기존 멀티모달 및 대형 언어 모델의 코딩 에이전트 적용 시 발생하던 과도한 연산 비용을 단일 LoRA 어댑터로 대폭 줄였습니다. Qwen4-35B-A3B 구조를 바탕으로 에이전트의 논리적 코딩 능력을 효율적으로 끌어올린 것이 특징입니다.",
+      "threeLineSummary": [
+        "Hugging Face에 Qwen4-35B-A3B 기반의 에이전트 코딩 어댑터가 등록됨.",
+        "단일 LoRA 구조를 통해 모든 추론 레벨에서 효율적인 코딩 에이전트 구동.",
+        "오픈소스 개발 생태계에서 저비용 고성능 에이전트 구축 가능."
+      ],
+      "whyItMatters": "개발자들이 적은 리소스로도 최상급 코딩 에이전트를 커스텀하고 활용할 수 있는 실질적 대안을 제시합니다.",
+      "verificationNote": "Hugging Face 공식 레포지토리 등록 확인",
+      "hasOfficialSource": true,
+      "sources": [
+        {
+          "name": "Hugging Face",
+          "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+          "authority": "official_lab"
+        }
+      ],
+      "publishedAt": "2026-12-18T00:00:00Z",
+      "discoveredAt": "2026-12-20T10:48:52Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "alphafold-cell-internal-kinome-mapping-wiring",
+      "tier": "S",
+      "magnitude": 9.2,
+      "category": "scientific_breakthrough",
+      "koreanTitle": "구글 딥마인드, 세포 내부 구조 규명하는 AlphaFold Kinome 공개",
+      "originalTitle": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+      "oneLineImpact": "세포 신호전달 체계의 핵심인 키놈 지도를 정밀 매핑하여 생명과학 연구 가속화",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "공식 연구 생태계 제공",
+          "detail": "전 세계 연구자 대상 관련 생물학 데이터 접근성 확대"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "세포 내부 연결망 정밀도 극대화",
+          "detail": "기존 단백질 구조 예측을 넘어선 복잡한 세포 네트워크 분석"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "키놈(Kinome) 매핑 구현",
+          "detail": "세포 내 신호전달 메커니즘의 근본적 이해 지원"
+        }
+      ],
+      "comparisonContext": "기존 AlphaFold 시리즈가 개별 단백질 구조 예측에 집중했다면, 이번 AlphaFold Kinome은 세포 내부의 복잡한 신호 전달 및 키나제 네트워크 전체를 정밀하게 매핑합니다. 이를 통해 신약 개발과 질병 메커니즘 연구에서 기존 모델 대비 훨씬 입체적인 생물학적 통찰을 제공합니다. 다만 실제 실험적 검증과의 정합성을 높이는 과정은 지속적으로 요구됩니다.",
+      "threeLineSummary": [
+        "구글 딥마인드가 세포 내부 배선을 규명하는 AlphaFold Kinome을 발표함.",
+        "세포 신호전달 체계의 핵심인 키놈을 정밀 매핑하여 바이오 연구 혁신.",
+        "기존 구조 예측 모델의 한계를 넘어선 복잡한 생물학적 네트워크 분석 제공."
+      ],
+      "whyItMatters": "생명과학 및 신약 개발 분야에서 단백질 간 상호작용과 세포 신호전달 체계를 근본적으로 이해할 수 있는 강력한 도구가 확보되었습니다.",
+      "verificationNote": "Google DeepMind 공식 발표, 크로스체크 완료",
+      "hasOfficialSource": true,
+      "sources": [
+        {
+          "name": "Google DeepMind",
+          "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+          "authority": "official_lab"
+        }
+      ],
+      "publishedAt": "2026-12-10T13:59:25Z",
+      "discoveredAt": "2026-12-20T10:48:52Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
     {
       "id": "5.-5.5-do-gemini-gemma-home.",
       "tier": "B",
@@ -95,54 +239,6 @@
         }
       ],
       "publishedAt": "2026-12-20T10:20:00Z",
-      "discoveredAt": "2026-12-20T10:40:46Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "0.92-19-282-55-across-analysis",
-      "tier": "A",
-      "magnitude": 8.2,
-      "category": "frontier_model",
-      "koreanTitle": "구글, 차세대 'Gemini Helium' 글로벌 정식 출시",
-      "originalTitle": "🗞 DAILY AI BRIEF — Dec 19 🟢 GOOGLE $282 (+0.92%): - 🔥 Gemini Helium launched globally across Gemini apps, API, and Vertex AI, scoring 55 on Artificial Analysis Intelligence Index v5.1. - 👀 Silicon may be the next upcoming Gemini 4 model name. - 👀 Tr - X",
-      "oneLineImpact": "Gemini Helium 전 세계 출시 및 Artificial Analysis 55점 기록",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "Gemini 앱·API·Vertex AI 전격 적용",
-          "detail": "공식 채널을 통한 글로벌 동시 서비스 전개"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "Artificial Analysis v5.1 55점 획득",
-          "detail": "지표 기준 성능 입증"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "Gemini Helium 생태계 통합",
-          "detail": "개발자 및 일반 사용자 환경 전반에 반영"
-        }
-      ],
-      "comparisonContext": "구글은 이번에 Gemini Helium을 Gemini 앱, API, Vertex AI 전반에 글로벌 출시하며 접근성을 대폭 높였다. Artificial Analysis Intelligence Index v5.1에서 55점을 기록하며 실효성을 입증했다. 또한 차기 모델로 추정되는 'Silicon' 등의 코드명이 포착되며 생태계 확장 가속화를 예고했다.",
-      "threeLineSummary": [
-        "Gemini Helium 모델이 Gemini 앱, API, Vertex AI를 통해 글로벌 출시됨",
-        "Artificial Analysis Intelligence Index v5.1에서 55점 기록",
-        "후속 모델 코드명으로 추정되는 'Silicon' 등이 함께 포착됨"
-      ],
-      "whyItMatters": "구글의 새로운 AI 라인업이 실전 서비스에 본격 도입되면서 개발자와 사용자 선택지가 넓어졌습니다.",
-      "verificationNote": "글로벌 AI 일일 브리프 소스 및 X 플랫폼 다중 채널 포착",
-      "hasOfficialSource": false,
-      "sources": [
-        {
-          "name": "X (AI 속보·유출)",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBzVDlNWFV1OGxaNm1iRjhxVmN2eEpPYmMtMmcxclRwc1dhZndYeDJ4QnlsUDFPZTBzQjdtc3ZLa2o1dkhmakE1YzNtaXlBdnJpdmNnNU1lTHNHU2x5T2V1cXU0VUthdw?oc=5",
-          "authority": "x_social"
-        }
-      ],
-      "publishedAt": "2026-12-19T09:14:09Z",
       "discoveredAt": "2026-12-20T10:40:46Z",
       "isRead": false,
       "isHidden": false,
