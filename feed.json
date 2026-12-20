@@ -1,10 +1,58 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T18:31:15Z",
-  "sourceCount": 21,
+  "updatedAt": "2026-12-20T18:41:18Z",
+  "sourceCount": 20,
   "model": "gemini-flash-lite-latest",
   "warning": null,
   "events": [
+    {
+      "id": "30-agent-booked-free-gemini-google",
+      "tier": "B",
+      "magnitude": 6.8,
+      "category": "frontier_model",
+      "koreanTitle": "구글 무료 제미나이 에이전트, 오후 6시 30분 식당 예약 성공",
+      "originalTitle": "Google’s Free Gemini Agent Booked a 6:30 p.m. Table - shattered.io",
+      "oneLineImpact": "무료로 제공되는 제미나이 에이전트가 실생활 식당 예약 태스크를 완수.",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "무료 (Free)",
+          "detail": "추가 비용 없이 이용 가능한 제미나이 에이전트 기반 서비스"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "실생활 예약 태스크 성공",
+          "detail": "오후 6시 30분 테이블 예약이라는 구체적 실무 작업 완료"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "자율 에이전트 기능",
+          "detail": "단순 질의응답을 넘어 일상 생활 서비스 영역으로 에이전트 기능 확장"
+        }
+      ],
+      "comparisonContext": "기존 챗봇 형태의 모델들과 달리, 구글의 무료 제미나이 에이전트가 외부 서비스와 연동해 실제 식당 테이블 예약 등 실무 작업을 처리하는 능력을 보여주었다. AI가 대화를 넘어 실생활 에이전트로 진화하고 있음을 시사한다. 다만 다양한 환경에서의 범용성과 예외 처리 능력에 대해서는 추가 검증이 필요하다.",
+      "threeLineSummary": [
+        "구글의 무료 제미나이 에이전트가 오후 6시 30분 식당 테이블 예약에 성공함",
+        "비용 부담 없는 무료 플랜으로 일상적인 실무 에이전트 기능 시연",
+        "텍스트 생성을 넘어 실제 생활 영역으로 AI의 역할이 확장되는 추세를 보여줌"
+      ],
+      "whyItMatters": "사용자가 일상적인 예약 업무를 AI 에이전트를 통해 무료로 처리할 수 있는 가능성을 보여주며, 실생활 AI 자동화의 체감도를 높인다.",
+      "verificationNote": "단일 미확인 소식으로 분류되며, 실무 적용 범위에 대한 지속적인 관찰이 필요함",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "Global AI Breaking",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUlJDSUpMQjAxRk5iNVZLa0htYW54c0tHQzliRllBU0ZqaHdaN0h5S2pySmZFTWgxNGdNRlJEcDhoQnZBZjQ5cURxMlFEQnZiU3EyWVlfQ3hiZkNZQzB3SlltLWsxX1lmX1d4ZTdTNUptYVVJenpGTmx0SUVKSE9BVTZ4cmZCeXc1TmItMlQwVU53bjRTcDZsd3ktOEo?oc=5",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-20T16:32:27Z",
+      "discoveredAt": "2026-12-20T18:41:18Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
     {
       "id": "6-12-anthropic-backlash-business-china-claude",
       "tier": "A",
@@ -14636,54 +14684,6 @@
         }
       ],
       "publishedAt": "2026-12-08T17:00:00Z",
-      "discoveredAt": "2026-12-18T04:48:01Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "evaluation-google-intensive-join-kaggle",
-      "tier": "B",
-      "magnitude": 7.2,
-      "category": "industry_policy",
-      "koreanTitle": "메타, 광고 추천 모델용 '장기 메모리 검색 모델링' 공개",
-      "originalTitle": "Join Google and Kaggle’s new AI Evaluation Intensive",
-      "oneLineImpact": "",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "인프라 연산 효율 5~10배 향상",
-          "detail": "선형 히스토리 스케일링 대비 컴퓨팅 비용 절감"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "CTR 1% 및 전환율 1.2% 상승",
-          "detail": "페이스북 피드 및 릴스 적용 결과"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "RAG 기술을 광고 추천 시스템에 접목",
-          "detail": "사용자의 장기 참여 이력을 인덱싱된 문서로 처리"
-        }
-      ],
-      "comparisonContext": "기존의 LastN 방식은 최근 N일간의 상호작용만 유지하여 계절성 쇼핑 습관 같은 장기적 선호도를 놓치는 한계가 있었습니다. 메타는 대형 언어 모델의 RAG(검색 증강 생성) 기법을 광고 추천에 적용하여, 방대한 사용자 참여 이력 중 핵심 맥락만 효율적으로 추출하도록 개선했습니다. 이를 통해 컴퓨팅 효율을 5~10배 높이면서도 페이스북 피드와 릴스에서 실제 비즈니스 지표를 유의미하게 끌어올렸습니다.",
-      "threeLineSummary": [
-        "메타가 RAG 기술을 광고 추천에 응용한 '장기 메모리 검색 모델링' 기술을 발표함.",
-        "페이스북 피드와 릴스에서 클릭률(CTR) 1%, 전환율 1.2% 향상을 기록함.",
-        "선형 히스토리 스케일링 대비 5~10배 높은 연산 효율을 달성하여 장기 선호도 반영."
-      ],
-      "whyItMatters": "단기 상호작용 기록에만 의존하던 기존 광고 추천 알고리즘의 한계를 극복하고, LLM 기술을 대규모 추천 인프라에 성공적으로 이식한 모범 사례입니다.",
-      "verificationNote": "Meta AI 공식 엔지니어링 블로그 발표 내용 기반",
-      "hasOfficialSource": true,
-      "sources": [
-        {
-          "name": "Google AI",
-          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
-          "authority": "official_lab"
-        }
-      ],
-      "publishedAt": "2026-12-07T18:00:00Z",
       "discoveredAt": "2026-12-18T04:48:01Z",
       "isRead": false,
       "isHidden": false,
