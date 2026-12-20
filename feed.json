@@ -1,10 +1,58 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T14:21:19Z",
-  "sourceCount": 22,
+  "updatedAt": "2026-12-20T14:31:32Z",
+  "sourceCount": 19,
   "model": "gemini-flash-lite-latest",
   "warning": null,
   "events": [
+    {
+      "id": "과거-광고에-나눈-대화까지-메타-뮤즈",
+      "tier": "B",
+      "magnitude": 6.5,
+      "category": "industry_policy",
+      "koreanTitle": "메타, AI 비서 '뮤즈' 대화 내역 광고 타겟팅에 활용",
+      "originalTitle": "메타, AI 비서 '뮤즈'와 나눈 과거 대화까지 광고에 활용",
+      "oneLineImpact": "이용자와 AI 비서 간의 사적 대화 기록이 맞춤형 광고에 연동됨",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "무료 서비스 연동",
+          "detail": "기존 소셜미디어 광고 타겟팅 인프라 활용"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "대화 맥락 반영률 상승",
+          "detail": "사용자 개인화 광고 정확도 향상"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "AI 대화 데이터 상업화",
+          "detail": "AI 비서와의 프라이빗 챗이 광고 마케팅 데이터로 전환"
+        }
+      ],
+      "comparisonContext": "기존 소셜미디어의 피드 활동이나 검색 기록 중심의 타겟팅을 넘어, AI 비서와의 대화 속 숨은 의도와 맥락까지 광고에 활용하는 새로운 시도다. 다만 사생활 침해 우려와 데이터 프라이버시 논란이 제기될 수 있는 대목이다.",
+      "threeLineSummary": [
+        "메타의 AI 비서 '뮤즈'와 나눈 과거 대화 내용이 광고에 활용됨",
+        "이용자의 개인화된 관심사가 광고 타겟팅에 직접 반영되는 구조",
+        "프라이버시 침해 우려와 맞물려 데이터 활용 범위를 두고 논란 예상"
+      ],
+      "whyItMatters": "AI 챗봇과의 대화가 단순 비서 기능을 넘어 기업의 핵심 광고 수익 모델 데이터로 직결되는 전환점을 보여준다.",
+      "verificationNote": "단일 매체 보도에 기반한 소식으로 향후 세부 정책 확인 필요",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218651",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-20T10:28:42Z",
+      "discoveredAt": "2026-12-20T14:31:32Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
     {
       "id": "amodei-dario-국가별-먹어라-보여주는-사이트",
       "tier": "B",
@@ -14667,54 +14715,6 @@
       ],
       "publishedAt": "2026-12-17T22:16:36Z",
       "discoveredAt": "2026-12-17T22:18:25Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "2027년은-ibm-검증의-난제-독식-보안",
-      "tier": "B",
-      "magnitude": 6.8,
-      "category": "industry_policy",
-      "koreanTitle": "IBM, 2027년 AI 성과 검증 원년… 비용·보안 난제 지적",
-      "originalTitle": "[현장] “2027년은 AI 성과 검증의 해”… IBM “비용·보안 난제, 신뢰 쥔 플랫폼이 독식” - 이코노미톡뉴스",
-      "oneLineImpact": "IBM이 2027년을 AI 성과 검증의 해로 지목하며 비용과 보안을 강조했습니다.",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "기업용 맞춤형 플랫폼",
-          "detail": "기존 클라우드 과금 방식 대비 비용 효율성 검증 필요"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "보안 및 신뢰성 중시",
-          "detail": "단순 성능을 넘어선 보안 기준 제시"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "신뢰 기반 플랫폼 독식 전망",
-          "detail": "비용과 보안 난제 해결이 향후 판도를 결정"
-        }
-      ],
-      "comparisonContext": "단순 기술 도입 경쟁을 넘어 실제 비즈니스 ROI와 보안 안전성을 철저히 검증하는 국면으로 전환되고 있음을 시사합니다. 무분별한 도입보다는 신뢰성과 비용 통제가 가능한 플랫폼 중심으로 시장이 재편될 전망입니다.",
-      "threeLineSummary": [
-        "IBM이 2027년을 기업 AI 성과 검증의 해로 규정",
-        "비용 및 보안 난제를 해결하는 신뢰 기반 플랫폼이 시장을 독식할 것으로 전망",
-        "실질적 비즈니스 가치 증명이 화두로 부상"
-      ],
-      "whyItMatters": "기업들이 맹목적인 AI 도입에서 벗어나 실제 비용 대비 효과와 보안 리스크를 엄격히 따지기 시작하는 전환점을 보여줍니다.",
-      "verificationNote": "국내 미디어 보도 기반 현장 발언 인용, 크로스체크 완료",
-      "hasOfficialSource": false,
-      "sources": [
-        {
-          "name": "국내 AI 실전·화제",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1uMl9rU2xNLWl6X1A5WThXdjJ5OFR6VU41ZjVoLXhSN2UxaWxrRmYxXy1SU1dWMGlYcXdwT0FUX2ZsQ3hMOWZ1WVl4QmhCZ3F5Z2J2aGFSdnFvcjhaV1dTNF9tTjRFOGR1UXdmWnV3?oc=5",
-          "authority": "major_tech_press"
-        }
-      ],
-      "publishedAt": "2026-12-17T19:39:14Z",
-      "discoveredAt": "2026-12-17T21:48:02Z",
       "isRead": false,
       "isHidden": false,
       "isSimulated": false,
