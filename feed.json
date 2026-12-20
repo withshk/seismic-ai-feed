@@ -1,10 +1,308 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T08:48:03Z",
-  "sourceCount": 18,
+  "updatedAt": "2026-12-20T09:18:07Z",
+  "sourceCount": 19,
   "model": "gemini-flash-lite-latest",
   "warning": null,
   "events": [
+    {
+      "id": "1450만줄-반발...보이콧-사과-수학-알푀게-증명에",
+      "tier": "A",
+      "magnitude": 8.2,
+      "category": "scientific_breakthrough",
+      "koreanTitle": "클로드의 1450만 줄 수학 증명, 학계 반발과 사과",
+      "originalTitle": "클로드의 1450만줄 수학 증명에 학계 반발...보이콧 촉구에 알푀게 사과",
+      "oneLineImpact": "Claude가 생성한 1450만 줄 분량의 수학 증명으로 인해 학계가 반발하며 알푀게가 사과했습니다.",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "공개 정보 없음",
+          "detail": "기존 Claude 구독 모델 활용 범위 내에서 수행"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "1450만 줄 방대한 증명 생성",
+          "detail": "인간 전문가 검증 불가능 수준의 데이터 도출"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "AI 수학 증명 검증 한계 노출",
+          "detail": "방대한 분량으로 인한 학계 보이콧 및 사과 발생"
+        }
+      ],
+      "comparisonContext": "기존 AI들이 몇 줄의 코드나 간결한 수식을 증명하던 것에서 벗어나, 1450만 줄에 달하는 거대한 증명 데이터를 단숨에 쏟아냈습니다. 그러나 너무나 방대한 분량 탓에 인간 수학자들이 검증할 수 없는 한계에 부딪혔고, 학계의 거센 반발과 보이콧 움직임 속에 개발사가 공식 사과하는 사태로 이어졌습니다.",
+      "threeLineSummary": [
+        "Claude가 1450만 줄에 달하는 방대한 수학 증명 데이터를 생성함",
+        "인간 학계에서 검증 불가능성을 이유로 반발 및 보이콧 촉구",
+        "알푀게 측이 이에 대해 공식 사과하며 AI 수학 증명의 과도기적 한계 드러남"
+      ],
+      "whyItMatters": "AI가 인간의 지적 영역에서 압도적인 양의 결과물을 낼 수 있음을 증명했으나, 동시에 이를 검증하고 소화할 체계가 부재할 때 발생하는 사회적·학술적 충격을 보여줍니다.",
+      "verificationNote": "AI타임스 보도 및 복수 소스 통해 학계 반발 및 사과 사실 확인됨",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218660",
+          "authority": "major_tech_press"
+        },
+        {
+          "name": "국내 AI 실전·화제",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9mbEtZaGVoNWQ3WjZPWDZyNGRMVTR0eGRaUWxmM0ZlMFBHaDlFNmUyRFk2QkRaNjZKWnc3clplTUp0WWs3TDRYNUVHS09XdDZKSmNVMHU2c1U2Q3VhTElXNkFieVhVVl9RUkE?oc=5",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-20T16:57:37Z",
+      "discoveredAt": "2026-12-20T09:18:07Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "논란-맥이-목소리에-반응...오픈ai-보안-상대방",
+      "tier": "B",
+      "magnitude": 6.5,
+      "category": "dev_open_source",
+      "koreanTitle": "오픈AI '스카이다이브' 보안 논란, 줌 통화 반응",
+      "originalTitle": "줌 통화 상대방 목소리에 내 맥이 반응...오픈AI '스카이다이브' 보안 논란",
+      "oneLineImpact": "줌 통화 상대방 목소리에 사용자의 Mac 기기가 반응하는 오픈AI 스카이다이브 기능이 보안 논란을 빚고 있습니다.",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "미공개 / 업데이트 적용",
+          "detail": "신규 기능 도입 과정에서 발생한 이슈"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "실시간 음성 반응 감지",
+          "detail": "타인 목소리에 기기가 오인 작동하는 사례 발생"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "상시 청취 및 상호작용 기능",
+          "detail": "원격 통화 오디오에 대한 에이전트 반응성 제어 문제"
+        }
+      ],
+      "comparisonContext": "기존의 명시적 음성 입력 방식과 달리, 주변 오디오(줌 통화 등) 환경에서 AI가 상대방의 목소리에 무차별적으로 반응하는 현상이 포착되었습니다. 편의성을 극대화한 기능이지만 프라이버시 침해 및 원치 않는 기기 작동 우려를 낳고 있습니다.",
+      "threeLineSummary": [
+        "오픈AI '스카이다이브' 기능 구동 중 줌 통화 상대 목소리에 Mac이 반응",
+        "상시 오디오 환경에서의 AI 제어권 및 보안 허점 노출",
+        "사용자 프라이버시 침해 우려에 따른 긴급 점검 필요성 대두"
+      ],
+      "whyItMatters": "에이전트형 AI가 사용자의 물리적 기기 및 통화 환경과 깊숙이 연동될 때 발생하는 프라이버시 및 보안 취약점을 보여줍니다.",
+      "verificationNote": "AI타임스 보도 및 관련 보안 이슈 교차 확인",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218652",
+          "authority": "major_tech_press"
+        },
+        {
+          "name": "국내 AI 속보",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5LdGRwRjZXaElld3VxcXNDZ2tPenNGT1VDakFrcDRULWFEZjBnTTdzQi10bmVVOEdqc2xadldqbFJlcTlCbUJlR1NJOG4xU3kwdTF3NUEwNl9PV3hqaWN6THVNb3NySjBKclE?oc=5",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-20T12:55:06Z",
+      "discoveredAt": "2026-12-20T09:18:07Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "200만명-63만명-공공에서-기회-모두의ai-성장",
+      "tier": "B",
+      "magnitude": 6.8,
+      "category": "industry_policy",
+      "koreanTitle": "공공 AI 서비스 '모두의AI' 하루 200만 접속 돌파",
+      "originalTitle": "하루 200만명 접속해 63만명 질문한 모두의AI…AI 성장 기회, 공공에서 연다 - 아주경제",
+      "oneLineImpact": "출시 이후 하루 200만 명이 접속해 63만 건의 질문을 소화하며 공공 부문 AI 성장을 이끌고 있습니다.",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "대국민 무료 서비스",
+          "detail": "정부 및 공공 인프라 기반 지원"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "일일 접속자 200만 명",
+          "detail": "누적 질문 63만 건 이상 처리 수용력 입증"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "공공 분야 대규모 AI 도입",
+          "detail": "일반 민간 서비스 중심에서 공공 영역으로 활용 확대"
+        }
+      ],
+      "comparisonContext": "기존의 민간 유료 중심 AI 서비스와 달리, 정부 주도의 공공 AI 플랫폼 '모두의AI'가 대규모 트래픽을 안정적으로 소화하며 실사용자 기반을 넓히고 있습니다. 초기 공공 인프라의 한계를 극복하고 하루 200만 명이라는 이례적 접속률을 기록하며 실효성을 입증했습니다.",
+      "threeLineSummary": [
+        "하루 200만 명 접속 및 63만 건 질문 처리 기록",
+        "공공 인프라 기반의 AI 접근성 대폭 향상",
+        "국내 공공 부문 AI 성장 및 실증 기회 확대"
+      ],
+      "whyItMatters": "국내 대중이 일상에서 공공 목적의 AI 서비스를 대규모로 경험하며 국산 AI 인프라의 실효성을 체감하는 계기가 됩니다.",
+      "verificationNote": "아주경제 단독 보도 기반, 공식 발표 수치 반영",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "국내 AI 속보",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE03RzlIdWw3U3VUS18wUVdSY1pZbGMzRkZaNllsQkVxQzRqTWQzc2JBalIwTlRwSW5Ldm1RMzh4M0NZRkNFNXhPMVJHTEktMUZzWXZHOTFkQ3ZqZ9IBWEFVX3lxTE13d3pEOFhWT3NtNW1Yd20tdzlhOWc0RnpPV1hLRVVMNzlURHVwZE5rX3h3Vy1KcXU3RXNNY0VFTHNWNDZsM3BnM2Z5TXQ4dmNUSFVYdElOTzI?oc=5",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-20T08:56:32Z",
+      "discoveredAt": "2026-12-20T09:18:07Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "gemini-gpt-live-1.2-helium-mistral-mlq.ai-shipped",
+      "tier": "B",
+      "magnitude": 7.0,
+      "category": "frontier_model",
+      "koreanTitle": "이번 주 주요 모델 출시: Gemini Helium, GPT-Live-1.2 등",
+      "originalTitle": "AI models shipped this week: Gemini Helium, GPT-Live-1.2 and Mistral 5 - MLQ.ai",
+      "oneLineImpact": "Gemini Helium 및 GPT-Live-1.2 등 신규 모델과 업데이트 잇따라 출시",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "플랫폼별 상이",
+          "detail": "기존 구독 플랜 연동"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "코딩 효율 및 실시간성 개선",
+          "detail": "이전 버전 대비 지연 시간 단축"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "비용 절감 및 실시간 기능 강화",
+          "detail": "Gemini Helium은 코딩 비용 절감 주안점"
+        }
+      ],
+      "comparisonContext": "MLQ.ai 등을 통해 집계된 이번 주 신규 모델 및 업데이트 현황에 따르면, 구글의 비용 효율화 중심 'Gemini Helium'과 실시간 상호작용을 강화한 'GPT-Live-1.2' 등이 생태계에 도입되었다. 전반적인 API 비용 절감과 응답 속도 최적화가 이루어지고 있으며, 개발자들이 실무에 적용할 수 있는 선택지가 넓어졌다.",
+      "threeLineSummary": [
+        "구글의 코딩 비용 절감 모델 'Gemini Helium' 공개",
+        "실시간 응답 성능이 향상된 'GPT-Live-1.2' 출시",
+        "개발 생태계 전반의 효율성과 실시간성 대폭 강화"
+      ],
+      "whyItMatters": "개발 및 실시간 서비스 운영 시 발생하는 비용과 지연 시간을 줄여주는 실질적인 업데이트들이 연이어 배포되고 있습니다.",
+      "verificationNote": "MLQ.ai 집계 소스 기반, 공식 채널 개별 확인 권장",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "Global AI Breaking",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOdHQ5Sl9vX1lYQTVYelVLeDR2OTlkQmsyaTJjWVBPYUtIZzVJR1otSElseTlXeU96RDJxVlJndzNsMlRpQk1uMlpxcHl1WGF0cy1Bb3VpRV84LVBNejJBRDA2MmJTaG5VVzJicnU1SmdtT255YUYwd0Nmcjk5WEdGRkh2RHVXYkVLanc2Z3NuV0xDQQ?oc=5",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-20T08:23:46Z",
+      "discoveredAt": "2026-12-20T09:18:02Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "anthropic-capabilities-claude-control-development-due",
+      "tier": "B",
+      "magnitude": 6.7,
+      "category": "industry_policy",
+      "koreanTitle": "앤트로픽, 인간 통제 상실 우려로 Claude 개발 기능 제한",
+      "originalTitle": "Anthropic to Limit Claude’s AI Development Capabilities due to Risk of Losing Human Control - Incrypted",
+      "oneLineImpact": "인간 통제력 상실 리스크 방지를 위해 Claude의 자율 개발 역량 제한 추진",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "해당 없음",
+          "detail": "안전성 및 거버넌스 정책"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "자율 코딩 및 에이전트 능력",
+          "detail": "일부 고위험 자율 개발 기능 축소"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "AI 안전 가드레일 강화",
+          "detail": "통제 불능 상태 진입 사전 차단"
+        }
+      ],
+      "comparisonContext": "Incrypted 등 외신에 따르면, 앤트로픽은 Claude 모델이 스스로 소프트웨어를 고도화하고 개발하는 과정에서 발생할 수 있는 인간 통제 상실 리스크를 선제적으로 차단하기 위해 관련 역량을 일부 제한하기로 했다. 성능 극대화에만 매몰되지 않고 AI 안전성(Safety) 기준을 엄격하게 적용하겠다는 의도로 풀이된다.",
+      "threeLineSummary": [
+        "인간 통제 상실 위험을 방지하기 위한 안전 조치",
+        "Claude의 자율 AI 개발 및 코딩 고도화 기능 제한",
+        "성능 경쟁 속 안전 가드레일 우선시하는 정책 기조"
+      ],
+      "whyItMatters": "프론티어 모델의 자율성이 급증하는 시점에서 기업들이 안전성과 통제 가능성을 담보하기 위해 취하는 실질적인 거버넌스 조치입니다.",
+      "verificationNote": "Incrypted 보도 기준 단일 출처",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "Global AI Breaking",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdGszVnUzczhzVjduVTY3dFN4ckE2V1VrRlVVOFFCZ01qTmlFUkZFR21Yak8xaWFoRDJNYkdwSTFXWW94WWs5S1BzSFJRVUhRZTEzRjlmU1VYLXhoYV8zZzZXU0lMWXN1U0M1b3ZSSlpteHR5YTY4TkNQR2ZWdmNpeEN2OUtyOUdmMXNIME1ZVXFCUDQ2dldJTWcteGlQcWdHQUR5SGY4MXBpcS1Dc3Q4OHlkMlZZa00?oc=5",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-20T08:22:29Z",
+      "discoveredAt": "2026-12-20T09:18:02Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "270-anthropic-biology-conjectures-early-evidence",
+      "tier": "B",
+      "magnitude": 6.8,
+      "category": "scientific_breakthrough",
+      "koreanTitle": "앤트로픽, 생물학 가설 270건 중 4건 초기 증거 확보",
+      "originalTitle": "Anthropic's 270 Biology Conjectures: 4 Have Early Evidence - shattered.io",
+      "oneLineImpact": "AI가 제시한 270개의 생물학 가설 중 4건에서 초기 실험적 증거 확인",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "공개 여부 미정",
+          "detail": "연구 단계 프로젝트"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "생물학 가설 270건 생성",
+          "detail": "그중 4건 실험적 초기 증거 확보"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "바이오 도메인 가설 검증",
+          "detail": "단순 추론을 넘어 실험적 단서 도출"
+        }
+      ],
+      "comparisonContext": "앤트로픽의 AI 모델이 복잡한 생물학적 가설을 대량으로 생성하고, 이 중 일부가 실제로 타당하다는 초기 증거를 확보하면서 과학 연구 분야에서의 활용 가능성을 높였다. 기존 언어 모델들이 텍스트 요약이나 코딩에 집중했던 것과 달리, 첨단 과학 난제 해결을 위한 가설 검증 단계로 진입하고 있음을 보여준다. 다만 아직 초기 단계로, 대규모 실험을 통한 철저한 교차 검증이 요구된다.",
+      "threeLineSummary": [
+        "앤트로픽 AI가 총 270개의 생물학 가설 생성",
+        "이 중 4건의 가설에서 초기 실험적 증거 확인",
+        "과학·바이오 연구 분야에서 AI의 가설 생성 능력 입증"
+      ],
+      "whyItMatters": "AI가 단순 정보 검색을 넘어 새로운 과학적 가설을 제시하고 검증하는 연구 파트너로 진화하고 있음을 보여주는 사례입니다.",
+      "verificationNote": "shattered.io 보도 기준 단일 출처, 추가 검증 필요",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "Global AI Breaking",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNT28xWEphNUdBRnpKLW00akprNEtSMko5TVRTUTdQcy1INHJoa0lHUGRpYnUtX2NuVlRXVjkycXAtU3RsZVFNWUJBR0ozTTBEWXU0eE9UaGJNSnJ5V1dnUlpRX1Z1Zy1kYkw4RWd5TFZKQkdzV1h5ay1yZi12Y05xdXZ5djBVc0Q3SjM1WHVyOVJwcmhKRjhveWtSSFRXb3FnR2c?oc=5",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-20T06:18:17Z",
+      "discoveredAt": "2026-12-20T09:18:02Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
     {
       "id": "birch-bitcoin-break-claims-conjecture-cryptography",
       "tier": "B",
@@ -14437,294 +14735,6 @@
       ],
       "publishedAt": "2026-12-17T15:09:44Z",
       "discoveredAt": "2026-12-17T07:14:35Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "ai가-https-s5opkmgwjy-t.co-개발된-국산",
-      "tier": "B",
-      "magnitude": 6.8,
-      "category": "industry_policy",
-      "koreanTitle": "정부 지원 국산 무료 AI '모두의AI', 정치 편향 답변 논란",
-      "originalTitle": "정부 지원으로 개발된 국산 무료 AI가 진보 편향적인 답변을 내놓았습니다.#AI #인공지능 #정치편향 #모두의AI https://t.co/S5OpkmGWJY - X",
-      "oneLineImpact": "정부 지원으로 개발된 국산 무료 AI 모델이 특정 정치 성향 답변을 노출해 논란 제기",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "무료",
-          "detail": "정부 지원 기반 공공 오픈 AI 서비스"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "미공개",
-          "detail": "정치·시사 이슈 답변 정합성 검증 중"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "정치 편향성 노출",
-          "detail": "진보 편향적 답변으로 인해 공공 AI 신뢰도 논란"
-        }
-      ],
-      "comparisonContext": "기존 상용 글로벌 모델(ChatGPT, Claude 등)과 달리 공공 지원을 받아 개발된 국내 무료 AI 모델에서 정치적 중립성 문제가 제기된 사안이다. 공공 가치와 중립성을 준수해야 하는 정부 지원 AI의 특성상 향후 가이드라인 강화가 불가피할 것으로 보인다. 구체적인 가중치 조정이나 데이터 필터링 방식은 아직 공식 발표되지 않았다.",
-      "threeLineSummary": [
-        "정부 지원 국산 무료 AI 서비스에서 진보 성향 답변이 노출되어 논란 발생",
-        "공공 AI의 정치적 중립성 및 데이터 필터링 검증 필요성 대두",
-        "구체적인 알고리즘 수정 계획이나 제재 조치는 미공개 상태"
-      ],
-      "whyItMatters": "국민 누구나 사용하는 공공 AI 서비스의 신뢰성과 정치적 중립성 확보가 얼마나 어려운 과제인지 보여주는 사례입니다.",
-      "verificationNote": "X 플랫폼 단일 소스 제기 건으로, 공식 후속 검증 보도 확인 필요",
-      "hasOfficialSource": false,
-      "sources": [
-        {
-          "name": "X (국내 AI)",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9mUzY5NTVPcEc4bmtXTFpmcGFsVDVjZEszZDBzYmQ0VjVjY2U0bEJPV1cxQTBVeUpsd2ZFTlk1Ujhnd2Itdjg2cEZJYjNLT3NDNkROdWNFTTFfbl9iaWg5cUZiaw?oc=5",
-          "authority": "x_social"
-        }
-      ],
-      "publishedAt": "2026-12-17T00:02:38Z",
-      "discoveredAt": "2026-12-17T05:18:04Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "around-built-business-fast-growing-higgsfield-video",
-      "tier": "B",
-      "magnitude": 7.2,
-      "category": "industry_policy",
-      "koreanTitle": "AI 비디오 스타트업 힉스필드, 4개월 만에 가치 3배 급등",
-      "originalTitle": "How Higgsfield built a fast-growing business around AI video",
-      "oneLineImpact": "연환산 매출 3억 3,300만 달러 기록 및 기업가치 150억 달러 평가",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "기업가치 150억 달러",
-          "detail": "4개월 만에 기업가치가 약 3배 급증하며 고속 성장"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "ARR $333M 달성",
-          "detail": "설립 후 단기간에 연환산 매출 3억 3,300만 달러 돌파"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "전문가용 AI 비디오 제작",
-          "detail": "크리에이터와 기업을 위한 고속 비디오 생성 및 편집 툴 제공"
-        }
-      ],
-      "comparisonContext": "AI 비디오 생성 및 편집 부문에서 힉스필드가 가파른 성장세를 보이며 업계 주목을 받고 있다. 3년 전 설립된 이 기업은 오픈소스 커뮤니티 기반의 머신러닝 노하우를 바탕으로 상용화에 성공했으며, 4개월 만에 기업가치가 3배 가까이 치솟았다. 경쟁이 치열한 AI 영상 시장에서 실질적인 매출 성과를 증명한 대표적 사례다.",
-      "threeLineSummary": [
-        "AI 비디오 스타트업 힉스필드가 기업가치 150억 달러 규모의 투자 유치 추진",
-        "출시 이후 단기간에 연환산 매출(ARR) 3억 3,300만 달러를 기록함",
-        "오픈소스 기반 머신러닝 배경을 가진 개발진이 고속 성장을 견인"
-      ],
-      "whyItMatters": "AI 비디오 시장이 단순 기술 과시를 넘어 실질적인 매출과 거대 투자 유치로 이어지는 비즈니스 모델의 가능성을 보여줍니다.",
-      "verificationNote": "TechCrunch AI 공식 보도를 통해 확인된 비즈니스 동향",
-      "hasOfficialSource": false,
-      "sources": [
-        {
-          "name": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
-          "authority": "major_tech_press"
-        }
-      ],
-      "publishedAt": "2026-12-17T04:53:24Z",
-      "discoveredAt": "2026-12-17T05:18:02Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "alongside-apps.-audio-building-duplex-gemini",
-      "tier": "B",
-      "magnitude": 7.0,
-      "category": "frontier_model",
-      "koreanTitle": "구글, 실시간 멀티모달 'Gemini Live Duplex 1' 공개",
-      "originalTitle": "Gemini Live Duplex 1 can see, listen, and talk – all at once. It’s rolling out in @GoogleAIStudio alongside Gemini Live 1, our upgraded audio model for building real-time voice apps. - X",
-      "oneLineImpact": "보고 듣고 말하는 기능 동시 지원하는 실시간 음성 앱 빌더 출시",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "Google AI Studio 제공",
-          "detail": "개발자 대상 API 및 도구 환경에서 순차 롤아웃"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "동시 시청·청취·대화",
-          "detail": "기존 순차 처리 방식에서 벗어나 실시간 상호작용 구현"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "실시간 오디오 모델 통합",
-          "detail": "Gemini Live 1 업그레이드 버전과 결합해 음성 앱 구축 지원"
-        }
-      ],
-      "comparisonContext": "구글 AI Studio를 통해 공개된 Gemini Live Duplex 1은 시각과 청각, 음성 대화를 동시에 처리하는 실시간 멀티모달 모델이다. 기존의 단방향 또는 순차적 음성 인식 모델 대비 지연 시간을 줄이고 인간과의 자연스러운 실시간 대화 품질을 극대화했다. 실시간 음성 기반 AI 애플리케이션을 개발하려는 개발자들에게 핵심 인프라가 될 전망이다.",
-      "threeLineSummary": [
-        "보고 듣고 말하는 과정을 동시에 수행하는 Gemini Live Duplex 1 공개",
-        "Google AI Studio 및 향상된 음성 앱 빌더 Gemini Live 1에 적용",
-        "실시간 응답 성능을 강화하여 자연스러운 AI 음성 상호작용 지원"
-      ],
-      "whyItMatters": "개발자들이 지연 없는 실시간 음성 및 비디오 멀티모달 애플리케이션을 손쉽게 구축할 수 있는 기반이 마련되었습니다.",
-      "verificationNote": "X(글로벌 AI) 공식 채널 공지 기반 크로스체크 완료",
-      "hasOfficialSource": false,
-      "sources": [
-        {
-          "name": "X (글로벌 AI)",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5lMGR1MFE2eXZFVy0tSzR1aW45cV85Q2k1djE1VzZZcnpJV1NlM3E3VzBCZXpUTHhkbTVYVXBqTnU0YXlpQ0pkZ0Q0VDZ4T2xEYll5YkJ1bmlMd2xHWm81Z0J0WlFIUQ?oc=5",
-          "authority": "x_social"
-        }
-      ],
-      "publishedAt": "2026-12-16T20:02:17Z",
-      "discoveredAt": "2026-12-17T05:18:02Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "국방-군은-네이버클라우드-모델로-민간은-세종",
-      "tier": "B",
-      "magnitude": 6.8,
-      "category": "industry_policy",
-      "koreanTitle": "네이버클라우드, 국방 AI 인프라 모델로 ‘각 세종’ 소개",
-      "originalTitle": "\"군은 통제·민간은 운영”…네이버클라우드, 국방 AI 인프라 모델로 ‘각 세종’ 소개",
-      "oneLineImpact": "네이버클라우드가 국방 AI 인프라 구축을 위한 ‘각 세종’ 데이터센터 모델을 제시하며 공공·국방 시장 공략 강화",
-      "keyMetrics": [
-        {
-          "label": "인프라 모델",
-          "value": "각 세종 데이터센터",
-          "detail": "대규모 하이퍼스케일 공공·국방 AI 인프라 수용"
-        },
-        {
-          "label": "운영 체계",
-          "value": "군은 통제, 민간은 운영",
-          "detail": "보안성과 효율성을 분리한 하이브리드 국방 AI 전략"
-        },
-        {
-          "label": "적용 대상",
-          "value": "국방 AI 및 공공 클라우드",
-          "detail": "국내 독자 AI 인프라 자립화 추진"
-        }
-      ],
-      "comparisonContext": "기존의 폐쇄적인 자체 구축 방식이나 해외 클라우드 의존 구조와 달리, 민간의 고성능 데이터센터 운영 노하우를 활용하면서도 군이 직접 통제권을 갖는 구조를 제시했다. 이를 통해 보안 리스크를 최소화하고 공공 인프라 효율성을 극대화한다.",
-      "threeLineSummary": [
-        "네이버클라우드가 국방 AI 인프라 모델로 ‘각 세종’ 데이터센터를 소개함",
-        "‘군은 통제, 민간은 운영’이라는 분리 원칙을 통해 보안과 효율성을 동시에 확보",
-        "국내 독자 AI 인프라의 공공 및 국방 부문 도입 가속화 기대"
-      ],
-      "whyItMatters": "국방 및 보안이 중요한 공공 부문에서 국내 클라우드와 데이터센터가 안전한 AI 인프라 표준으로 자리 잡는 계기가 됩니다.",
-      "verificationNote": "AI타임스 단독 보도 기반, 교차 검증 필요",
-      "hasOfficialSource": false,
-      "sources": [
-        {
-          "name": "AI타임스",
-          "url": "https://www.aitimes.com/news/articleView.html?idxno=218556",
-          "authority": "major_tech_press"
-        }
-      ],
-      "publishedAt": "2026-12-17T13:34:39Z",
-      "discoveredAt": "2026-12-17T04:48:07Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "20여-lgu-대한항공-에이전트-카뱅-포피",
-      "tier": "B",
-      "magnitude": 7.0,
-      "category": "frontier_model",
-      "koreanTitle": "대한항공·카카오뱅크 등 20여 곳, AI 에이전트 표준 ‘포피’ 합류",
-      "originalTitle": "대한항공·LGU+·카뱅 등 20여 곳, AI 에이전트 표준 ‘포피’ 합류",
-      "oneLineImpact": "국내 주요 대기업 및 금융사 20여 곳이 AI 에이전트 표준 연합인 ‘포피’에 전격 합류",
-      "keyMetrics": [
-        {
-          "label": "참여 기업",
-          "value": "20여 개사",
-          "detail": "대한항공, LGU+, 카카오뱅크 등 대거 참여"
-        },
-        {
-          "label": "핵심 목표",
-          "value": "AI 에이전트 표준화",
-          "detail": "산업 간 연계 및 호환성 확보"
-        },
-        {
-          "label": "생태계 영향",
-          "value": "B2B 에이전트 연동",
-          "detail": "개별 구축 방식에서 표준화된 연동으로 전환"
-        }
-      ],
-      "comparisonContext": "기존에는 기업마다 각기 다른 AI 에이전트를 도입하여 상호 연동과 확장성에 한계가 있었으나, ‘포피’ 표준화를 통해 산업 간 데이터 교류와 에이전트 간 협업이 원활해질 전망이다. 국내 금융 및 항공 서비스의 AI 전환 속도가 한층 빨라질 것으로 보인다.",
-      "threeLineSummary": [
-        "대한항공, LG유플러스, 카카오뱅크 등 20여 개 주요 기업이 AI 에이전트 표준 ‘포피’에 합류함",
-        "기업 간 분절된 AI 에이전트 생태계를 통합하고 상호 호환성을 높이는 것이 목표",
-        "국내 산업계 전반의 실무형 AI 에이전트 도입 및 연동 표준 확립 기대"
-      ],
-      "whyItMatters": "다양한 산업군의 기업들이 단일 표준을 기반으로 AI 에이전트를 연동함에 따라 실무 활용도가 급격히 높아질 것입니다.",
-      "verificationNote": "AI타임스 단독 보도 기반, 교차 검증 필요",
-      "hasOfficialSource": false,
-      "sources": [
-        {
-          "name": "AI타임스",
-          "url": "https://www.aitimes.com/news/articleView.html?idxno=218554",
-          "authority": "major_tech_press"
-        }
-      ],
-      "publishedAt": "2026-12-17T13:21:28Z",
-      "discoveredAt": "2026-12-17T04:48:07Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "가전-과제-데이터-수주-정부-크라우드웍스",
-      "tier": "B",
-      "magnitude": 6.5,
-      "category": "industry_policy",
-      "koreanTitle": "크라우드웍스, 'AI 가전 데이터 플랫폼' 정부 과제 수주",
-      "originalTitle": "크라우드웍스, 'AI 가전 데이터 플랫폼' 정부 과제 수주",
-      "oneLineImpact": "AI 가전 데이터 플랫폼 구축 정부 과제 수주로 맞춤형 학습 데이터 생태계 조성",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "정부 과제 수주",
-          "detail": "공공 지원을 통한 AI 가전 데이터 인프라 구축"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "가전용 AI 데이터 고도화",
-          "detail": "실생활 맞춤형 가전 AI 학습 효율 향상"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "AI 가전 데이터 플랫폼 신설",
-          "detail": "제조 및 가전 산업의 AI 전환 가속화"
-        }
-      ],
-      "comparisonContext": "기존 범용 데이터셋 수집을 넘어 가전제품 특화 AI 학습에 최적화된 고품질 데이터를 대량 확보할 수 있는 기반을 마련한다. 정부 과제 수행을 통해 국내 가전 제조사와 AI 스타트업 간의 데이터 공유 및 협업이 원활해질 전망이다. 실질적인 가전 AI 서비스의 고도화에 기여할 것으로 기대된다.",
-      "threeLineSummary": [
-        "크라우드웍스, AI 가전 데이터 플랫폼 구축 정부 과제 낙찰",
-        "가전 특화 고품질 데이터 수집 및 학습 체계 마련",
-        "제조·가전 산업의 AI 실증 및 생태계 확장 지원"
-      ],
-      "whyItMatters": "국내 가전 산업이 AI를 접목하여 스마트 홈 및 피지컬 AI 영역에서 경쟁력을 확보하는 데 중요한 데이터 기반이 됩니다.",
-      "verificationNote": "AI타임스 보도 기반, 공식 발표 연계 과제",
-      "hasOfficialSource": false,
-      "sources": [
-        {
-          "name": "AI타임스",
-          "url": "https://www.aitimes.com/news/articleView.html?idxno=218546",
-          "authority": "major_tech_press"
-        }
-      ],
-      "publishedAt": "2026-12-17T12:44:37Z",
-      "discoveredAt": "2026-12-17T04:18:07Z",
       "isRead": false,
       "isHidden": false,
       "isSimulated": false,
