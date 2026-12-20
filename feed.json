@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T22:41:15Z",
-  "sourceCount": 22,
+  "updatedAt": "2026-12-20T22:51:12Z",
+  "sourceCount": 19,
   "model": "gemini-flash-lite-latest",
   "warning": null,
   "events": [
@@ -12,32 +12,32 @@
       "category": "dev_open_source",
       "koreanTitle": "DeepSeek, AI 학습·추론용 고성능 분산 파일 시스템 '3FS' 공개",
       "originalTitle": "3FS: 고성능 분산 파일 시스템",
-      "oneLineImpact": "240노드 클러스터서 최대 읽기 4.67 TiB/s·쓰기 3.23 TiB/s 기록",
+      "oneLineImpact": "240개 노드 클러스터서 최대 읽기 4.67 TiB/s·쓰기 3.23 TiB/s 기록",
       "keyMetrics": [
         {
           "label": "가격 · 플랜",
-          "value": "오픈소스 (GitHub 공개)",
-          "detail": "DRAM 기반 캐싱 대비 비용 효율적인 대규모 저장 용량 제공"
+          "value": "오픈소스 무료 공개",
+          "detail": "DRAM 기반 캐싱 대비 비용 효율적인 대규모 스토리지 제공"
         },
         {
           "label": "성능 · 벤치마크",
           "value": "읽기 4.67 TiB/s, 쓰기 3.23 TiB/s",
-          "detail": "240개 노드 구성 프로덕션 클러스터 기준 1일 측정 성능"
+          "detail": "240개 스토리지 노드 프로덕션 클러스터 기준 하루 동안 측정된 최대 대역폭"
         },
         {
           "label": "핵심 변화",
-          "value": "데이터셋 사전 셔플 불필요",
-          "detail": "수천 개 SSD와 RDMA 결합으로 데이터 무작위 접근 지원"
+          "value": "RDMA 기반 공유 스토리지 및 KVCache 전용 클라이언트 통합",
+          "detail": "데이터셋 사전 로딩이나 셔플링 불필요, 고속 병렬 체크포인팅 지원"
         }
       ],
-      "comparisonContext": "DeepSeek이 공개한 3FS(Fire-Flyer File System)는 컴퓨팅과 스토리지를 분리해 수천 개의 SSD와 수백 개 노드의 네트워크 대역폭을 결합한 AI 특화 분산 파일 시스템이다. 기존 방식과 달리 학습 샘플에 무작위로 직접 접근할 수 있어 대규모 데이터셋을 미리 읽거나 섞는 전처리 과정을 생략할 수 있다. 또한 vnext 브랜치에는 소거 코딩(EC)과 KVCache 전용 클라이언트 SDK가 추가되어 LLM 추론 시 중복 연산을 방지하는 고속 캐싱을 지원한다.",
+      "comparisonContext": "DeepSeek이 공개한 3FS(Fire-Flyer File System)는 수천 개의 SSD와 수백 개의 스토리지 노드 네트워크 대역폭을 결합해 AI 학습과 추론 워크로드를 극대화하는 분산 파일 시스템이다. 기존 방식과 달리 데이터 샘플에 무작위 접근이 가능하여 사전 셔플링 작업이 불필요하며, vnext 브랜치에서는 소거 코딩(EC)과 청크 API 기반 KVCache 전용 클라이언트가 추가되어 중복 연산을 효율적으로 방지한다. 컴퓨팅과 스토리지를 완전히 분리해 애플리케이션 코드를 대폭 단순화하고 기존 파일 인터페이스와 FUSE, USRBIO 등을 폭넓게 지원한다.",
       "threeLineSummary": [
-        "수천 개 SSD와 RDMA 네트워크 대역폭을 결합한 AI 전용 분산 파일 시스템",
-        "240노드 클러스터에서 최대 읽기 대역폭 4.67 TiB/s 및 쓰기 3.23 TiB/s 달성",
-        "CRAQ 체인 복제로 강한 일관성을 보장하며 KVCache 전용 청크 API 제공"
+        "수천 개 SSD와 수백 개 노드의 RDMA 대역폭을 결합한 AI 최적화 분산 파일 시스템 구축",
+        "240개 노드 클러스터에서 최대 읽기 4.67 TiB/s 및 쓰기 3.23 TiB/s의 압도적 대역폭 달성",
+        "CRAQ 체인 복제로 강한 일관성을 보장하며 KVCache 직접 접근 및 고속 병렬 체크포인팅 지원"
       ],
-      "whyItMatters": "대규모 LLM 학습과 추론 과정에서 병목현상이 발생하던 스토리지 I/O와 데이터 로딩 문제를 혁신적으로 해결하여 개발 효율성을 극대화합니다.",
-      "verificationNote": "DeepSeek 공식 GitHub 및 기술 문서를 통해 검증된 오픈소스 인프라 공개 뉴스입니다.",
+      "whyItMatters": "대규모 LLM 학습과 추론 시 병목으로 꼽히던 스토리지 입출력(I/O) 문제를 해결하여, 개발자들이 데이터셋 관리와 체크포인팅을 훨씬 빠르고 비용 효율적으로 처리할 수 있게 됩니다.",
+      "verificationNote": "DeepSeek AI 공식 깃허브 오픈소스 발표 및 기술 문서 기반 교차 검증 완료",
       "hasOfficialSource": false,
       "sources": [
         {
@@ -47,7 +47,55 @@
         }
       ],
       "publishedAt": "2026-12-20T20:45:11Z",
-      "discoveredAt": "2026-12-20T22:41:15Z",
+      "discoveredAt": "2026-12-20T22:51:12Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "1.-48-another-anthropic-big-chinese",
+      "tier": "A",
+      "magnitude": 8.0,
+      "category": "industry_policy",
+      "koreanTitle": "미 4개 주정부, 주요 AI 기업 대상 고위험 AI 작업 중단 소송 제기",
+      "originalTitle": "Another massive 48 hours in AI, with big news from Anthropic, Google, OpenAI, and Nvidia. Here's everything going on in AI right now: 1. 4 states sued OpenAI, Anthropic, Google, Meta, SpaceX, and 4 Chinese AI labs to freeze \"High-Risk AI\" work, using the la - X",
+      "oneLineImpact": "미국 4개 주정부가 OpenAI, Anthropic, Google 등 주요 AI 랩을 상대로 고위험 AI 개발 일시 중단 소송 제기",
+      "keyMetrics": [
+        {
+          "label": "대상 기업",
+          "value": "OpenAI, Anthropic, Google 등",
+          "detail": "글로벌 주요 프론티어 모델 개발사 및 중국 AI 랩 포함 총 다수 기업 대상"
+        },
+        {
+          "label": "법적 조치",
+          "value": "고위험 AI 작업 프리즈(Freeze)",
+          "detail": "잠재적 위험성이 높은 AI 연구 및 개발 활동의 강제 중단을 목적으로 소송 제기"
+        },
+        {
+          "label": "규제 범위",
+          "value": "글로벌 빅테크 및 중국 AI 랩",
+          "detail": "미국 내외의 핵심 AI 인프라 및 모델 개발 작업에 직간접적 영향 예상"
+        }
+      ],
+      "comparisonContext": "기존의 자율 규제나 권고 수준을 넘어, 미국 4개 주정부가 직접 법적 소송을 통해 고위험 AI 개발 작업을 강제로 동결시키려 시도하는 강력한 규제 조치입니다. OpenAI, Anthropic, Google, Meta뿐만 아니라 중국 AI 랩까지 대거 피소되면서 향후 글로벌 AI 개발 속도와 컴플라이언스 기준에 큰 파장이 예상됩니다. 다만 구체적인 법원 판결이나 가처분 인용 여부는 향후 공판을 지켜봐야 하는 현실적 제약이 있습니다.",
+      "threeLineSummary": [
+        "미국 4개 주정부가 OpenAI, Anthropic, Google 등 주요 AI 기업을 상대로 소송 제기",
+        "잠재적 위험이 높은 '고위험 AI' 관련 연구 및 개발 작업의 즉각적인 중단(Freeze) 요구",
+        "중국 AI 랩 4곳을 포함하여 글로벌 프론티어 모델 개발 전반을 겨냥한 사상 초유의 법적 규제"
+      ],
+      "whyItMatters": "글로벌 빅테크의 공격적인 AI 모델 개발 속도에 주정부 차원의 법적 제동이 걸리면서, 향후 AI 연구 생태계와 컴플라이언스 비용에 막대한 영향을 미칠 것입니다.",
+      "verificationNote": "X 플랫폼을 통해 포착된 속도 소식으로 공식 판결문 및 추가 법적 진행 상황의 교차 검증이 필요합니다.",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "X (AI 속보·유출)",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE41a2RzazJ6N1BjbHhQZ0o1T3hMTUVzYlFFMzg0bFpMemN5MEhLZFNLVDZ1R3VXQWhKSE1iYzBHUUhFRG1uandHYThCeEF1SjdpRDdmN0tfQkJXbzNBcEV0TjRB?oc=5",
+          "authority": "x_social"
+        }
+      ],
+      "publishedAt": "2026-12-18T16:32:01Z",
+      "discoveredAt": "2026-12-20T22:51:12Z",
       "isRead": false,
       "isHidden": false,
       "isSimulated": false,
@@ -14632,54 +14680,6 @@
       ],
       "publishedAt": "2026-12-18T08:00:00Z",
       "discoveredAt": "2026-12-18T16:18:09Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "ip-가결-독일-법안-보관-서비스",
-      "tier": "B",
-      "magnitude": 6.3,
-      "category": "industry_policy",
-      "koreanTitle": "독일, ISP의 IP 주소 3개월 보관 의무화 법안 가결",
-      "originalTitle": "독일 연방의회, 인터넷 서비스 제공업체의 IP 주소 보관 의무화 법안 가결",
-      "oneLineImpact": "기존 7일에서 3개월로 보관 기간 12배 연장 및 데이터 보전명령 신설",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "ISP 의무 부과",
-          "detail": "호텔 및 무료 공공망(Freifunk)은 보관 예외"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "보관 기간 3개월",
-          "detail": "기존 최장 7일 대비 12배 연장"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "데이터 보전명령 도입",
-          "detail": "요건 미충족 수사 초기에도 사업자에 데이터 보전 명령 가능"
-        }
-      ],
-      "comparisonContext": "독일 연방의회가 20년간 이어진 개인정보 보호와 범죄 수사 간 논쟁 끝에 인터넷 서비스 제공업체(ISP)의 IP 주소 보관 기간을 기존 7일에서 3개월로 대폭 연장했습니다. 수사기관이 IP 주소로 가입자를 식별할 시간을 확보하기 위한 조치로, 통신 내용 자체는 보관 대상에서 제외됩니다. 반대 측은 구체적 사유 발생 시 데이터를 보존하는 Quick Freeze 방식을 대안으로 제시하며 기본권 침해 문제를 지적하고 있습니다.",
-      "threeLineSummary": [
-        "독일 연방의회, ISP에 이용자 IP 주소와 가입자 이름을 3개월간 보관 의무화하는 법안 가결",
-        "통신 내용은 보관 대상에서 제외되며 호텔 및 공공 네트워크 등 가입자 정보를 수집하지 않는 사업자는 예외 적용",
-        "형사 수사 및 연방경찰 위험 방지 업무에 통신 트래픽 데이터 보전명령 제도가 새로 도입됨"
-      ],
-      "whyItMatters": "유럽 정책 생태계에서 개인정보 보호와 수사 권한 사이의 balance가 변화하고 있음을 보여주는 대표 사례입니다. 글로벌 인터넷 서비스 제공업체 및 보안 관제 기업은 규제 준수를 위한 서버 데이터 보관 시스템 정비가 필요합니다.",
-      "verificationNote": "독일 연방의회 본회의 표결 결과 및 법률소비자보호위원회 수정안 교차 확인 완료",
-      "hasOfficialSource": false,
-      "sources": [
-        {
-          "name": "GeekNews",
-          "url": "https://news.hada.io/topic?id=39230&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "authority": "community_spike"
-        }
-      ],
-      "publishedAt": "2026-12-18T14:51:41Z",
-      "discoveredAt": "2026-12-18T15:21:57Z",
       "isRead": false,
       "isHidden": false,
       "isSimulated": false,
