@@ -113,10 +113,13 @@ ENTITY_ANCHORS = [
     ["post-quantum", "양자 암호화", "포스트 양자"],
     ["riemann", "리만 가설"],
     ["beal", "빌의 추측"],
-    ["birch and swinnerton-dyer", "bsd rank conjecture", "bsd conjecture", "버치와 스위너턴"],
+    ["birch and swinnerton-dyer", "bsd rank conjecture", "bsd conjecture", "bsd 추측", "버치와 스위너턴", "버치-스위너턴"],
     ["gemini helium", "gemini 4 helium", "제미나이 헬륨", "제미나이 4 헬륨"],
     ["gemini silicon", "gemini 4 silicon", "제미나이 실리콘", "제미나이 4 실리콘"],
     ["gemini titanium", "제미나이 티타늄"],
+    ["claude conjectures", "생물학 가설", "1억 달러 연구"],
+    ["mercor"],
+    ["etched", "28시간 만에 최적화"],
 ]
 
 TRACKING_QUERY_KEYS = {
@@ -326,7 +329,7 @@ def fetch_source(source: dict[str, Any]) -> tuple[str, list[dict[str, Any]], str
 
 
 def cluster_items(items: list[dict[str, Any]]) -> list[dict[str, Any]]:
-    cutoff = now_utc() - timedelta(days=14)
+    cutoff = now_utc() - timedelta(days=3)
     filtered = [
         it for it in items
         if it["publishedAt"] >= cutoff
@@ -500,8 +503,10 @@ def build_prompt(clusters: list[dict[str, Any]], enriched: dict[str, dict[str, s
 - A (진도 7.5~8.4 · 핵심 빅뉴스): 주요 글로벌/국내 모델·에이전트 정식 출시(예: 제미나이 Mac 컴퓨터 제어 무료화, OpenAI Skydive, DeepSeek SOTA 등극, 네이버 '버드' 출시), 대중적 충격이 큰 실전 사건(예: 변호사 없이 ChatGPT로 승소, 대규모 취약점 146건 자동 발굴).
 - B (진도 6.0~7.4 · 알아두면 좋은 AI 동향 및 유력 예고·유출):
   1) TestingCatalog·공식 연구원 티저·LMArena·유력 IT 외신에 포착된 차세대 모델 코드명/출시 예고(예: Gemini Silicon 포착, 미공개 모델 테스트) → 절대 버리지 말고 **B급(`6.5~7.4`)**으로 통과시키되, 제목 앞에 `[예고·유출]`을 붙이고 미공식 포착 상태임을 명시하세요.
-  2) B2B/특화 에이전트 출시(예: 카카오 비즈니스 커넥트), 학술/특화 모델 논문, 개발 생태계 가이드·도구 변화, 정책·청원·보안/인프라 동향.
-- DROP (진도 5.9 이하 · 폐기): 주식/주가/특징주 기사, 근거 없는 일반인 X 밈/욕설/단순 감상평, 오프라인 팝업스토어/이벤트 홍보, 단순 초보자 튜토리얼, AI와 무관한 기사.
+  2) 의미 있는 B2B/특화 모델·에이전트 출시, 주요 학술/오픈소스 돌파구, 국가급 AI 정책·반도체 수출통제·대형 보안 사고.
+- DROP (진도 5.9 이하 · 반드시 폐기):
+  - 개인 사이드 프로젝트/취미 웹앱(예: 수채화 엽서 앱), 영화감독·연예인 AI 감상 인터뷰, 지자체·구청 윤리지침/단순 설문조사/홍보 보도자료, 주식/주가/특징주 기사, 일반인 X 감상평/단순 기능 팁, 오프라인 행사 홍보, AI와 무관한 기사.
+  - **후보가 모두 사소하면 억지로 뽑지 말고 과감히 `[]`를 반환하세요!** (하루 15~30건 수준의 고밀도 피드 유지)
 - **중요**: 각 후보(`[C1]`, `[C2]` ...)는 반드시 **그 후보의 OriginalTitle과 Article Body 내용만** 보고 요약하세요. 다른 후보의 내용이나 기존 타임라인 기사 내용을 절대 섞어 쓰지 마세요!
 {existing_note}
 [후보 뉴스 + 원문 본문]
