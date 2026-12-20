@@ -1,10 +1,154 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T15:41:13Z",
-  "sourceCount": 20,
+  "updatedAt": "2026-12-20T15:51:28Z",
+  "sourceCount": 22,
   "model": "gemini-flash-lite-latest",
   "warning": null,
   "events": [
+    {
+      "id": "난도-높은-몰린다-수술-영향-전공의도",
+      "tier": "B",
+      "magnitude": 6.5,
+      "category": "industry_policy",
+      "koreanTitle": "전공의 지원 트렌드 변화, 의료 AI 도입으로 고난도 수술과 선호",
+      "originalTitle": "전공의도 AI 영향… 수술 난도 높은 과 몰린다 - 조선일보",
+      "oneLineImpact": "의료 AI 진단 및 보조 도구 확산이 전공의들의 전공 선택에 실질적 영향 미쳐",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "해당 없음",
+          "detail": "사회적 트렌드 및 의료계 분석 기사"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "진단 보조 정확도 향상",
+          "detail": "AI의 반복 업무 대체로 고난도 집중 가능"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "의사 진로 선택의 기준 변화",
+          "detail": "단순 진단 업무를 AI가 보조하며 전문 수술 선호 증가"
+        }
+      ],
+      "comparisonContext": "기존에는 상대적으로 부담이 적은 진료과가 선호되었으나, 의료 현장에 AI 진단 및 보조 시스템이 빠르게 도입되면서 반복적인 업무 부담이 줄어들어 고난도 수술과에 대한 전공의들의 선호도가 높아지고 있습니다.",
+      "threeLineSummary": [
+        "의료 AI 도입 확대가 실제 전공의들의 전공과 선택에 영향",
+        "반복 업무 감소로 고난도 수술 중심 과목의 매력도 상승",
+        "인간 전문 의료진과 AI의 역할 분담 가속화"
+      ],
+      "whyItMatters": "AI가 단순한 소프트웨어를 넘어 의료 현장의 인력 수급과 전문직 생태계 구조 자체에 실질적 변화를 이끌어내고 있음을 보여줍니다.",
+      "verificationNote": "조선일보 보도 기반 국내 의료계 AI 영향 분석",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "국내 AI 실전·화제",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQzNwdGphRXFCWnF2ckdSSjBzM2thOXhpbFFxa3FsRjBDQlo4NlU1Y0ZSNFdvOTZKR05FNG92TEJ4Y0dxazRIdVBqUDJQNk1XYjd6YTBrSVZJajdNbnpSdG80c1RDTm95YWlNZDVsV3l0eXFHVE1YUkh5ejhReUp2SXZZSzFPSXA1SmhHcFBsZw?oc=5",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-20T15:45:00Z",
+      "discoveredAt": "2026-12-20T15:51:28Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "국내-내달-동아일보-비서-빅뱅-출시",
+      "tier": "B",
+      "magnitude": 6.8,
+      "category": "industry_policy",
+      "koreanTitle": "한글과컴퓨터, 국내 사용자 맞춤형 AI 비서 서비스 내달 출시",
+      "originalTitle": "‘AI 비서’ 빅뱅… 한컴도 내달 국내 출시 - 동아일보",
+      "oneLineImpact": "국내 오피스 환경에 특화된 한컴 AI 비서 서비스가 내달 정식 출시될 예정",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "추후 공개 예정",
+          "detail": "국내 오피스 구독 플랜 연계 예상"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "국내 문서 처리 최적화",
+          "detail": "기존 글로벌 AI 대비 한글 문서 이해도 강화"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "국내 오피스 생태계 연동",
+          "detail": "문서 작성 및 편집 자동화 지원"
+        }
+      ],
+      "comparisonContext": "기존 글로벌 AI 비서가 다루기 까다로웠던 국내 공공 문서 및 한글 오피스 양식을 정확히 이해하고 처리할 수 있도록 설계되었습니다. 전용 오피스 툴과의 연동성을 높여 실무 생산성을 극대화하는 것을 목표로 합니다.",
+      "threeLineSummary": [
+        "한글과컴퓨터, 국내 오피스 특화 AI 비서 내달 출시",
+        "국내 공공 및 기업 문서 양식에 대한 높은 이해도 제공",
+        "기존 글로벌 AI 대비 향상된 한글 문서 처리 역량 기대"
+      ],
+      "whyItMatters": "국내 오피스 환경에 맞춘 실무형 AI 비서의 도입으로 국내 기업 및 공공 기관의 업무 자동화 속도가 빨라질 것으로 전망됩니다.",
+      "verificationNote": "동아일보 보도 기반 국내 AI 서비스 출시 동향",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "국내 AI 속보",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5FeFBuWWJQaEJaOTNMdVdZVlh5cS1Kc0M3ZHpndmJFZ1JzX2hIU2NFQmRLdmY0M2Faclc3OWhEb3ppY0w4ek1lSWtGakZyYlQzNHlzbUJCbEpDdnhIZVE4a0ZoSUdMU0F6clpqX3R4OFdaT0ttZUVjNmUxX0hnQQ?oc=5",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-20T15:30:00Z",
+      "discoveredAt": "2026-12-20T15:51:28Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "demands-doubts-faces-future-grow-harsher",
+      "tier": "B",
+      "magnitude": 6.5,
+      "category": "industry_policy",
+      "koreanTitle": "OpenAI, 미래 불확실성으로 대출 기관의 까다로운 조건 직면",
+      "originalTitle": "OpenAI faces harsher demands from lenders as doubts about its future grow https://t.co/smOtP9PagS - X",
+      "oneLineImpact": "OpenAI를 향한 대출 기관의 요구 조건이 엄격해지며 재무 건전성 우려 대두",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "공식 발표 없음",
+          "detail": "대출 관련 구체적 금융 조건 비공개"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "해당 없음",
+          "detail": "재무 및 대출 시장의 반응에 초점"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "자금 조달 압박 증가",
+          "detail": "향후 사업 운영 및 투자에 대한 시장의 시각 반영"
+        }
+      ],
+      "comparisonContext": "기존의 막대한 투자 유치 국면과 달리, 최근 AI 인프라 유지 비용 증가와 수익성 검증 압박이 겹치면서 금융권의 시선이 엄격해지고 있음을 시사한다. 명확한 대출 조건이나 재무 제표 상세 수치는 아직 공개되지 않았다.",
+      "threeLineSummary": [
+        "OpenAI의 미래 성장성에 대한 시장의 의구심 증대",
+        "대출 기관들이 기존보다 까다롭고 엄격한 조건을 요구",
+        "막대한 AI 연산 비용 대비 수익성 증명 압박 심화"
+      ],
+      "whyItMatters": "AI 프론티어 모델 개발에 소요되는 천문학적 자금줄에 변화가 생길 경우, 향후 신규 모델 개발 속도와 오픈AI의 비즈니스 전략 전반에 중대한 영향을 미칠 수 있습니다.",
+      "verificationNote": "단일 외신 보도 기반, 공식 재무 수치 미확인",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "X (글로벌 AI)",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0zamJodWppenNKU3RHYUFSNEF3T2RpbkNjRi1QbkFLSHd4SnJxTHhkTzF0M1Q2Wnk1OUFjZ1ROVC1WbmdZVElTa1hTQUVqY1luN1h2UzN3?oc=5",
+          "authority": "x_social"
+        }
+      ],
+      "publishedAt": "2026-12-20T11:07:32Z",
+      "discoveredAt": "2026-12-20T15:51:24Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
     {
       "id": "advice-away-gambled-grok-his-lawsuit",
       "tier": "A",
@@ -14546,155 +14690,6 @@
       ],
       "publishedAt": "2026-12-18T01:29:09Z",
       "discoveredAt": "2026-12-18T01:48:18Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "first-limited-machines-months-preview-real-time",
-      "tier": "A",
-      "magnitude": 8.1,
-      "category": "frontier_model",
-      "koreanTitle": "미라 무라티의 'Thinking Machines', 실시간 AI 'Inkling' 제한적 공개",
-      "originalTitle": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
-      "oneLineImpact": "음성·비디오·화면 공유 동시 처리하는 실시간 상호작용 AI 모델 무료 웹 데모 출시",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "미국 내 무료 웹 데모 제공",
-          "detail": "현재 제한된 프리뷰 형태로 공개 및 운영 중"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "실시간 음성·비디오·화면 동시 지원",
-          "detail": "대화 유지 중 백그라운드 에이전트로 복잡한 작업 위임"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "연속적 청취 및 맥락 기반 개입",
-          "detail": "학생의 학습을 돕는 튜터 등 실시간 상호작용 구현"
-        }
-      ],
-      "comparisonContext": "OpenAI를 떠난 미라 무라티가 설립한 Thinking Machines Lab(TML)이 올해 봄 예고했던 실시간 AI 모델 'Inkling Interaction'의 제한적 퍼블릭 프리뷰를 드디어 선보였다. 음성, 비디오, 화면 공유를 동시에 처리하며 대화 흐름을 끊지 않고 개입 시점을 스스로 판단한다. 현재 약 40억 달러 규모의 가치로 투자를 유치 중이며, 기존 음성 모델 대비 매끄러운 멀티모달 상호작용을 강점으로 내세운다.",
-      "threeLineSummary": [
-        "미라 무라티의 Thinking Machines Lab이 첫 실시간 AI 모델 'Inkling Interaction'의 제한적 웹 데모를 공개했습니다.",
-        "음성, 비디오, 화면 공유를 동시에 지원하며 사용자의 대화 맥락에 맞춰 적절한 시점에 개입하거나 침묵을 유지합니다.",
-        "대화를 진행하는 동안 백그라운드 에이전트가 복잡한 작업을 병렬로 처리할 수 있는 기능을 갖추고 있습니다."
-      ],
-      "whyItMatters": "OpenAI 출신 핵심 인물이 설립한 신생 스타트업의 첫 실제 모델이 공개됨으로써, 실시간 멀티모달 AI 시장에서 새로운 경쟁 구도가 형성되고 있습니다.",
-      "verificationNote": "TechCrunch AI 보도를 통해 공식 확인된 제한적 프리뷰 소식입니다.",
-      "hasOfficialSource": false,
-      "sources": [
-        {
-          "name": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
-          "authority": "major_tech_press"
-        }
-      ],
-      "publishedAt": "2026-12-18T01:32:25Z",
-      "discoveredAt": "2026-12-18T01:48:13Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "10만명-가입-달새-레브잇-머니투데이-소비",
-      "tier": "B",
-      "magnitude": 7.0,
-      "category": "frontier_model",
-      "koreanTitle": "레브잇 '키링', 출시 한 달 만에 10만 가입 돌파",
-      "originalTitle": "레브잇 '키링', 소비 특화 AI 에이전트…출시 한 달새 10만명 가입 - 머니투데이",
-      "oneLineImpact": "소비 특화 AI 에이전트 키링, 출시 한 달 만에 가입자 10만 명 확보",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "무료 서비스 제공",
-          "detail": "일반 소비자 대상 쇼핑 및 소비 보조 AI"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "가입자 10만 명 달성",
-          "detail": "출시 한 달이라는 단기간 내 폭발적 유저 유입"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "맞춤형 소비 큐레이션",
-          "detail": "쇼핑 의사결정을 돕는 버티컬 AI 에이전트 안착"
-        }
-      ],
-      "comparisonContext": "범용 AI챗봇과 달리 쇼핑과 소비 영역에 특화하여 사용자 맞춤형 정보와 구매 결정을 지원하는 버티컬 에이전트다. 초기 진입 장벽을 낮추며 출시 한 달 만에 10만 명을 모으는 등 국내 실전 서비스 도입 성과를 보여주고 있다.",
-      "threeLineSummary": [
-        "레브잇의 소비 특화 AI 에이전트 '키링' 정식 런칭",
-        "출시 한 달 만에 가입자 10만 명 돌파 기록",
-        "국내 버티컬 AI 에이전트 시장의 유의미한 초기 지표"
-      ],
-      "whyItMatters": "범용 AI를 넘어 특정 도메인(소비·쇼핑)에 맞춘 버티컬 에이전트가 대중적 트랙션 확보에 성공한 사례입니다.",
-      "verificationNote": "머니투데이 보도를 통해 공식 확인됨",
-      "hasOfficialSource": false,
-      "sources": [
-        {
-          "name": "국내 AI 속보",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5GYW5POGNmX0E1czA3UDNVTFJOeElCUFFSVzlpMWJhbjUybTB5YW9HVXF4M1F6YU5LWndwMXFpR0VZZldIN2E5elVIQnpjR1prR0tOV1Jsby1NM0FOYUxVSmZiR3JXNGJWSHfSAW9BVV95cUxPSHlvQWNZZnhuenpFLWhnMHJES3hrY01FM3dDSEsxa2t1aGdXd2JUcU5pR2hvaTBfbWlXMGcwT3pyLUtwUVU4M0NqclJVT2xSTUpvSFBBelhsYVBLaVpaNFlnTzkwdGJERVp1X0RXNGM?oc=5",
-          "authority": "major_tech_press"
-        },
-        {
-          "name": "AI타임스",
-          "url": "https://www.aitimes.com/news/articleView.html?idxno=218590",
-          "authority": "major_tech_press"
-        }
-      ],
-      "publishedAt": "2026-12-18T01:13:13Z",
-      "discoveredAt": "2026-12-18T01:18:12Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "공개-넣은-노트북-베타-오디오-음악과",
-      "tier": "B",
-      "magnitude": 6.8,
-      "category": "frontier_model",
-      "koreanTitle": "제미나이 노트북, AI 오디오 해설 베타 공개",
-      "originalTitle": "제미나이 노트북, 음악과 효과음 넣은 AI 오디오 해설 베타 공개 - 지디넷코리아",
-      "oneLineImpact": "음악과 효과음을 결합한 AI 오디오 해설 기능을 베타로 제공",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "베타 서비스 제공",
-          "detail": "제미나이 노트북 사용자 대상 무료 베타 적용"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "음악 및 효과음 자동 믹싱",
-          "detail": "텍스트 기반 문서에 실감 나는 오디오 해설 생성"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "멀티모달 오디오 확장",
-          "detail": "단순 텍스트 읽어주기를 넘어선 연출형 해설 제공"
-        }
-      ],
-      "comparisonContext": "기존의 단순 음성 합성(TTS) 기능과 달리, 문서 내용에 걸맞은 배경음악과 효과음을 자동으로 매칭하여 오디오 해설의 몰입감을 대폭 높인 것이 특징이다. 제미나이 노트북 플랫폼을 통해 문서 기반 콘텐츠 제작 효율성을 향상시킨다.",
-      "threeLineSummary": [
-        "제미나이 노트북에 AI 오디오 해설 베타 기능 도입",
-        "텍스트 내용에 어울리는 음악과 효과음 자동 추가",
-        "문서 기반 콘텐츠의 오디오 청취 경험 대폭 개선"
-      ],
-      "whyItMatters": "단순 읽기 위주의 AI 음성 기능을 넘어 연출된 멀티모달 오디오 콘텐츠를 손쉽게 만들 수 있게 됩니다.",
-      "verificationNote": "지디넷코리아 보도를 통해 공식 확인됨",
-      "hasOfficialSource": false,
-      "sources": [
-        {
-          "name": "국내 AI 속보",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1PUlBMZy1mbERWRjNVM3VCbFAxanl6bEhFZFdNWHdiQVRXVVVaMnhPOVE2ZlpfRXFDME15b0xzdlN5RjJOYmRGdXpxb1I5ajljTVBmdlRR?oc=5",
-          "authority": "major_tech_press"
-        }
-      ],
-      "publishedAt": "2026-12-18T01:10:40Z",
-      "discoveredAt": "2026-12-18T01:18:12Z",
       "isRead": false,
       "isHidden": false,
       "isSimulated": false,
