@@ -36,8 +36,9 @@ SOURCES = [
     {"id": "google-ai-blog", "name": "Google AI", "url": "https://blog.google/technology/ai/rss/", "authority": "official_lab", "kind": "rss"},
     {"id": "huggingface-blog", "name": "Hugging Face", "url": "https://huggingface.co/blog/feed.xml", "authority": "official_lab", "kind": "rss"},
     {"id": "meta-ai-ml", "name": "Meta AI", "url": "https://engineering.fb.com/category/ml-applications/feed/", "authority": "official_lab", "kind": "rss"},
-    # 2. X (Twitter) Real-Time AI Signals
+    # 2. X (Twitter) Real-Time AI Signals & Pre-Release Scoops
     {"id": "x-global-ai", "name": "X (글로벌 AI)", "url": "https://news.google.com/rss/search?q=site:x.com+(OpenAI+OR+AnthropicAI+OR+GoogleDeepMind+OR+xai+OR+deepseek_ai+OR+MistralAI+OR+karpathy+OR+sama+OR+demishassabis)+when:3d&hl=en-US&gl=US&ceid=US:en", "authority": "x_social", "kind": "rss"},
+    {"id": "x-global-leaks", "name": "X (AI 속보·유출)", "url": "https://news.google.com/rss/search?q=site:x.com+(testingcatalog+OR+lmarena_ai+OR+ArtificialAnlys+OR+rowancheung+OR+%22Gemini+Silicon%22+OR+%22Gemini+4%22+OR+%22GPT-6%22+OR+%22Claude+5%22+OR+%22DeepSeek%22)+(release+OR+launch+OR+leak+OR+spotted+OR+model+OR+benchmark+OR+proof+OR+conjecture)+when:2d&hl=en-US&gl=US&ceid=US:en", "authority": "x_social", "kind": "rss"},
     {"id": "x-korea-ai", "name": "X (국내 AI)", "url": "https://news.google.com/rss/search?q=site:x.com+(%EC%97%90%EC%9D%B4%EB%8B%B7%EC%98%AC+OR+%EB%AA%A8%EB%91%90%EC%9D%98+AI+OR+%ED%95%98%EC%9D%B4%ED%8D%BC%ED%81%B4%EB%A1%9C%EB%B0%94+OR+%EC%97%91%EC%82%AC%EC%9B%90+OR+%EC%97%85%EC%8A%A4%ED%85%8C%EC%9D%B4%EC%A7%80+OR+AI+%EB%AA%A8%EB%8D%B8+OR+%ED%81%B4%EB%A1%9C%EB%93%9C+OR+GPT+OR+%EC%A0%9C%EB%AF%B8%EB%82%98%EC%9D%B4)+when:3d&hl=ko&gl=KR&ceid=KR:ko", "authority": "x_social", "kind": "rss"},
     # 3. Korean AI Media & Community
     {"id": "aitimes-kr", "name": "AI타임스", "url": "https://www.aitimes.com/rss/allArticle.xml", "authority": "major_tech_press", "kind": "rss"},
@@ -48,8 +49,10 @@ SOURCES = [
     {"id": "arxiv-cs-ai-cl", "name": "arXiv AI/CL", "url": "https://export.arxiv.org/api/query?search_query=cat:cs.AI+OR+cat:cs.CL&start=0&max_results=15&sortBy=submittedDate&sortOrder=descending", "authority": "research_paper", "kind": "rss"},
     {"id": "hn-frontpage", "name": "Hacker News", "url": "https://hn.algolia.com/api/v1/search?tags=front_page&hitsPerPage=40", "authority": "community_spike", "kind": "hn"},
     {"id": "hn-rising", "name": "Hacker News (급상승)", "url": "https://hn.algolia.com/api/v1/search_by_date?tags=story&numericFilters=points%3E35&hitsPerPage=50", "authority": "community_spike", "kind": "hn"},
-    # 5. Global Tech Press & Breakthroughs
+    # 5. Global Tech Press, Scoops & Breakthroughs
+    {"id": "testingcatalog", "name": "TestingCatalog", "url": "https://www.testingcatalog.com/rss/", "authority": "major_tech_press", "kind": "rss"},
     {"id": "gnews-en-ai", "name": "Global AI Breaking", "url": "https://news.google.com/rss/search?q=(OpenAI+OR+Anthropic+OR+DeepMind+OR+Gemini+OR+Claude+OR+xAI+OR+DeepSeek)+(launch+OR+release+OR+solves+OR+conjecture+OR+breakthrough+OR+free+OR+model)+when:2d&hl=en-US&gl=US&ceid=US:en", "authority": "major_tech_press", "kind": "rss"},
+    {"id": "gnews-en-leaks", "name": "Global AI 유출·예고", "url": "https://news.google.com/rss/search?q=(Gemini+OR+Claude+OR+GPT+OR+OpenAI+OR+Anthropic+OR+DeepSeek)+(Silicon+OR+Helium+OR+Neon+OR+TestingCatalog+OR+spotted+OR+leak+OR+upcoming+OR+conjecture+OR+proof)+when:2d&hl=en-US&gl=US&ceid=US:en", "authority": "major_tech_press", "kind": "rss"},
     {"id": "mit-tr-ai", "name": "MIT Tech Review", "url": "https://www.technologyreview.com/topic/artificial-intelligence/feed", "authority": "major_tech_press", "kind": "rss"},
     {"id": "theverge-ai", "name": "The Verge AI", "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml", "authority": "major_tech_press", "kind": "rss"},
     {"id": "techcrunch-ai", "name": "TechCrunch AI", "url": "https://techcrunch.com/category/artificial-intelligence/feed/", "authority": "major_tech_press", "kind": "rss"},
@@ -86,6 +89,7 @@ AI_KEYWORDS = [
     "cuda", "tpu", "nvidia", "robotics", "humanoid", "world model", "sora", "veo",
     "physical autonomy", "embodied", "mathocalypse", "vla", "π0", "π1",
     "codex", "copilot", "cursor", "mcp", "lean 4", "lean4", "beal", "riemann",
+    "helium", "silicon", "testingcatalog", "birch", "bsd conjecture",
     "인공지능", "에이닷", "에이닷올", "모두의 ai", "모두아이", "하이퍼클로바",
     "엑사원", "exaone", "카나나", "kanana", "업스테이지", "upstage", "solar",
     "리벨리온", "퓨리오사", "클로드", "제미나이", "챗gpt", "오픈ai", "앤트로픽",
@@ -93,8 +97,8 @@ AI_KEYWORDS = [
 ]
 
 FLAGSHIP_RE = re.compile(
-    r"(gpt[-\s]?[4-9]|claude[\s\-]?[3-9]|gemini[\s\-]?[2-9]|astra[\s\-]?[1-9]?|"
-    r"deepseek[-\s]?(v[3-9]|r[2-9])|llama[\s\-]?[3-9]|riemann|beal|conjecture|"
+    r"(gpt[-\s]?[4-9]|claude[\s\-]?[3-9]|gemini[\s\-]?([2-9]|helium|silicon|neon|carbon|titanium)|astra[\s\-]?[1-9]?|"
+    r"deepseek[-\s]?(v[3-9]|r[2-9])|llama[\s\-]?[3-9]|riemann|beal|birch|bsd\s+rank|conjecture|"
     r"alphaproof|alphafold|post-quantum|에이닷올|모두의\s?ai|모두아이|"
     r"하이퍼클로바|엑사원|exaone|카나나|업스테이지)",
     re.I,
@@ -109,6 +113,10 @@ ENTITY_ANCHORS = [
     ["post-quantum", "양자 암호화", "포스트 양자"],
     ["riemann", "리만 가설"],
     ["beal", "빌의 추측"],
+    ["birch and swinnerton-dyer", "bsd rank conjecture", "bsd conjecture", "버치와 스위너턴"],
+    ["gemini helium", "gemini 4 helium", "제미나이 헬륨", "제미나이 4 헬륨"],
+    ["gemini silicon", "gemini 4 silicon", "제미나이 실리콘", "제미나이 4 실리콘"],
+    ["gemini titanium", "제미나이 티타늄"],
     ["gemini 4", "제미나이 4"],
 ]
 
@@ -455,13 +463,14 @@ def build_prompt(clusters: list[dict[str, Any]], enriched: dict[str, dict[str, s
 
     items_blocks = []
     for idx, c in enumerate(clusters):
+        cid = f"C{idx + 1}"
         srcs = ", ".join(sorted({x["sourceName"] for x in c["related"]}))
         pts = f"HN {c['maxPoints']}pts" if c["maxPoints"] > 0 else "HN 없음"
         ctx = enriched.get(c["clusterKey"], {})
         body = ctx.get("article") or c["primary"]["summary"][:500]
         hn = f"\n    HN Developer Notes: {ctx['hn']}" if ctx.get("hn") else ""
         items_blocks.append(
-            f"[{idx}] Title: {c['primary']['title']}\n"
+            f"[{cid}] OriginalTitle: {c['primary']['title']}\n"
             f"    Sources: {srcs} | Official: {c['hasOfficial']} | UniqueSources: {c['uniqueSourceCount']} | {pts}\n"
             f"    Article Body: {body}{hn}"
         )
@@ -490,9 +499,11 @@ def build_prompt(clusters: list[dict[str, Any]], enriched: dict[str, dict[str, s
 - S (진도 8.5~10.0 · 극소수 초대형): 판을 바꾸는 초대형 사건. 차세대 글로벌 플래그십 모델 정식 출시(예: GPT-6.3 Astra), 역사적 과학·수학 난제 해결(예: 33년 난제 '빌의 추측' 증명, 리만 가설), AGI급 돌파구, 전국민/국가급 대형 AI 출시.
   *루머 방어*: Official=false 이고 UniqueSources=1 이며 HN 600점 미만인 단일 미확인 루머/개인 X 잡담은 절대 S급 금지.
 - A (진도 7.5~8.4 · 핵심 빅뉴스): 주요 글로벌/국내 모델·에이전트 정식 출시(예: 제미나이 Mac 컴퓨터 제어 무료화, OpenAI Skydive, DeepSeek SOTA 등극, 네이버 '버드' 출시), 대중적 충격이 큰 실전 사건(예: 변호사 없이 ChatGPT로 승소, 대규모 취약점 146건 자동 발굴).
-- B (진도 6.0~7.4 · 알아두면 좋은 AI 동향): B2B/특화 에이전트 출시(예: 카카오 비즈니스 커넥트), 학술/특화 모델 논문(예: IBM RAD-TFM), 개발 생태계 가이드·도구 변화(예: Go LLM 기여 가이드), 정책·청원·보안/인프라 동향(예: 미 의회 오픈소스 청원, SSH 양자 암호화, AI 침투 테스트 동향).
-- DROP (진도 5.9 이하 · 폐기): 주식/주가/특징주 기사, 일반인 X 밈/욕설/단순 감상평, 오프라인 팝업스토어/이벤트 홍보, 단순 초보자 튜토리얼, AI와 무관한 기사.
-- **중요**: A급 기준은 엄격히 지키되, 가치 있는 일반 AI 뉴스는 버리지 말고 **B급(`6.0~7.4`)**으로 적극 통과시키세요! (트랙당 S/A/B 합쳐 2~5건 수준이 이상적)
+- B (진도 6.0~7.4 · 알아두면 좋은 AI 동향 및 유력 예고·유출):
+  1) TestingCatalog·공식 연구원 티저·LMArena·유력 IT 외신에 포착된 차세대 모델 코드명/출시 예고(예: Gemini Silicon 포착, 미공개 모델 테스트) → 절대 버리지 말고 **B급(`6.5~7.4`)**으로 통과시키되, 제목 앞에 `[예고·유출]`을 붙이고 미공식 포착 상태임을 명시하세요.
+  2) B2B/특화 에이전트 출시(예: 카카오 비즈니스 커넥트), 학술/특화 모델 논문, 개발 생태계 가이드·도구 변화, 정책·청원·보안/인프라 동향.
+- DROP (진도 5.9 이하 · 폐기): 주식/주가/특징주 기사, 근거 없는 일반인 X 밈/욕설/단순 감상평, 오프라인 팝업스토어/이벤트 홍보, 단순 초보자 튜토리얼, AI와 무관한 기사.
+- **중요**: 각 후보(`[C1]`, `[C2]` ...)는 반드시 **그 후보의 OriginalTitle과 Article Body 내용만** 보고 요약하세요. 다른 후보의 내용이나 기존 타임라인 기사 내용을 절대 섞어 쓰지 마세요!
 {existing_note}
 [후보 뉴스 + 원문 본문]
 {"\n\n".join(items_blocks)}
@@ -501,11 +512,12 @@ def build_prompt(clusters: list[dict[str, Any]], enriched: dict[str, dict[str, s
 반드시 유효한 JSON 배열만 출력하세요(설명·마크다운 금지). S급, A급, B급만 포함(없으면 []).
 각 원소 스키마:
 {{
-  "index": 0,
+  "candidateId": "C1",
+  "sourceHeadlineEcho": "해당 후보의 OriginalTitle 앞 30~60자 그대로 복사",
   "tier": "S" | "A" | "B",
-  "magnitude": 9.2,
+  "magnitude": 8.0,
   "category": "frontier_model" | "scientific_breakthrough" | "dev_open_source" | "industry_policy" | "hardware_robotics",
-  "koreanTitle": "핵심이 바로 보이는 한국어 제목 (40자 이내)",
+  "koreanTitle": "해당 후보의 핵심이 바로 보이는 한국어 제목 (40자 이내)",
   "oneLineImpact": "구체적 비교/수치가 들어간 한 줄 요약 (52자 이내)",
   "keyMetrics": [
     {{"label": "가격 · 플랜", "value": "핵심 수치/플랜 (22자 이내)", "detail": "이전/경쟁 모델 대비 보충 (42자 이내)"}},
@@ -623,13 +635,69 @@ def sanitize_event(ev: dict[str, Any]) -> dict[str, Any]:
     return ev
 
 
-def parse_verdicts(raw_text: str, clusters: list[dict[str, Any]]) -> list[dict[str, Any]]:
+STRICT_ENTITY_CHECKS = [
+    (["helium", "헬륨"], ["helium", "헬륨"]),
+    (["silicon", "실리콘"], ["silicon", "실리콘"]),
+    (["astra", "아스트라"], ["astra", "아스트라"]),
+    (["titanium", "티타늄"], ["titanium", "티타늄"]),
+    (["deepseek", "딥시크"], ["deepseek", "딥시크"]),
+    (["mistral", "미스트랄"], ["mistral", "미스트랄"]),
+    (["skydive", "스카이다이브"], ["skydive", "스카이다이브"]),
+    (["nemochonk"], ["nemochonk"]),
+]
+
+
+def resolve_candidate_index(v: dict[str, Any], clusters: list[dict[str, Any]]) -> int | None:
+    # 1. Prefer sourceHeadlineEcho exact/high-overlap match so mis-indexed outputs are auto-corrected
+    echo = normalize_text(str(v.get("sourceHeadlineEcho") or "")).strip().lower()
+    if len(echo) >= 12:
+        echo_toks = significant_tokens(echo)
+        best_i, best_score = None, 0.0
+        for i, c in enumerate(clusters):
+            orig = normalize_text(c["primary"]["title"]).strip().lower()
+            if echo[:24] in orig or orig[:24] in echo:
+                return i
+            sc = jaccard(echo_toks, significant_tokens(orig))
+            if sc > best_score:
+                best_i, best_score = i, sc
+        if best_i is not None and best_score >= 0.45:
+            return best_i
+
+    # 2. Match candidateId ("C1", "C2", ...)
+    cid = str(v.get("candidateId") or "").strip().upper()
+    if cid.startswith("C") and cid[1:].isdigit():
+        idx = int(cid[1:]) - 1
+        if 0 <= idx < len(clusters):
+            return idx
+
+    # 3. Fallback to legacy integer index
+    idx = v.get("index")
+    if isinstance(idx, int) and 0 <= idx < len(clusters):
+        return idx
+    return None
+
+
+def verdict_matches_cluster(korean_title: str, cluster: dict[str, Any], enriched: dict[str, dict[str, str]]) -> bool:
+    kt = normalize_text(korean_title).lower()
+    ctx = enriched.get(cluster["clusterKey"], {})
+    src_blob = normalize_text(
+        f"{cluster['primary']['title']} {cluster['primary'].get('summary', '')} {ctx.get('article', '')[:900]}"
+    ).lower()
+    for title_markers, source_markers in STRICT_ENTITY_CHECKS:
+        if any(m in kt for m in title_markers):
+            if not any(m in src_blob for m in source_markers):
+                return False
+    return True
+
+
+def parse_verdicts(raw_text: str, clusters: list[dict[str, Any]], enriched: dict[str, dict[str, str]]) -> list[dict[str, Any]]:
     valid_cats = {"frontier_model", "scientific_breakthrough", "dev_open_source", "industry_policy", "hardware_robotics"}
     out = []
+    used_indices: set[int] = set()
     now_str = iso_z(now_utc())
     for v in extract_json_array(raw_text):
-        idx = v.get("index")
-        if not isinstance(idx, int) or idx < 0 or idx >= len(clusters):
+        idx = resolve_candidate_index(v, clusters)
+        if idx is None or idx in used_indices:
             continue
         if v.get("isRumorOrHype") is True:
             continue
@@ -637,6 +705,11 @@ def parse_verdicts(raw_text: str, clusters: list[dict[str, Any]]) -> list[dict[s
         if tier not in ("S", "A", "B"):
             continue
         c = clusters[idx]
+        korean_title = str(v.get("koreanTitle", c["primary"]["title"]))
+        if not verdict_matches_cluster(korean_title, c, enriched):
+            print(f"Rejected mismatched verdict '{korean_title}' for '{c['primary']['title']}'", file=sys.stderr)
+            continue
+        used_indices.add(idx)
         mag = min(10.0, max(6.0, float(v.get("magnitude", 7.0))))
         corroborated = c["hasOfficial"] or c["uniqueSourceCount"] >= 2 or c["maxPoints"] >= 600
         if tier == "S" and (not corroborated or mag < 8.5):
@@ -658,7 +731,7 @@ def parse_verdicts(raw_text: str, clusters: list[dict[str, Any]]) -> list[dict[s
             "tier": tier,
             "magnitude": round(mag, 1),
             "category": cat,
-            "koreanTitle": str(v.get("koreanTitle", c["primary"]["title"])),
+            "koreanTitle": korean_title,
             "originalTitle": c["primary"]["title"],
             "oneLineImpact": str(v.get("oneLineImpact", "")),
             "keyMetrics": metrics,
@@ -772,7 +845,19 @@ def main() -> int:
                 existing_feed = json.load(f)
         except Exception:
             existing_feed = {}
-    existing_events = existing_feed.get("events", [])
+    raw_existing = existing_feed.get("events", [])
+    def _is_corrupted_mismatch(ev: dict[str, Any]) -> bool:
+        kt = normalize_text(ev.get("koreanTitle", "")).lower()
+        orig = normalize_text(ev.get("originalTitle", "") + " " + " ".join(s.get("url", "") for s in ev.get("sources", []))).lower()
+        for title_markers, source_markers in STRICT_ENTITY_CHECKS:
+            if any(m in kt for m in title_markers) and not any(m in orig for m in source_markers):
+                return True
+        return False
+
+    cleaned_existing = [e for e in raw_existing if not _is_corrupted_mismatch(e)]
+    if len(cleaned_existing) < len(raw_existing):
+        print(f"Purged {len(raw_existing) - len(cleaned_existing)} mismatched legacy events")
+    existing_events = merge_events([], cleaned_existing)
     existing_ids = {e["id"] for e in existing_events}
 
     # 1. Fetch all 17 sources concurrently
@@ -794,7 +879,9 @@ def main() -> int:
 
     korean_ids = {"gnews-kr-ai", "gnews-kr-impact", "aitimes-kr", "geeknews-kr", "x-korea-ai"}
     hn_ids = {"hn-frontpage", "hn-rising"}
+    scoop_ids = {"testingcatalog", "x-global-leaks", "gnews-en-leaks"}
     korea_bucket = [c for c in new_clusters if c["primary"]["sourceId"] in korean_ids]
+    scoop_bucket = [c for c in new_clusters if c["primary"]["sourceId"] in scoop_ids]
     x_global_bucket = [c for c in new_clusters if c["primary"]["sourceId"] == "x-global-ai"]
     hn_bucket = [c for c in new_clusters if c["primary"]["sourceId"] in hn_ids]
     official_bucket = [c for c in new_clusters if c["primary"]["authority"] == "official_lab" and c["primary"]["sourceId"] not in korean_ids]
@@ -802,18 +889,20 @@ def main() -> int:
         c for c in new_clusters
         if c["primary"]["sourceId"] not in korean_ids
         and c["primary"]["sourceId"] not in hn_ids
+        and c["primary"]["sourceId"] not in scoop_ids
         and c["primary"]["sourceId"] != "x-global-ai"
         and c["primary"]["authority"] != "official_lab"
     ]
 
-    global_sel = official_bucket[:5] + hn_bucket[:5] + press_bucket[:5] + x_global_bucket[:4]
+    # Fast-track scoops (TestingCatalog / X leaks / Silicon) + Official + HN + Press + X
+    global_sel = scoop_bucket[:6] + official_bucket[:4] + hn_bucket[:4] + press_bucket[:4] + x_global_bucket[:3]
     korea_sel = korea_bucket[:8]
     to_enrich = global_sel + korea_sel
 
     # 3. Enrich article bodies & HN developer comments
     enriched: dict[str, dict[str, str]] = {}
     if to_enrich:
-        with concurrent.futures.ThreadPoolExecutor(max_workers=10) as pool:
+        with concurrent.futures.ThreadPoolExecutor(max_workers=12) as pool:
             for key, ctx in pool.map(enrich_cluster, to_enrich):
                 enriched[key] = ctx
 
@@ -821,27 +910,35 @@ def main() -> int:
     new_events: list[dict[str, Any]] = []
     warnings: list[str] = []
 
-    if global_sel:
-        try:
-            prompt = build_prompt(global_sel, enriched, "global", recent_titles)
-            raw = call_gemini(prompt, api_key)
-            evs = parse_verdicts(raw, global_sel)
-            new_events.extend(evs)
-            print(f"Global track judged: +{len(evs)} events")
-        except Exception as exc:
-            warnings.append(f"글로벌 트랙 오류: {exc}")
-            print(f"Global track warning: {exc}", file=sys.stderr)
+    # 4. Evaluate in small mini-batches (max 6 candidates per Gemini call) to prevent index confusion
+    def chunked(seq: list[dict[str, Any]], size: int = 6) -> list[list[dict[str, Any]]]:
+        return [seq[i : i + size] for i in range(0, len(seq), size)]
 
-    if korea_sel:
+    jobs: list[tuple[str, list[dict[str, Any]]]] = []
+    for ch in chunked(global_sel, 6):
+        jobs.append(("global", ch))
+    for ch in chunked(korea_sel, 6):
+        jobs.append(("korea", ch))
+
+    def run_judge_batch(job: tuple[str, list[dict[str, Any]]]) -> tuple[str, list[dict[str, Any]], str | None]:
+        track, batch = job
         try:
-            prompt = build_prompt(korea_sel, enriched, "korea", recent_titles)
+            prompt = build_prompt(batch, enriched, track, recent_titles)
             raw = call_gemini(prompt, api_key)
-            evs = parse_verdicts(raw, korea_sel)
-            new_events.extend(evs)
-            print(f"Korea/X track judged: +{len(evs)} events")
+            return track, parse_verdicts(raw, batch, enriched), None
         except Exception as exc:
-            warnings.append(f"국내 트랙 오류: {exc}")
-            print(f"Korea/X track warning: {exc}", file=sys.stderr)
+            return track, [], str(exc)
+
+    if jobs:
+        with concurrent.futures.ThreadPoolExecutor(max_workers=3) as pool:
+            for track, evs, err in pool.map(run_judge_batch, jobs):
+                if err:
+                    label = "글로벌 트랙" if track == "global" else "국내 트랙"
+                    warnings.append(f"{label} 오류: {err}")
+                    print(f"{track} batch warning: {err}", file=sys.stderr)
+                else:
+                    new_events.extend(evs)
+                    print(f"{track} batch judged: +{len(evs)} events")
 
     final_events = [sanitize_event(e) for e in merge_events(existing_events, new_events)]
 
