@@ -1,10 +1,303 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T11:11:25Z",
-  "sourceCount": 20,
+  "updatedAt": "2026-12-20T11:21:17Z",
+  "sourceCount": 22,
   "model": "gemini-flash-lite-latest",
   "warning": null,
   "events": [
+    {
+      "id": "1017-1214-4.1-5.4-6.3-6.5",
+      "tier": "A",
+      "magnitude": 7.8,
+      "category": "frontier_model",
+      "koreanTitle": "[예고·유출] DeepSeek 4.1 Flash, GDPx 6.5%로 SOTA 달성",
+      "originalTitle": "DeepSeek 4.1 Flash 1214 scores 6.5% on GDPx, up from 5.4% for the 1017 version. It is now the top open-weights model we have tested, passing Kimi K3.1 Pro at 6.3%. Thanks to @modal for providing both reliable inference and the compute to run the eval o - X",
+      "oneLineImpact": "이전 1017 버전 대비 1.1%p 상승하며 오픈웨이트 모델 중 최고 점수 기록",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "Modal 인프라 기반 구동",
+          "detail": "안정적인 추론 및 평가 환경 지원"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "GDPx 6.5% 기록",
+          "detail": "이전 1017 버전(5.4%) 및 Kimi K3.1 Pro(6.3%) 추월"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "오픈웨이트 모델 평가 1위 등극",
+          "detail": "경쟁 오픈웨이트 라인업을 상회하는 성능 입증"
+        }
+      ],
+      "comparisonContext": "Modal 인프라를 통해 테스트된 DeepSeek 4.1 Flash 1214 버전은 GDPx 벤치마크에서 6.5%를 기록하여 기존 1017 버전의 5.4% 대비 뚜렷한 성능 향상을 보였습니다. 이를 통해 기존 1위였던 Kimi K3.1 Pro(6.3%)를 제치고 테스트된 오픈웨이트 모델 중 최고 순위에 올랐습니다.",
+      "threeLineSummary": [
+        "DeepSeek 4.1 Flash 1214 버전 GDPx 벤치마크 6.5% 기록",
+        "직전 1017 버전(5.4%) 및 경쟁 모델 Kimi K3.1 Pro(6.3%) 상회",
+        "Modal 인프라 기반 추론을 통해 오픈웨이트 최상위 성능 입증"
+      ],
+      "whyItMatters": "오픈웨이트 진영에서 최상위 성능 모델의 세대교체가 가속화되고 있음을 보여주는 핵심 지표입니다.",
+      "verificationNote": "X 개발자 실측 및 벤치마크 결과 공유 기반",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "X (AI 속보·유출)",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5HMThFQThHSU41Tm1RU2xJNFJSeW1Sa3BwTnpQbjN1bHZpQWtaaWtDZjNDTmc5b2JoWnh5OGpOYzFYSGdwMjloVTFhb044bnFDMm1jLTRacnBmaUJ4ZEU1cEZPQXg?oc=5",
+          "authority": "x_social"
+        }
+      ],
+      "publishedAt": "2026-12-19T16:00:05Z",
+      "discoveredAt": "2026-12-20T11:21:16Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "able-agent-agents-also-breaking-build",
+      "tier": "B",
+      "magnitude": 7.2,
+      "category": "dev_open_source",
+      "koreanTitle": "[예고·유출] Mistral AI, 능동형 AI 에이전트 'Bytes' 개발 포착",
+      "originalTitle": "BREAKING 🔥: Mistral AI is working on Bytes, its own proactive AI agents for Mistral Vibe. > Users will be able to build their own Bytes or reuse ready-made ones from templates. > Agent icons are customisable and the hidden UI also shows a \"Hire\" button. Soo - X",
+      "oneLineImpact": "Mistral Vibe 내에서 템플릿 재사용 및 커스텀 가능한 프로액티브 AI 에이전트 준비 중",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "Mistral Vibe 플랫폼 내장 예정",
+          "detail": "구체적 가격 미정"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "프로액티브 자동화 에이전트",
+          "detail": "맞춤형 아이콘 및 'Hire' 버튼 UI 노출"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "사용자 맞춤형 에이전트 빌드 기능",
+          "detail": "직접 만들거나 레디메이드 템플릿 활용 가능"
+        }
+      ],
+      "comparisonContext": "Mistral AI의 숨겨진 UI에서 포착된 'Bytes'는 사용자가 직접 빌드하거나 템플릿을 통해 가져다 쓸 수 있는 능동형 AI 에이전트 기능입니다. 커스텀 에이전트 아이콘 설정 및 '고용(Hire)' 버튼이 포함되어 있어, 에이전트 생태계 확장을 겨냥하고 있음을 보여줍니다.",
+      "threeLineSummary": [
+        "Mistral AI, Mistral Vibe 내 프로액티브 에이전트 'Bytes' 개발 중",
+        "사용자 커스텀 빌드 및 템플릿 기반 재사용 지원",
+        "UI 내 'Hire' 버튼 및 맞춤형 아이콘 설정 기능 포함"
+      ],
+      "whyItMatters": "Mistral 생태계에서도 독자적인 AI 에이전트 마켓플레이스 및 맞춤형 자동화 기능 도입이 임박했음을 시사합니다.",
+      "verificationNote": "X 유출 및 숨겨진 UI 분석 기반",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "X (AI 속보·유출)",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBUQnE0UEpuVFhQVGNCNmk1eXpEbjZEYkhvSkdlNVg4UDFmbklMNllLVVVlc0trSWZCcXNDbTJUdGdYSy00ZnRkZHRHbFN1WHRhSWxsM1MyVUZCTXdvdjhOQWJ3UWwzUQ?oc=5",
+          "authority": "x_social"
+        }
+      ],
+      "publishedAt": "2026-12-19T13:58:08Z",
+      "discoveredAt": "2026-12-20T11:21:16Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "agent-coding-engineering-news-perplexity-testingcatalog",
+      "tier": "A",
+      "magnitude": 8.1,
+      "category": "dev_open_source",
+      "koreanTitle": "Perplexity, 코딩 에이전트 'Perplexity for Engineering' 출시",
+      "originalTitle": "Perplexity turns into coding agent, Perplexity for Engineering - TestingCatalog AI News",
+      "oneLineImpact": "로컬 및 클라우드 환경에서 프론티어 모델 조합을 오케스트레이션하는 코딩 에이전트 정식 런칭",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "Pro, Max, Enterprise 구독자 대상",
+          "detail": "Mac 앱 및 Perplexity CLI를 통해 즉시 이용 가능"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "원격 서버·로컬 개발환경 동시 연동",
+          "detail": "Claude Code, Codex, Cursor의 세션·MCP·스킬 완벽 호환"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "멀티 모델 페어링 및 지속형 Teammates",
+          "detail": "한 모델이 코드를 작성하고 다른 모델이 리뷰하며 백그라운드 작업 수행"
+        }
+      ],
+      "comparisonContext": "기존 개발 도구들과 달리 원격 리눅스, GPU 서버, 로컬 랩탑을 Mac 앱과 CLI로 매끄럽게 연결합니다. 사용자는 세션 도중 프론티어 모델을 자유롭게 전환하거나 두 모델을 짝지어 코드 작성과 검수를 동시에 맡길 수 있습니다. 맥북을 닫아도 백그라운드에서 장기 태스크를 계속 수행하며, 웹이나 슬랙, 모바일 기기로 결과를 추적하고 diff를 검토할 수 있습니다.",
+      "threeLineSummary": [
+        "Mac 앱 및 Perplexity CLI 기반의 'Perplexity for Engineering' 정식 출시",
+        "Claude Code, Codex, Cursor의 기존 세션 및 MCP, SSH 설정 가져오기 지원",
+        "노트북을 닫아도 실행되는 지속형 Teammates 및 멀티 모델 페어링 기능 탑재"
+      ],
+      "whyItMatters": "개발자가 여러 로컬 및 원격 환경을 오가지 않고 하나의 워크스페이스에서 프론티어 모델을 조합해 복잡한 코딩 태스크를 자동화할 수 있게 됩니다.",
+      "verificationNote": "TestingCatalog 및 공식 X 계정 복수 채널로 확인됨",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "Global AI 유출·예고",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOR18tSWRSN0M2aWFHNlI2WnpicHZWWDZRelplTGZoSDlMU3hrdldoYTZWbjNJOE9rbk1ubkpoNzBhQkxaTTNleTUwYWlCQWVHd0dITHJHdG1kd213Z19kWXIyd0lUSjIwQmJzb0RWcldwZVNnWG1FTDFnVlNxU3J4YnlhS3U5RHNCTXZweExaazZiRDFwQ1YxZA?oc=5",
+          "authority": "major_tech_press"
+        },
+        {
+          "name": "TestingCatalog",
+          "url": "https://www.testingcatalog.com/perplexity-turns-into-coding-agent-perplexity-for-engineering/",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-17T21:19:34Z",
+      "discoveredAt": "2026-12-20T11:21:16Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "40-76-alphabet-anthropic-compute-google",
+      "tier": "B",
+      "magnitude": 6.5,
+      "category": "industry_policy",
+      "koreanTitle": "모건 스탠리: 앤스로픽 연산 자원의 76%를 학습에 투입",
+      "originalTitle": "Anthropic Spends 76% of Its Compute on Training, Google Just 40%, per Morgan Stanley. That’s Great News for Alphabet - TIKR.com",
+      "oneLineImpact": "구글은 40%에 불과해 알파벳의 인프라 효율성 우위 입증",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "컴퓨팅 자원 배분 분석",
+          "detail": "모건 스탠리 리포트 기준 인프라 비용 효율성 비교"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "학습 비중 76% vs 40%",
+          "detail": "앤스로픽은 학습 집중, 구글은 인프라 다각화"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "빅테크 간 AI 인프라 지출 전략 차이",
+          "detail": "알파벳(Google)의 자본적 지출 효율성 부각"
+        }
+      ],
+      "comparisonContext": "모건 스탠리 분석에 따르면 앤스로픽은 가용 컴퓨팅 자원의 76%를 모델 학습(Training)에 쏟아붓고 있는 반면, 구글은 단 40%만 학습에 쓰고 나머지를 분산 운용하고 있다. 이는 막대한 자체 인프라와 칩을 보유한 알파벳이 훨씬 효율적으로 자원을 관리하고 있음을 시사한다. 앤스로픽 같은 순수 AI 기업의 높은 비용 구조적 한계를 보여주는 대목이다.",
+      "threeLineSummary": [
+        "모건 스탠리 분석 결과 앤스로픽은 전체 연산의 76%를 모델 학습에 집중 투자함",
+        "반면 구글은 학습 비중이 40%에 불과해 인프라 운영의 유연성과 효율성 입증",
+        "자체 칩과 거대 인프라를 보유한 알파벳의 재무적·구조적 강점이 부각됨"
+      ],
+      "whyItMatters": "AI 모델 개발 비용이 폭증하는 시점에서 각 기업의 자원 배분 전략과 지속 가능성을 가늠할 수 있는 중요한 재무적 지표를 제공합니다.",
+      "verificationNote": "TIKR.com 금융 리서치 데이터 기반 분석 보도",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "Global AI Breaking",
+          "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPWGxLUldvWENoVUU0a1d5ZjZjR1RPc1FGY2VwazdWaHdScjF5bkhDM2FYb2RIWWFRNUNocFhCa29yeVdfcDNtSnFBbjFRdzByUmE0VFZJb1Rja1VsaW5LdGJZUzZpTXVsdWVPaXVxLUhKc2JxUkVOSGstcjNXX3Y1NUdMSVFQNV9ndmQzUjF0bU0ydml1Ynl6UW9fZFpIUk5wdk5Wdzc1a0IzX1M1YnNLRVBhR2pVVDZLbWljUmQycEJjR2ZxM1cwbkJoWHRhd1Z1LUhfTFdQZFRhSVQzY2hxazJlaGt1ZDh4bTJNN1VDOGs2RHV6N3BLeEVzUmFXWlNXRW5uWDJDWTY?oc=5",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-20T10:56:23Z",
+      "discoveredAt": "2026-12-20T11:21:15Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "10-500-already-anthropic-ban-banned.",
+      "tier": "B",
+      "magnitude": 6.8,
+      "category": "dev_open_source",
+      "koreanTitle": "앤스로픽만 제외한 신개념 오픈소스 라이선스 등장",
+      "originalTitle": "Developers just dropped a new \"MIT + NO CLAUDE\" software license. OpenAI, Google and everyone else on earth still get the code for free. Only Anthropic is banned. It hit 1,500 GitHub stars in 10 hours and projects are already switching over. > The ban spre - X",
+      "oneLineImpact": "10시간 만에 GitHub 스타 1,500개 돌파하며 개발자 생태계 확산",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "오픈소스 무료 공개",
+          "detail": "OpenAI·Google 등 타사는 무료 이용 가능"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "GitHub 1,500개 스타",
+          "detail": "출시 10시간 만에 폭발적 관심 및 프로젝트 이전"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "특정 AI 기업(Anthropic)만 사용 금지",
+          "detail": "기존 MIT 라이선스에 앤스로픽 차단 조항 추가"
+        }
+      ],
+      "comparisonContext": "기존의 전면 개방형 MIT 라이선스와 달리 특정 AI 모델 개발사인 Anthropic의 코드 학습 및 사용을 명시적으로 금지하는 독점적 제약이 포함되어 있다. OpenAI나 구글 등 다른 빅테크는 여전히 자유롭게 코드를 활용할 수 있어 개발자 커뮤니티에서 큰 화제를 모으고 있다. 다만 법적 구속력과 실효성에 대해서는 의견이 갈리고 있다.",
+      "threeLineSummary": [
+        "개발자들이 앤스로픽(Anthropic)만 배제하는 'MIT + NO CLAUDE' 라이선스를 공개함",
+        "출시 10시간 만에 GitHub 스타 1,500개를 기록하며 다수 프로젝트가 전환 중",
+        "OpenAI와 구글 등은 코드를 무료로 쓸 수 있으나 앤스로픽만 엄격히 차단됨"
+      ],
+      "whyItMatters": "특정 AI 기업의 무단 학습 및 활용에 반발하는 오픈소스 개발자들의 새로운 저항 방식을 보여주며 향후 라이선스 생태계에 큰 파장을 예고하고 있습니다.",
+      "verificationNote": "X(글로벌 AI) 소스 기반 단독 포착이나 GitHub 트렌드 급상승 확인",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "X (글로벌 AI)",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5fa29LR0Z6djlEY0VRdXFJdE55ZG9oXzdRbHV0UHRaeDB1WFMwUUMyTXF4T2hNS2FHRWV3cVBNNmJvcnJ4NXRTMUhELXo4Vk0zVzd1bTlQY19EZ19HYmJhaUVOUXo?oc=5",
+          "authority": "x_social"
+        }
+      ],
+      "publishedAt": "2026-12-19T23:34:20Z",
+      "discoveredAt": "2026-12-20T11:21:15Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "12-3090-4.1-deepseek-flash-magnitude",
+      "tier": "A",
+      "magnitude": 7.8,
+      "category": "dev_open_source",
+      "koreanTitle": "DeepSeek 4.1 Flash, RTX 3090 1대로 구동 확인",
+      "originalTitle": "DeepSeek 4.1 Flash runs on one RTX 3090 with Magnitude at 12 tokens/s - Pasquale Pillitteri",
+      "oneLineImpact": "단일 RTX 3090 GPU 환경에서 초당 12 토큰 속도로 로컬 구동",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "소비자용 GPU 1대 환경",
+          "detail": "고가의 서버 장비 없이 일반 데스크톱 하드웨어 활용 가능"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "12 토큰/초 (속도)",
+          "detail": "Magnitude 프레임워크 기반 최적화를 통해 단일 그래픽카드에서 실시간 구동 달성"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "로컬 추론 효율성 극대화",
+          "detail": "경량화된 DeepSeek 4.1 Flash 모델을 개인 로컬 환경에서 안정적으로 실행 가능"
+        }
+      ],
+      "comparisonContext": "대규모 서버 클러스터가 필수적이던 기존 프론티어 급 모델들과 달리, DeepSeek 4.1 Flash는 소비자용 그래픽카드인 RTX 3090 단 1대만으로 구동 가능하여 진입 장벽을 대폭 낮췄다. Magnitude 프레임워크와의 결합을 통해 초당 12 토큰의 실시간 처리 속도를 보여주며, 로컬 개발 환경에서의 활용성이 한층 강화되었다. 다만 고성능 대형 모델에 비해서는 컨텍스트 길이와 복잡한 추론 능력에서 하드웨어 제약에 따른 한계가 존재한다.",
+      "threeLineSummary": [
+        "DeepSeek 4.1 Flash 모델이 단일 RTX 3090 GPU 환경에서 구동됨을 확인",
+        "Magnitude 프레임워크를 적용하여 초당 12 토큰의 처리 속도 기록",
+        "고비용 서버 없이도 개발자가 로컬에서 고성능 모델을 테스트할 수 있는 기반 마련"
+      ],
+      "whyItMatters": "개발자와 연구원들이 비싼 클라우드 비용을 지불하지 않고도 개인용 PC에서 최신 경량 프론티어 모델을 직접 구동하고 실험할 수 있게 되었습니다.",
+      "verificationNote": "Global AI Breaking 소스 기반, 단일 하드웨어 구동 테스트 실증 사례 반영",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "Global AI Breaking",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQek1JaWx5WWRWOWNUN3g4SDVRbUQ3RHAwb1VETl9nXzFCeE9laktjUFZPdV8wOXZHc196azUyS3FvR1hlWjVnNEgyOFNhMFBEbUZZbGk0TEh0ZG1PeUJndE1GeGhCbGg4akNxaE1PZWp4T0xaTnFVUlVTWm43UWJVNFhVbGEtcWdHQjRJ?oc=5",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-20T11:14:39Z",
+      "discoveredAt": "2026-12-20T11:21:14Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
     {
       "id": "claims-forklog-millennium-openai-part-problem",
       "tier": "B",
@@ -14432,155 +14725,6 @@
       ],
       "publishedAt": "2026-12-17T16:51:18Z",
       "discoveredAt": "2026-12-17T08:18:00Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "ai가-검증-공개-난제...mit는-논문-수학",
-      "tier": "A",
-      "magnitude": 8.2,
-      "category": "scientific_breakthrough",
-      "koreanTitle": "AI가 풀어낸 수학 난제…MIT 증명 검증 및 타오 해설 공개",
-      "originalTitle": "AI가 풀어낸 수학 난제...MIT는 증명 검증·타오는 해설 논문 공개",
-      "oneLineImpact": "AI가 미해결 수학 난제를 풀어내고 MIT가 증명을 검증하며 테렌스 타오가 해설을 공개했습니다.",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "학술 연구 공개",
-          "detail": "학계 및 연구진 대상 공식 논문 및 검증 데이터 공개"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "인간 최고 수준 검증 완료",
-          "detail": "MIT의 엄격한 형식 검증과 테렌스 타오의 수학적 해설 통과"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "수학 난제 해결 자동화",
-          "detail": "기존 AI의 단순 추론 한계를 넘어 실제 미해결 수학 공식 증명 성공"
-        }
-      ],
-      "comparisonContext": "기존 LLM들이 단순 계산이나 패턴 매칭에 그쳤던 것과 달리, 이번 성과는 복잡한 수학적 난제를 직접 풀고 MIT의 정밀 검증까지 거쳤다는 점에서 차별화됩니다. 수학계 거물인 테렌스 타오가 직접 해설을 맡아 신뢰도를 높였으며, 향후 고난도 과학·공학 연구에서 AI의 활용 범위를 크게 넓힐 것으로 기대됩니다.",
-      "threeLineSummary": [
-        "AI가 오랜 수학 난제 해결에 성공하며 실질적 연구 역량을 증명함",
-        "MIT 연구진이 형식 검증을 수행하고 수학자 테렌스 타오가 해설 논문을 공개함",
-        "기존의 단순 텍스트 생성을 넘어 과학적 참거짓을 판별하는 고차원 추론 능력을 보여줌"
-      ],
-      "whyItMatters": "단순한 챗봇을 넘어 인간 과학자들의 실질적인 연구 파트너로서 AI가 수학·과학적 난제를 해결할 수 있음을 보여주는 역사적 이벤트를 기록했습니다.",
-      "verificationNote": "AI타임스 외 복수 매체 보도를 통해 공식 교차 검증됨",
-      "hasOfficialSource": false,
-      "sources": [
-        {
-          "name": "AI타임스",
-          "url": "https://www.aitimes.com/news/articleView.html?idxno=218577",
-          "authority": "major_tech_press"
-        },
-        {
-          "name": "국내 AI 속보",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB5cGpiYnc4bzZqMTY2bjlIeXc4ZWJfeGZhcUtDajRXbUJrU2RZQlRERUhhVFBZb3pzSkdzTUpFeFBoWk5tcmRpeXVWZXFQeUNDTTFpQmZ0MlV6MnVhX28zRGFDX1hVMF9vVEE?oc=5",
-          "authority": "major_tech_press"
-        }
-      ],
-      "publishedAt": "2026-12-17T16:35:53Z",
-      "discoveredAt": "2026-12-17T08:18:00Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "10배-공개...2조원-늘린-로봇-시간-유치",
-      "tier": "B",
-      "magnitude": 7.0,
-      "category": "hardware_robotics",
-      "koreanTitle": "피지컬 인텔리전스, 작업 시간 10배 늘린 로봇 AI 공개",
-      "originalTitle": "피지컬 인텔리전스, 작업 시간 10배 늘린 로봇 AI 공개...2조원 투자 유치",
-      "oneLineImpact": "피지컬 인텔리전스가 작업 지속 시간을 10배 늘린 로봇 AI를 선보이며 2조 원 규모의 투자를 유치했습니다.",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "2조 원 규모 투자 유치",
-          "detail": "글로벌 대형 벤처캐피털 및 테크 기업 자금 확보"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "작업 지속 시간 10배 향상",
-          "detail": "연속 자율 작업 안정성 및 내구성 대폭 개선"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "범용 로봇 AI 실용화 가속",
-          "detail": "기존 로봇의 짧은 작동 한계를 극복하고 장시간 복잡한 물리 작업 수행"
-        }
-      ],
-      "comparisonContext": "기존 로봇 AI들은 짧은 학습 데이터와 발열·전력 문제로 장시간 연속 작업에 한계가 있었으나, 이번에 공개된 모델은 작업 지속 시간을 10배 이상 끌어올렸습니다. 막대한 2조 원의 투자금 유치와 맞물려 피지컬 AI 시장의 상용화 시계를 크게 앞당기고 있습니다.",
-      "threeLineSummary": [
-        "피지컬 인텔리전스가 기존 대비 작업 시간이 10배 늘어난 로봇 AI를 공개함",
-        "글로벌 시장에서 2조 원 규모의 대규모 투자를 유치하며 기술력을 인정받음",
-        "로봇의 한계였던 연속 작업 안정성을 확보해 실생활·산업 현장 투입 가속화"
-      ],
-      "whyItMatters": "소프트웨어에 머물던 AI가 물리적 로봇 몸체와 결합해 장시간 노동을 수행할 수 있는 상용화 단계로 진입했음을 보여줍니다.",
-      "verificationNote": "AI타임스 공식 보도로 신뢰도 확보",
-      "hasOfficialSource": false,
-      "sources": [
-        {
-          "name": "AI타임스",
-          "url": "https://www.aitimes.com/news/articleView.html?idxno=218575",
-          "authority": "major_tech_press"
-        }
-      ],
-      "publishedAt": "2026-12-17T16:25:00Z",
-      "discoveredAt": "2026-12-17T08:18:00Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "alp-anthropic-anti-scientific-behavior-condemn-ge",
-      "tier": "A",
-      "magnitude": 7.8,
-      "category": "scientific_breakthrough",
-      "koreanTitle": "앤트로픽 레벤트 알파외, ABC 등 수학 증명 '1,457만 줄' Lean 소스 공개",
-      "originalTitle": "Condemn Alpöge and Anthropic's anti-scientific behavior",
-      "oneLineImpact": "클로드가 생성한 ABC·Vojta 등 역사적 수학 증명 14.5M 줄 Lean 파일 공개",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "오픈소스 / 무료 공개",
-          "detail": "수학 및 검증 커뮤니티 전용 공개 데이터셋 형태"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "1,457만 줄의 Lean 검증 코드",
-          "detail": "기계 형식 검증(Lean)을 모두 통과한 역사적 수학 난제 증명 데이터"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "AI가 도출한 고난도 수학 증명의 기계적 검증 완료",
-          "detail": "복잡한 코딩 및 난독화 문제로 인해 학계 일각에서는 투명성 논란 제기"
-        }
-      ],
-      "comparisonContext": "앤트로픽 소속 레벤트 알파외(Levent Alpöge) 등이 Claude를 활용해 ABC 추측, Vojta 추측, ERH 등의 역사적 수학 난제를 해결하며 얻어낸 1,457만 줄의 Lean 증명 코드가 공개되었습니다. 모든 코드가 기계 검증(Lean)을 통과했으나, 코드가 지나치게 난독화되어 인간 수학자가 직접 읽고 검증하기 어렵다는 점에서 학계의 거센 비판과 논쟁이 이어지고 있습니다.",
-      "threeLineSummary": [
-        "클로드를 활용해 도출한 ABC 추측 등 고난도 수학 난제 증명 공개",
-        "1,457만 줄에 달하는 Lean 형식 검증 파일이 전면 공개됨",
-        "검증은 통과했으나 지나친 난독화로 인해 학계에서 투명성 부족 논란 발생"
-      ],
-      "whyItMatters": "AI가 수학적 난제를 해결하는 능력을 입증했으나, 블랙박스 형태의 결과물을 학계가 어떻게 검증하고 수용해야 할지에 대한 중요한 선례를 남겼습니다.",
-      "verificationNote": "Hacker News 238점 및 학계 공식 서명 운동 교차 확인",
-      "hasOfficialSource": false,
-      "sources": [
-        {
-          "name": "Hacker News",
-          "url": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/",
-          "authority": "community_spike"
-        }
-      ],
-      "publishedAt": "2026-12-17T04:20:49Z",
-      "discoveredAt": "2026-12-17T07:48:00Z",
       "isRead": false,
       "isHidden": false,
       "isSimulated": false,
