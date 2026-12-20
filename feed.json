@@ -1,10 +1,58 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T20:41:15Z",
-  "sourceCount": 22,
+  "updatedAt": "2026-12-20T20:44:52Z",
+  "sourceCount": 21,
   "model": "gemini-flash-lite-latest",
   "warning": null,
   "events": [
+    {
+      "id": "chat-everyone-feed-gemini-got-live",
+      "tier": "A",
+      "magnitude": 8.1,
+      "category": "industry_policy",
+      "koreanTitle": "구글 제미나이 웹에서 타인 대화 제목 노출 보안 취약점 발견",
+      "originalTitle": "I Got a Live Feed of Everyone's Gemini Chat Titles",
+      "oneLineImpact": "로그인 없이도 제미나이 실시간 대화 제목 피드에 접근 가능한 IDOR 취약점 발견",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "버그 바운티 보상 $31,337 지급",
+          "detail": "치명적인 프라이버시 유출 위험성 대비 상대적으로 낮은 보상금 책정 논란"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "인증 토큰 및 쿠키 불필요",
+          "detail": "로그아웃 상태에서도 Punctual 구독 피드를 통해 타인 데이터 접근 가능"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "실시간 채팅 업데이트 스트리밍 경로 오류",
+          "detail": "사용자 ID 필터링 누락으로 인해 글로벌 제미나이 웹 채널의 데이터가 무단 노출됨"
+        }
+      ],
+      "comparisonContext": "보안 연구원 Paul Koeck가 발견한 이번 취약점은 구글 제미나이 웹 앱의 Punctual 서비스에서 사용자 ID 필터가 누락되면서 발생했습니다. 공격자는 로그인이나 OAuth 토큰, 쿠키 없이도 실시간으로 다른 사용자의 제미나이 대화 제목 피드를 그대로 수신할 수 있었습니다. 특히 대형 프라이버시 침해 사고로 이어질 수 있는 심각한 결함임에도 수정에 한 달 이상 소요되어 소프트웨어 검증 프로세스에 대한 비판이 제기되었습니다.",
+      "threeLineSummary": [
+        "제미나이 웹 앱의 Punctual 구독 서비스에서 사용자 ID 필터 누락 취약점(IDOR) 발견",
+        "로그인, 쿠키, OAuth 토큰 없이도 타인의 실시간 제미나이 대화 제목 피드 스트리밍 확인",
+        "연구원은 버그 바운티 프로그램으로 3만 1,337달러의 포상금을 수령했으나 패치에 한 달 이상 소요됨"
+      ],
+      "whyItMatters": "AI 서비스의 백엔드 실시간 스트리밍 아키텍처에서 인증과 필터링 누락이 얼마나 치명적인 프라이버시 위협을 초래할 수 있는지 보여주는 대표적인 사례입니다.",
+      "verificationNote": "Hacker News 급상승 및 보안 연구원 블로그 소스 기반, 공식 버그 바운티 지급 완료 확인",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "Hacker News (급상승)",
+          "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+          "authority": "community_spike"
+        }
+      ],
+      "publishedAt": "2026-12-20T19:52:05Z",
+      "discoveredAt": "2026-12-20T20:44:52Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
     {
       "id": "1.5-40-aot-bun-claude-code",
       "tier": "B",
@@ -14637,54 +14685,6 @@
       ],
       "publishedAt": "2026-12-17T19:30:32Z",
       "discoveredAt": "2026-12-18T12:18:21Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "37-beta-claude-days-fourweekmba-free",
-      "tier": "A",
-      "magnitude": 7.8,
-      "category": "dev_open_source",
-      "koreanTitle": "Anthropic, 'Claude Sheets' 베타 종료 후 무료 플랜 전면 개방",
-      "originalTitle": "Claude Sheets Leaves Beta After 37 Days, Now on Free Plans - FourWeekMBA",
-      "oneLineImpact": "출시 37일 만에 Claude Sheets가 베타를 마치고 무료 플랜 사용자에 전면 개방",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "무료 플랜 이용자 전면 제공",
-          "detail": "별도의 유료 구독 장벽 없이 클로드 생태계 내에서 스프레드시트 기능 활용 가능"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "베타 기간 대비 안정성 및 연동 속도 향상",
-          "detail": "데이터 시각화 및 자동 수식 계산 속도 최적화 완료"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "스프레드시트 툴과의 네이티브 결합 가속화",
-          "detail": "엑셀 및 구글 시트 대체재로서의 사용자 접근성 대폭 확대"
-        }
-      ],
-      "comparisonContext": "기존에는 제한된 베타 테스터나 고가 유료 플랜 사용자 중심으로 테스트되던 Claude Sheets가 출시 불과 37일 만에 무료 플랜 사용자에게 전면 개방되었습니다. 경쟁사인 구글과 마이크로소프트의 오피스 AI 기능에 맞서 일반 대중의 실사용 진입 장벽을 파격적으로 낮춘 조치입니다.",
-      "threeLineSummary": [
-        "Claude Sheets가 베타 테스트를 종료하고 출시 37일 만에 공식적으로 무료 플랜에 포함되었습니다.",
-        "유료 구독자뿐만 아니라 일반 무료 사용자들도 클로드 환경에서 스프레드시트 기반 작업을 자유롭게 수행할 수 있습니다.",
-        "데이터 분석 및 문서 정리 작업에서의 접근성이 대폭 강화되어 경쟁 오피스 AI 툴을 강력하게 압박합니다."
-      ],
-      "whyItMatters": "고성능 AI 스프레드시트 툴을 무료 사용자에게 전면 개방함으로써 데이터 분석 작업의 대중화를 이끌고, 클로드 생태계의 사용자 기반을 빠르게 확장하는 계기가 될 것입니다.",
-      "verificationNote": "FourWeekMBA 및 글로벌 AI 브리핑 교차 확인",
-      "hasOfficialSource": false,
-      "sources": [
-        {
-          "name": "Global AI Breaking",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbWFRaTlhejc3QlBkNkJ5ckFPLWdoZllkNDdGODdTWjZLVFBlRFZJd2RVTzQ2MDdmZVdrQWZhdW9PVXFFN0tXdllOSGh6LUk4Z2ZCVVJfa3NaRnJjeEpuVGhHRFM2MHZ3Q3JCd2hLZHQ2dlE2LVV0R1JzX3FUbkQxamtUaVlPY0NkdjEzaXZn?oc=5",
-          "authority": "major_tech_press"
-        }
-      ],
-      "publishedAt": "2026-12-18T11:33:52Z",
-      "discoveredAt": "2026-12-18T11:48:04Z",
       "isRead": false,
       "isHidden": false,
       "isSimulated": false,
