@@ -1,10 +1,106 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T20:44:52Z",
-  "sourceCount": 21,
+  "updatedAt": "2026-12-20T20:51:19Z",
+  "sourceCount": 19,
   "model": "gemini-flash-lite-latest",
   "warning": null,
   "events": [
+    {
+      "id": "center-congress-data-law-massive-meta",
+      "tier": "B",
+      "magnitude": 6.8,
+      "category": "industry_policy",
+      "koreanTitle": "메타 AI 데이터센터 전력 공급 위한 가스발전소 승인 논란",
+      "originalTitle": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+      "oneLineImpact": "루이지애나 규제 당국이 메타 데이터센터 전력 공급을 위해 7기의 가스발전소 건설을 승인함.",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "전력 인프라 비용 부담",
+          "detail": "신규 허가법(BAAJA) 규정 위반 여부를 두고 환경단체와 갈등 심화"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "가스발전소 7기 신설",
+          "detail": "대규모 AI 데이터센터 가동을 위한 막대한 에너지 수요 반영"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "인프라 비용 전가 우려",
+          "detail": "데이터센터 전용 에너지 프로젝트 비용을 일반 주민 요금에 떠넘길 가능성 제기"
+        }
+      ],
+      "comparisonContext": "최근 통과된 초당파적 허가법(BAAJA)은 데이터센터가 자가 전력 인프라 비용을 직접 부담하도록 규정하고 있으나, 루이지애나 공익사업위원회(LPSC)의 가스발전소 건설 승인이 이 법을 위반했다는 시에라클럽 등의 반발이 거세지고 있습니다. AI 산업의 급격한 전력 수요 증가가 지역 주민의 전기요금 인상으로 이어질 수 있는 구조적 문제를 다시 한번 수면 위로 끌어올린 사례입니다.",
+      "threeLineSummary": [
+        "루이지애나 규제 당국, 메타 데이터센터용 가스발전소 7기 건설 승인",
+        "환경단체, 신규 연방 허가법(BAAJA) 위반이라며 강력 반발",
+        "AI 데이터센터의 급증하는 전력 수요와 지역 주민 요금 인상 갈등 심화"
+      ],
+      "whyItMatters": "AI 데이터센터 확장 속도가 빨라지면서 전력망 부담과 비용 전가 문제가 실제 규제 및 법적 분쟁으로 이어지는 현실을 보여줍니다.",
+      "verificationNote": "The Verge 보도 기반, 공식 정책 및 규제 논란 확인 완료",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-18T02:01:55Z",
+      "discoveredAt": "2026-12-20T20:51:19Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "congress-found-guy-huang-jensen-madder",
+      "tier": "B",
+      "magnitude": 6.7,
+      "category": "industry_policy",
+      "koreanTitle": "미 상원, 엔비디아 칩 대중 밀반출 관련 러트닉 상무장관 질타",
+      "originalTitle": "Congress found a guy they’re madder at than Jensen Huang",
+      "oneLineImpact": "하워드 러트닉 상무장관이 청문회에서 엔비디아 첨단 칩의 대중국 밀반출 의혹 방조 책임을 추궁당함.",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "수출 통제 정책 집행",
+          "detail": "첨단 반도체 대중국 유출 방지 실패에 대한 정치적 공방 격화"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "3시간 이상 청문회",
+          "detail": "초당파 의원들의 거센 질타와 무능 질의 집중"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "규제 기관 책임론 부각",
+          "detail": "메가스피드사를 통한 밀반출 기소 건과 연계해 상무부의 정책 허점 노출"
+        }
+      ],
+      "comparisonContext": "하워드 러트닉 상무장관은 의회 청문회에서 엔비디아 칩의 대중국 밀반출을 막지 못한 책임을 두고 의원들의 거센 질타를 받았습니다. 엔비디아 CEO 젠슨 황과 연관된 스캔들 및 메가스피드사를 통한 우회 수출 기소 사건과 맞물려, 상무부와 법무부의 수출 통제 정책 집행 실효성에 큰 의문이 제기되고 있습니다.",
+      "threeLineSummary": [
+        "상무장관, 첨단 엔비디아 칩 밀반출 방지 실패로 의회 집중 추궁 받음",
+        "중국 밀반출 연루 의혹 업체(메가스피드) 관련 연방 기소 건과 맞물려 파장",
+        "초당파적 의원들, 상무부의 부실한 수출 통제 정책과 집행력 정면 비판"
+      ],
+      "whyItMatters": "글로벌 AI 반도체 공급망과 직결된 대중국 수출 통제의 허점이 정치적 스캔들로 비화되며 향후 규제가 더욱 강화될 전망입니다.",
+      "verificationNote": "The Verge 단독 보도 및 의회 청문회 팩트 기반",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-17T21:56:23Z",
+      "discoveredAt": "2026-12-20T20:51:19Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
     {
       "id": "chat-everyone-feed-gemini-got-live",
       "tier": "A",
@@ -14588,102 +14684,6 @@
         }
       ],
       "publishedAt": "2026-12-17T20:58:38Z",
-      "discoveredAt": "2026-12-18T12:18:21Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "brick-china-chips-gpus-he-lutnick",
-      "tier": "A",
-      "magnitude": 7.8,
-      "category": "industry_policy",
-      "koreanTitle": "미 상무부, 대중국 반도체 밀반출 방지용 GPU '벽돌화(Bricking)' 기술 도입 추진",
-      "originalTitle": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
-      "oneLineImpact": "미 상무부 장관 하워드 루트닉, 소프트웨어 기반 위치 추적 및 원격 강제 중단 규제 한 달 내 발표 예고",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "규제 대상 AI 칩 전면 적용",
-          "detail": "Nvidia 등 칩 제조사가 소프트웨어 레벨의 강제 중단 기능 구현 의무화"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "불법 유입 즉시 기능 정지",
-          "detail": "GPS와사 유사한 소프트웨어 추적 시스템으로 중국 내 반입 시 작동 불능"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "원격 제어 하드웨어 차단",
-          "detail": "기존 클라우드 제공업체 감사 방식에서 제조사 직접 제어 방식으로 강화"
-        }
-      ],
-      "comparisonContext": "기존 Nvidia가 비미국계 네클라우드 업체를 대상으로 도입한 Fleet Intelligence 소프트웨어 등 사후 감사 방식보다 훨씬 강력합니다. 정부 주도가 아닌 제조사 소프트웨어를 통해 중국 유입 시 즉시 칩을 '벽돌(무용지물)'로 만들어 밀반출을 원천 차단하겠다는 방침입니다.",
-      "threeLineSummary": [
-        "미 상무부, 수출 통제 칩이 중국으로 유입될 경우 원격으로 작동을 멈추는 규제 추진",
-        "Nvidia 등 주요 칩 제조사에 소프트웨어 내장형 위치 추적 및 강제 중단 기능 요구",
-        "향후 한 달 내 구체적 규제안이 발표될 예정이며 하드웨어 밀반출 방어선 대폭 강화"
-      ],
-      "whyItMatters": "글로벌 AI 하드웨어 공급망과 수출 통제 정책에 지대한 영향을 미치며, AI 반도체 유통의 기술적 강제 통제 시대를 열게 됩니다.",
-      "verificationNote": "TechCrunch AI 상원 은행위원회 청문회 증언 보도 기반",
-      "hasOfficialSource": false,
-      "sources": [
-        {
-          "name": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
-          "authority": "major_tech_press"
-        }
-      ],
-      "publishedAt": "2026-12-17T19:55:41Z",
-      "discoveredAt": "2026-12-18T12:18:21Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "autofac-automate-big-business-if-could-pipes",
-      "tier": "B",
-      "magnitude": 6.5,
-      "category": "hardware_robotics",
-      "koreanTitle": "자동화 유체 배관 팩토리 스타트업 Autofac, 시드 라운드 450만 달러 투자 유치",
-      "originalTitle": "Small pipes could be a big business—if Autofac can automate it",
-      "oneLineImpact": "스페이스X 출신 창업자들이 설립한 Autofac, 제조 공정 중 80%를 차지하는 배관 품질 검사 자동화 도전",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "시드 투자 450만 달러 (Root Ventures 주도)",
-          "detail": "기성 자동화 기기가 없는 유체 배관 검사 영역을 겨냥한 신규 팩토리 구축"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "검사 주기 대폭 단축 목표",
-          "detail": "항공기, 화학 공장, 데이터 센터 냉각 시스템 등 핵심 산업군 배관 공급 혁신"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "유체 배관 품질 검사 자동화",
-          "detail": "용접 및 절단에 이어 병목 현상의 주원인인 X선 및 세척 검사 공정 전면 혁신"
-        }
-      ],
-      "comparisonContext": "로켓과 원자력 등 화려한 하드웨어의 이면에서 수많은 유체 배관이 요구되는 산업 생태계를 겨냥합니다. 스페이스X와 테슬라 등에서 경력을 쌓은 창업진이 모여, 기존 기성 장비로 해결하기 힘든 배관 검사 공정의 사이클 타임을 획기적으로 줄이는 공장 자동화를 시도합니다.",
-      "threeLineSummary": [
-        "스페이스X·테슬라 출신 엔지니어들이 설립한 Autofac, Root Ventures 주도로 450만 달러 시드 투자 유치",
-        "항공기 및 데이터 센터 냉각용 유체 배관 제조 및 품질 검사 프로세스 자동화 추진",
-        "전체 공정 사이클 타임의 80%를 차지하는 검사 단계를 혁신하여 공급망 병목 해소 목표"
-      ],
-      "whyItMatters": "첨단 하드웨어와 AI 인프라의 근간이 되는 물리적 공급망 및 제조 공정의 자동화 트렌드를 보여주는 대표적 사례입니다.",
-      "verificationNote": "TechCrunch AI 단독 보도 기반",
-      "hasOfficialSource": false,
-      "sources": [
-        {
-          "name": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
-          "authority": "major_tech_press"
-        }
-      ],
-      "publishedAt": "2026-12-17T19:30:32Z",
       "discoveredAt": "2026-12-18T12:18:21Z",
       "isRead": false,
       "isHidden": false,
