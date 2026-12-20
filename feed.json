@@ -1,10 +1,58 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T13:41:17Z",
-  "sourceCount": 21,
+  "updatedAt": "2026-12-20T13:51:16Z",
+  "sourceCount": 22,
   "model": "gemini-flash-lite-latest",
   "warning": null,
   "events": [
+    {
+      "id": "16형-1kg-lg전자-강화-공개-그램",
+      "tier": "B",
+      "magnitude": 6.8,
+      "category": "hardware_robotics",
+      "koreanTitle": "LG전자, 1kg 미만 16형 그램 공개… 온디바이스 AI 강화",
+      "originalTitle": "LG전자, 1kg 미만 16형 '그램' 공개…온디바이스 AI 강화 - 라이센스뉴스",
+      "oneLineImpact": "1kg 미만의 무게에 16형 디스플레이와 온디바이스 AI 기능 탑재",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "미공개",
+          "detail": "기존 그램 라인업 수준 예상"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "온디바이스 AI 연산 강화",
+          "detail": "로컬 환경에서의 AI 처리 성능 향상"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "16형 대화면과 1kg 미만 초경량",
+          "detail": "휴대성과 온디바이스 AI 가용성 동시 확보"
+        }
+      ],
+      "comparisonContext": "기존 노트북 대비 무게는 줄이고 화면은 유지하면서 온디바이스 AI 연산 능력을 강화한 것이 특징이다. 클라우드 연결 없이 기기 자체에서 AI 작업을 처리할 수 있도록 설계되어 보안성과 속도가 개선되었다. 다만 구체적인 NPU 성능 벤치마크 수치는 향후 상세 스펙 공개를 통해 확인할 필요가 있다.",
+      "threeLineSummary": [
+        "1kg 미만의 초경량 무게를 유지한 16형 폼팩터 채택",
+        "온디바이스 AI 기능을 강화하여 로컬 처리 능력 향상",
+        "휴대성과 생산성을 동시에 만족하는 신규 라인업 공개"
+      ],
+      "whyItMatters": "AI 연산이 클라우드를 넘어 개인용 노트북 기기 자체로 빠르게 스며들고 있음을 보여주는 사례입니다.",
+      "verificationNote": "국내 미디어 보도를 통해 포착된 제품 공개 뉴스입니다.",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "국내 AI 속보",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1mLWFnT3UyUUR4a005Q3FwRlB1UGxTS3F6eENGOG5nckF4QUhOY2sxMFZUVkpQUThrRE1vWkQ5alQtbVotaHZsaEROWUxsWWhiNHQ0eWZDdFN1d3dNSzNXd191Mm1qczl6cEtv?oc=5",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-20T11:18:13Z",
+      "discoveredAt": "2026-12-20T13:51:15Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
     {
       "id": "across-analysis-aren-artificial-default-effort",
       "tier": "B",
@@ -14671,54 +14719,6 @@
         }
       ],
       "publishedAt": "2026-12-17T19:41:25Z",
-      "discoveredAt": "2026-12-17T20:48:31Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "gcp-gemini-google-약관-우리-위반이",
-      "tier": "B",
-      "magnitude": 6.8,
-      "category": "industry_policy",
-      "koreanTitle": "구글, 약관 의심으로 소규모 스타트업 GCP 프로젝트 강제 정지",
-      "originalTitle": "Google, Gemini 약관 위반이 의심된다며 우리 GCP 프로젝트 전체 정지",
-      "oneLineImpact": "구체적 사유 없이 GCP 프로젝트가 정지되며 음성 에이전트 서비스가 수 시간 동안 마비",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "클라우드 서비스 이용 중단",
-          "detail": "API가 CONSUMER_SUSPENDED 오류 반환 및 모든 주요 서비스 중단"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "72분 만에 긴급 복구",
-          "detail": "Azure 및 에뮬레이터 활용해 통신 트래픽 전환 완료"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "클라우드 제공자 종속의 위험성 노출",
-          "detail": "단일 클라우드 의존 시 계정 차단에 대응하기 어려운 실전 제약 확인"
-        }
-      ],
-      "comparisonContext": "발트 3국의 소규모 사업자를 위한 음성 에이전트를 운영하는 Canarics는 구글로부터 AI/ML 서비스 사용 제한 위반 의심 통보를 받고 GCP 프로젝트 전체가 정지됐다. 이로 인해 주차장 차단기를 제어하는 AI 음성 서비스가 수 시간 동안 멈춰 운전자들이 불편을 겪었다. Hacker News 게시 후 구글 담당자의 연락으로 72분 만에 복구되었으나, 정확한 위반 사유는 고지되지 않아 클라우드 의존 시스템의 취약성을 여실히 드러냈다.",
-      "threeLineSummary": [
-        "구글의 AI/ML 서비스 약관 위반 의심 조치로 GCP 프로젝트 전체 및 관련 API 접근 차단",
-        "주차장 차단기 제어 등 실전 음성 에이전트 서비스가 수 시간 동안 마비되는 장애 발생",
-        "멀티 클라우드 백업과 비상 체계를 구축했던 덕분에 72분 만에 Azure로 트래픽을 전환하여 복구"
-      ],
-      "whyItMatters": "클라우드 기반 AI 인프라를 운영하는 개발자들에게 단일 클라우드 의존의 위험성과 자동 차단 조치에 대비한 실전적인 비상 복구 대책의 중요성을 일깨워준다.",
-      "verificationNote": "Hacker News 및 당사자 블로그 기반 교차 검증 완료",
-      "hasOfficialSource": false,
-      "sources": [
-        {
-          "name": "GeekNews",
-          "url": "https://news.hada.io/topic?id=39189&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "authority": "community_spike"
-        }
-      ],
-      "publishedAt": "2026-12-17T19:38:25Z",
       "discoveredAt": "2026-12-17T20:48:31Z",
       "isRead": false,
       "isHidden": false,
