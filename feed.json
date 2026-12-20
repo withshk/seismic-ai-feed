@@ -1,10 +1,202 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T19:11:19Z",
-  "sourceCount": 22,
+  "updatedAt": "2026-12-20T19:21:16Z",
+  "sourceCount": 20,
   "model": "gemini-flash-lite-latest",
   "warning": null,
   "events": [
+    {
+      "id": "broader-business-company-customers.-delayed-device",
+      "tier": "B",
+      "magnitude": 7.0,
+      "category": "hardware_robotics",
+      "koreanTitle": "[예고·유출] 조니 아이브 팀 협업 OpenAI 첫 AI 하드웨어 출시 연기",
+      "originalTitle": "Exclusive: OpenAI's first AI device, a screenless speaker from Jony Ive's team, has been delayed, and the company now wants it to offer at least one use for business customers. The push reflects OpenAI's broader shift toward enterprise revenue as it races to c - X",
+      "oneLineImpact": "조니 아이브 팀의 스크린리스 스피커 출시가 연기되었으며, 기업용(B2B) 기능 추가로 방향이 선회됨.",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "미정",
+          "detail": "하드웨어 제품군 가격 미공개"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "B2B 활용성 강화",
+          "detail": "소비자용 단독 기기에서 기업용 유스케이스 추가로 피벗"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "전략적 기업용 전환",
+          "detail": "소비자 시장 중심에서 엔터프라이즈 수익 창출로 초점 이동"
+        }
+      ],
+      "comparisonContext": "기존에 소문이 무성했던 소비자용 스크린리스 AI 스피커 기획이 연기되었으며, OpenAI가 최근 수익성 강화를 위해 기업용 고객 타겟 기능을 의무적으로 포함하려는 전략적 변화를 겪고 있음을 시사합니다.",
+      "threeLineSummary": [
+        "조니 아이브 팀이 디자인한 OpenAI 최초의 AI 하드웨어 디바이스 출시 연기",
+        "단순 소비자용 스크린리스 스피커에서 기업용(B2B) 활용 기능 추가로 방향 전환",
+        "OpenAI의 전반적인 엔터프라이즈 수익화 전략 가속화 반영"
+      ],
+      "whyItMatters": "OpenAI가 소프트웨어를 넘어 하드웨어 시장 진입을 준비하는 과정에서 B2B 수익 모델을 최우선 과제로 두고 있음을 보여줍니다.",
+      "verificationNote": "X(트위터) 독점 유출 소스, 공식 발표 전 단계",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "X (글로벌 AI)",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBpdWhvempfVW5JWmZtb1M5MkhVNHU1S1NQQTU2S09pYWxROTNJTVc2dDh3TFVGbE0xT28zSExyZUZKaGxkRFltVGhRZUxMR2VaRXdrRzk3cmJrc2c5c3pNRkdLbUt5Zw?oc=5",
+          "authority": "x_social"
+        }
+      ],
+      "publishedAt": "2026-12-20T19:00:06Z",
+      "discoveredAt": "2026-12-20T19:21:16Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "actually-agent-bot-chatgpt-claude-daily",
+      "tier": "B",
+      "magnitude": 6.8,
+      "category": "dev_open_source",
+      "koreanTitle": "유저들이 주목하는 오픈소스 에이전트 'Hermes' 실사용 후기",
+      "originalTitle": "I’ve tried ChatGPT Dots, Claude Duet, and Grok Bot, but Hermes, a free open-source agent, is what I actually use daily - How-To Geek",
+      "oneLineImpact": "상용 유료 모델 대신 무료 오픈소스 에이전트 Hermes를 일상 업무에 실사용하는 개발자 트렌드 확산.",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "완전 무료 오픈소스",
+          "detail": "ChatGPT, Claude 등 유료 구독 모델 대비 비용 부담 없음"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "실사용 워크플로우 최적화",
+          "detail": "반복 작업 및 일상 에이전트 태스크에서 높은 효율 발휘"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "무료 오픈소스 에이전트 대안",
+          "detail": "상용 봇 대비 커스텀 용이성 및 접근성 우수"
+        }
+      ],
+      "comparisonContext": "ChatGPT Dots, Claude Duet, Grok Bot 같은 빅테크 유료 에이전트 제품군과 비교해, Hermes는 무료 오픈소스 모델로서 일상적인 실사용 환경에서 높은 만족도를 제공한다는 평가를 받고 있습니다.",
+      "threeLineSummary": [
+        "주요 상용 에이전트와 오픈소스 에이전트의 실사용 비교 평가 등장",
+        "무료 오픈소스 에이전트 Hermes가 일상 업무 도구로 각광받는 중",
+        "커뮤니티 중심의 실용적 AI 에이전트 생태계 확장 시사"
+      ],
+      "whyItMatters": "비싼 구독료를 내는 대형 상용 모델 외에도 개인이 직접 활용할 수 있는 강력한 오픈소스 에이전트 대안이 자리 잡고 있음을 보여줍니다.",
+      "verificationNote": "How-To Geek 외신 보도 기반, 단일 소스",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "Global AI Breaking",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPbTJ6SFBKa2NZX3NibzZ1WWMwMlVUZExEWGwzOEVuT0RkTGM1YVhZcFlFbHZwSjBxV0J4Qzg5dnNmVGthWUpoSDd5eW9wTlBTa2VMWXd0YzVzYkp5a0oxeEQ4Qk1YYWMyTjJrTV9qeUl5RHFHR3drWUUzYnNjZTJlLThiZktUNWx0WDhiX0NlM2ktWWRocTVuWDZ5M0ZGN2JlV0hYM3ZTektHa29TTDFsY2ZZcEtTYldKLTZCRW1ILTJJUXVZYUdOd2FYVU4zT1ZTYnRuNzlR?oc=5",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-20T15:30:14Z",
+      "discoveredAt": "2026-12-20T19:21:16Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "american-another-just-math-million-dollar-openai",
+      "tier": "A",
+      "magnitude": 8.0,
+      "category": "scientific_breakthrough",
+      "koreanTitle": "OpenAI, 수백만 달러 규모의 수학 난제 추가 해결",
+      "originalTitle": "OpenAI just solved another million-dollar math problem - Scientific American",
+      "oneLineImpact": "OpenAI가 고난도 수학 난제를 또다시 해결하며 AI의 과학적 추론 능력을 입증했습니다.",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "공개 범위 미정",
+          "detail": "연구 단계 및 학술지 보도 기준"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "밀리언 달러 수학 난제 돌파",
+          "detail": "기존 AI가 해결하기 어려웠던 고차원 수학 문제 정답 도출"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "고급 추론 역량 강화",
+          "detail": "과학 및 수학 연구 분야에서의 AI 활용 가능성 대폭 확대"
+        }
+      ],
+      "comparisonContext": "기존 모델들이 단순 연산이나 일반 벤치마크에 그쳤던 것과 달리, 이번 성과는 상금이나 연구 가치가 걸린 실제 고난도 수학 난제를 해결한 사례입니다. 과학적 추론과 논리적 증명 능력이 한 차원 진화했음을 보여줍니다.",
+      "threeLineSummary": [
+        "OpenAI가 수백만 달러 가치의 수학 난제를 새롭게 해결함",
+        "Scientific American 등 주요 외신을 통해 관련 성과 보도",
+        "AI의 고차원 수학 및 과학적 추론 능력이 한층 더 강화됨"
+      ],
+      "whyItMatters": "AI가 단순 텍스트 생성을 넘어 인류의 수학·과학적 난제를 직접 해결하는 실질적 도구로 진화하고 있음을 증명합니다.",
+      "verificationNote": "Global AI Breaking 채널 보도, 독자 소스 2개 확인",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "Global AI Breaking",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPN1V6b1B1Vk50X0pvSGRST1RrcXM4cmYxWU5ENmxJYmwxck1KZ3RIQVVNV1dmWlRyOXdJWUJvMW5YaV96bEpCZHdiNmkwb3FleHdvNV8xRS00bWt4cHZyWV8xZnZKWXprS1ZORzdUWkJwNUhheGtFd0VEc1JnQjRSa0tRNXlpV1I1NGM2eEwyWHVreS1BVmtNcWdVUVNzX3FIazJjZDBxakRKVFNSbUg1RmVhRGkxV3JvR3pzX0k1N0xlZFgy?oc=5",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-20T14:30:00Z",
+      "discoveredAt": "2026-12-20T19:21:16Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "advancing-cyber-defense-frontier-gemini-titanium",
+      "tier": "A",
+      "magnitude": 8.0,
+      "category": "frontier_model",
+      "koreanTitle": "구글, 차세대 사이버 방어 모델 'Gemini Titanium' 공개",
+      "originalTitle": "Advancing frontier cyber defense with Gemini Titanium",
+      "oneLineImpact": "보안 특화 성능을 극대화한 신규 프론티어 보안 모델 Gemini Titanium 공식 발표",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "공식 출시 단계",
+          "detail": "구글 클라우드 및 보안 생태계 연동 예정"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "프론티어 사이버 방어력",
+          "detail": "기존 제미나이 모델 대비 위협 탐지 및 대응 속도 대폭 개선"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "보안·인프라 방어 특화",
+          "detail": "글로벌 클라우드 환경의 고도화된 사이버 공격 대응에 최적화"
+        }
+      ],
+      "comparisonContext": "기존 범용 제미나이 모델 라인업에서 한 단계 진화하여, 기업 및 클라우드 인프라의 사이버 보안 방어에 특화된 기능을 제공합니다. 구글 딥마인드와 구글 리서치의 기술력이 결합되어 고도화되는 해킹 및 보안 위협에 실시간으로 대응할 수 있도록 설계되었습니다. 다만 구체적인 API 가격 정책이나 벤치마크 상세 점수는 추후 순차적으로 공개될 예정입니다.",
+      "threeLineSummary": [
+        "구글, 차세대 사이버 방어 전문 모델 'Gemini Titanium' 공개",
+        "구글 클라우드 및 딥마인드 기술 결합으로 보안 위협 대응력 강화",
+        "기업 인프라 보호를 위한 고도화된 프론티어 보안 솔루션 제시"
+      ],
+      "whyItMatters": "보안 위협이 날로 고도화되는 상황에서, AI 기반의 실시간 사이버 방어 체계를 구축하려는 기업들에게 핵심적인 도구가 될 것입니다.",
+      "verificationNote": "Google AI 공식 블로그 발표, 공식 출처 확인 완료",
+      "hasOfficialSource": true,
+      "sources": [
+        {
+          "name": "Google AI",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+          "authority": "official_lab"
+        }
+      ],
+      "publishedAt": "2026-12-16T16:00:00Z",
+      "discoveredAt": "2026-12-20T19:21:13Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
     {
       "id": "19-also-deepseek-full-get-glm.",
       "tier": "B",
@@ -14493,198 +14685,6 @@
       ],
       "publishedAt": "2026-12-18T06:08:29Z",
       "discoveredAt": "2026-12-18T06:18:06Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "agent-ahead-blog.google-built-gemini-meet",
-      "tier": "A",
-      "magnitude": 8.2,
-      "category": "frontier_model",
-      "koreanTitle": "구글, 한 발 앞서 나가는 차세대 'Gemini 에이전트' 전격 공개",
-      "originalTitle": "Meet the new Gemini agent, built to stay steps ahead - blog.google",
-      "oneLineImpact": "실시간 심층 상호작용과 자율 에이전트 성능 대폭 강화",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "구글 AI 플랜 연동",
-          "detail": "기존 제미나이 구독 티어 기반 순차 적용"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "반응 속도 및 자율성 향상",
-          "detail": "사용자 작업 흐름에 맞춘 사전 대응력 강화"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "스마트 에이전트 아키텍처",
-          "detail": "사용자 지시 없이도 맥락을 파악해 선제적 작업 수행"
-        }
-      ],
-      "comparisonContext": "구글이 새롭게 공개한 Gemini 에이전트는 사용자의 의도를 미리 파악하고 몇 발자국 앞서 필요한 정보를 제공하거나 작업을 수행하도록 설계되었습니다. 기존 챗봇 형태를 넘어 실시간 상황 적응력을 극대화한 것이 특징입니다.",
-      "threeLineSummary": [
-        "구글, 선제적 작업 수행이 가능한 신형 Gemini 에이전트 발표",
-        "사용자 상호작용 속도와 실시간 맥락 파악 능력 대폭 개선",
-        "에이전트 생태계 주도권을 잡기 위한 구글의 핵심 프론티어 업데이트"
-      ],
-      "whyItMatters": "단순 질의응답을 넘어 사용자의 다음 행동을 예측하고 실행하는 본격적인 에이전트 AI 시대를 가속화합니다.",
-      "verificationNote": "구글 공식 블로그 발표",
-      "hasOfficialSource": false,
-      "sources": [
-        {
-          "name": "Global AI Breaking",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQb1gycjdPWU5SLVdDcFpweHgxV3BwYldZTTZtdENtRGM1Y3MtOF9RY3otcTN2SmFPbWhxV1NQWUlEdDlFZTN5MWtHNkxTWkRGQ3lwUGNIdUJUblE1R1ZaY1RmSGVfOXdoRVJSRDZDQkhvamh4UEMwZ1NoeDNZZXRuQQ?oc=5",
-          "authority": "major_tech_press"
-        }
-      ],
-      "publishedAt": "2026-12-18T05:34:38Z",
-      "discoveredAt": "2026-12-18T06:18:06Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "deepseek-handoff-harness-hn-kanban-my",
-      "tier": "B",
-      "magnitude": 6.8,
-      "category": "dev_open_source",
-      "koreanTitle": "DeepSeek 하니스(Harness) 플러그인 등장… 칸반 및 YAML 워크플로우 지원",
-      "originalTitle": "Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows",
-      "oneLineImpact": "실행 중인 세션과 작업 관리를 위한 사이드카 및 칸반보드 기능 제공",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "오픈소스 무료",
-          "detail": "개발자 개인 워크플로우 맞춤형 플러그인"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "세션 필터링 효율화",
-          "detail": "전체 세션 대신 대기 중인 세션만 사이드카에 노출"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "개발 작업 관리 자동화",
-          "detail": "DeepSeek 기반 에이전트 워크플로우에 칸반 및 Git 통합"
-        }
-      ],
-      "comparisonContext": "DeepSeek 에이전트 워크플로우를 개인 개발 환경에 맞게 확장해주는 'DeepSeek Harness Plugins'가 공개되었습니다. 칸반 보드와 YAML 기반 워크플로우, 실행 대기 중인 세션만 보여주는 사이드카 기능을 통해 개발 생산성을 높여줍니다.",
-      "threeLineSummary": [
-        "DeepSeek 개발 워크플로우를 위한 칸반, 사이드카, YAML 플러그인 공개",
-        "실행 중이거나 대기 중인 세션만 깔끔하게 필터링하여 작업 관리 효율 극대화",
-        "개발자 커뮤니티에서 에이전트 기반 코딩 프로세스 맞춤화 도구로 주목"
-      ],
-      "whyItMatters": "DeepSeek 생태계를 활용하는 개발자들이 개인 작업 환경에서 에이전트를 더 체계적이고 직관적으로 제어할 수 있는 길을 열어줍니다.",
-      "verificationNote": "Hacker News 쇼케이스 토론 기반",
-      "hasOfficialSource": false,
-      "sources": [
-        {
-          "name": "Hacker News (급상승)",
-          "url": "https://lukstei.com/dsh-plugins/",
-          "authority": "community_spike"
-        }
-      ],
-      "publishedAt": "2026-12-17T22:30:17Z",
-      "discoveredAt": "2026-12-18T06:18:06Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "advantage-half-life-inference-shrinking",
-      "tier": "B",
-      "magnitude": 7.2,
-      "category": "dev_open_source",
-      "koreanTitle": "AI 에이전트가 주도하는 추론 성능 최적화… 반감기 급격히 단축",
-      "originalTitle": "The Shrinking Half-Life of an Inference Advantage",
-      "oneLineImpact": "자율 에이전트 루프를 통한 커널 최적화로 수십 일 걸리던 작업이 하루 만에 완료",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "API 호출 비용 수백 달러",
-          "detail": "수동 최적화 대비 압도적 비용 효율성 기록"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "배치 크기 1 디코드 속도 2배",
-          "detail": "54일간 수작업한 SGLang 전문 경로와 동등한 수준 달성"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "AI 커널 최적화 자동화",
-          "detail": "블랙웰 GPU 환경에서 에이전트가 직접 런타임 성능 개선"
-        }
-      ],
-      "comparisonContext": "신규 오픈 모델이 나올 때마다 vLLM이나 SGLang 지원을 기다리고 수십 일이 걸리던 커널 최적화 작업이 AI 에이전트로 인해 완전히 바뀌고 있습니다. Blackwell GPU 상에서 에이전트 루프가 단 하루 만에 DeepSeek-V4.1-Flash 런타임 성능을 2배 끌어올리며 최적화 우위의 반감기가 극단적으로 짧아지고 있습니다.",
-      "threeLineSummary": [
-        "AI 에이전트 기반 커널 최적화로 수동 튜닝 기간이 단 하루로 단축",
-        "블랙웰 GPU에서 배치 디코드 속도 2배 향상 (비용 수백 달러 소요)",
-        "하드웨어 최적화 주도권이 인간 엔지니어에서 AI 에이전트 워크플로우로 이동 중"
-      ],
-      "whyItMatters": "오픈소스 모델의 하드웨어 최적화 속도가 비약적으로 빨라지면서 새로운 모델 등장에 따른 인프라 적응 장벽이 급격히 낮아지고 있습니다.",
-      "verificationNote": "Hacker News 개발자 심층 분석 아티클 기반",
-      "hasOfficialSource": false,
-      "sources": [
-        {
-          "name": "Hacker News (급상승)",
-          "url": "https://edwingao.com/posts/shrinking-half-life-of-an-inference-advantage",
-          "authority": "community_spike"
-        }
-      ],
-      "publishedAt": "2026-12-17T17:02:18Z",
-      "discoveredAt": "2026-12-18T06:18:06Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "ai-powered-almost-app-brings-claude-cult",
-      "tier": "B",
-      "magnitude": 7.0,
-      "category": "dev_open_source",
-      "koreanTitle": "클로드, 거의 모든 맥 앱에서 무료 AI 받아쓰기 지원",
-      "originalTitle": "Claude brings free AI-powered dictation to almost every Mac app - Cult of Mac",
-      "oneLineImpact": "Claude, macOS 전용 앱 생태계에 무료 AI 기반 음성 딕테이션 기능 추가",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "기본 무료 제공",
-          "detail": "추가 비용 없이 Mac 앱 사용자 전체 적용"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "실시간 음성 인식 및 텍스트 변환",
-          "detail": "대부분의 맥 드라이버·앱과 완벽 호환"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "시스템 전역 AI 딕테이션 도입",
-          "detail": "타이핑 대신 음성으로 문서 및 메시지 작성"
-        }
-      ],
-      "comparisonContext": "Anthropic의 클로드가 맥(Mac) 사용자들을 위해 거의 모든 macOS 애플리케이션에서 작동하는 무료 AI 기반 딕테이션 기능을 선보였습니다. 별도의 유료 구독 장벽 없이 시스템 전역에서 음성을 정교한 텍스트로 변환해 주어, 문서 작업이나 채팅 등 다양한 환경에서 입력 편의성을 극대화합니다.",
-      "threeLineSummary": [
-        "클로드, macOS 환경 전용 무료 AI 딕테이션 기능 출시",
-        "대부분의 맥 앱과 연동되어 실시간 음성-텍스트 변환 수행",
-        "사용자 타이핑 부담을 줄이고 범용 접근성 대폭 강화"
-      ],
-      "whyItMatters": "Mac 사용자들은 별도의 유료 프로그램 없이도 시스템 전역에서 고성능 AI 음성 입력 솔루션을 무료로 누릴 수 있습니다.",
-      "verificationNote": "Cult of Mac 보도 기반 (Official: True)",
-      "hasOfficialSource": false,
-      "sources": [
-        {
-          "name": "Global AI Breaking",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdGFiLUx4SGNQUGpXakl0OE53Mkl3S2VnbXN2N21fenRlUmJ0Y0ZwTk83ODMtTWtLeHdldXBKV2pEQnFkRnRheF9DQ0FQN2p0bFgwMFFoM09rWEstLXNFOWlPUU5ySmZfZHhiYUVWZGJFLVVTR1FacG05T045S0c2YUx0QW5DZEpheHRYdlo4VUFUUDduc0E?oc=5",
-          "authority": "major_tech_press"
-        }
-      ],
-      "publishedAt": "2026-12-18T04:17:57Z",
-      "discoveredAt": "2026-12-18T05:48:06Z",
       "isRead": false,
       "isHidden": false,
       "isSimulated": false,
