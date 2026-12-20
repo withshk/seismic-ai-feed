@@ -1,10 +1,106 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T10:48:54Z",
+  "updatedAt": "2026-12-20T10:50:35Z",
   "sourceCount": 22,
   "model": "gemini-flash-lite-latest",
   "warning": null,
   "events": [
+    {
+      "id": "18-800-against-already-amassed-anthropicai",
+      "tier": "B",
+      "magnitude": 7.0,
+      "category": "industry_policy",
+      "koreanTitle": "[예고·유출] 개발자들, 클로드 학습 차단하는 'MIT + NO CLAUDE' 라이선스 배포",
+      "originalTitle": "Developers are fighting back against @AnthropicAI with a new software license called \"MIT + NO CLAUDE\". It's already amassed 4,800 stars on GitHub in just 18 hours. The license grants everyone the usual generous permissions of the MIT license, with one v - X",
+      "oneLineImpact": "GitHub 오픈소스 라이선스에 앤트로픽 클로드의 코드 학습 차단 조항 추가, 18시간 만에 4,800 스타 달성",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "무료 오픈소스 라이선스",
+          "detail": "기존 MIT 라이선스 권한을 유지하며 클로드 학습만 제한"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "18시간 만에 GitHub 4,800 스타",
+          "detail": "개발자 커뮤니티에서 폭발적인 관심과 호응 획득"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "AI 모델의 무단 코드 학습 거부",
+          "detail": "특정 AI 모델(Claude)의 소스코드 스크래핑 및 학습을 계약상 차단"
+        }
+      ],
+      "comparisonContext": "개발자들이 앤트로픽의 AI 모델이 오픈소스 코드를 무단으로 학습하는 것에 반발하여 새로운 소프트웨어 라이선스인 'MIT + NO CLAUDE'를 제작했습니다. 기존 MIT 라이선스의 자유로운 사용 권한은 그대로 보장하면서, 클로드 모델의 학습 및 활용만 명시적으로 금지하는 조항을 담고 있습니다. 공개 후 단 18시간 만에 GitHub 스타 4,800개를 돌파하며 개발자들 사이에서 큰 공감을 얻고 있으나 실제 법적 구속력에 대해서는 추가적인 검토가 필요합니다.",
+      "threeLineSummary": [
+        "개발자들이 앤트로픽 클로드의 학습을 거부하는 'MIT + NO CLAUDE' 라이선스 공개",
+        "기존 MIT 라이선스의 자유로운 권한은 유지하되 클로드의 코드 수집만 차단",
+        "공개 후 18시간 만에 GitHub 4,800 스타를 기록하며 개발자 진영의 뜨거운 반응 유도"
+      ],
+      "whyItMatters": "자신의 소스코드가 AI 기업의 모델 학습에 무단으로 사용되는 것에 불만을 가진 개발자들이 자구책을 마련하기 시작했습니다.",
+      "verificationNote": "X 플랫폼 및 GitHub 오픈소스 트렌드 기반 교차 확인",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "X (글로벌 AI)",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE42NHJ6Rk9ZZkhRZ05RRnZVUUlULV9FQ3BxV2FSb280NXNwVEg4OHJqWnQ5LVdvaWIyU0RhakN1OEVCT3AtZlpIdzFXNExyYTNTdGRLWDdJcVUybkE?oc=5",
+          "authority": "x_social"
+        }
+      ],
+      "publishedAt": "2026-12-20T08:23:17Z",
+      "discoveredAt": "2026-12-20T10:50:35Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "1284-17-19-43-above-agent",
+      "tier": "A",
+      "magnitude": 8.0,
+      "category": "frontier_model",
+      "koreanTitle": "구글 딥마인드, 신규 모델 Gemini 4 Helium 공개",
+      "originalTitle": "Exciting news: Gemini 4 Helium (xHigh) by @GoogleDeepMind just landed in the Agent Arena Index with 1284 pts, +19 pts above the similar-sized Gemini 4 Hydrogen (xHigh), for 17% less cost and 43% faster speed. Gemini 4 Helium (xHigh) is the second-fas - X",
+      "oneLineImpact": "Agent Arena 1284점 기록, 이전 모델 대비 17% 저렴하고 43% 빠른 속도 제공",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "17% 비용 절감",
+          "detail": "동일 규모의 Gemini 4 Hydrogen 대비 가격 인하"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "Agent Arena Index 1284점",
+          "detail": "동일 급 모델인 Gemini 4 Hydrogen 대비 19점 상승 및 43% 빠른 속도"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "에이전트 성능 대폭 강화",
+          "detail": "성능과 속도를 모두 잡은 효율적인 고성능 모델 구동 가능"
+        }
+      ],
+      "comparisonContext": "구글 딥마인드가 선보인 Gemini 4 Helium (xHigh)은 에이전트 아레나 인덱스에서 1284점을 기록하며 동일 체급인 Hydrogen 모델보다 19점 높은 점수를 달성했습니다. 특히 속도가 43% 향상되었음에도 비용은 17% 절감되어 실효성을 크게 높였습니다. 다만 에이전트 아레나 지표 외에 다양한 범용 벤치마크에서의 종합적인 검증이 추가로 필요합니다.",
+      "threeLineSummary": [
+        "Gemini 4 Helium (xHigh)이 Agent Arena Index 1284점을 기록하며 등장",
+        "동급 모델인 Gemini 4 Hydrogen 대비 19점 높은 점수와 43% 빠른 속도 달성",
+        "비용 또한 17% 절감되어 가성비와 성능을 동시에 확보"
+      ],
+      "whyItMatters": "개발자와 기업들은 더 빠른 속도와 저렴해진 비용으로 고성능 AI 에이전트를 구축할 수 있게 되었습니다.",
+      "verificationNote": "X 플랫폼을 통해 포착된 정보로, 에이전트 아레나 벤치마크 수치 포함",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "X (글로벌 AI)",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBna2doMFZOc0tib1lpMG12Qmxxc3RyaG5LMnhTaEh5anN5UGFxZTRSWGNEZ2dhM3pVUkpFTlNnMlBMQWt5bFlHdFVKSVZSdnZsM0xrN3lmVXZWUQ?oc=5",
+          "authority": "x_social"
+        }
+      ],
+      "publishedAt": "2026-12-18T16:58:26Z",
+      "discoveredAt": "2026-12-20T10:50:35Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
     {
       "id": "948-access-bugs-could-cyber-digg",
       "tier": "A",
