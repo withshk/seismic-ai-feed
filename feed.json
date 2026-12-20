@@ -1,10 +1,154 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T14:02:45Z",
-  "sourceCount": 19,
+  "updatedAt": "2026-12-20T14:11:24Z",
+  "sourceCount": 22,
   "model": "gemini-flash-lite-latest",
   "warning": null,
   "events": [
+    {
+      "id": "anthropic-웹사이트에서-차단하기-트래픽",
+      "tier": "B",
+      "magnitude": 6.8,
+      "category": "industry_policy",
+      "koreanTitle": "Anthropic 외부 AI 연구 제한 정책 반발, 트래픽 차단 도구 등장",
+      "originalTitle": "웹사이트에서 Anthropic 트래픽 차단하기",
+      "oneLineImpact": "Anthropic의 외부 AI 연구 제한에 반발해 ASN 및 IP 기반 트래픽 차단 도구 공개",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "무료 오픈소스 도구",
+          "detail": "GitHub를 통해 누구나 자유롭게 이용 및 적용 가능"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "nftables 및 Cloudflare WAF 연동",
+          "detail": "Anthropic의 등록된 ASN 및 공개 IP 대역 실시간 차단"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "외부 연구 제한 대응 방화벽 규칙",
+          "detail": "자체 연구만 허용하는 정책에 반발하여 웹사이트 트래픽 원천 차단"
+        }
+      ],
+      "comparisonContext": "Anthropic이 차기 Opus 모델부터 일반 사용자의 LLM 사전학습 연구를 제한하겠다고 발표한 이후, 이에 반발하는 개발자들이 자율 시스템 번호(ASN)와 서비스 IP를 기반으로 트래픽을 차단하는 도구 'Robotic'을 개발했다. nftables 규칙과 Cloudflare WAF를 통해 호스트로 들어오는 Anthropic 관련 트래픽을 효과적으로 필터링할 수 있다. 자체 연구 모델에는 제한을 두지 않으면서 외부 연구만 막는 정책에 대한 개발 생태계의 불만이 기술적 대응으로 이어지고 있음을 보여준다.",
+      "threeLineSummary": [
+        "Anthropic, 차기 Opus 모델부터 일반 사용자의 사전학습·아키텍처 연구 제한 발표",
+        "외부 연구만 제한하고 자체 연구는 허용하는 정책에 반발해 오픈소스 트래픽 차단 도구 'Robotic' 등장",
+        "nftables 규칙과 Cloudflare WAF를 활용해 알려진 Anthropic 네트워크 IP 대역을 손쉽게 차단 가능"
+      ],
+      "whyItMatters": "AI 연구소를 향한 개발자들의 데이터 무상 제공 거부 움직임과 실질적인 기술적 대응 방안을 보여주는 상징적 사례입니다.",
+      "verificationNote": "GeekNews 등록 오픈소스 프로젝트 기반 정보로 신뢰도 높음",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "GeekNews",
+          "url": "https://news.hada.io/topic?id=39354&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "authority": "community_spike"
+        }
+      ],
+      "publishedAt": "2026-12-20T13:33:17Z",
+      "discoveredAt": "2026-12-20T14:11:24Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "flash-mistral-nano-nemochonk-open-weight",
+      "tier": "A",
+      "magnitude": 8.0,
+      "category": "dev_open_source",
+      "koreanTitle": "미스트랄, 오픈웨이트 모델 'NemoChonk Nano·Flash' 공개",
+      "originalTitle": "Mistral released NemoChonk Nano & Flash open-weight models",
+      "oneLineImpact": "총 95B(활성 7B) Nano와 422B(활성 24B) Flash 토렌트 배포",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "무료 오픈웨이트 (토렌트)",
+          "detail": "MXFP4 라벨 적용, 로컬 하드웨어에서 직접 구동 가능"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "Flash 422B(활성 24B), Nano 95B(활성 7B)",
+          "detail": "API 기준 Flash 모델은 최대 1M 컨텍스트, 이미지 및 툴콜 지원"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "마그넷 링크로 배포된 대형 오픈웨이트",
+          "detail": "공식 X 계정을 통해 마그넷 링크 형태로 즉시 다운로드 제공"
+        }
+      ],
+      "comparisonContext": "미스트랄이 공식 X를 통해 마그넷 링크로 깜짝 공개한 오픈웨이트 모델로, Nano는 95B 파라미터(활성 7B), Flash는 422B 파라미터(활성 24B)로 구성되어 있다. 특히 API 환경에서 확인된 Flash 모델은 최대 100만(1M) 토큰의 컨텍스트를 지원하며 이미지 입력과 툴콜 기능을 제공해 로컬 AI 스택의 활용도를 대폭 끌어올릴 것으로 기대된다. 두 모델 모두 파일명에 MXFP4 라벨을 달고 토렌트로 공유되어 누구나 직접 다운로드해 구동할 수 있다.",
+      "threeLineSummary": [
+        "미스트랄, 95B(활성 7B) Nano 및 422B(활성 24B) Flash 오픈웨이트 공개",
+        "공식 X 계정에 마그넷 링크를 게시하여 토렌트 형태로 즉시 다운로드 지원",
+        "API 상에서 Flash 모델은 1M 컨텍스트, 이미지 입력 및 툴콜 기능 지원 확인"
+      ],
+      "whyItMatters": "대규모 오픈웨이트 모델을 토렌트로 직접 배포함으로써 개발자들이 로컬 환경에서 대형 모델을 더 유연하게 테스트하고 구축할 수 있게 되었습니다.",
+      "verificationNote": "TestingCatalog 및 미스트랄 공식 계정의 마그넷 링크 공유를 통해 확인됨",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "TestingCatalog",
+          "url": "https://www.testingcatalog.com/mistral-released-nemochonk-nano-flash-open-weight-models/",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-17T16:17:50Z",
+      "discoveredAt": "2026-12-20T14:11:22Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "gn-show-개인정보-공식-국내-링크",
+      "tier": "B",
+      "magnitude": 6.8,
+      "category": "industry_policy",
+      "koreanTitle": "국내 개인정보 유출 116건 모음 사이트 등장",
+      "originalTitle": "Show GN: 오늘도 털렸어? - 국내 개인정보 유출 타임라인 및 공식 조회 링크 모음",
+      "oneLineImpact": "2025~2026년 국내 유출 116건을 기업별·월별로 모아 공식 조회 링크 제공",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "무료 오픈소스 웹 서비스",
+          "detail": "개인정보 수집 없이 공신력 있는 조회 링크만 제공"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "116건 유출 데이터 집계",
+          "detail": "KISA 털린 내 정보 찾기 및 엠세이퍼 등 정부 점검 페이지 연동"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "2차 유출 우려 원천 차단",
+          "detail": "이메일이나 전화번호 등 사용자 개인정보 입력을 받지 않음"
+        }
+      ],
+      "comparisonContext": "기존에는 개별 기업의 유출 공지나 정부 조회 페이지를 매번 직접 검색해야 했던 번거로움을 해소했다. 쿠팡, 롯데온, 페이코, 로폼 등 최근 급증한 국내 보안 사고 116건을 한곳에서 모아볼 수 있다. 2차 피해 우려를 막기 위해 민감한 개인정보 입력을 전혀 받지 않는 것이 특징이다.",
+      "threeLineSummary": [
+        "2025~2026년 발생한 국내 주요 개인정보 유출 사고 116건 집계",
+        "이메일·전화번호 등 개인정보 입력 없이 공식 조회 및 공지 링크 연결",
+        "KISA '털린 내 정보 찾기' 및 엠세이퍼 등 정부 보안 점검 페이지 연동"
+      ],
+      "whyItMatters": "반복되는 국내 대형 유출 사고 속에서 사용자가 자신의 피해 여부를 안전하고 빠르게 확인할 수 있는 실전형 보안 허브 역할을 한다.",
+      "verificationNote": "GeekNews 커뮤니티 개발자 직접 공개 프로젝트",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "GeekNews",
+          "url": "https://news.hada.io/topic?id=39356&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "authority": "community_spike"
+        }
+      ],
+      "publishedAt": "2026-12-20T13:55:16Z",
+      "discoveredAt": "2026-12-20T14:11:21Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
     {
       "id": "ceo-embattled-huang-jensen-lutnick-nvidia",
       "tier": "A",
@@ -14571,150 +14715,6 @@
       ],
       "publishedAt": "2026-12-17T17:21:04Z",
       "discoveredAt": "2026-12-17T21:47:58Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "공공기반-글로벌-디지털데일리-모두의ai-없는-유례",
-      "tier": "B",
-      "magnitude": 6.8,
-      "category": "industry_policy",
-      "koreanTitle": "정부 '모두의AI' 사업, 3사 경쟁 및 책임 소재 대두",
-      "originalTitle": "글로벌 IT·투자업계가 주목한 ‘모두의AI’…“유례 없는 공공기반 AI” - 디지털데일리",
-      "oneLineImpact": "연내 500만 사용자 확보 목표 속 예약·결제 오류 책임 약관 제각각",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "정부지원금 기반 공공 AI",
-          "detail": "공공 기반 AI 서비스 확산을 위한 정부 지원금 연계"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "연내 500만 목표",
-          "detail": "국내 주요 AI 3사의 대규모 사용자 기반 선점 경쟁"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "공공 AI 이용자 확대",
-          "detail": "일상생활 밀착형 예약 및 결제 기능 연동 강화"
-        }
-      ],
-      "comparisonContext": "기존 민간 주도형 AI 서비스들과 달리 정부 지원을 바탕으로 대규모 사용자 확보를 노리는 공공기반 AI 모델입니다. 다만 예약 및 결제 과정에서 AI 실수로 인한 피해 발생 시 책임 소재를 다루는 약관이 기업별로 제각각이어서 제도적 보완이 시급하다는 지적이 나오고 있습니다. 글로벌 빅테크 서비스들과 차별화된 국내 공공 인프라 연계성을 보여주지만 법적·실무적 한계도 함께 드러내고 있습니다.",
-      "threeLineSummary": [
-        "정부 지원 '모두의AI' 사업을 두고 국내 주요 3사가 연내 500만 사용자 확보 경쟁 돌입",
-        "AI의 예약·결제 오류 발생 시 책임 소재를 다루는 약관이 기업별로 상이해 논란",
-        "글로벌 AI 모델과 차별화된 공공 기반 인프라 확산의 실효성과 제도적 보완점 부각"
-      ],
-      "whyItMatters": "국내 공공 AI 생태계의 대중화 속도와 함께, 실생활 연동 서비스에서 발생할 수 있는 법적·책임 공방의 기준을 가늠할 수 있는 중요한 전환점입니다.",
-      "verificationNote": "국내 주요 언론사 복수 보도를 통해 확인된 공공 정책 및 산업 동향",
-      "hasOfficialSource": false,
-      "sources": [
-        {
-          "name": "국내 AI 속보",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBQV2dBOXFnVEczZGxvZ3ctTFY4SVRXdXBKTGd4bWVXWkdqV1RKUU84dU9zQUdGNlMtT3V5YUlPY2FmSFIybTh3TWhvRWptdUczM2I4SC1FU0czcXBDazE1czdGNVM?oc=5",
-          "authority": "major_tech_press"
-        }
-      ],
-      "publishedAt": "2026-12-17T21:06:04Z",
-      "discoveredAt": "2026-12-17T21:18:22Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "공개-공동-구글-넘어-단순-딥마인드",
-      "tier": "B",
-      "magnitude": 6.5,
-      "category": "frontier_model",
-      "koreanTitle": "구글 딥마인드 '리리아 4' 공개… AI 공동 프로듀싱 시대",
-      "originalTitle": "[해설] 구글 딥마인드 '리리아 4' 공개…AI 음악, 단순 생성 넘어 '공동 프로듀싱' 시대 연다 - 아웃소싱타임스",
-      "oneLineImpact": "단순 생성 음악을 넘어 인간과 실시간으로 협업하는 공동 프로듀싱 지원",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "구글 딥마인드 생태계",
-          "detail": "기존 음악 생성 모델 라인업의 최신 후속 버전"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "실시간 공동 프로듀싱",
-          "detail": "단순 텍스트 기반 일회성 생성을 넘어선 인터랙티브 제어"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "역동적 음악 협업",
-          "detail": "인간 창작자와 AI가 주고받으며 곡을 완성하는 작업 방식 도입"
-        }
-      ],
-      "comparisonContext": "기존의 음악 생성 AI가 프롬프트를 입력하면 한 번에 결과물을 뱉어내던 방식과 달리, 리리아 4는 인간 프로듀서와 AI가 실시간으로 상호작용하며 곡을 수정·발전시키는 공동 프로듀싱에 초점을 맞췄습니다. 이를 통해 창작 과정에서 AI의 개입 밀도를 높이고 음악적 완성도를 대폭 끌어올릴 수 있습니다.",
-      "threeLineSummary": [
-        "구글 딥마인드가 최신 음악 생성 AI 모델 '리리아 4' 전격 공개",
-        "일회성 음원 생성을 넘어 인간과 AI가 함께 곡을 다듬는 공동 프로듀싱 기능 탑재",
-        "창작자의 세밀한 의도를 실시간으로 반영하는 인터랙티브 제어 성능 강화"
-      ],
-      "whyItMatters": "음악 제작 산업에서 AI가 단순 도구를 넘어 실질적인 협업 파트너로 자리 잡는 계기를 마련했습니다.",
-      "verificationNote": "글로벌 및 국내 IT 매체를 통해 공식 발표된 딥마인드 모델 정보",
-      "hasOfficialSource": false,
-      "sources": [
-        {
-          "name": "국내 AI 속보",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9OekcxcUpwUUxrRHVlNEpxOTNYeDA0Z29ybjNTTU9NRGpUdDZHQzgyT095WkdCVk5ldWhVNGRjMFVGTVp5RXhFVWtHZkNES201T0NNVDNpa1NfZXdOOXZNbjMzcXpYM3RkMWRoZGlzaWxXdw?oc=5",
-          "authority": "major_tech_press"
-        }
-      ],
-      "publishedAt": "2026-12-17T21:00:00Z",
-      "discoveredAt": "2026-12-17T21:18:22Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "duplex-gemini-limits-live-orcarouter-pricing",
-      "tier": "B",
-      "magnitude": 6.5,
-      "category": "industry_policy",
-      "koreanTitle": "미 상무장관 루트닉, 상원 청문회에서 엔비디아 젠슨 황 옹호 입장 고수",
-      "originalTitle": "Gemini Live Duplex 1 in AI Studio: Limits and Pricing - OrcaRouter",
-      "oneLineImpact": "상원 은행위원회 청문회에서 엔비디아의 국가 안보 위협 연루 증거 없다고 거듭 증언",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "해당 없음",
-          "detail": "미국 수출 통제 및 반도체 규제 관련 현안"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "3시간 동안 강도 높은 질의",
-          "detail": "불법 칩 밀반입 및 KYC 규정 준수 여부 집중 추궁"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "정부 고위 인사의 방어 기조",
-          "detail": "엔비디아 CEO 관련 의혹에 대한 철저한 책임론 대두"
-        }
-      ],
-      "comparisonContext": "하워드 루트닉 미국 상무장관은 상원 은행위원회에 출석해 엔비디아 젠슨 황 CEO를 둘러싼 논란에 대해 3시간 동안 증언했다. 의원들은 메가스피드 임원과의 사적 관계 및 금지된 AI 칩의 중국 밀반입 의혹을 강하게 추궁했으나, 루트닉 장관은 젠슨 황이 국가 안보를 위태롭게 했다는 증거를 알지 못한다고 밝혔다. 다만, 엔비디아가 '고객 알기(KYC)' 규정을 준수하지 않았거나 내부 프로세스가 작동하지 않았을 경우 민형사상 책임을 져야 한다는 원칙을 분명히 했다. AI 반도체의 전략적 중요성이 커지는 가운데 정부와 빅테크 간의 규제 줄다리기가 이어지고 있다.",
-      "threeLineSummary": [
-        "하워드 루트닉 상무장관, 상원 은행위원회 출석해 엔비디아 CEO 옹호",
-        "중국 불법 칩 밀반입 및 안보 위협 의혹에 대해 '알려진 바 없다'며 선을 그음",
-        "다만 KYC 규정 위반 시 민형사상 책임은 피할 수 없다는 원칙적 입장 표명"
-      ],
-      "whyItMatters": "AI 반도체 패권 경쟁과 국가 안보 규제 기조 속에서 미국 정부 고위 당국자의 공식 입장을 보여주는 중요한 정치·경제적 신호입니다.",
-      "verificationNote": "TechCrunch AI 및 미 상원 청문회 공식 기록 기반",
-      "hasOfficialSource": false,
-      "sources": [
-        {
-          "name": "Global AI Breaking",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE83RlIxQzMyM2pvR3FVOWl4Ql9JSnZ2dk53bHJaMGZJd0J0MGpfd2pCYnRldFF3Z01sbnc2RFg5dGRURkFjS3ctdWFTWE5sbEt1QnJFLVZ3RG1Rc0NXb3hsYXBheXJCc1FxYnVpSHdGcks4MVQ4akVaYg?oc=5",
-          "authority": "major_tech_press"
-        }
-      ],
-      "publishedAt": "2026-12-17T21:06:32Z",
-      "discoveredAt": "2026-12-17T21:18:15Z",
       "isRead": false,
       "isHidden": false,
       "isSimulated": false,
