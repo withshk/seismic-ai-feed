@@ -52,7 +52,7 @@ SOURCES = [
     # 5. Global Tech Press, Scoops & Breakthroughs
     {"id": "testingcatalog", "name": "TestingCatalog", "url": "https://www.testingcatalog.com/rss/", "authority": "major_tech_press", "kind": "rss"},
     {"id": "gnews-en-ai", "name": "Global AI Breaking", "url": "https://news.google.com/rss/search?q=(OpenAI+OR+Anthropic+OR+DeepMind+OR+Gemini+OR+Claude+OR+xAI+OR+DeepSeek)+(launch+OR+release+OR+solves+OR+conjecture+OR+breakthrough+OR+free+OR+model)+when:2d&hl=en-US&gl=US&ceid=US:en", "authority": "major_tech_press", "kind": "rss"},
-    {"id": "gnews-en-leaks", "name": "Global AI 유출·예고", "url": "https://news.google.com/rss/search?q=(Gemini+OR+Claude+OR+GPT+OR+OpenAI+OR+Anthropic+OR+DeepSeek)+(Silicon+OR+Helium+OR+Neon+OR+TestingCatalog+OR+spotted+OR+leak+OR+upcoming+OR+conjecture+OR+proof)+when:2d&hl=en-US&gl=US&ceid=US:en", "authority": "major_tech_press", "kind": "rss"},
+    {"id": "gnews-en-leaks", "name": "Global AI 유출·예고", "url": "https://news.google.com/rss/search?q=(TestingCatalog+OR+%22Gemini+Silicon%22+OR+%22upcoming+Gemini%22+OR+%22next+Gemini%22+OR+%22Claude+5%22+OR+%22GPT-6%22+OR+%22Birch+and+Swinnerton%22+OR+%22BSD+rank+conjecture%22)+when:3d&hl=en-US&gl=US&ceid=US:en", "authority": "major_tech_press", "kind": "rss"},
     {"id": "mit-tr-ai", "name": "MIT Tech Review", "url": "https://www.technologyreview.com/topic/artificial-intelligence/feed", "authority": "major_tech_press", "kind": "rss"},
     {"id": "theverge-ai", "name": "The Verge AI", "url": "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml", "authority": "major_tech_press", "kind": "rss"},
     {"id": "techcrunch-ai", "name": "TechCrunch AI", "url": "https://techcrunch.com/category/artificial-intelligence/feed/", "authority": "major_tech_press", "kind": "rss"},
@@ -71,7 +71,7 @@ STOPWORDS = {
 SPAM_PATTERNS = [
     "top 10 ", "top 5 ", "best ai tools", "how to use ", "prompt guide",
     "webinar", "sponsored", "podcast episode", "weekly roundup", "daily digest",
-    "newsletter", "job opening", "we're hiring", "office hours", "case study:",
+    "newsletter", "daily ai brief", "daily brief —", "job opening", "we're hiring", "office hours", "case study:",
     "customer story", "partner spotlight", "5 ways to", "7 ways to", "10 ways to",
     "holiday magic", "tracks santa", "holiday guide", "keeps agents in check",
     "shopping guide", "gift guide",
@@ -864,7 +864,10 @@ def main() -> int:
     raw_existing = existing_feed.get("events", [])
     def _is_corrupted_mismatch(ev: dict[str, Any]) -> bool:
         kt = normalize_text(ev.get("koreanTitle", "")).lower()
-        orig = normalize_text(ev.get("originalTitle", "") + " " + " ".join(s.get("url", "") for s in ev.get("sources", []))).lower()
+        orig_title = normalize_text(ev.get("originalTitle", "")).lower()
+        if "daily ai brief" in orig_title:
+            return True
+        orig = orig_title + " " + " ".join(s.get("url", "") for s in ev.get("sources", [])).lower()
         for title_markers, source_markers in STRICT_ENTITY_CHECKS:
             if any(m in kt for m in title_markers) and not any(m in orig for m in source_markers):
                 return True
