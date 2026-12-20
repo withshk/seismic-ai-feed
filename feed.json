@@ -1,58 +1,10 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T23:01:24Z",
-  "sourceCount": 18,
+  "updatedAt": "2026-12-20T23:11:20Z",
+  "sourceCount": 22,
   "model": "gemini-flash-lite-latest",
   "warning": null,
   "events": [
-    {
-      "id": "3fs-고성능-분산-시스템-파일",
-      "tier": "A",
-      "magnitude": 8.1,
-      "category": "dev_open_source",
-      "koreanTitle": "DeepSeek, AI 학습·추론용 고성능 분산 파일 시스템 '3FS' 공개",
-      "originalTitle": "3FS: 고성능 분산 파일 시스템",
-      "oneLineImpact": "240개 노드 클러스터서 최대 읽기 4.67 TiB/s·쓰기 3.23 TiB/s 달성",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "오픈소스 무료 공개",
-          "detail": "수천 개 SSD와 RDMA 네트워크 활용"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "읽기 4.67 TiB/s, 쓰기 3.23 TiB/s",
-          "detail": "240개 프로덕션 노드 기준 하루 측정 결과"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "무작위 데이터셋 접근 및 KVCache 지원",
-          "detail": "미리 읽기나 섞기 과정 없이 대규모 학습 샘플 접근 가능"
-        }
-      ],
-      "comparisonContext": "DeepSeek이 공개한 3FS(Fire-Flyer File System)는 AI 학습과 추론 워크로드를 위해 컴퓨팅과 스토리지를 분리한 고성능 분산 파일 시스템입니다. 기존 방식과 달리 데이터셋을 미리 읽거나 섞을 필요 없이 무작위 접근을 지원하며, vnext 브랜치에서는 소거 코딩과 KVCache 전용 클라이언트 SDK를 추가해 디스크 효율성을 극대화했습니다. 240개 노드 환경에서 막대한 대역폭을 입증하며 대규모 LLM 학습 인프라 구축의 새로운 대안을 제시합니다.",
-      "threeLineSummary": [
-        "수천 개의 SSD와 RDMA 네트워크를 결합한 AI 전용 공유 스토리지 아키텍처",
-        "240개 노드 프로덕션 클러스터에서 최대 읽기 4.67 TiB/s, 쓰기 3.23 TiB/s 기록",
-        "학습 샘플 무작위 접근 및 KVCache 전용 클라이언트로 대규모 LLM 인프라 효율 극대화"
-      ],
-      "whyItMatters": "개발자와 인프라 엔지니어가 대규모 LLM 학습 및 추론 시 병목현상이 었던 스토리지 처리량 문제를 해결하고 비용 효율적인 공유 인프라를 구축할 수 있게 됩니다.",
-      "verificationNote": "DeepSeek 공식 GitHub 오픈소스 공개 기준 작성됨",
-      "hasOfficialSource": false,
-      "sources": [
-        {
-          "name": "GeekNews",
-          "url": "https://news.hada.io/topic?id=39372&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "authority": "community_spike"
-        }
-      ],
-      "publishedAt": "2026-12-20T20:45:11Z",
-      "discoveredAt": "2026-12-20T23:01:24Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
     {
       "id": "anthropic-biology-claude-discoveries-scientists-test",
       "tier": "A",
@@ -13254,47 +13206,67 @@
       "judgedByLLM": true
     },
     {
-      "id": "adds-chat-chatgpt-live-openai-video",
-      "tier": "A",
-      "magnitude": 8.0,
+      "id": "full-duplex-gpt-live-1.2-video",
+      "tier": "S",
+      "magnitude": 9.2,
       "category": "frontier_model",
-      "koreanTitle": "OpenAI, 실시간 비디오 및 화면 공유 지원하는 GPT-Live-1.2 출시",
-      "originalTitle": "OpenAI adds live video chat to ChatGPT",
-      "oneLineImpact": "폰 카메라로 주변을 비추며 대화하는 풀두폭스 실시간 비디오 채팅 도입, Plus 이상 기본 적용",
+      "koreanTitle": "OpenAI, 실시간 양방향 비디오 지원 GPT-Live-1.2 출시",
+      "originalTitle": "Introducing GPT-Live-1.2 with full-duplex video",
+      "oneLineImpact": "듣고, 말하고, 보는 실시간 풀듀플렉스 비디오 모델 전면 도입",
       "keyMetrics": [
         {
           "label": "가격 · 플랜",
-          "value": "Plus/Pro/Business/Enterprise 기본",
-          "detail": "Free 및 Go 사용자는 하위 Quip 변종 모델 적용, API 제공"
+          "value": "Plus·Pro·Business 기본 탑재",
+          "detail": "Free 및 Go 플랜에는 GPT-Live-1.2 Quip 적용"
         },
         {
           "label": "성능 · 벤치마크",
-          "value": "풀두플렉스 음성·시각 통합",
-          "detail": "개선된 지능, 향상된 음성 인지 및 지시 이행 능력"
+          "value": "향상된 오디오 지각 및 지시 이행력",
+          "detail": "11개 언어 총 41개 음성(영국, 인도, 호주, 아랍어 등 추가) 지원"
         },
         {
           "label": "핵심 변화",
-          "value": "실시간 비디오/화면 공유 대화",
-          "detail": "메뉴 번역, 가전 부품 설명, 조립 가이드 등 시각적 맥락 이해"
+          "value": "실시간 비디오 및 화면 공유",
+          "detail": "iOS 및 Android에서 카메라와 화면 공유를 통한 동시 상호작용 가능"
         }
       ],
-      "comparisonContext": "구글 제미나이 라이브가 리스트 업데이트 등의 기능을 도입한 데 이어, OpenAI는 카메라와 화면 공유를 통한 실시간 비디오 채팅 기능인 GPT-Live-1.2를 내놓으며 경쟁을 본격화했습니다. 음성 모드에서 주변 환경을 카메라로 실시간으로 보여주며 즉각적인 답변을 얻을 수 있습니다. 영어를 포함한 15개의 새로운 음성도 함께 추가되어 사용자 선택 폭을 넓혔습니다.",
+      "comparisonContext": "기존 GPT-Live 모델 대비 듣고 말하는 것에 그치지 않고 카메라를 통해 실시간으로 시각 정보를 받아들이는 풀듀플렉스 비디오 기능이 네이티브로 추가되었다. 가구 조립 과정 가이드나 해외 여행 중 거리 표지판 번역, 자동차 보험 서류 작성 화면 공유 등 실생활 활용도가 대폭 높아졌다. 개발자들은 OpenAI API를 통해 해당 풀듀플렉스 비디오 기능을 직접 연동하여 활용할 수 있다.",
       "threeLineSummary": [
-        "OpenAI, 비디오 이해가 가능한 풀두플렉스 모델 GPT-Live-1.2 공개",
-        "카메라 및 화면 공유를 통해 번역, 가전 수리, 조립 등 실시간 시각적 지원 제공",
-        "Plus 이상 요금제에 기본 탑재되며 무료 사용자는 Quip 변종 모델 이용 가능"
+        "실시간으로 듣고 말하며 볼 수 있는 풀듀플렉스 비디오 모델 GPT-Live-1.2 공개",
+        "Plus, Pro, Business, Enterprise 사용자에게 기본 음성 모델로 즉시 제공",
+        "iOS 및 Android에서 카메라와 화면 공유를 지원하며 API를 통한 개발자 활용 가능"
       ],
-      "whyItMatters": "텍스트와 음성을 넘어 카메라와 화면을 통한 실시간 시각적 상호작용이 대중화되며, 향후 AI 하드웨어 기기로의 확장 가능성을 보여줍니다.",
-      "verificationNote": "TechCrunch AI 보도를 통해 공식 확인됨",
-      "hasOfficialSource": false,
+      "whyItMatters": "음성 위주의 AI 상호작용에서 벗어나 카메라와 화면을 통해 실시간으로 시각적 맥락을 공유하고 피드백을 받을 수 있어 일상 및 업무 에이전트의 활용성이 극대화됩니다.",
+      "verificationNote": "Official=True, 4개의 글로벌 주요 소스 및 OpenAI 공식 발표로 교차 검증됨",
+      "hasOfficialSource": true,
       "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/introducing-gpt-live-1-2",
+          "authority": "official_lab"
+        },
+        {
+          "name": "Global AI Breaking",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5HMGFwSXJlaGdjcTh2Q01aVkR4QnhUMnRpejMwajNTdnhVeENZTUlSbEstb1pKZ2M2Vl9NX1VFNXljZHFnQ3ExWTRURmJOeXhBWkoxTXRhMmtobllzbENV?oc=5",
+          "authority": "major_tech_press"
+        },
+        {
+          "name": "Global AI 유출·예고",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPeTJQUjJsZUFURFRNejk1aGRIcDVCNXhfbTVvd1dRVXl4Z00yMllpVXI1SDBzRm51ZlB0cVM3QTU0dktOUEx6czlmdmI5ZEM0OGhFLW53NktvcmN1cXl1TTRhNG9MOEtjdk5BQjNMaEt6TVUwSURGWHdVVmVhdUZfVVlaNHJ6RFN4LW1j?oc=5",
+          "authority": "major_tech_press"
+        },
+        {
+          "name": "TestingCatalog",
+          "url": "https://www.testingcatalog.com/openai-launches-gpt-live-1-2-with-full-duplex-video/",
+          "authority": "major_tech_press"
+        },
         {
           "name": "TechCrunch AI",
           "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
           "authority": "major_tech_press"
         }
       ],
-      "publishedAt": "2026-12-18T16:00:00Z",
+      "publishedAt": "2026-12-18T08:00:00Z",
       "discoveredAt": "2026-12-18T23:18:26Z",
       "isRead": false,
       "isHidden": false,
