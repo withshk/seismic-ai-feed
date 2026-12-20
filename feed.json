@@ -1,10 +1,58 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T18:01:30Z",
+  "updatedAt": "2026-12-20T18:11:23Z",
   "sourceCount": 20,
   "model": "gemini-flash-lite-latest",
   "warning": null,
   "events": [
+    {
+      "id": "896-page-alarm-biggo-bitcoin-crack-finance",
+      "tier": "B",
+      "magnitude": 6.8,
+      "category": "scientific_breakthrough",
+      "koreanTitle": "OpenAI 896페이지 수학 논문, 비트코인 보안 경보 발령",
+      "originalTitle": "OpenAI's 896-Page Math Paper Triggers Bitcoin Security Alarm, but No Key Crack Found - BigGo Finance",
+      "oneLineImpact": "896페이지 분량의 수학 논문이 공개되었으나 비트코인 암호키 해독은 발견되지 않음",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "공개 연구 논문",
+          "detail": "일반 대중 및 연구자 대상 무료 공개"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "896페이지 분량의 심층 수학 증명",
+          "detail": "초대형 수학적 분석 결과물 도출"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "암호화폐 보안 영향성 대두",
+          "detail": "비트코인 보안에 대한 이론적 위협 가능성 제기"
+        }
+      ],
+      "comparisonContext": "OpenAI가 발표한 896페이지에 달하는 대규모 수학 논문으로 인해 암호화폐 커뮤니티에서 비트코인 보안 우려가 일시적으로 확산되었습니다. 다만 분석 결과 현재까지 비트코인의 핵심 암호키를 직접 해독했다는 증거는 발견되지 않았습니다. 향후 AI의 수학적 증명 능력이 암호학 전반에 미칠 파장에 대해 지속적인 모니터링이 요구됩니다.",
+      "threeLineSummary": [
+        "OpenAI, 896페이지에 달하는 대규모 수학 연구 논문 공개",
+        "이로 인해 비트코인 보안 관련 우려와 경보가 일시적으로 발생",
+        "전문가 분석 결과 현재까지 실제 암호키 크랙이나 해독 징후는 없음"
+      ],
+      "whyItMatters": "AI의 고도화된 수학적 추론 능력이 기존 블록체인 및 암호화 시스템의 보안 표준에 어떤 잠재적 위협이나 영향을 주는지 가늠할 수 있는 중요한 사건입니다.",
+      "verificationNote": "Global AI Breaking 출처, 단일 소스이나 주요 금융/기술 매체 보도",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "Global AI Breaking",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA4YURKNjJzSUdLYkY3SEtKRU04Tm5YMkUxb3NOWHFNdkdXcDFMeFB3ek93cjU0X2QtdWFuOUlMbEdEUXFVa2JRRVRUVGtqNWo4N1FLZjEwSHhiLWlaNmY5aEVJdU1KWXozYVFodDlERXF2S3ZsSGc?oc=5",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-20T17:55:00Z",
+      "discoveredAt": "2026-12-20T18:11:17Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
     {
       "id": "경쟁-네이버까지-뮤즈-불붙었다-에이전트-이어",
       "tier": "B",
@@ -14637,64 +14685,6 @@
       ],
       "publishedAt": "2026-12-18T11:56:52Z",
       "discoveredAt": "2026-12-18T03:48:16Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "ads-context-extended-history-long-memory",
-      "tier": "A",
-      "magnitude": 8.0,
-      "category": "scientific_breakthrough",
-      "koreanTitle": "수학 100대 난제 해결 추적기 'Mathocalypse Tracker' 등장",
-      "originalTitle": "Meta Long Memory Search Modeling: How Meta Is Scaling Extended History Context for Ads Recommendation Modeling",
-      "oneLineImpact": "수학 난제 100선 중 상당수가 AI와 인간 협업으로 해결되며 실시간 기록 갱신 중",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "오픈 데이터베이스 및 트래커 무료 제공",
-          "detail": "zbMATH 데이터베이스 기반 1996~2025년 논문 분석 반영"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "AI 단독 및 Human+AI 증명 분류",
-          "detail": "Lean 증명 보조기를 통한 컴퓨터 검증 정식 증명 추적"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "수학 난제 해결 주체의 AI 전환 가속화",
-          "detail": "인간의 전유물이던 수학적 난제 증명에 AI 모델이 주도적으로 참여"
-        }
-      ],
-      "comparisonContext": "zbMATH 데이터베이스를 기반으로 수학계 100대 난제의 해결 여부를 실시간 추적하는 'Mathocalypse Tracker'가 공개되었습니다. 기존 수동 집계 방식에서 벗어나, AI 모델이 직접 논문 초록을 판독하여 난제 해결 여부를 판단하고 있습니다. 인간 주도 증명뿐만 아니라 AI 단독 혹은 Human+AI 협업을 통한 정식 형식 증명이 급증하고 있음을 보여줍니다.",
-      "threeLineSummary": [
-        "수학 100대 난제 해결 현황을 실시간으로 추적하는 'Mathocalypse Tracker' 공개",
-        "AI 모델이 직접 논문 초록을 읽고 난제 해결 여부를 판정하는 자동화 프로세스 도입",
-        "인간과 AI의 협업 및 Lean 증명 보조기를 통한 형식 증명 사례 급증"
-      ],
-      "whyItMatters": "AI가 단순 텍스트 생성을 넘어 인류의 오랜 수학적 난제를 실질적으로 해결하고 증명하는 과학적 분기점에 도달했음을 보여줍니다.",
-      "verificationNote": "Hacker News 103 포인트 및 개발자 커뮤니티 토론 데이터 기반 검증",
-      "hasOfficialSource": true,
-      "sources": [
-        {
-          "name": "Meta AI",
-          "url": "https://engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search/",
-          "authority": "official_lab"
-        },
-        {
-          "name": "Google AI",
-          "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
-          "authority": "official_lab"
-        },
-        {
-          "name": "Anthropic",
-          "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-          "authority": "official_lab"
-        }
-      ],
-      "publishedAt": "2026-12-04T18:56:54Z",
-      "discoveredAt": "2026-12-18T03:48:07Z",
       "isRead": false,
       "isHidden": false,
       "isSimulated": false,
