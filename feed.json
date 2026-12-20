@@ -1,10 +1,58 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T14:41:22Z",
-  "sourceCount": 21,
+  "updatedAt": "2026-12-20T14:51:17Z",
+  "sourceCount": 22,
   "model": "gemini-flash-lite-latest",
   "warning": null,
   "events": [
+    {
+      "id": "5.2-5.5-astra-away-behaves.-came",
+      "tier": "B",
+      "magnitude": 6.8,
+      "category": "frontier_model",
+      "koreanTitle": "[예고·유출] 차세대 프론티어 모델 코디네이터 운용 후기 포착",
+      "originalTitle": "After trying Gemini 4 Neon, GPT-6.3 Astra, Opus 5.5 and Fable 5.2 as my coordinator, I came away with four rules from how each one behaves. I only run one coordinator per project, but they usually have a lot of subagents. Gemini 4 Neon hands off work cleanl - X",
+      "oneLineImpact": "Gemini 4 Neon 및 GPT-6.3 Astra 등 차세대 모델 코디네이터 테스트 후기",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "미공개 (테스트 단계)",
+          "detail": "공식 출시 이전 개인 개발자의 X를 통한 테스트 환경 포착"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "서브에이전트 제어 효율 우수",
+          "detail": "프로젝트당 하나의 코디네이터 모델 운용 방식 적용"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "작업의 깔끔한 핸드오프",
+          "detail": "다중 서브에이전트를 조율하는 코디네이터 역할 수행 방식 공유"
+        }
+      ],
+      "comparisonContext": "Gemini 4 Neon, GPT-6.3 Astra, Opus 5.5, Fable 5.2 등 미공개 차세대 모델을 단일 프로젝트의 코디네이터로 활용한 경험담이 X를 통해 공유되었습니다. 각 모델이 다수의 서브에이전트를 다루는 방식에서 차이를 보이며, 특히 Gemini 4 Neon은 작업 인수인계가 깔끔하다는 평가를 받았습니다. 단, 공식 발표가 아닌 개인의 사용 소감에 기반한 유출 및 예고 성격의 정보입니다.",
+      "threeLineSummary": [
+        "Gemini 4 Neon, GPT-6.3 Astra 등 차세대 모델 코디네이터 운용 후기 포착",
+        "프로젝트당 하나의 코디네이터 아래 다수의 서브에이전트 배치 방식 적용",
+        "Gemini 4 Neon의 깔끔한 작업 핸드오프 능력 등 모델별 거동 특성 언급"
+      ],
+      "whyItMatters": "차세대 프론티어 모델들이 복잡한 다중 에이전트 시스템에서 어떻게 협업하고 제어되는지 가늠할 수 있는 개발자들의 실전 테스트 동향을 보여줍니다.",
+      "verificationNote": "X 기반의 미공개 테스트 후기이며, 공식 벤치마크나 가격 정보는 포함되지 않았습니다.",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "X (AI 속보·유출)",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBIRUtSXzZfelc0NERZNHpVbE53ZFFKRV8wT1AxQkJQTy1aZGlFVjBMQ1FkbnNKNnR3Mmd3b1NVM3hYMHh5LUsxOW5SSl9SVC11Ykk0ZWFMSkw3Q3N6ZUE?oc=5",
+          "authority": "x_social"
+        }
+      ],
+      "publishedAt": "2026-12-20T13:00:01Z",
+      "discoveredAt": "2026-12-20T14:51:17Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
     {
       "id": "2027-ces-강화-공개-관리-기능",
       "tier": "B",
@@ -14666,54 +14714,6 @@
         }
       ],
       "publishedAt": "2026-12-17T20:40:00Z",
-      "discoveredAt": "2026-12-17T22:18:32Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "결제-누가-뉴스1-모두의ai가-실수하면-약관",
-      "tier": "B",
-      "magnitude": 6.5,
-      "category": "dev_open_source",
-      "koreanTitle": "GitLab 19.7 정식 출시…AI 에이전트 기반 개발 기능 270개 이상 추가",
-      "originalTitle": "모두의AI가 예약·결제 실수하면 누가 책임지나…약관 제각각 - 뉴스1",
-      "oneLineImpact": "개발 자동화를 위한 AI 에이전트 기능이 대거 탑재된 GitLab 19.7 공개",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "기존 GitLab 구독 내 포함",
-          "detail": "추가 비용 없는 기능 확장"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "AI 에이전트 기능 270개+",
-          "detail": "코드 작성 및 검토 속도 대폭 향상"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "개발 전 과정 AI 에이전트 통합",
-          "detail": "기존 수동 작업 대폭 자동화"
-        }
-      ],
-      "comparisonContext": "기존 버전 대비 270개가 넘는 AI 에이전트 기반 개발 기능이 추가되어 소프트웨어 개발 주기를 대폭 단축한다. 개발자들은 반복적인 코드 작성과 디버깅 작업에서 벗어나 핵심 로직에 집중할 수 있게 되었다.",
-      "threeLineSummary": [
-        "GitLab 19.7 버전이 출시되며 270개 이상의 AI 에이전트 기반 개발 기능이 추가되었다.",
-        "코드 작성, 테스트, 배포 등 소프트웨어 개발 전 주기의 자동화 수준이 한 단계 높아졌다.",
-        "개발자의 생산성을 극대화하고 반복 업무를 줄이는 데 초점을 맞췄다."
-      ],
-      "whyItMatters": "개발 현장에서 AI 에이전트의 실질적 활용도가 더욱 높아지며 개발 워크플로우 전반에 변화를 가져올 것입니다.",
-      "verificationNote": "글로벌 테크 매체 및 릴리즈 노트를 통해 공식 확인됨",
-      "hasOfficialSource": false,
-      "sources": [
-        {
-          "name": "국내 AI 속보",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9LdzZ0YXJYTDRHOEdBYktsTHBrWUpsV0JTOWxJV3lIX1d2WW1YZVhaYTBTQ1RKZDhGaDBLOS0xZFhUNk5rWGZZUG9JelR4TTRoMkI1bEFhOWRzQkEydlMwZlpPSjRZVlpU?oc=5",
-          "authority": "major_tech_press"
-        }
-      ],
-      "publishedAt": "2026-12-17T20:30:00Z",
       "discoveredAt": "2026-12-17T22:18:32Z",
       "isRead": false,
       "isHidden": false,
