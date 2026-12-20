@@ -1,10 +1,58 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T10:40:46Z",
-  "sourceCount": 21,
+  "updatedAt": "2026-12-20T10:42:21Z",
+  "sourceCount": 22,
   "model": "gemini-flash-lite-latest",
   "warning": null,
   "events": [
+    {
+      "id": "5.-5.5-do-gemini-gemma-home.",
+      "tier": "B",
+      "magnitude": 6.7,
+      "category": "dev_open_source",
+      "koreanTitle": "[예고·유출] 차세대 오픈소스 Gemma 5 및 온디바이스 모델 기대감 고조",
+      "originalTitle": "No model matters to me as much as Gemma 5. Seeing what Gemini 4 can do, I think we'll have a Neon and Opus 5.5 level model at home. - X",
+      "oneLineImpact": "Gemini 4 성능을 기반으로 추정되는 Gemma 5 및 로컬 모델 출시 전망",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "오픈소스 / 로컬 구동",
+          "detail": "개인 사용자 중심의 홈 디바이스 활용 목표"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "Neon 및 Opus 5.5 급",
+          "detail": "차세대 소형·오픈 모델의 고성능화 예고"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "고성능 온디바이스 AI",
+          "detail": "가정용 환경에서도 하이엔드 수준의 모델 구동 가능성"
+        }
+      ],
+      "comparisonContext": "최근 Gemini 4의 성능을 목격한 개발자 커뮤니티를 중심으로 차세대 오픈 모델인 Gemma 5와 함께 Neon, Opus 5.5 수준의 고성능 모델이 홈 디바이스 환경에 보급될 것이라는 기대가 확산되고 있습니다. 공식 발표는 아니나 오픈소스 생태계의 다음 주목할 목표를 보여줍니다.",
+      "threeLineSummary": [
+        "Gemini 4의 성능에 영감을 받아 Gemma 5 등 차세대 오픈 모델에 대한 기대감 증폭",
+        "가정용 환경(At home)에서도 하이엔드급 성능을 내는 모델 등장 전망",
+        "오픈소스 진영의 온디바이스 AI 성능 기준이 한 단계 더 도약할 것으로 보임"
+      ],
+      "whyItMatters": "오픈소스 AI 개발자들과 로컬 머신 사용자들에게 향후 출시될 Gemma 5의 체감 성능 수준을 미리 가늠하게 합니다.",
+      "verificationNote": "X 플랫폼 개발자 커뮤니티의 전망 및 소견을 바탕으로 한 B급 동향.",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "X (AI 속보·유출)",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBVaUM2NWp3eXhuRkJMMzI0dlg0RUhacFhlZENfa09zQ1FOWGc4ZnIzRTRjTDh2Y1p4VEpRZUZpeU9qMmx1UVFHLW5YbldCZEJpYldWSHoydG9rdjNqTUE?oc=5",
+          "authority": "x_social"
+        }
+      ],
+      "publishedAt": "2026-12-19T12:00:04Z",
+      "discoveredAt": "2026-12-20T10:42:21Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
     {
       "id": "16형-3.5-990g-ai도-ces서-lg전자",
       "tier": "B",
@@ -152,7 +200,7 @@
     {
       "id": "1.55-1214-bits-close-confirm-deepseek",
       "tier": "A",
-      "magnitude": 8.0,
+      "magnitude": 8.1,
       "category": "dev_open_source",
       "koreanTitle": "[실전 테스트] DeepSeek V4.1 Flash 1214 성능 및 양자화 검증",
       "originalTitle": "DeepSeek V4.1 Flash 1214 is the most intelligent model you can run on one DGX Spark. I've done the tests myself. Great to see others confirm my findings - the 1.55 bits quant is excellent and super close to original quality. Try it! The quant: https://t.co/f3vli0UFf - X",
