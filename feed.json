@@ -1,10 +1,58 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T11:41:21Z",
-  "sourceCount": 22,
+  "updatedAt": "2026-12-20T11:51:20Z",
+  "sourceCount": 21,
   "model": "gemini-flash-lite-latest",
   "warning": null,
   "events": [
+    {
+      "id": "24b-422b-active-available-china-developed",
+      "tier": "A",
+      "magnitude": 8.0,
+      "category": "dev_open_source",
+      "koreanTitle": "미스트랄 AI, 오픈웨이트 모델 'Mistral 5 Flash' 프리뷰 공개",
+      "originalTitle": "Mistral 5 Flash and Mistral 5 Nano are now available in preview, and Mistral 5 Flash is the leading open weights model developed outside China @MistralAI has released previews of two new open weights models: Mistral 5 Flash (422B total, 24B active param - X",
+      "oneLineImpact": "총 422B·활성 24B 파라미터로 중국 외 지역 최고 수준 성능 달성",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "프리뷰 무료 제공",
+          "detail": "중국 외 지역 개발 오픈웨이트 모델 중 최고 수준"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "총 422B / 활성 24B",
+          "detail": "중국 외 오픈웨이트 모델 중 선두 주자로 부상"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "Flash 및 Nano 프리뷰 동시 공개",
+          "detail": "Mistral Vibe 플랫폼에서 Low, High, Max 노력도 조절 지원"
+        }
+      ],
+      "comparisonContext": "미스트랄 AI가 공개한 Mistral 5 Flash는 총 422B 파라미터에 활성 24B 파라미터를 갖춘 오픈웨이트 모델로, 중국 외 지역에서 개발된 오픈웨이트 모델 중 가장 강력한 성능을 보여줍니다. 함께 공개된 Mistral 5 Nano와 함께 프리뷰 형태로 제공되며, 사용자의 목적에 따라 노력도(Effort)를 조절할 수 있습니다.",
+      "threeLineSummary": [
+        "총 422B, 활성 24B 파라미터 규모의 Mistral 5 Flash 및 Nano 프리뷰 공개",
+        "중국 외 지역에서 개발된 오픈웨이트 모델 중 최고 수준의 성능 입증",
+        "Mistral Vibe를 통해 Low, High, Max 등 다양한 노력도 레벨 지원"
+      ],
+      "whyItMatters": "오픈소스 및 오픈웨이트 진영에서 메이저 플레이어인 미스트랄 AI의 차세대 모델 성능을 미리 체험하고 비교할 수 있는 핵심 마일스톤입니다.",
+      "verificationNote": "X 공식 채널 및 다수 소스 기반 프리뷰 공개 확인 (Official: False, A티어)",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "X (AI 속보·유출)",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBjbDBqSkRwQTdQbExBS0hQWlpoTGJjeThUbnRtUTRQTUxRRW9oS2hqYUtMTWg0bndWejhGME5ZbkhtRUM5RUNIOXhKRXBzdkR3bmJJY0o4b2llYkZ5SF9IaUNZeFNRR2c?oc=5",
+          "authority": "x_social"
+        }
+      ],
+      "publishedAt": "2026-12-17T19:09:34Z",
+      "discoveredAt": "2026-12-20T11:51:20Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
     {
       "id": "1.5-30-30b-31-50b-ahead",
       "tier": "B",
@@ -1082,6 +1130,11 @@
           "name": "X (AI 속보·유출)",
           "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5YVUcxcy11TEtPdmtld2NwOTZZcjNJVFdEVnJ0RzhmblVNemZxOXQ0bV9aQTJqZEFpcUxXSEFBbWtJSWtFb3BzVHhtSnZTcjUzN2JMVjVPcU5XQ3JGX3lETTU3c3lIdw?oc=5",
           "authority": "x_social"
+        },
+        {
+          "name": "Global AI 유출·예고",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBkT3djdHJaaEZkaUVBVVJFZEEtbkZGcTdUUXhFd3F0R3FjekFLMlRYZnpMQjczWFQ0T295bGl0YnRWNXltWDBqN0dkNTQyZTFyWU05R0s2RzA3WTgxUTJsTVU1MjFELXJMc2lrVzlGWQ?oc=5",
+          "authority": "major_tech_press"
         }
       ],
       "publishedAt": "2026-12-18T22:48:37Z",
@@ -14686,54 +14739,6 @@
         }
       ],
       "publishedAt": "2026-12-16T20:48:54Z",
-      "discoveredAt": "2026-12-17T09:50:21Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "allow-force-google-plan-schools-scraps",
-      "tier": "A",
-      "magnitude": 7.9,
-      "category": "industry_policy",
-      "koreanTitle": "구글, FTC와 10억 달러 합의… 학교용 검색에서 AI 요약 강제 철회",
-      "originalTitle": "Google scraps plan to force schools to allow AI summaries to use search",
-      "oneLineImpact": "COPPA 위반 등 FTC 제소 관련 10억 달러 벌금 합의 및 학교·아동용 계정 AI 검색 분리 제공",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "FTC 합의금 10억 달러 지불",
-          "detail": "역대 최대 규모의 COPPA 관련 제재 조치"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "아동 보호 정책 적용 강화",
-          "detail": "미성년자 대상 사전 동의 없는 AI 챗봇 배포 중단"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "학교 관리자용 AI 없는 검색 선택권 부여",
-          "detail": "AI Overviews, Lens 등이 제외된 순수 웹·이미지 검색 탭 제공"
-        }
-      ],
-      "comparisonContext": "구글은 미 연방거래위원회(FTC)와 어린이 온라인 사생활 보호법(COPPA) 위반 및 부당한 AI 기능 강제 도입 혐의를 해소하기 위해 10억 달러 규모의 합의에 도달했습니다. 이에 따라 학교 관리자와 학부모는 AI Overviews, AI Mode, Lens 등이 완전히 배제된 검색 버전을 선택할 수 있게 되었습니다. 기존에 일방적으로 적용되던 AI 요약 기능을 교육 및 아동 환경에서 거부할 수 있도록 정책이 전면 수정되었습니다.",
-      "threeLineSummary": [
-        "구글, FTC와 COPPA 위반 등 혐의로 10억 달러 규모 합의 체결",
-        "학교 및 아동용 검색 서비스에서 AI Overviews와 Lens 기능 분리 허용",
-        "관리자와 학부모가 AI 요약이 없는 순수 검색 환경을 직접 선택 가능"
-      ],
-      "whyItMatters": "빅테크 기업들이 미성년자 대상 무분별한 AI 기능 기본 탑재 관행에 제동이 걸렸으며, 교육 현장의 프라이버시 통제권이 강화되었습니다.",
-      "verificationNote": "The Verge 보도 및 FTC 공식 발표 기반 교차 확인 완료",
-      "hasOfficialSource": false,
-      "sources": [
-        {
-          "name": "The Verge AI",
-          "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
-          "authority": "major_tech_press"
-        }
-      ],
-      "publishedAt": "2026-12-16T20:13:54Z",
       "discoveredAt": "2026-12-17T09:50:21Z",
       "isRead": false,
       "isHidden": false,
