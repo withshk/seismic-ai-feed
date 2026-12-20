@@ -1,43 +1,43 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T22:51:12Z",
-  "sourceCount": 19,
+  "updatedAt": "2026-12-20T23:01:24Z",
+  "sourceCount": 18,
   "model": "gemini-flash-lite-latest",
   "warning": null,
   "events": [
     {
       "id": "3fs-고성능-분산-시스템-파일",
       "tier": "A",
-      "magnitude": 8.0,
+      "magnitude": 8.1,
       "category": "dev_open_source",
       "koreanTitle": "DeepSeek, AI 학습·추론용 고성능 분산 파일 시스템 '3FS' 공개",
       "originalTitle": "3FS: 고성능 분산 파일 시스템",
-      "oneLineImpact": "240개 노드 클러스터서 최대 읽기 4.67 TiB/s·쓰기 3.23 TiB/s 기록",
+      "oneLineImpact": "240개 노드 클러스터서 최대 읽기 4.67 TiB/s·쓰기 3.23 TiB/s 달성",
       "keyMetrics": [
         {
           "label": "가격 · 플랜",
           "value": "오픈소스 무료 공개",
-          "detail": "DRAM 기반 캐싱 대비 비용 효율적인 대규모 스토리지 제공"
+          "detail": "수천 개 SSD와 RDMA 네트워크 활용"
         },
         {
           "label": "성능 · 벤치마크",
           "value": "읽기 4.67 TiB/s, 쓰기 3.23 TiB/s",
-          "detail": "240개 스토리지 노드 프로덕션 클러스터 기준 하루 동안 측정된 최대 대역폭"
+          "detail": "240개 프로덕션 노드 기준 하루 측정 결과"
         },
         {
           "label": "핵심 변화",
-          "value": "RDMA 기반 공유 스토리지 및 KVCache 전용 클라이언트 통합",
-          "detail": "데이터셋 사전 로딩이나 셔플링 불필요, 고속 병렬 체크포인팅 지원"
+          "value": "무작위 데이터셋 접근 및 KVCache 지원",
+          "detail": "미리 읽기나 섞기 과정 없이 대규모 학습 샘플 접근 가능"
         }
       ],
-      "comparisonContext": "DeepSeek이 공개한 3FS(Fire-Flyer File System)는 수천 개의 SSD와 수백 개의 스토리지 노드 네트워크 대역폭을 결합해 AI 학습과 추론 워크로드를 극대화하는 분산 파일 시스템이다. 기존 방식과 달리 데이터 샘플에 무작위 접근이 가능하여 사전 셔플링 작업이 불필요하며, vnext 브랜치에서는 소거 코딩(EC)과 청크 API 기반 KVCache 전용 클라이언트가 추가되어 중복 연산을 효율적으로 방지한다. 컴퓨팅과 스토리지를 완전히 분리해 애플리케이션 코드를 대폭 단순화하고 기존 파일 인터페이스와 FUSE, USRBIO 등을 폭넓게 지원한다.",
+      "comparisonContext": "DeepSeek이 공개한 3FS(Fire-Flyer File System)는 AI 학습과 추론 워크로드를 위해 컴퓨팅과 스토리지를 분리한 고성능 분산 파일 시스템입니다. 기존 방식과 달리 데이터셋을 미리 읽거나 섞을 필요 없이 무작위 접근을 지원하며, vnext 브랜치에서는 소거 코딩과 KVCache 전용 클라이언트 SDK를 추가해 디스크 효율성을 극대화했습니다. 240개 노드 환경에서 막대한 대역폭을 입증하며 대규모 LLM 학습 인프라 구축의 새로운 대안을 제시합니다.",
       "threeLineSummary": [
-        "수천 개 SSD와 수백 개 노드의 RDMA 대역폭을 결합한 AI 최적화 분산 파일 시스템 구축",
-        "240개 노드 클러스터에서 최대 읽기 4.67 TiB/s 및 쓰기 3.23 TiB/s의 압도적 대역폭 달성",
-        "CRAQ 체인 복제로 강한 일관성을 보장하며 KVCache 직접 접근 및 고속 병렬 체크포인팅 지원"
+        "수천 개의 SSD와 RDMA 네트워크를 결합한 AI 전용 공유 스토리지 아키텍처",
+        "240개 노드 프로덕션 클러스터에서 최대 읽기 4.67 TiB/s, 쓰기 3.23 TiB/s 기록",
+        "학습 샘플 무작위 접근 및 KVCache 전용 클라이언트로 대규모 LLM 인프라 효율 극대화"
       ],
-      "whyItMatters": "대규모 LLM 학습과 추론 시 병목으로 꼽히던 스토리지 입출력(I/O) 문제를 해결하여, 개발자들이 데이터셋 관리와 체크포인팅을 훨씬 빠르고 비용 효율적으로 처리할 수 있게 됩니다.",
-      "verificationNote": "DeepSeek AI 공식 깃허브 오픈소스 발표 및 기술 문서 기반 교차 검증 완료",
+      "whyItMatters": "개발자와 인프라 엔지니어가 대규모 LLM 학습 및 추론 시 병목현상이 었던 스토리지 처리량 문제를 해결하고 비용 효율적인 공유 인프라를 구축할 수 있게 됩니다.",
+      "verificationNote": "DeepSeek 공식 GitHub 오픈소스 공개 기준 작성됨",
       "hasOfficialSource": false,
       "sources": [
         {
@@ -47,7 +47,55 @@
         }
       ],
       "publishedAt": "2026-12-20T20:45:11Z",
-      "discoveredAt": "2026-12-20T22:51:12Z",
+      "discoveredAt": "2026-12-20T23:01:24Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "anthropic-biology-claude-discoveries-scientists-test",
+      "tier": "A",
+      "magnitude": 8.0,
+      "category": "scientific_breakthrough",
+      "koreanTitle": "Anthropic, Claude 생물학 가설 검증 위해 1억 달러 연구 기금 조성",
+      "originalTitle": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+      "oneLineImpact": "Claude 에이전트가 도출한 수만 건의 생물학 가설 검증에 최대 1억 달러 지원",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "최대 1억 달러 연구 지원금",
+          "detail": "과학자들이 Claude의 가설을 실제 실험실에서 검증하도록 보조금 지급"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "수만 건의 생물학적 가설 생성",
+          "detail": "공개 유전체 데이터를 분석해 동물·식물·바이러스 등 전 분야 가설 도출"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "Claude Conjectures 카탈로그 공개",
+          "detail": "상어 후각 수용체, 하마 항체 등 신규 생물학적 가설을 오픈 카탈로그로 제공"
+        }
+      ],
+      "comparisonContext": "기존 AI 모델들이 단순 논문 요약이나 데이터 분석에 머물렀던 것과 달리, Anthropic은 수천 개의 Claude 에이전트를 투입해 방대한 공개 유전체 데이터 속에서 완전히 새로운 생물학적 가설을 자발적으로 이끌어냈다. 이를 실제 실험실에서 검증하기 위해 최대 1억 달러 규모의 보조금 프로그램을 가동하며 AI 기반 과학 발견의 지평을 넓히고 있다. 다만, AI가 제안한 가설의 진위 여부는 철저한 실험실 실증을 통해서만 확인 가능하다는 현실적 한계와 과제가 존재한다.",
+      "threeLineSummary": [
+        "수천 개의 Claude 에이전트가 공개 유전체 데이터를 분석해 수만 건의 생물학 가설을 도출함",
+        "Anthropic은 인간 과학자들이 이 가설을 검증할 수 있도록 최대 1억 달러의 연구 기금을 발표함",
+        "상어 후각 수용체, 바이러스 및 유전자 편집 효소 등 방대한 생물학적 영역의 가설이 포함됨"
+      ],
+      "whyItMatters": "AI가 단순 정보 처리를 넘어 생물학 및 과학 분야에서 실질적인 가설을 대량 생성하고, 대규모 연구 기금을 통해 실제 실험 검증과 연결되는 중요한 선례를 남겼습니다.",
+      "verificationNote": "The Verge 보도 및 Anthropic 공식 블로그 발표 기반 (Official: True 수준의 공신력)",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-18T13:00:03Z",
+      "discoveredAt": "2026-12-20T23:01:24Z",
       "isRead": false,
       "isHidden": false,
       "isSimulated": false,
@@ -14617,69 +14665,6 @@
       ],
       "publishedAt": "2026-12-18T15:34:33Z",
       "discoveredAt": "2026-12-18T16:18:21Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "full-duplex-gpt-live-1.2-video",
-      "tier": "A",
-      "magnitude": 8.2,
-      "category": "frontier_model",
-      "koreanTitle": "OpenAI, 실시간 양방향 비디오 지원 'GPT-Live-1.2' 전격 공개",
-      "originalTitle": "Introducing GPT-Live-1.2 with full-duplex video",
-      "oneLineImpact": "카메라로 주변을 보며 실시간 대화하는 양방향 비디오 기능 탑재 및 API 제공",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "Plus·Pro·Business 기본 탑재",
-          "detail": "Free·Go 플랜에는 향상된 지능의 GPT-Live-1.2-Quip 기본 적용"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "오디오 지각 및 지시 이행력 향상",
-          "detail": "11개 언어 41개 고유 보이스 지원 (영어·아랍어·중국어·스페인어·튀르키예어 등 신규 15종 추가)"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "실시간 비디오 및 화면 공유 대화",
-          "detail": "휴대폰 카메라나 화면을 공유하며 가구 조립, 번역, 서류 작성 등 실시간 가이드 제공"
-        }
-      ],
-      "comparisonContext": "기존 GPT-Live 모델에 네이티브 풀두플렉스(Full-duplex) 비디오 능력이 추가되어, 단순히 음성으로 듣고 말하는 것을 넘어 카메라로 입력되는 시각적 맥락을 동시에 이해할 수 있게 되었습니다. 경쟁사인 구글의 제미나이 라이브가 최근 리스트 업데이트 등 액션 기능을 강화한 데 대응하여, OpenAI는 개발자 API까지 비디오 기능을 확장하며 생태계 우위를 노리고 있습니다.",
-      "threeLineSummary": [
-        "ChatGPT Plus, Pro, Enterprise 사용자에게 실시간 비디오 및 화면 공유가 가능한 GPT-Live-1.2 기본 적용",
-        "무료 플랜 사용자에게는 오디오 인지와 지시 이행력이 개선된 GPT-Live-1.2-Quip 제공",
-        "전 세계 11개 언어 41개의 다양한 보이스를 제공하며 OpenAI API를 통해 개발자도 비디오 기능 활용 가능"
-      ],
-      "whyItMatters": "사용자가 스마트폰 카메라로 비주얼 컨텍스트를 실시간 피드백받을 수 있어 일상적인 문제 해결이나 향후 AI 하드웨어 연동 측면에서 체감 활용도가 크게 높아집니다.",
-      "verificationNote": "OpenAI 공식 발표 및 TechCrunch 등 복수 외신 크로스체크 완료 (Official: True)",
-      "hasOfficialSource": true,
-      "sources": [
-        {
-          "name": "OpenAI",
-          "url": "https://openai.com/index/introducing-gpt-live-1-2",
-          "authority": "official_lab"
-        },
-        {
-          "name": "Global AI Breaking",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5HMGFwSXJlaGdjcTh2Q01aVkR4QnhUMnRpejMwajNTdnhVeENZTUlSbEstb1pKZ2M2Vl9NX1VFNXljZHFnQ3ExWTRURmJOeXhBWkoxTXRhMmtobllzbENV?oc=5",
-          "authority": "major_tech_press"
-        },
-        {
-          "name": "Hugging Face",
-          "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
-          "authority": "official_lab"
-        },
-        {
-          "name": "GeekNews",
-          "url": "https://news.hada.io/topic?id=39253&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "authority": "community_spike"
-        }
-      ],
-      "publishedAt": "2026-12-18T08:00:00Z",
-      "discoveredAt": "2026-12-18T16:18:09Z",
       "isRead": false,
       "isHidden": false,
       "isSimulated": false,
