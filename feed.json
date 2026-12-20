@@ -1,10 +1,202 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T21:11:17Z",
-  "sourceCount": 22,
+  "updatedAt": "2026-12-20T21:21:17Z",
+  "sourceCount": 20,
   "model": "gemini-flash-lite-latest",
   "warning": null,
   "events": [
+    {
+      "id": "28.3-43-api-claude-cli-code",
+      "tier": "B",
+      "magnitude": 6.8,
+      "category": "dev_open_source",
+      "koreanTitle": "Claude Code의 Mistral API 연동 테스트 및 성능 비교",
+      "originalTitle": "I reproduced the score with Mistral API and specific effort level, Claude Code: Mistral 5 Flash (max): 43 After replacing Claude Code with Mistral Vibe CLI, the score drops from 43 to 28.3 (mean of three runs). The previous setting was most likely high, as @Ope - X",
+      "oneLineImpact": "Mistral 5 Flash 적용 시 벤치마크 점수 43점에서 Vibe CLI 교체 시 28.3점으로 하락",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "Mistral API 기준",
+          "detail": "API 호출 및 에이전트 설정에 따른 비용 변동 발생"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "최고 43점 → 28.3점",
+          "detail": "Mistral Vibe CLI로 교체 시 3회 평균 점수 하락 기록"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "에이전트 인터페이스 변경에 따른 성능 편차",
+          "detail": "이전 설정 수준에 따라 결과값의 차이가 뚜렷하게 나타남"
+        }
+      ],
+      "comparisonContext": "Claude Code 환경에서 Mistral 5 Flash(max) 모델을 활용해 벤치마크 점수 43점을 재현했으나, Mistral Vibe CLI로 도구를 교체할 경우 3회 평균 점수가 28.3점으로 떨어지는 현상이 확인되었습니다. 이는 에이전트 인터페이스나 내부 설정값(effort level)의 차이가 성능에 직접적인 영향을 미침을 보여줍니다.",
+      "threeLineSummary": [
+        "Claude Code 환경에서 Mistral 5 Flash 모델로 43점 벤치마크 점수 재현",
+        "Mistral Vibe CLI로 교체 시 3회 평균 점수가 28.3점으로 하락",
+        "내부 설정값 및 인터페이스 환경에 따른 성능 변화 확인"
+      ],
+      "whyItMatters": "개발자가 다양한 CLI 도구와 API를 조합하여 에이전트를 구축할 때, 인터페이스 설정에 따라 성능 결과가 크게 달라질 수 있음을 시사합니다.",
+      "verificationNote": "X 플랫폼 개발자 테스트 기반 (Official: False, 단일 소스)",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "X (AI 속보·유출)",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9kTTgzYml3UUtfVHFKcnU1WUp1VGpYLW9MZXlrNmhQejIyRmtUQ3lEcmxlVzhGTXFrMnRSbGd3M3BRQ0Z1OVZVR083allvR25QMVNia0hsLUtHaHRlM1NVbQ?oc=5",
+          "authority": "x_social"
+        }
+      ],
+      "publishedAt": "2026-12-20T19:06:16Z",
+      "discoveredAt": "2026-12-20T21:21:17Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "chatgpt-configured-different-dots-dots.-needed",
+      "tier": "B",
+      "magnitude": 6.5,
+      "category": "dev_open_source",
+      "koreanTitle": "ChatGPT Dots, 개별 음성 설정 기능 도입",
+      "originalTitle": "ChatGPT Dots now have a separate voice setting so users can have different voices configured for ChatGPT and their Dots. That was needed 👌👀 - X",
+      "oneLineImpact": "ChatGPT와 Dots 기기 간에 서로 다른 음성을 각각 구성할 수 있는 개별 설정 추가",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "기본 제공 기능",
+          "detail": "추가 비용 없이 음성 커스텀 설정 지원"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "독립적 음성 매핑",
+          "detail": "기기별 맞춤형 음성 적용 가능"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "음성 설정 분리",
+          "detail": "메인 ChatGPT 앱과 Dots 기기의 음성 환경을 독립적으로 관리"
+        }
+      ],
+      "comparisonContext": "기존에는 통합되거나 제약이 있던 음성 설정 방식에서 벗어나, ChatGPT와 Dots 기기 간에 각기 다른 음성을 지정할 수 있게 되었습니다. 사용자는 환경과 용도에 맞춰 각 기기별로 원하는 음성 프로필을 유연하게 선택할 수 있습니다.",
+      "threeLineSummary": [
+        "ChatGPT Dots에 별도의 독립된 음성 설정 메뉴 추가",
+        "ChatGPT 앱과 Dots 기기에 서로 다른 음성을 각각 설정 가능",
+        "사용자 맞춤형 음성 환경 커스터마이징 편의성 향상"
+      ],
+      "whyItMatters": "다양한 하드웨어 기기에서 ChatGPT를 활용할 때 음성 개인화 경험이 한층 더 직관적으로 개선됩니다.",
+      "verificationNote": "X 플랫폼 유저 제보 기반 (Official: False, 단일 소스)",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "X (AI 속보·유출)",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE04RlJ1aWxXWXNyQUh3akh6ODk2MS1BWl9MNFZIU2NaZXlOMTNtaUJwMzU0Wmh1M0hWMDFjX3dETDkyS3FyVXU3ZVpaVzJPbklKOTFUNjI5MkRKRktmU0Ixc2hDc1RRQQ?oc=5",
+          "authority": "x_social"
+        }
+      ],
+      "publishedAt": "2026-12-19T23:42:44Z",
+      "discoveredAt": "2026-12-20T21:21:17Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "acknowledges-customers-incident-mercor-paused-projects",
+      "tier": "A",
+      "magnitude": 7.8,
+      "category": "industry_policy",
+      "koreanTitle": "AI 데이터 라벨링 스타트업 Mercor, 보안 사고로 일부 프로젝트 일시 중단",
+      "originalTitle": "Mercor acknowledges customers paused projects after security incident",
+      "oneLineImpact": "보안 사고 여파로 Google, OpenAI, Anthropic 등 주요 고객사가 프로젝트를 일시 중단했습니다.",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "공개된 가격 변동 없음",
+          "detail": "보안 사고에 따른 계약 변경 사항은 아직 발표되지 않음"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "인프라 일부 영향",
+          "detail": "스타트업 인프라의 제한된 부분에서 보안 사고 발생"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "프로젝트 일시 중단 및 검토",
+          "detail": "사고 발생 후 24시간 내 차단 조치 완료, 이번 주 내 재개 전망"
+        }
+      ],
+      "comparisonContext": "최근 Forbes 보도에 따르면 Google, OpenAI, Anthropic 등 실리콘밸리 주요 AI 기업들이 11월 말 발생한 사이버 공격 여파로 Mercor와의 협업을 일시 중단했습니다. Mercor의 CEO 브렌던 푸디(Brendan Foody)는 X를 통해 인프라의 제한된 부분만 영향을 받았으며 24시간 내에 차단했다고 밝혔습니다. 고객사 데이터나 모델의 유출 여부에 대해서는 구체적으로 밝히지 않은 상태입니다.",
+      "threeLineSummary": [
+        "AI 데이터 라벨링 스타트업 Mercor가 보안 사고로 주요 고객사의 프로젝트 일시 중단 인정",
+        "Google, OpenAI, Anthropic 등이 연루되었으며, 사고는 24시간 내에 차단되었다고 해명",
+        "이번 주 내로 일시 중단된 프로젝트의 대부분이 재개될 것으로 예상됨"
+      ],
+      "whyItMatters": "주요 AI 기업들이 데이터 라벨링 공급망의 보안 리스크에 얼마나 민감하게 대응하는지 보여주는 대표적 사건입니다.",
+      "verificationNote": "TechCrunch 단독 보도 및 CEO 공식 X 성명 교차 확인, 공식(Official: False)",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-17T20:58:38Z",
+      "discoveredAt": "2026-12-20T21:21:17Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "brick-china-chips-gpus-he-lutnick",
+      "tier": "A",
+      "magnitude": 8.0,
+      "category": "industry_policy",
+      "koreanTitle": "미 상무장관 후보 루트닉, 중국 밀반출 AI 칩 원격 강제 비활성화 규제 추진",
+      "originalTitle": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+      "oneLineImpact": "수출 통제 위반 시 소프트웨어를 통해 중국 내 칩을 '벽돌(무용지물)'로 만드는 규제를 한 달 내 도입하겠다고 밝혔습니다.",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "규제 적용 1개월 내 추진",
+          "detail": "엔비디아 등 칩 제조업체에 추적 및 원격 차단 소프트웨어 탑재 의무화"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "실시간 위치 추적 및 차단",
+          "detail": "엔비디아의 Fleet Intelligence 등 기존 위치 추적 기술의 확장형"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "수출 제한 칩의 원격 비활성화",
+          "detail": "중국으로 밀반출된 GPU가 작동하지 않도록 강제 정지 기능 도입"
+        }
+      ],
+      "comparisonContext": "하워드 루트닉 상무장관은 상원 청문회에서 엔비디아의 고성능 AI 칩이 중국으로 밀반출되는 문제를 해결하기 위해 강력한 조치를 예고했습니다. 칩 제조업체가 소프트웨어 내에 위치 추적 및 차단 기능을 탑재하여, 제한된 칩이 중국 영내로 진입할 경우 즉시 작동을 멈추게(bricking) 하는 규제를 한 달 내 마련하겠다고 밝혔습니다. 이는 엔비디아가 클라우드 제공업체를 위해 도입한 Fleet Intelligence 소프트웨어보다 훨씬 강력한 정부 주도의 강제 조치입니다.",
+      "threeLineSummary": [
+        "미 상원 청문회에서 하워드 루트닉이 중국 밀반출 AI 칩 차단을 위한 강경 규제 예고",
+        "칩 제조업체에 소프트웨어 기반의 위치 추적 및 원격 비활성화 기능 탑재 의무화 추진",
+        "향후 한 달 이내에 중국 내 반입 시 GPU를 무력화하는 규칙이 도입될 전망"
+      ],
+      "whyItMatters": "글로벌 AI 반도체 공급망에 대한 미 정부의 통제가 하드웨어 유통을 넘어 소프트웨어 원격 제어 수준으로 격상됨을 의미합니다.",
+      "verificationNote": "TechCrunch 청문회 보도 기반, 공식(Official: False)",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-17T19:55:41Z",
+      "discoveredAt": "2026-12-20T21:21:17Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
     {
       "id": "28-97-built-chip-chips-code",
       "tier": "A",
@@ -14488,203 +14680,6 @@
       ],
       "publishedAt": "2026-12-18T13:16:59Z",
       "discoveredAt": "2026-12-18T13:48:10Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "공개-대화하며-동시에-싱킹머신즈-여러-인터랙션",
-      "tier": "B",
-      "magnitude": 6.8,
-      "category": "frontier_model",
-      "koreanTitle": "싱킹머신즈, 다중 작업 처리 AI '잉클링 인터랙션' 공개",
-      "originalTitle": "싱킹머신즈, 대화하며 여러 작업 동시에 처리하는 AI '잉클링 인터랙션' 공개",
-      "oneLineImpact": "대화를 나누면서 여러 작업을 동시에 처리할 수 있는 신규 AI 인터랙션 모델 등장",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "추후 공개 예정",
-          "detail": "공식 출시 일정에 맞춰 세부 요금제 발표 예정"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "다중 작업 동시 처리",
-          "detail": "단일 대화 흐름 속 병렬 연산 및 작업 수행 지원"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "실시간 대화와 백그라운드 작업 병행",
-          "detail": "기존 대화형 AI의 단방향 흐름 한계 극복 시도"
-        }
-      ],
-      "comparisonContext": "기존 대화형 AI 모델들은 사용자와의 텍스트 응답 주고받기에 집중하여 여러 백그라운드 작업을 동시에 처리하기 어려웠습니다. 이번에 공개된 잉클링 인터랙션은 대화의 연속성을 유지하면서 실시간으로 여러 작업을 병행 처리할 수 있도록 설계된 것이 특징입니다. 다만 실제 서비스 환경에서의 응답 지연 시간이나 자원 소모량에 대한 구체적 벤치마크는 아직 검증이 필요합니다.",
-      "threeLineSummary": [
-        "싱킹머신즈가 대화와 다중 작업을 동시에 처리하는 AI 모델 공개",
-        "단일 대화 흐름을 넘어 백그라운드 작업을 병행 수행 가능한 구조",
-        "구체적인 상용화 일정 및 API 가격 정책은 추후 공개 예정"
-      ],
-      "whyItMatters": "단순 질의응답을 넘어 사용자의 복합적인 업무를 동시에 보조하는 에이전트 진화의 한 방향을 제시합니다.",
-      "verificationNote": "AI타임스 단독 보도 기반, 공식 벤치마크 데이터 추가 검증 필요",
-      "hasOfficialSource": false,
-      "sources": [
-        {
-          "name": "AI타임스",
-          "url": "https://www.aitimes.com/news/articleView.html?idxno=218626",
-          "authority": "major_tech_press"
-        }
-      ],
-      "publishedAt": "2026-12-18T16:31:32Z",
-      "discoveredAt": "2026-12-18T13:18:15Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "k-ai로-kaist-교수-대석불-바미안-박진호",
-      "tier": "B",
-      "magnitude": 6.5,
-      "category": "scientific_breakthrough",
-      "koreanTitle": "KAIST 박진호 교수, K-AI 활용 사라진 '바미안 대석불' 복원",
-      "originalTitle": "KAIST 박진호 교수, 사라진 '바미안 대석불' K-AI로 복원...홍콩서 전시",
-      "oneLineImpact": "인공지능 기술을 활용해 역사 속으로 사라진 아프가니스탄 바미안 대석불을 홍콩서 재현",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "해당 없음 (학술·전시)",
-          "detail": "국산 AI 알고리즘을 활용한 문화재 복원 프로젝트"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "3차원 정밀 시각화 구현",
-          "detail": "파괴된 문화재의 고증 데이터 기반 초실감 복원 성공"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "K-AI의 문화유산 복원 실전 활용",
-          "detail": "역사적 기록과 이미지 데이터를 인공지능으로 학습해 입체 재현"
-        }
-      ],
-      "comparisonContext": "과거 탈레반에 의해 파괴되어 실물로 볼 수 없는 아프가니스탄 바미안 대석불이 국내 연구진의 K-AI 기술로 디지털 복원되었습니다. 잔존 기록과 주변 환경 데이터를 AI가 학습하여 누락된 세부 디테일을 정밀하게 재구성했습니다. 단순한 그래픽 재현을 넘어 인공지능이 역사·문화재 복원 분야에서 실질적인 기여를 할 수 있음을 보여준 사례입니다.",
-      "threeLineSummary": [
-        "KAIST 박진호 교수 연구팀이 K-AI로 바미안 대석불 3차원 복원",
-        "부서진 문화재의 파편과 고증 자료를 인공지능이 학습해 정밀 재현",
-        "홍콩 전시를 시작으로 글로벌 문화유산 복원 프로젝트에 AI 활용 확대"
-      ],
-      "whyItMatters": "AI 기술이 순수 산업 기술을 넘어 역사 보존 및 문화재 복원 등 공익적·학술적 영역에서도 강력한 도구로 활용됨을 입증합니다.",
-      "verificationNote": "AI타임스 보도 기반 학술·전시 성과 확인",
-      "hasOfficialSource": false,
-      "sources": [
-        {
-          "name": "AI타임스",
-          "url": "https://www.aitimes.com/news/articleView.html?idxno=218608",
-          "authority": "major_tech_press"
-        }
-      ],
-      "publishedAt": "2026-12-18T14:46:34Z",
-      "discoveredAt": "2026-12-18T13:18:15Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "anthropic-biology-claude-discoveries-scientists-test",
-      "tier": "A",
-      "magnitude": 8.1,
-      "category": "scientific_breakthrough",
-      "koreanTitle": "Anthropic, Claude 기반 생물학 가설 검증에 최대 1억 달러 지원",
-      "originalTitle": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
-      "oneLineImpact": "Claude 에이전트들이 발굴한 수만 건의 생물학 가설을 실제 실험으로 증명하기 위해 1억 달러 규모의 보조금을 투입합니다.",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "최대 1억 달러 규모의 과학자 연구 보조금",
-          "detail": "Claude Conjectures 카탈로그 기반의 실제 실험 지원"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "동물, 식물, 바이러스, DNA 화학을 아우르는 수만 건의 가설 도출",
-          "detail": "상어 후각 수용체, 벌새 면역계, 신규 유전자 편집 효소 등 전례 없는 가설 대량 생성"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "AI 자율 에이전트가 공개 유전체 데이터를 분석해 신규 생물학적 가설을 스스로 체계화",
-          "detail": "인간 주도 연구를 넘어 AI가 직접 유전 정보 예외 규칙 등을 발견하고 카탈로그화"
-        }
-      ],
-      "comparisonContext": "기존 AI 모델들이 단순 논문 요약이나 기초 질의응답에 머물렀던 것과 달리, Claude 에이전트 팀은 방대한 공개 유전체 데이터에서 '인간이 미처 보지 못한 전례 없는 예외'를 직접 찾아내어 오픈 카탈로그로 구축했습니다. 예컨대 4글자(AGCT) 기반의 DNA 규칙이나 3글자 해독 규칙을 벗어나는 바이러스 암호 체계 가능성까지 제기했습니다. 실제 실험실 검증이 부족하다는 한계가 있으나, 전 세계 과학자들이 최대 1억 달러의 보조금을 받아 이를 검증하도록 판을 깔았다는 점에서 학계 파급력이 매우 큽니다.",
-      "threeLineSummary": [
-        "Anthropic이 수천 개의 Claude 에이전트를 동원해 생성한 수만 건의 생물학 가설 공개",
-        "실제 실험을 통한 검증을 촉진하기 위해 전 세계 과학자들에게 총 1억 달러 규모의 보조금 지원",
-        "상어 후각 수용체, 독특한 DNA 암호 체계 등 생물학 교과서를 바꿀 수 있는 파격적인 연구 가설 포함"
-      ],
-      "whyItMatters": "단순 챗봇을 넘어 AI가 과학적 발견(Scientific Discovery)의 최전선에서 가설을 직접 창출하고 인간 연구원들이 이를 검증하는 새로운 협업 모델의 표준을 제시합니다.",
-      "verificationNote": "The Verge 보도를 통해 공식 확인된 대규모 과학 지원 프로그램",
-      "hasOfficialSource": false,
-      "sources": [
-        {
-          "name": "The Verge AI",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
-          "authority": "major_tech_press"
-        },
-        {
-          "name": "Global AI Breaking",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQcUZLbE1hX1I0TkpReVdxbUdqdmg0bUsxczBxVzRkbHZtUkNQU1F3c1B0TnNYMzRhektvRFgtcmJiemJBTDZTcjcwY2tBMXh0by1MQXFTc3VPZlY2NGNIUFVEX1ZjckY4UzZsb084TjBwd2FOV2thbllGS0VrWGh3Nm1sZnhETGhmeFNwUUN3UXRfZw?oc=5",
-          "authority": "major_tech_press"
-        }
-      ],
-      "publishedAt": "2026-12-18T13:00:03Z",
-      "discoveredAt": "2026-12-18T13:18:02Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "270-anthropic-biology-claude-conjectures-four",
-      "tier": "B",
-      "magnitude": 6.8,
-      "category": "scientific_breakthrough",
-      "koreanTitle": "Anthropic, Claude 기반 생물학 가설 270건 공개",
-      "originalTitle": "Anthropic Posts 270 Claude Biology Conjectures; Only Four Have Lab Support, Three From Older Models - Tech Times",
-      "oneLineImpact": "Claude가 생성한 270건의 생물학 가설 중 실험실 지원을 받은 것은 4건에 불과하며 대부분 추가 검증 필요",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "연구용 공개 데이터",
-          "detail": "Anthropic 공식 생물학 가설 리스트"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "270건 가설 도출",
-          "detail": "기존 4글자 DNA 규칙 예외 등 심층 생물학적 추론 포함"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "바이러스 및 DNA 코드 확장 추론",
-          "detail": "4, 8, 16글자 단위로 읽히는 새로운 DNA 코드 가능성 제기"
-        }
-      ],
-      "comparisonContext": "Anthropic이 공개한 270건의 생물학 가설 중 기존 실험실 데이터로 뒷받침되는 것은 단 4건(그중 3건은 이전 모델 버전에서 도출)에 불과합니다. 원 DNA 데이터와 학술 문헌을 기반으로 강력한 정황 증거를 제시하고 있으나, 아직 실험을 통해 최종 입증되지는 않았습니다. 일부 가설은 기존의 4글자 DNA 규칙(AGCT)을 깨는 새로운 바이러스 코드나 판독 방식을 다루고 있어 향후 과학계의 검증 결과가 주목됩니다.",
-      "threeLineSummary": [
-        "Claude가 방대한 원천 DNA 데이터와 문헌을 분석해 270개의 생물학적 가설을 새롭게 제기함",
-        "이 중 실험실의 지원이나 검증을 받은 가설은 단 4개에 불과하며 철저한 실험적 검증이 요구됨",
-        "기존 DNA 규칙의 예외나 새로운 판독 코드 가능성을 열어두어 과학계의 큰 관심을 모으고 있음"
-      ],
-      "whyItMatters": "AI가 단순 텍스트 요약을 넘어 생물학 및 유전학 분야에서 기존 패러다임을 뒤흔드는 새로운 가설을 대거 생성해 낼 수 있음을 보여주며, 향후 바이오 연구의 지형을 바꿀 잠재력을 가집니다.",
-      "verificationNote": "Global AI Breaking 및 X 채널 크로스 체크 완료",
-      "hasOfficialSource": false,
-      "sources": [
-        {
-          "name": "Global AI Breaking",
-          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOTzBTemRCSTBuVTc5NW5oejBBOU9xLTlMV25GMFlNTDEwN01jcVVfWlJ2dXA2R01nb1NTU2FoR3V3Z0xJYmxtX1NsZ3doQVduVXFEZXFhNXpGYzdiT3d2dXBnSkRpS2Z6LXZDVzR1VkRGODhmTm5jaG4weTQ0aXY0R1VQZnAxOG1COENWOHV0S0lWcFBUbXZBTDAwYWpWV2xXd01zckVLdFluLVNDcklwUmlJc2xWUl82ajlNTnNkaU1CeHZFVk5jR3V6RlkwRDVrYzNxbTNVNTJnbHVSMkhSTg?oc=5",
-          "authority": "major_tech_press"
-        }
-      ],
-      "publishedAt": "2026-12-18T12:02:33Z",
-      "discoveredAt": "2026-12-18T12:48:04Z",
       "isRead": false,
       "isHidden": false,
       "isSimulated": false,
