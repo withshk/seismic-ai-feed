@@ -1,10 +1,58 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T02:18:04Z",
-  "sourceCount": 19,
+  "updatedAt": "2026-12-20T02:48:02Z",
+  "sourceCount": 18,
   "model": "gemini-flash-lite-latest",
   "warning": null,
   "events": [
+    {
+      "id": "agent-policy-aware-ssh-sshush",
+      "tier": "B",
+      "magnitude": 6.8,
+      "category": "dev_open_source",
+      "koreanTitle": "정책 인지형 SSH 에이전트 'SSHush' 공개",
+      "originalTitle": "SSHush – a policy-aware SSH agent",
+      "oneLineImpact": "앱과 프로세스 체인, 호스트 키를 실시간 검증하는 SSH 키 관리 도구",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "오픈소스 무료",
+          "detail": "Hacker News 개발자 커뮤니티 공개"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "실시간 프로세스 추적",
+          "detail": "요청 앱 및 코드 서명자 검증 기능 제공"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "접근 제어 강화",
+          "detail": "Secretive 등 기존 맥용 Secure Enclave 도구와 비교 논의"
+        }
+      ],
+      "comparisonContext": "Hacker News에서 39포인트를 기록하며 개발자들 사이에서 에이전트 접근 제어의 새로운 가능성으로 주목받았다. 시크릿(Secretive) 같은 Mac Secure Enclave 기반 툴과 유사한 가치를 제공하면서도, 요청하는 애플리케이션과 전체 프로세스 체인을 시각적으로 보여주는 것이 특징이다. 다만 AI 생성 애플리케이션의 보안성에 대한 개발자들의 회의론과 토큰 인터셉트 확장성에 대한 토론이 이어지고 있다.",
+      "threeLineSummary": [
+        "요청을 보낸 앱과 전체 프로세스 체인, 코드 서명자, 서버 및 레포지토리를 실시간으로 표시",
+        "Hacker News에서 개발자들 간 보안 신뢰성과 타 에이전트 툴과의 비교 논쟁 발생",
+        "에이전트 접근 제어 및 HTTP 인터셉트 등 향후 확장 가능성 제시"
+      ],
+      "whyItMatters": "개발 환경에서 AI 에이전트 및 자동화 툴의 권한 남용을 막고, SSH 키 접근을 투명하게 모니터링할 수 있는 접근 제어 대안을 제시합니다.",
+      "verificationNote": "Hacker News 급상승 글 기반, 단일 소스이나 개발자 커뮤니티 토론 반영",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "Hacker News (급상승)",
+          "url": "https://sshu.sh/",
+          "authority": "community_spike"
+        }
+      ],
+      "publishedAt": "2026-12-19T22:27:57Z",
+      "discoveredAt": "2026-12-20T02:48:01Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
     {
       "id": "birch-claims-conjecture-defiant-openai-proof",
       "tier": "S",
@@ -14651,54 +14699,6 @@
         }
       ],
       "publishedAt": "2026-12-17T01:09:22Z",
-      "discoveredAt": "2026-12-17T01:18:10Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "1b-agent-cybersecurity-cyera-focused-raises",
-      "tier": "B",
-      "magnitude": 7.2,
-      "category": "industry_policy",
-      "koreanTitle": "에이전트 보안 특화 스타트업 사이라, 10억 달러 투자 유치",
-      "originalTitle": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
-      "oneLineImpact": "기업 가치 200억 달러로 급등, AI 에이전트 실시간 런타임 제어 플랫폼 강화",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "시리즈 라운드 10억 달러(약 1.3조 원)",
-          "detail": "이전 12억 달러 대비 기업 가치가 200억 달러로 대폭 상승"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "실시간 에이전트 데이터 접근 통제",
-          "detail": "Omni 플랫폼 및 Agent Guardian을 통한 런타임 가시성 및 승인 제공"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "에이전트 자율 행동 안전망 구축",
-          "detail": "AI 에이전트가 특정 데이터에 기반해 행동할지 실시간으로 차단 및 승인"
-        }
-      ],
-      "comparisonContext": "이스라엘 8200 부대 출신들이 설립한 보안 스타트업 사이라(Cyera)가 에이전트 안전 보호 플랫폼 'Omni'와 'Agent Guardian'의 고도화를 위해 10억 달러의 거대 투자를 유치했다. 이는 AI 에이전트가 인터넷과 기업 데이터에 본격적으로 개입하면서 발생하는 보안 우려를 해결하기 위한 조치다. 지난 6월 12억 달러였던 기업 가치가 200억 달러로 치솟으며 에이전트 보안 시장의 급성장을 증명했다.",
-      "threeLineSummary": [
-        "에이전트 보안 플랫폼 제공 스타트업 사이라, 10억 달러 규모 투자 유치",
-        "기업 가치는 지난 6월 12억 달러에서 200억 달러로 대폭 상승",
-        "Omni 및 Agent Guardian을 통해 AI 에이전트의 데이터 접근 및 행동을 실시간 통제"
-      ],
-      "whyItMatters": "자율형 AI 에이전트가 기업 업무와 웹 전반으로 확산되는 가운데, 에이전트의 무단 데이터 접근을 막는 보안 인프라 투자가 핵심 트렌드로 자리 잡았음을 보여줍니다.",
-      "verificationNote": "TechCrunch AI를 통해 보도된 공식 투자 유치 및 기업 가치 팩트",
-      "hasOfficialSource": false,
-      "sources": [
-        {
-          "name": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
-          "authority": "major_tech_press"
-        }
-      ],
-      "publishedAt": "2026-12-16T19:13:34Z",
       "discoveredAt": "2026-12-17T01:18:10Z",
       "isRead": false,
       "isHidden": false,
