@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T15:51:28Z",
-  "sourceCount": 22,
+  "updatedAt": "2026-12-20T16:01:38Z",
+  "sourceCount": 19,
   "model": "gemini-flash-lite-latest",
   "warning": null,
   "events": [
@@ -3651,40 +3651,45 @@
       "judgedByLLM": true
     },
     {
-      "id": "inkling-interaction-machines-news-opens-playground",
+      "id": "limited-machines-preview-real-time-thinking",
       "tier": "A",
-      "magnitude": 7.6,
+      "magnitude": 8.0,
       "category": "frontier_model",
-      "koreanTitle": "Thinking Machines, 실시간 오디오·비디오 모델 'Inkling Interaction' 플레이그라운드 공개",
-      "originalTitle": "Thinking Machines opens Inkling Interaction playground - TestingCatalog AI News",
-      "oneLineImpact": "미국 내 무료 사용자 대상 실시간 음성·영상 멀티모달 상호작용 제공",
+      "koreanTitle": "미라 무라티의 Thinking Machines, 실시간 AI 모델 'Inkling Interaction' 공개",
+      "originalTitle": "Thinking Machines launches its real-time AI model in limited preview",
+      "oneLineImpact": "음성·비디오·화면 공유를 동시에 지원하는 실시간 인터랙션 모델 제한적 공개",
       "keyMetrics": [
         {
           "label": "가격 · 플랜",
-          "value": "미국 내 18세 이상 Tinker 계정 무료",
-          "detail": "결제 수단 인증 후 하루 최대 15세션(회당 6분 제한) 이용 가능"
+          "value": "무료 웹 데모 제공",
+          "detail": "미국 내 사용자 대상 제한적 공개 프리뷰 운영"
         },
         {
           "label": "성능 · 벤치마크",
-          "value": "410B 총 파라미터 백엔드 연동",
-          "detail": "Inkling 2 Small(594B) 기반 저추론 모드 백엔드 활용"
+          "value": "실시간 동시 응답 및 개입",
+          "detail": "대화 중 문맥에 따라 개입하거나 배경 에이전트에 작업 위임"
         },
         {
           "label": "핵심 변화",
-          "value": "실시간 음성, 비디오, 툴 호출 동시 처리",
-          "detail": "다이어그램, 스프레드시트, 3D 모델 실시간 생성 지원"
+          "value": "멀티모달 실시간 상호작용",
+          "detail": "음성 대화 중 음성 아이디어를 차트, 3D 모델, 웹페이지로 동시 변환"
         }
       ],
-      "comparisonContext": "Thinking Machines Lab은 실시간 오디오 및 비디오 멀티모달 모델인 'Inkling Interaction'의 미국 내 무료 퍼블릭 플레이그라운드를 오픈했습니다. 이 모델은 사용자와 대화하는 동시에 세상을 지속적으로 지각하고, 비디오를 보며, 도구를 호출할 수 있습니다. 플레이그라운드에서는 410B 총 파라미터 규모의 모델이 Inkling 2 Small 백엔드와 결합하여 대화 중에 다이어그램, 슬라이드, 스프레드시트, 단일 파일 HTML 등을 실시간으로 생성해 줍니다. 현재 상호작용 API는 디자인 파트너를 대상으로 프리뷰가 진행 중입니다.",
+      "comparisonContext": "OpenAI 전 임시 CEO 미라 무라티가 설립한 Thinking Machines Lab의 첫 실시간 AI 모델이다. 음성, 비디오, 화면 공유를 통해 사용자와 동시에 소통하며, 복잡한 작업은 백그라운드 에이전트에 위임할 수 있는 구조를 갖췄다. 현재 미국 내 사용자를 대상으로 무료 웹 데모 프리뷰 형태로 제공되고 있다.",
       "threeLineSummary": [
-        "Inkling Interaction 실시간 멀티모달 모델의 미국 내 무료 플레이그라운드 오픈",
-        "음성, 비디오, 툴 호출을 동시에 수행하며 대화 중 아티팩트 실시간 생성",
-        "총 410B 파라미터 규모로 구축되었으며 API 프리뷰 웨이트리스트 운영 중"
+        "미라 무라티의 Thinking Machines Lab이 첫 실시간 AI 모델 'Inkling Interaction' 프리뷰 출시",
+        "미국 사용자 대상 무료 웹 데모 제공, 음성·비디오·화면 공유를 통한 실시간 동시 상호작용 지원",
+        "대화 중 문맥을 파악해 스스로 개입하거나 백그라운드 에이전트에 작업을 위임하는 기능 탑재"
       ],
-      "whyItMatters": "실시간으로 시청각 정보를 동시에 처리하고 즉각적인 결과물을 만들어내는 차세대 멀티모달 에이전트 경험을 미리 체험할 수 있습니다.",
-      "verificationNote": "TestingMachines 공식 발표 및 TestingCatalog를 통해 검증된 소식입니다.",
+      "whyItMatters": "OpenAI 출신 미라 무라티가 설립한 신생 기업의 첫 실시간 멀티모달 모델이 시장에 데뷔하며 실시간 에이전트 경쟁에 본격 불을 지폈습니다.",
+      "verificationNote": "TechCrunch 단독 보도 및 공식 블로그 기반으로 검증됨",
       "hasOfficialSource": false,
       "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+          "authority": "major_tech_press"
+        },
         {
           "name": "Global AI 유출·예고",
           "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNDlzTThXelhxbDJXVDN3R05iTG9MVEF5XzIwMXgwcVVCNWJpOGJ3ZzZ6OE9YZmlpQ3FqYm0ydnB5MlNHY1lRNS1vTmsyc3JBRFB5dm1lbHh5cHlWZXo2YkZqSjZiSkE4aGU3ZVVYY1o2enJqcHNFdFJoTEpGWFVWSDVsakN4TnU5Vjl4Tm9kZw?oc=5",
@@ -3696,7 +3701,7 @@
           "authority": "major_tech_press"
         }
       ],
-      "publishedAt": "2026-12-17T22:04:35Z",
+      "publishedAt": "2026-12-18T01:32:25Z",
       "discoveredAt": "2026-12-20T11:11:25Z",
       "isRead": false,
       "isHidden": false,
