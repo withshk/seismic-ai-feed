@@ -1,10 +1,58 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T21:51:18Z",
+  "updatedAt": "2026-12-20T22:01:29Z",
   "sourceCount": 21,
   "model": "gemini-flash-lite-latest",
   "warning": null,
   "events": [
+    {
+      "id": "3fs-고성능-분산-시스템-파일",
+      "tier": "A",
+      "magnitude": 8.0,
+      "category": "dev_open_source",
+      "koreanTitle": "DeepSeek, AI 학습·추론용 고성능 분산 파일 시스템 3FS 공개",
+      "originalTitle": "3FS: 고성능 분산 파일 시스템",
+      "oneLineImpact": "240개 노드 클러스터에서 최대 읽기 4.67 TiB/s, 쓰기 3.23 TiB/s 대역폭 기록",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "오픈소스 (GitHub 무료 공개)",
+          "detail": "DRAM 기반 캐싱 대비 비용 효율적인 대안 제공"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "읽기 4.67 TiB/s, 쓰기 3.23 TiB/s",
+          "detail": "240개 프로덕션 노드 클러스터 기준 하루 동안 측정된 최대 대역폭"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "무작위 접근 및 병렬 체크포인팅 지원",
+          "detail": "학습 샘플 사전 로딩 없이 무작위 접근 가능, KVCache 전용 클라이언트 제공"
+        }
+      ],
+      "comparisonContext": "DeepSeek이 공개한 3FS(Fire-Flyer File System)는 수천 개의 SSD와 수백 개 스토리지 노드의 RDMA 대역폭을 결합해 AI 학습 및 추론 성능을 극대화한 분산 파일 시스템입니다. 기존 방식과 달리 학습 데이터셋을 미리 읽거나 섞을 필요 없이 무작위 접근이 가능하며, 대규모 학습 시 고속 병렬 체크포인팅을 지원합니다. 또한 DRAM 캐싱의 한계를 넘어 KVCache 전용 청크 API를 통해 LLM 추론 중 중복 연산을 효율적으로 방지합니다.",
+      "threeLineSummary": [
+        "수천 개 SSD와 스토리지 노드의 네트워크 대역폭을 결합한 분산 파일 시스템 3FS 공개",
+        "240개 노드 클러스터 테스트에서 최대 읽기 대역폭 4.67 TiB/s, 쓰기 대역폭 3.23 TiB/s 기록",
+        "학습 샘플 사전 준비 불필요, 고속 병렬 체크포인팅 및 KVCache 전용 클라이언트 SDK 지원"
+      ],
+      "whyItMatters": "대규모 AI 모델 학습과 추론 과정에서 병목현상이 자주 발생하는 스토리지 계층의 성능을 획기적으로 개선하여, 개발자들이 더 낮은 비용으로 고성능 클러스터를 구축할 수 있게 됩니다.",
+      "verificationNote": "GitHub 공식 저장소 및 GeekNews 기술 커뮤니티 출처 확인",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "GeekNews",
+          "url": "https://news.hada.io/topic?id=39372&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "authority": "community_spike"
+        }
+      ],
+      "publishedAt": "2026-12-20T20:45:11Z",
+      "discoveredAt": "2026-12-20T22:01:27Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
     {
       "id": "디지털-수채화-엽서",
       "tier": "B",
@@ -14632,54 +14680,6 @@
       ],
       "publishedAt": "2026-12-18T14:48:41Z",
       "discoveredAt": "2026-12-18T15:19:06Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "civilian-deaths-implemented-military-rose-u.s.",
-      "tier": "B",
-      "magnitude": 7.0,
-      "category": "industry_policy",
-      "koreanTitle": "미 군사 AI '프로젝트 메이븐' 도입 후 민간인 피해 증가 논란",
-      "originalTitle": "When the U.S. Military Implemented AI, Civilian Deaths Rose",
-      "oneLineImpact": "컴퓨터 비전 AI 표적 인식 도입에도 민간인 피해 감소 미흡 및 정밀성 논란 부각",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "미 국방부 전용 인프라",
-          "detail": "비공개 군사 정찰 및 타격 판단 알고리즘 예산"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "실시간 비전 영상 융합",
-          "detail": "수집된 정찰 드론 영상에서 차량 및 인원 자동 표적화"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "자동 표적 탐지 도입",
-          "detail": "인간 분석관의 영상 처리 부담을 축소하고 작전 속도 향상"
-        }
-      ],
-      "comparisonContext": "미 국방부의 알고리즘 전쟁 프로그램인 '프로젝트 메이븐'은 영상 융합 컴퓨터 비전 AI를 활용해 표적 탐지 정밀도를 높이고 민간인 피해를 줄인다고 주창했으나, 에어워즈(Airwars) 조사 결과 실제 현장 작전에서 민간인 피해가 감소했다는 증거가 부족하다고 지적받았습니다. 전통적인 인간 분석관 중심의 신중한 표적 검증과 달리 AI 자동 탐지 도입이 과도한 작전 수행으로 이어졌을 가능성이 제기되었습니다. 특히 앤스로픽 등 주요 민간 AI 기업이 군사적 자율 감시/무기 체계 결합에 우려를 표해온 배경과 맞물려 논쟁이 심화되고 있습니다.",
-      "threeLineSummary": [
-        "미 국방부 컴퓨터 비전 표적 탐지 AI '프로젝트 메이븐'의 실전 작전 분석 결과 공개",
-        "AI 도입으로 표적 식별 정밀도가 높아졌음에도 민간인 피해가 줄었다는 객관적 결과 부재",
-        "자율 무기 및 군사 AI 활용에 대한 윤리적 검증과 민간 AI 기술 통제 필요성 대두"
-      ],
-      "whyItMatters": "군사 분야에서 AI 도입이 단순 성능 향상뿐만 아니라 현장 윤리적 책임과 오작동 위험을 동반한다는 점을 증명합니다. 민간 프론티어 AI 모델의 군사적 악용 방지 규제 논의에 중요한 시사점을 제공합니다.",
-      "verificationNote": "Airwars 조사 자료 및 Hacker News 교전 기록 분석 확인",
-      "hasOfficialSource": false,
-      "sources": [
-        {
-          "name": "Hacker News (급상승)",
-          "url": "https://theintercept.com/2026/11/18/ai-strikes-project-maven-civilian-deaths/",
-          "authority": "community_spike"
-        }
-      ],
-      "publishedAt": "2026-12-18T09:50:47Z",
-      "discoveredAt": "2026-12-18T15:18:55Z",
       "isRead": false,
       "isHidden": false,
       "isSimulated": false,
