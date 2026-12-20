@@ -1,10 +1,106 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T21:01:17Z",
-  "sourceCount": 21,
+  "updatedAt": "2026-12-20T21:11:17Z",
+  "sourceCount": 22,
   "model": "gemini-flash-lite-latest",
   "warning": null,
   "events": [
+    {
+      "id": "28-97-built-chip-chips-code",
+      "tier": "A",
+      "magnitude": 8.0,
+      "category": "hardware_robotics",
+      "koreanTitle": "OpenAI 모델, 미지의 Etched AI 칩 소프트웨어 28시간 만에 최적화",
+      "originalTitle": "OpenAI’s AI models have managed to write and optimize software for Etched’s custom AI chips in just 28 hours, despite never being trained on that hardware. The results: - Built code for Kimi K3 from scratch, reaching 97% of the chip’s estimated performance li - X",
+      "oneLineImpact": "사전 학습 없는 커스텀 하드웨어에서 칩 성능의 97%에 달하는 소프트웨어 코드를 28시간 만에 자체 개발",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "공개되지 않음",
+          "detail": "하드웨어 최적화 소요 시간 28시간 단축"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "추정 성능의 97% 도달",
+          "detail": "사전 학습 전무한 Etched 커스텀 칩 대상"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "Kimi K3 코드 신규 빌드",
+          "detail": "미지의 하드웨어 아키텍처 자동 적응 및 최적화"
+        }
+      ],
+      "comparisonContext": "기존에는 새로운 하드웨어를 지원하기 위해 인간 엔지니어가 수개월에 걸쳐 드라이버와 컴파일러를 수동 개발해야 했으나, OpenAI의 AI 모델은 사전 학습 없이도 단 28시간 만에 Etched 커스텀 칩용 소프트웨어를 작성했다. 특히 Kimi K3 코드를 처음부터 구축해 해당 칩의 추정 최대 성능 대비 97% 수준에 도달하는 등 하드웨어-소프트웨어 공동 설계 영역에서 AI의 자율적 문제 해결 능력이 극적으로 향상되었음을 증명했다.",
+      "threeLineSummary": [
+        "OpenAI 모델이 단 28시간 만에 Etched 커스텀 AI 칩용 소프트웨어를 작성 및 최적화함",
+        "해당 칩에 대한 사전 학습이 전혀 없음에도 Kimi K3 코드를 처음부터 빌드해 칩 추정 성능의 97%를 달성함",
+        "인간 엔지니어의 개입 없이 미지의 하드웨어 아키텍처에 AI가 스스로 적응하는 혁신적 성과를 보여줌"
+      ],
+      "whyItMatters": "AI 모델이 새로운 반도체 하드웨어에 맞춰 스스로 코드를 짜고 최적화할 수 있음을 입증하여, 향후 AI 전용 칩 개발 주기를 획기적으로 단축할 수 있는 중대한 전환점이 될 것입니다.",
+      "verificationNote": "X 플랫폼을 통해 공개된 사례로, 공식 보도자료 및 후속 기술 검증이 필요한 상태입니다.",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "X (글로벌 AI)",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5wZC1HS3dMZVg5NGVOTmJnbFhldXpjRjByemU5OUlvVFBFLVhzRGVaLVU4aWowZmxNQU9PcUNpUWE0X2Nlcm1nNk9VOFk4TXdVbFlsSkpJUjZUT3NBTXB1YVV1Zw?oc=5",
+          "authority": "x_social"
+        }
+      ],
+      "publishedAt": "2026-12-20T19:04:00Z",
+      "discoveredAt": "2026-12-20T21:11:17Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "chip-controls-export-passes-senate-us",
+      "tier": "B",
+      "magnitude": 6.8,
+      "category": "industry_policy",
+      "koreanTitle": "미 상원, 대중국 첨단 AI 칩 수출 통제 법안 만장일치 통과",
+      "originalTitle": "US Senate passes new chip export controls",
+      "oneLineImpact": "가장 강력한 AI 칩의 중국·이란 등 적대국 수출 및 장비 판매 전면 차단",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "해당 없음",
+          "detail": "정부 규제 및 정책 법안"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "첨단 칩 추적 강화",
+          "detail": "기업들의 고성능 AI 칩 위치 추적 의무화"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "수출 통제 법제화",
+          "detail": "AI Overwatch Act, 칩 보안법 등 통합 반영"
+        }
+      ],
+      "comparisonContext": "미 상원이 엔비디아 등 첨단 AI 칩의 대중국 밀반출 논란 속에 추가 수출 통제 법안을 만장일치로 통과시켰습니다. 이번 법안은 AI Overwatch Act와 칩 보안법 등의 내용을 포함하여 미국 적대국으로의 최고 성능 AI 칩 유출을 막는 것을 목표로 합니다. 기업들은 고급 칩의 위치를 추적해야 하며, 법안은 하원으로 넘어가 심의될 예정입니다.",
+      "threeLineSummary": [
+        "미 상원, 첨단 AI 칩 수출 통제 법안 만장일치 통과",
+        "중국 및 이란 등 적대국으로의 고성능 칩 및 장비 판매 차단",
+        "기업의 첨단 AI 칩 위치 추적 의무화 및 하원 이송 예정"
+      ],
+      "whyItMatters": "글로벌 AI 반도체 공급망과 개발 기업들의 인프라 수급 전략에 직접적인 타격을 주는 중대한 규제 변화입니다.",
+      "verificationNote": "TechCrunch AI 보도, 공식 의회 통과 절차 진행 중",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-20T21:05:06Z",
+      "discoveredAt": "2026-12-20T21:11:16Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
     {
       "id": "강남구-서울-서프라이즈뉴스-윤리지침-자치구-제정",
       "tier": "B",
@@ -14589,102 +14685,6 @@
       ],
       "publishedAt": "2026-12-18T12:02:33Z",
       "discoveredAt": "2026-12-18T12:48:04Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "433년-기록-기록도-발굴...기존-셰익스피어-소송",
-      "tier": "A",
-      "magnitude": 8.0,
-      "category": "scientific_breakthrough",
-      "koreanTitle": "클로드, 433년 전 셰익스피어 소송 기록 발굴 및 수정",
-      "originalTitle": "클로드, 433년 전 셰익스피어 소송 기록 발굴...기존 역사 기록도 수정",
-      "oneLineImpact": "Claude가 433년 전 셰익스피어 관련 역사적 소송 기록을 새롭게 발굴하여 기존 역사 학계의 기록을 바로잡음",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "Claude 표준 플랜 사용",
-          "detail": "기존 인적 아카이브 조사 비용 대비 시간 및 비용 대폭 절감"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "역사 문서 분석 및 교차 검증",
-          "detail": "인간 연구원이 수십 년간 찾지 못한 사료의 공백을 AI 분석으로 메움"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "역사적 사료 발굴 및 오류 수정",
-          "detail": "단순 텍스트 요약을 넘어 인문학 역사 고증 분야에서 실질적 성과 창출"
-        }
-      ],
-      "comparisonContext": "기존 인문학 연구는 방대한 고문서 아카이브를 수작업으로 뒤져야 했으나, Claude는 대규모 데이터 분석 능력을 통해 숨겨진 433년 전 셰익스피어 소송 기록을 정확히 발굴해 냈습니다. 이는 AI가 단순 자연어 처리를 넘어 역사적 진실 규명과 학술 연구의 실전 파트너로 기능할 수 있음을 보여줍니다.",
-      "threeLineSummary": [
-        "Claude를 활용한 고문서 분석 과정에서 433년 전 셰익스피어 소송 기록 최초 발굴",
-        "기존에 잘못 알려졌거나 누락되었던 역사적 기록을 과학적 교차 검증으로 수정",
-        "인문학 및 역사 고증 분야에서 AI의 실전 활용 가능성을 입증한 대표적 사례"
-      ],
-      "whyItMatters": "역사학 및 인문학 연구에서 AI가 인간 연구자의 한계를 보완하고 새로운 사료를 발굴하는 강력한 도구로 자리잡고 있음을 증명합니다.",
-      "verificationNote": "AI타임스 단독 보도 기반, 향후 학계의 공식 검증 필요",
-      "hasOfficialSource": false,
-      "sources": [
-        {
-          "name": "AI타임스",
-          "url": "https://www.aitimes.com/news/articleView.html?idxno=218593",
-          "authority": "major_tech_press"
-        }
-      ],
-      "publishedAt": "2026-12-18T16:56:50Z",
-      "discoveredAt": "2026-12-18T12:18:31Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "1점-3위로-글로벌-도약...딥시크와-모델-미스트랄",
-      "tier": "B",
-      "magnitude": 7.0,
-      "category": "frontier_model",
-      "koreanTitle": "미스트랄, 오픈 모델 글로벌 3위 도약... 딥시크와 1점 차",
-      "originalTitle": "미스트랄, 오픈 모델 글로벌 3위로 도약...딥시크와 1점 차",
-      "oneLineImpact": "Mistral AI가 글로벌 오픈 모델 순위 3위에 오르며 DeepSeek를 1점 차로 바짝 추격함",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "오픈 웨이트 모델 제공",
-          "detail": "기업 및 개발자들의 자체 구축 비용 절감 지원"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "글로벌 오픈 모델 3위 등극",
-          "detail": "DeepSeek와 평가 점수 단 1점 차이로 경쟁 구도 형성"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "오픈 AI 생태계 주도권 재편",
-          "detail": "유럽 기반 미스트랄의 기술력이 최상위권 반열에 안착"
-        }
-      ],
-      "comparisonContext": "유럽을 대표하는 AI 스타트업 미스트랄이 지속적인 성능 개선을 통해 오픈 모델 진영에서 3위 자리를 꿰찼습니다. 특히 아시아 강자인 DeepSeek와 불과 1점 차이의 접전을 벌이며, 글로벌 오픈소스 AI 생태계의 판도가 미국·중국 양강 구도에서 유럽까지 포함한 삼파전으로 다변화되고 있음을 보여줍니다.",
-      "threeLineSummary": [
-        "미스트랄이 글로벌 오픈 모델 평가에서 3위로 도약하며 최상위권 진입",
-        "선두권인 DeepSeek와의 점수 차이를 단 1점으로 축소하며 치열한 경쟁 예고",
-        "유럽 오픈 AI 생태계의 기술적 저력을 입증한 이벤마크 달성"
-      ],
-      "whyItMatters": "오픈 웨이트 모델을 활용하는 개발자와 기업들에게 선택의 폭이 넓어지고, 상위권 모델 간의 성능 경쟁이 더욱 치열해질 것입니다.",
-      "verificationNote": "AI타임스 보도 기반, 글로벌 벤치마크 점수 변동 반영",
-      "hasOfficialSource": false,
-      "sources": [
-        {
-          "name": "AI타임스",
-          "url": "https://www.aitimes.com/news/articleView.html?idxno=218599",
-          "authority": "major_tech_press"
-        }
-      ],
-      "publishedAt": "2026-12-18T16:47:10Z",
-      "discoveredAt": "2026-12-18T12:18:31Z",
       "isRead": false,
       "isHidden": false,
       "isSimulated": false,
