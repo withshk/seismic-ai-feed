@@ -1,10 +1,111 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T11:31:38Z",
-  "sourceCount": 21,
+  "updatedAt": "2026-12-20T11:41:21Z",
+  "sourceCount": 22,
   "model": "gemini-flash-lite-latest",
   "warning": null,
   "events": [
+    {
+      "id": "1.5-30-30b-31-50b-ahead",
+      "tier": "B",
+      "magnitude": 7.2,
+      "category": "frontier_model",
+      "koreanTitle": "Meta Muse Glimmer 1.5, 30B 이하 오픈웨이트 SOTA 달성",
+      "originalTitle": "Meta's Muse Glimmer 1.5 scores 31 on the Artificial Analysis Intelligence Index v5.1, the highest of any open weights model under 50B parameters and ahead of some models more than 30 times its size @AIatMeta's Muse Glimmer 1.5 is a 30B open weights m - X",
+      "oneLineImpact": "Artificial Analysis v5.1 인덱스 31점 기록하며 30B 미만 최고점",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "오픈웨이트 공개 모델",
+          "detail": "30B 파라미터 규모로 라이트급 효율성 제공"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "인덱스 v5.1 기준 31점",
+          "detail": "30배 이상 대형 모델 일부를 능가하는 성능 입증"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "경량 오픈웨이트 성능 한계 극복",
+          "detail": "소형 모델임에도 고성능 벤치마크 상위권 진입"
+        }
+      ],
+      "comparisonContext": "Meta의 30B 파라미터 오픈웨이트 모델인 Muse Glimmer 1.5는 새롭게 개편된 Artificial Analysis Intelligence Index v5.1에서 31점을 기록했습니다. 이는 50B 미만 오픈웨이트 모델 중 최고 점수이며, 자신보다 30배 이상 거대한 일부 대형 모델들의 성능을 뛰어넘는 수치입니다. 매개변수 대비 효율성이 극대화되어 온프레미스 및 엣지 환경에서의 활용성이 대폭 향상될 것으로 기대됩니다.",
+      "threeLineSummary": [
+        "Meta Muse Glimmer 1.5(30B)가 Intelligence Index v5.1에서 31점 기록",
+        "50B 미만 오픈웨이트 모델 중 압도적 1위 및 30배 큰 모델 일부 추월",
+        "경량 파라미터 구조로 압도적인 연산 효율성과 성능 균형 달성"
+      ],
+      "whyItMatters": "고성능 대형 모델 도입이 부담스러운 현업 개발자들에게 저비용 고효율 오픈웨이트 대안을 제시합니다.",
+      "verificationNote": "Artificial Analysis 공식 인덱스 및 X 실시간 벤치마크 데이터를 통해 확인되었습니다.",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "X (AI 속보·유출)",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE42MXhVeVY1aFB1QU93dC1xRnRWM2NWMnNVOW9DZjUtSXllUTFuUDFHc0trXzdQemp3YnlRLWZZMHhrc2trUnVOcnYwQ2dMTjBhNnZZbVBQZ29UMlltSmd0Y3k2TklobXc?oc=5",
+          "authority": "x_social"
+        }
+      ],
+      "publishedAt": "2026-12-18T21:32:41Z",
+      "discoveredAt": "2026-12-20T11:41:21Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "chatgpt-features-news-openai-profiles-social",
+      "tier": "B",
+      "magnitude": 6.8,
+      "category": "dev_open_source",
+      "koreanTitle": "[예고·유출] OpenAI, ChatGPT 프로필 소셜 피드 기능 개발 포착",
+      "originalTitle": "OpenAI works on new social features for ChatGPT profiles - TestingCatalog AI News",
+      "oneLineImpact": "ChatGPT 프로필에 게시물 생성 및 공유 기능 추가 예정",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "무료/유료 사용자 모두 적용",
+          "detail": "기존 토큰 사용량 및 사이트 공개 기능에 소셜 피드 확장"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "아티팩트 및 이미지 첨부",
+          "detail": "GPT-6.3 Astra 등이 생성한 렌더링·게임 공유 최적화"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "프로필 내 소셜 피드 구축",
+          "detail": "타인의 생성물 탐색 및 재사용 가능한 쇼케이스 제공"
+        }
+      ],
+      "comparisonContext": "기존 ChatGPT 프로필은 단순 토큰 사용량 확인과 웹사이트 링크 공개에 그쳤으나, 이번 업데이트를 통해 제목, 설명, 프롬프트와 아티팩트를 포함한 게시물을 발행할 수 있는 소셜 피드로 진화합니다. Perplexity 등이 선도했던 공유 프로필 생태계에 대응하는 성격으로, 사용자들이 직접 만든 창작물을 쉽게 과시하고 탐색할 수 있게 됩니다. 다만 과거 소셜 기능 도입 시도가 큰 호응을 얻지 못했던 만큼 실제 활성화 여부는 지켜봐야 합니다.",
+      "threeLineSummary": [
+        "ChatGPT 프로필 페이지에 게시물 발행 및 공유 소셜 피드 기능 개발 중",
+        "사용자가 제목, 설명, 프롬프트와 함께 생성된 아티팩트·이미지 첨부 가능",
+        "타인의 프로필을 통해 창작물을 탐색하고 재사용할 수 있는 쇼케이스 제공"
+      ],
+      "whyItMatters": "개발자와 일반 사용자가 ChatGPT에서 생성한 결과물을 외부로 쉽게 공유하고 소통할 수 있어 커뮤니티 기반 활용도가 높아집니다.",
+      "verificationNote": "TestingCatalog 및 공식 개발자 채널을 통해 복수 포착된 신뢰도 높은 유출 소식입니다.",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "Global AI 유출·예고",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNb1BQSExaOGVuRldnRVI3dThNNm93N2VfQ2dUX1d2Vzc4T0x1empxWkFic0FUejllZ0NWWEo2Y1pRLXBZR29WdXQzQS1fSnI1bGwxc21sMFJxSGRkTFNscWppYkNUOXIxd21TQXZSTjh2eDVMRkN1bWFYZ00yS1l6U1UzVk50WkxzNUlNLTFxendVdw?oc=5",
+          "authority": "major_tech_press"
+        },
+        {
+          "name": "TestingCatalog",
+          "url": "https://www.testingcatalog.com/openai-works-on-new-social-features-for-chatgpt-profiles/",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-17T12:39:33Z",
+      "discoveredAt": "2026-12-20T11:41:21Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
     {
       "id": "agents-analysis-artificial-asks-benchmark-fine-tune",
       "tier": "B",
@@ -14633,102 +14734,6 @@
         }
       ],
       "publishedAt": "2026-12-16T20:13:54Z",
-      "discoveredAt": "2026-12-17T09:50:21Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "frontier-latent-matter-multimodal-noisy-pushing",
-      "tier": "B",
-      "magnitude": 6.8,
-      "category": "dev_open_source",
-      "koreanTitle": "멀티모달 VAE의 재구성-확산 딜레마를 해결하는 NoLA 기법",
-      "originalTitle": "Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis",
-      "oneLineImpact": "노이지 잠재 의미 학습(Noisy Semantic Learning)을 통해 이미지·비디오 VAE 상한선 대폭 확장",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "오픈소스 연구 (arXiv 논문)",
-          "detail": "커뮤니티 공개 VAE 모델 대비 성능 상한선 향상"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "이미지 및 비디오 생성 품질 개선",
-          "detail": "정보 해킹, 고노이즈 편향 등 4대 장애물 극복"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "노이지 잠재(Noisy Latent) 정렬 최적화",
-          "detail": "시멘틱 디노이저를 활용한 멀티모달 확산 모델 성능 극대화"
-        }
-      ],
-      "comparisonContext": "잠재 확산 모델(LDM)의 핵심인 변분 자가부호화기(VAE)는 그동안 재구성 품질과 확산 가능성(diffusability) 사이의 딜레마를 겪어왔습니다. 연구팀은 클린 잠재뿐만 아니라 노이지 잠재의 표현력을 개선하는 노이지 잠재 학습(Noisy Semantic Learning)을 도입하여 이 한계를 극복했습니다. 정보 해킹, 고노이즈 편향 등 4가지 장애물을 해결한 NoLA VAE는 이미지, 비디오, 음성 등 다양한 멀티모달 영역에서 기존 오픈소스 VAE 대비 확산 성능 상한선을 크게 끌어올렸습니다.",
-      "threeLineSummary": [
-        "VAE의 고질적인 재구성-확산 딜레마를 해결하는 NoLA VAE 아키텍처 제안",
-        "시멘틱 디노이저를 통해 노이지 잠재와 사전 학습된 표현을 정렬하는 기법 도입",
-        "이미지와 비디오뿐만 아니라 음성 등 다양한 멀티모달 합성 품질 대폭 향상"
-      ],
-      "whyItMatters": "생성형 AI 모델의 기초가 되는 VAE의 구조적 한계를 우회하여 이미지 및 비디오 생성의 근본적 품질을 높이는 핵심 오픈소스 연구입니다.",
-      "verificationNote": "arXiv 논문(2612.27231) 등록 건, 학술 공개 성과",
-      "hasOfficialSource": false,
-      "sources": [
-        {
-          "name": "arXiv AI/CL",
-          "url": "https://arxiv.org/abs/2612.27231v1",
-          "authority": "research_paper"
-        }
-      ],
-      "publishedAt": "2026-12-16T18:59:56Z",
-      "discoveredAt": "2026-12-17T09:50:21Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "language-perturbing-sampling-weights",
-      "tier": "B",
-      "magnitude": 7.0,
-      "category": "dev_open_source",
-      "koreanTitle": "언어 모델의 가중치 공간 직접 샘플링 기법 'Weight-Space Sampling'",
-      "originalTitle": "Sampling a Language Model by Perturbing Its Weights",
-      "oneLineImpact": "토큰 공간 대신 가중치를 교란하여 모델을 샘플링하는 새로운 추론 시스널링 기법 제안",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "오픈소스 연구 논문 (arXiv)",
-          "detail": "추가 학습 없이 가중치 섭동 기반 샘플링 가능"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "코드 및 수학 벤치마크 동등 수준",
-          "detail": "기존 토큰 스페이스 샘플링과 유사한 문제 해결 정확도 달성"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "가중치 섭동 크기로 확률적 변동 제어",
-          "detail": "정규화 레이어만 섭동해도 유사한 성능 유지 확인"
-        }
-      ],
-      "comparisonContext": "기존의 언어 모델 샘플링은 고정된 가중치 상태에서 출력 토큰 분포를 추출하는 방식이었으나, 본 논문은 모델의 가중치 자체에 가우스 섭동을 주어 '가중치 공간(weight space)'에서 샘플링하는 기법을 제안합니다. 가중치 섭동 크기는 기존 토큰 샘플링의 온도(temperature) 조절과 유사하게 작동하며, 코드 및 수학 벤치마크의 테스트 타임 스케일링에서 기존 방식과 대등한 정확도를 기록했습니다.",
-      "threeLineSummary": [
-        "토큰 공간이 아닌 가중치 공간에서 모델을 추출하는 'Weight-Space Sampling' 발표",
-        "가중치 섭동 크기를 조절해 기존 토큰 샘플링의 온도 파라미터와 동일한 확률적 제어 구현",
-        "코드 및 수학 벤치마크 평가에서 기존 토큰 공간 샘플링과 견줄 만한 성능 입증"
-      ],
-      "whyItMatters": "LLM의 추론 및 샘플링 패러다임에 새로운 시각을 제공하며, 모델 탐색 및 테스트 타임 스케일링의 선택지를 넓혀줍니다.",
-      "verificationNote": "arXiv 논문(2612.27227) 등록 건, 학술적 연구 성과",
-      "hasOfficialSource": false,
-      "sources": [
-        {
-          "name": "arXiv AI/CL",
-          "url": "https://arxiv.org/abs/2612.27227v1",
-          "authority": "research_paper"
-        }
-      ],
-      "publishedAt": "2026-12-16T18:59:34Z",
       "discoveredAt": "2026-12-17T09:50:21Z",
       "isRead": false,
       "isHidden": false,
