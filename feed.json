@@ -1,10 +1,154 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T21:21:17Z",
-  "sourceCount": 20,
+  "updatedAt": "2026-12-20T21:31:19Z",
+  "sourceCount": 21,
   "model": "gemini-flash-lite-latest",
   "warning": null,
   "events": [
+    {
+      "id": "4.9-anthropic-due-grok-january-month.",
+      "tier": "B",
+      "magnitude": 6.8,
+      "category": "frontier_model",
+      "koreanTitle": "[예고·유출] 일론 머스크, 차세대 Grok 4.9 한 달 내 출시 예고",
+      "originalTitle": "Musk: “All Signs Suggest” Grok 4.9 “Will Be Strong,” Due in About a Month. Anthropic Should Watch January - TIKR.com",
+      "oneLineImpact": "일론 머스크가 차세대 Grok 4.9 모델이 약 한 달 내 출시될 예정이며 성능이 강력할 것이라고 언급함.",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "미공개",
+          "detail": "기존 xAI 구독 플랜 연동 예상"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "강력한 성능 예고",
+          "detail": "구체적 벤치마크 수치는 미공개 상태"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "Grok 4.9 버전 업그레이드",
+          "detail": "Anthropic 등을 주시하라는 발언 포함"
+        }
+      ],
+      "comparisonContext": "일론 머스크가 X(구 트위터) 생태계를 통해 차세대 Grok 4.9 모델의 출시 임박을 알렸으나, 아직 구체적인 벤치마크 점수나 아키텍처 세부 사항은 공개되지 않았다. 경쟁사인 Anthropic 등을 의식한 발언으로 보이며, 한 달 내 정식 공개 여부가 주목된다.",
+      "threeLineSummary": [
+        "일론 머스크, Grok 4.9 모델이 약 한 달 뒤 출시될 것이라고 언급",
+        "구체적인 가격 및 벤치마크 성능 수치는 아직 공개되지 않음",
+        "Anthropic 등을 견제하며 차세대 모델의 강력한 성능을 예고함"
+      ],
+      "whyItMatters": "xAI의 차세대 플래그십 모델 출시 일정이 가시화됨에 따라 글로벌 프론티어 AI 모델 경쟁이 더욱 치열해질 전망입니다.",
+      "verificationNote": "Global AI Breaking 미공식 소스 기반, 공식 발표 전 유출 및 예고 단계",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "Global AI Breaking",
+          "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNOXZZX3R3T1RtWHhKV2N0YTZ3VzB0djVDc1ZNYS1GSTFRRjZDQndQWTI5NUFiUFlkbU1Bd1g2bjl4RE83ZHB3U1kyUEZuMlZrLVIzLVI2eEFuU1N5Vmx1X3RWOFNpVU5LWmNpRjRmNHQ0a3c1cnhDNDFyUm96T05ydm1HSDdiMm5XR1FYdG5wZFZNSXlBcVFjcUVidmNXRDQ5R00zYWJKWnlweEZkYjdJNWx4V2FEM3FBUndNZG9qd2RiZTlBNlk5U2RMRnc5QjBMY2ZHU1hPa1BBYVB6V21COEdvRl9ta2g1bi1FTjk3blFSWC1uVlF2Tw?oc=5",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-20T21:14:40Z",
+      "discoveredAt": "2026-12-20T21:31:15Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "agent-emergent-intellect-intellect-4-open-source-prime",
+      "tier": "B",
+      "magnitude": 7.0,
+      "category": "dev_open_source",
+      "koreanTitle": "Prime Intellect, 오픈소스 INTELLECT-4 에이전트 모델 공개",
+      "originalTitle": "Prime Intellect Releases Open-Source INTELLECT-4 Agent Model - Emergent",
+      "oneLineImpact": "프라임 인텔렉트가 개방형 생태계를 위한 오픈소스 INTELLECT-4 에이전트 모델을 새롭게 발표함.",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "오픈소스 무료",
+          "detail": "개발자 생태계 활용 가능"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "에이전트 특화 성능",
+          "detail": "기존 오픈소스 에이전트 모델 대비 확장성 개선"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "오픈소스 에이전트 런칭",
+          "detail": "자율 에이전트 워크플로우 지원 강화"
+        }
+      ],
+      "comparisonContext": "Prime Intellect가 공개한 INTELLECT-4는 오픈소스 진영에서 에이전트 성능을 극대화하기 위해 설계된 모델이다. 클로즈드 소스 에이전트에 대응하는 오픈소스 대안으로서 개발자 생태계에서의 활용도가 주목된다.",
+      "threeLineSummary": [
+        "Prime Intellect, 오픈소스 INTELLECT-4 에이전트 모델 전격 공개",
+        "개발자가 자유롭게 활용할 수 있는 오픈소스 생태계 지원",
+        "자율 에이전트 작업 수행 능력 향상에 초점"
+      ],
+      "whyItMatters": "오픈소스 에이전트 모델의 선택지가 넓어지며 개발자들이 자체 인프라에서 고성능 에이전트를 구축하기 용이해졌습니다.",
+      "verificationNote": "Global AI Breaking 출처, 오픈소스 릴리즈 소식 확인됨",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "Global AI Breaking",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5mTU4zWXBRT2pqbWdMMGpkMGFPWm5jY3BaZ0hIekNpVUl5WWljNVJxU05rdk5sNHc1RkRncEZNSUEtaGtmVXREXzVWNkI4SWFYTl9WV2N4dW1WYTBGOFhOaER4Y0lORkwybExSaU53WWFna2lyODJUdW1ST3M0QQ?oc=5",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-20T20:49:17Z",
+      "discoveredAt": "2026-12-20T21:31:15Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "biz-business-chatgpt-dot-openai-prepares",
+      "tier": "B",
+      "magnitude": 6.8,
+      "category": "frontier_model",
+      "koreanTitle": "[예고·유출] OpenAI, ChatGPT 비즈니스 관리용 프라이빗 비서 'Biz' 준비 포착",
+      "originalTitle": "OpenAI prepares Biz, a private business Dot for ChatGPT",
+      "oneLineImpact": "비즈니스 관리자를 위한 전용 프라이빗 비서 'Biz' 도입으로 분석 및 프로필 수정 지원",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "ChatGPT Business 사용자 대상",
+          "detail": "기존 개인 비서 외에 워크스페이스 내 추가 제공"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "비즈니스 분석 및 프로필 수정 초점",
+          "detail": "고객 응대용이 아닌 내부 관리자 지원 전용"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "프라이빗 비즈니스 Dot 인터페이스 추가",
+          "detail": "매출 데이터, 프로필 수정 초안 작성 및 검토 기능"
+        }
+      ],
+      "comparisonContext": "기존 고객 응대용 Business Hub 에이전트와 달리, 내부 관리자가 비즈니스 분석과 프로필 편집을 검토할 수 있도록 돕는 두 번째 개인 비서 'Biz'가 포착되었습니다. 사용자가 직접 변경 사항을 검토하고 제출 여부를 선택할 수 있는 인터페이스를 제공합니다. 초기 설정 시 이번 주 변경 사항 등을 묻는 추천 프롬프트로 시작하며 설정 메뉴나 체크리스트 카드를 통해 접근할 수 있습니다.",
+      "threeLineSummary": [
+        "OpenAI가 ChatGPT Business Hub 내에 비즈니스 관리자 전용 'Biz' 에이전트를 준비 중인 것으로 포착됨.",
+        "매출 데이터, 비즈니스 분석 검토 및 프로필 편집 초안 작성 기능을 제공함.",
+        "사용자가 최종 변경 사항을 직접 검토하고 제출할 수 있는 통제권을 부여함."
+      ],
+      "whyItMatters": "기업 관리자가 AI를 통해 내부 비즈니스 지표를 효율적으로 모니터링하고 프로필 관리를 자동화할 수 있는 실무 도구가 될 것으로 기대됩니다.",
+      "verificationNote": "TestingCatalog를 통해 포착된 미공식 프리뷰 정보로, 향후 공식 출시 시 세부 기능이 변경될 수 있음.",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "TestingCatalog",
+          "url": "https://www.testingcatalog.com/openai-prepares-biz-a-private-business-dot-for-chatgpt/",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-20T21:25:12Z",
+      "discoveredAt": "2026-12-20T21:31:12Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
     {
       "id": "28.3-43-api-claude-cli-code",
       "tier": "B",
@@ -14536,150 +14680,6 @@
       ],
       "publishedAt": "2026-12-18T11:01:06Z",
       "discoveredAt": "2026-12-18T14:48:25Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "3d-bx3d-nes에서-구현하는-엔진-타일로",
-      "tier": "B",
-      "magnitude": 6.8,
-      "category": "dev_open_source",
-      "koreanTitle": "Claude Code·Opus 5.5로 8비트 NES 3D 엔진 'BX3D' 개발",
-      "originalTitle": "BX3D - NES에서 타일로 3D 풍경을 구현하는 엔진",
-      "oneLineImpact": "Claude와 Codex를 활용해 1980년대 NES에서 동작하는 3D 타일 지형 엔진 구현",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "무료 데모 공개 예정",
-          "detail": "개발 완료 후 데모 ROM 및 기술 세부사항 무료 공개"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "32개 시점 3D 렌더링",
-          "detail": "별도 3D 칩 없이 1990년 MMC5 매퍼만으로 실제 NES 구동"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "AI 기반 고전 하드웨어 개발",
-          "detail": "LLM으로 3D 지형의 8x8 픽셀 타일 라이브러리 자동 분할 도구 제작"
-        }
-      ],
-      "comparisonContext": "기존 8비트 고전 게임 개발에서는 3D 공간 구현 시 정교한 하드웨어 최적화와 수작업 픽셀 작업에 막대한 시간이 소요되었으나, 개발자 neo는 Claude Code, Opus 5.5, Codex를 활용해 복잡한 3D 레이 트레이싱 렌더링을 8x8 픽셀 타일 라이브러리로 전환하는 파이프라인을 자동화했습니다. 수퍼 패미컴의 Super FX와 같은 전용 3D 가속 칩 없이 1990년 출시된 Konami MMC5 매퍼만으로 실제 NES 콘솔에서 3D 지형 및 16단계 스프라이트 거리 조절을 구동할 수 있습니다. 다만 정해진 32개 각도로만 카메라 회전이 가능한 고정 시점 방식이라는 한계가 있습니다.",
-      "threeLineSummary": [
-        "Claude Code 및 Opus 5.5, Codex를 활용해 닌텐도 NES용 3D 지형 타일 엔진 'BX3D' 개발",
-        "3D 섬 지형의 32개 시점 타일 라이브러리를 AI로 분할하여 MMC5 매퍼 칩만으로 동적 조립",
-        "별도 3D 그래픽 프로세서 없이 실제 NES 하드웨어 제약 조건에서 캐릭터 3D 위치 및 깊이 표현 구현"
-      ],
-      "whyItMatters": "최신 코딩 AI 에이전트가 단순 고성능 웹·앱 작성을 넘어 8비트 콘솔의 하드웨어 제약 및 레트로 그래픽 알고리즘까지 이해하고 코드를 생성할 수 있음을 입증했습니다. 이는 임베디드 및 초저사양 시스템 개발 분야에서 AI의 실전 활용 가능성을 확장합니다.",
-      "verificationNote": "GeekNews 및 bxfoundry.com 공식 개발 기술 블로그를 통한 직접 교차 검증 완료",
-      "hasOfficialSource": false,
-      "sources": [
-        {
-          "name": "GeekNews",
-          "url": "https://news.hada.io/topic?id=39227&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "authority": "community_spike"
-        }
-      ],
-      "publishedAt": "2026-12-18T13:32:50Z",
-      "discoveredAt": "2026-12-18T14:19:29Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "2027년-2030년-7월로-ai가-ceo는-jp모건",
-      "tier": "B",
-      "magnitude": 6.8,
-      "category": "industry_policy",
-      "koreanTitle": "AI 암호 해독 위협에 금융권 양자내성암호 교체 앞당겨",
-      "originalTitle": "메모리 신규수요 앞당겨지는중 2030년 이후로 미뤄뒀던 금융권의 양자내성암호(PQC) 교체가 2027년 7월로 앞당겨지고 있음 AI가 암호 해독 속도를 끌어올리면서 월가 최대 은행부터 비상등을 켠 것임 로이터 단독 보도에 따르면 제이미 다이먼 JP모건 CEO는 이달 초 - X",
-      "oneLineImpact": "AI의 암호 해독 속도 상승으로 JP모건 등 금융권 PQC 전환 시점이 2027년 7월로 대폭 단축됨.",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "금융권 대규모 보안 인프라 투자",
-          "detail": "기존 예산 대비 조기 집행 불가피"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "암호 해독 속도 대폭 단축",
-          "detail": "기존 RSA/ECC 암호화 체계 위협"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "양자내성암호(PQC) 교체 3년 앞당김",
-          "detail": "2030년 목표에서 2027년 7월로 일정 단축"
-        }
-      ],
-      "comparisonContext": "기존에 2030년 이후로 계획되었던 금융권의 암호 체계 고도화 작업이 AI 기술의 급격한 발전으로 인해 대폭 앞당겨졌다. 로이터 단독 보도에 따르면 제이미 다이먼 JP모건 CEO를 비롯한 월가 주요 은행들이 비상등을 켜고 대응에 나선 상황이다. 이는 AI가 기존 보안 표준을 무력화할 수 있는 실질적인 위협으로 다가왔음을 보여준다.",
-      "threeLineSummary": [
-        "AI의 암호 해독 능력 향상으로 금융권 보안 위기 고조",
-        "JP모건 등 월가 주요 은행, PQC 교체 시점 2027년 7월로 단축",
-        "메모리 및 보안 인프라 신규 수요가 조기 창출되는 계기 마련"
-      ],
-      "whyItMatters": "AI가 사이버 보안 영역에서 미치는 파급력을 보여주는 대표적 사례로, 금융 및 보안 IT 인프라 투자의 시계열이 완전히 바뀌고 있습니다.",
-      "verificationNote": "로이터 단독 보도 기반 X 트렌드 공유 건으로 교차 검증 필요",
-      "hasOfficialSource": false,
-      "sources": [
-        {
-          "name": "X (국내 AI)",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0yem5FT05MUHNkTkFjaEtOQkR2UzhVVDFWNXZmV0VmZnFhR0Y5ME9yVWRSWHIyX2lUZWdsVzZEdE0zdnZMVEhlRDFxbG13RXZfeXZNT1pfSTQyV2k0cXdTZmd0QVM?oc=5",
-          "authority": "x_social"
-        }
-      ],
-      "publishedAt": "2026-12-18T11:59:20Z",
-      "discoveredAt": "2026-12-18T13:48:16Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "business-cost-deepseek-flash-identical-independent",
-      "tier": "B",
-      "magnitude": 7.0,
-      "category": "frontier_model",
-      "koreanTitle": "Mistral 5 Flash, 독립 테스트서 DeepSeek과 1점 차 추격",
-      "originalTitle": "Mistral 5 Flash Trails DeepSeek by One Point in Independent Test at Nearly Identical Cost - International Business Times",
-      "oneLineImpact": "Mistral 5 Flash가 거의 동일한 비용 구조로 DeepSeek을 1점 차이로 바짝 추격함.",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "DeepSeek과 거의 동일한 비용",
-          "detail": "초가성비 라인업에서 가격 경쟁력 유지하며 성능 격차 최소화"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "DeepSeek 대비 1점 차이",
-          "detail": "독립 벤치마크 테스트에서 글로벌 최상위 오픈/경량 모델과 동등 수준 기록"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "오픈 모델 진영의 판도 변화",
-          "detail": "미스트랄이 가성비와 성능 모두에서 톱티어와의 격차를 1점 내로 좁힘"
-        }
-      ],
-      "comparisonContext": "최신 독립 벤치마크 테스트 결과에 따르면, 미스트랄의 Mistral 5 Flash가 DeepSeek을 단 1점 차이로 추격하며 가성비 플래그십 모델 시장의 판도를 흔들고 있습니다. 두 모델 간의 API 및 운영 비용은 거의 동일한 수준을 유지하면서도, 성능 면에서 미스트랄이 선두 그룹과의 격차를 거의 완전히 좁혔음을 보여줍니다. 이는 저비용 고효율 AI 모델 경쟁이 더욱 치열해지고 있음을 시사합니다.",
-      "threeLineSummary": [
-        "Mistral 5 Flash가 독립 벤치마크에서 DeepSeek과 단 1점 차이를 기록함",
-        "두 모델 간 사용 비용은 거의 동일하여 가성비 측면에서 강력한 대안으로 부상",
-        "오픈·경량 프론티어 모델 시장에서 선두 그룹 간 기술 격차가 사실상 소멸함"
-      ],
-      "whyItMatters": "개발자와 기업들이 비용 부담 없이 최고 수준의 성능을 지닌 모델을 선택할 수 있는 폭이 넓어졌으며, 모델 간 가격-성능 파이트가 극에 달했음을 보여줍니다.",
-      "verificationNote": "International Business Times 보도 및 독립 테스트 결과 기반",
-      "hasOfficialSource": false,
-      "sources": [
-        {
-          "name": "Global AI Breaking",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5SWnltd2F1REJXSzk5Y0N4M2Zza1lmNXJhYUdURzFPaUp6MkdpbExNVjhGYnl4V1MzRTQtN1lraDFUM1BEcXlZRWpoQnI4a1hfSkRoTDhmRkhfSWhQOEtWUmVMZ2VZVldp?oc=5",
-          "authority": "major_tech_press"
-        }
-      ],
-      "publishedAt": "2026-12-18T13:16:59Z",
-      "discoveredAt": "2026-12-18T13:48:10Z",
       "isRead": false,
       "isHidden": false,
       "isSimulated": false,
