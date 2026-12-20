@@ -457,8 +457,11 @@ def build_prompt(clusters: list[dict[str, Any]], enriched: dict[str, dict[str, s
 
     existing_note = ""
     if existing_titles:
-        joined = "\n".join(f"- {t}" for t in existing_titles[:12])
-        existing_note = f"\n[이미 타임라인에 등록된 최근 사건 (동일 사건은 중대한 신규 후속 사실이 없으면 중복 생성하지 마세요)]\n{joined}\n"
+        joined = "\n".join(f"- {t}" for t in existing_titles[:25])
+        existing_note = (
+            "\n[이미 타임라인에 등록된 최근 사건 (한국어·영어처럼 언어나 제목 표현만 달라도 같은 사건이면, "
+            f"중대한 신규 후속 사실이 없는 한 DROP하세요)]\n{joined}\n"
+        )
 
     items_blocks = []
     for idx, c in enumerate(clusters):
@@ -493,6 +496,9 @@ def build_prompt(clusters: list[dict[str, Any]], enriched: dict[str, dict[str, s
   2) 성능·벤치마크 (구체적 벤치마크 점수, 속도, 경쟁 모델 대비 개선 폭)
   3) 핵심 기능·체감 변화 및 현실적 제약/한계
 - 원문에 없는 수치는 지어내지 말고, 확인된 구체적 사실만 정리하세요.
+- keyMetrics는 위 3가지 중 **원문에서 확인된 항목만** 넣으세요(0~3개). 정보가 없는 항목은 통째로 빼고,
+  "해당 없음", "미공개", "비공개", "추후 공개 예정", "정보 없음" 같은 빈칸 메우기 값은 절대 쓰지 마세요.
+  셋 다 정보가 없으면 "keyMetrics": [] 로 두세요.
 
 [등급 판정 기준 — S·A는 엄격하게, 일반 주요 소식은 B티어로 통과!]
 - S (진도 8.5~10.0 · 극소수 초대형): 판을 바꾸는 초대형 사건. 차세대 글로벌 플래그십 모델 정식 출시(예: GPT-6.3 Astra), 역사적 과학·수학 난제 해결(예: 33년 난제 '빌의 추측' 증명, 리만 가설), AGI급 돌파구, 전국민/국가급 대형 AI 출시.
@@ -519,7 +525,7 @@ def build_prompt(clusters: list[dict[str, Any]], enriched: dict[str, dict[str, s
   "koreanTitle": "해당 후보의 핵심이 바로 보이는 한국어 제목 (40자 이내)",
   "oneLineImpact": "구체적 비교/수치가 들어간 한 줄 요약 (52자 이내)",
   "keyMetrics": [
-    {{"label": "가격 · 플랜", "value": "핵심 수치/플랜 (22자 이내)", "detail": "이전/경쟁 모델 대비 보충 (42자 이내)"}},
+    {{"label": "가격 · 플랜", "value": "핵심 수치/플랜 (22자 이내)", "detail": "이전/경쟁 모델 대비 보충 (42자 이내, 없으면 null)"}},
     {{"label": "성능 · 벤치마크", "value": "구체적 점수 또는 체감 성능", "detail": "비교 대상 및 개선 포인트"}},
     {{"label": "핵심 변화", "value": "새로 가능해진 기능", "detail": "기존 모델 대비 달라진 점"}}
   ],
@@ -529,6 +535,7 @@ def build_prompt(clusters: list[dict[str, Any]], enriched: dict[str, dict[str, s
   "verificationNote": "출처 신뢰도 및 교차 검증 상태 한 줄",
   "isRumorOrHype": false
 }}
+keyMetrics 예시는 3개 항목을 모두 보여 주지만, 실제로는 원문에서 확인된 항목만 0~3개 넣으세요(없으면 []).
 """
 
 
@@ -634,6 +641,41 @@ def sanitize_event(ev: dict[str, Any]) -> dict[str, Any]:
     return ev
 
 
+# Filler values Gemini used to write when forced to fill every keyMetrics slot (e.g. "비공개 (연구용)").
+# A metric whose value is only one of these carries no information, so it is dropped.
+METRIC_FILLER_VALUES = {
+    "해당없음", "해당사항없음", "미공개", "비공개", "공개되지않음", "공개안됨", "추후공개", "추후공개예정",
+    "공개예정", "정보없음", "관련정보없음", "언급없음", "원문미기재", "미기재", "확인불가", "확인되지않음",
+    "알수없음", "미정", "없음", "na", "n/a", "tbd", "unknown", "none", "-", "—",
+}
+
+
+def _is_filler(text: Any) -> bool:
+    if text is None:
+        return True
+    s = re.sub(r"\([^)]*\)", "", normalize_text(str(text))).lower()  # drop "(연구용)" style asides
+    s = re.sub(r"[\s.·,:/]+", "", s)
+    return not s or s in METRIC_FILLER_VALUES
+
+
+def clean_key_metrics(raw: Any) -> list[dict[str, Any]]:
+    """keyMetrics is optional: keep only metrics with a real value (0~4 items). detail may be null."""
+    out = []
+    for m in (raw if isinstance(raw, list) else [])[:4]:
+        if not isinstance(m, dict):
+            continue
+        label, value = m.get("label"), m.get("value")
+        if not label or _is_filler(value):
+            continue
+        detail = m.get("detail")
+        out.append({
+            "label": str(label),
+            "value": str(value),
+            "detail": None if _is_filler(detail) else str(detail),
+        })
+    return out
+
+
 STRICT_ENTITY_CHECKS = [
     (["helium", "헬륨"], ["helium", "헬륨"]),
     (["silicon", "실리콘"], ["silicon", "실리콘"]),
@@ -723,11 +765,7 @@ def parse_verdicts(raw_text: str, clusters: list[dict[str, Any]], enriched: dict
         elif tier == "B" and mag >= 7.5:
             mag = 7.4
         cat = v.get("category") if v.get("category") in valid_cats else "frontier_model"
-        metrics = [
-            {"label": str(m.get("label", "")), "value": str(m.get("value", "")), "detail": m.get("detail")}
-            for m in (v.get("keyMetrics") or [])[:4]
-            if m.get("label") and m.get("value")
-        ]
+        metrics = clean_key_metrics(v.get("keyMetrics"))
         summary = [str(x) for x in (v.get("threeLineSummary") or [])[:3] if x] or [str(v.get("oneLineImpact", ""))]
         out.append(sanitize_event({
             "id": c["clusterKey"],
@@ -849,6 +887,118 @@ def merge_events(existing: list[dict[str, Any]], incoming: list[dict[str, Any]])
     return merged[:300]
 
 
+def _titles_conflict(a_text: str, b_text: str) -> bool:
+    """Guardrail for Gemini duplicate links: refuse to merge when the two stories name different models/entities."""
+    if _distinct_named_models(a_text, b_text):
+        return True
+    for title_markers, source_markers in STRICT_ENTITY_CHECKS:
+        in_a = any(m in a_text for m in title_markers + source_markers)
+        in_b = any(m in b_text for m in title_markers + source_markers)
+        if in_a != in_b:
+            return True
+    return False
+
+
+def build_dedup_prompt(new_events: list[dict[str, Any]], recent_existing: list[dict[str, Any]]) -> str:
+    ex_lines = [
+        f"[E{i + 1}] {e.get('koreanTitle', '')} | 원문: {str(e.get('originalTitle', ''))[:110]} | {str(e.get('publishedAt', ''))[:10]}"
+        for i, e in enumerate(recent_existing)
+    ]
+    new_lines = [
+        f"[N{i + 1}] {e.get('koreanTitle', '')} | 원문: {str(e.get('originalTitle', ''))[:110]} | {str(e.get('publishedAt', ''))[:10]}\n"
+        f"    요약: {str(e.get('oneLineImpact', ''))[:90]}"
+        for i, e in enumerate(new_events)
+    ]
+    return f"""당신은 AI 뉴스 피드의 중복 판정기입니다.
+새 후보(N)가 기존 타임라인(E) 또는 자기보다 앞 번호의 새 후보(N)와 **같은 사건**인지 판정하세요.
+
+[같은 사건으로 묶는 경우]
+- 같은 발표·출시·논문·사고를 다룬 다른 매체 기사, X 포스트, 번역 기사, 요약/브리핑 글
+- 한국어 제목과 영어 제목처럼 언어·표현만 다르고 내용이 같은 경우
+- 같은 사건에 대한 반응·벤치마크 정리처럼 새 사실이 거의 없는 재보도
+
+[다른 사건으로 두는 경우]
+- 같은 회사라도 다른 모델·제품·발표 (예: Gemini Helium ≠ Gemini Silicon)
+- 유출·예고 단계와 정식 출시처럼 단계가 다른 소식
+- 가격 인하, 대형 사고처럼 중대한 신규 후속 사실
+- 애매하면 다른 사건으로 두세요(null).
+
+[기존 타임라인]
+{chr(10).join(ex_lines) if ex_lines else "(없음)"}
+
+[새 후보]
+{chr(10).join(new_lines)}
+
+[출력 형식]
+반드시 유효한 JSON 배열만 출력하세요(설명·마크다운 금지). 중복인 새 후보만 넣고, 중복이 없으면 [].
+[{{"newId": "N2", "duplicateOf": "E5"}}, {{"newId": "N4", "duplicateOf": "N1"}}]
+"""
+
+
+def link_duplicates_with_gemini(
+    new_events: list[dict[str, Any]], existing_events: list[dict[str, Any]], api_key: str
+) -> int:
+    """Ask Gemini which new events repeat an existing (or earlier new) story, across languages.
+
+    A confirmed duplicate takes over the target's id, so merge_events() folds it into that story
+    (its sources are added) instead of creating a second card. Returns the number of links applied.
+    """
+    if not new_events:
+        return 0
+    cutoff = now_utc() - timedelta(days=7)
+
+    def _recent(e: dict[str, Any]) -> bool:
+        d = parse_iso(e.get("discoveredAt", "")) or parse_iso(e.get("publishedAt", ""))
+        return d is not None and d >= cutoff
+
+    recent_existing = [e for e in existing_events if _recent(e)][:60]
+    prompt = build_dedup_prompt(new_events, recent_existing)
+    try:
+        links = extract_json_array(call_gemini(prompt, api_key))
+    except Exception as exc:
+        print(f"Dedup pass skipped: {exc}", file=sys.stderr)
+        return 0
+
+    def _ref(label: Any, prefix: str, size: int) -> int | None:
+        s = str(label or "").strip().upper()
+        if s.startswith(prefix) and s[1:].isdigit():
+            i = int(s[1:]) - 1
+            if 0 <= i < size:
+                return i
+        return None
+
+    def _text(e: dict[str, Any]) -> str:
+        return normalize_text(f"{e.get('koreanTitle', '')} {e.get('originalTitle', '')}").lower()
+
+    parsed = []
+    for link in links:
+        if isinstance(link, dict):
+            ni = _ref(link.get("newId"), "N", len(new_events))
+            if ni is not None:
+                parsed.append((ni, link))
+    parsed.sort(key=lambda x: x[0])  # resolve N1 before N4 so chains (N4 -> N1 -> E5) land on one story
+
+    applied = 0
+    for ni, link in parsed:
+        target_label = str(link.get("duplicateOf") or "").strip().upper()
+        ei = _ref(target_label, "E", len(recent_existing))
+        nj = _ref(target_label, "N", len(new_events))
+        if ei is not None:
+            target = recent_existing[ei]
+        elif nj is not None and nj < ni:
+            target = new_events[nj]
+        else:
+            continue
+        src = new_events[ni]
+        if _titles_conflict(_text(src), _text(target)):
+            print(f"Dedup link refused (different entities): '{src.get('koreanTitle')}' -> '{target.get('koreanTitle')}'", file=sys.stderr)
+            continue
+        print(f"Dedup: '{src.get('koreanTitle')}' merged into '{target.get('koreanTitle')}'")
+        src["id"] = target["id"]
+        applied += 1
+    return applied
+
+
 def main() -> int:
     api_key = os.environ.get("GEMINI_API_KEY", "").strip()
     if not api_key:
@@ -875,6 +1025,8 @@ def main() -> int:
         return False
 
     cleaned_existing = [e for e in raw_existing if not _is_corrupted_mismatch(e)]
+    for e in cleaned_existing:  # strip legacy filler metrics ("해당 없음" etc.) from older events too
+        e["keyMetrics"] = clean_key_metrics(e.get("keyMetrics"))
     if len(cleaned_existing) < len(raw_existing):
         print(f"Purged {len(raw_existing) - len(cleaned_existing)} mismatched legacy events")
     existing_events = merge_events([], cleaned_existing)
@@ -926,7 +1078,9 @@ def main() -> int:
             for key, ctx in pool.map(enrich_cluster, to_enrich):
                 enriched[key] = ctx
 
-    recent_titles = [e["koreanTitle"] for e in existing_events[:12]]
+    recent_titles = [
+        f"{e.get('koreanTitle', '')} (원문: {str(e.get('originalTitle', ''))[:80]})" for e in existing_events[:25]
+    ]
     new_events: list[dict[str, Any]] = []
     warnings: list[str] = []
 
@@ -959,6 +1113,13 @@ def main() -> int:
                 else:
                     new_events.extend(evs)
                     print(f"{track} batch judged: +{len(evs)} events")
+
+    # 5. Cross-language duplicate check: one extra Gemini call folds repeats (e.g. Korean vs English
+    #    articles about the same launch) into the existing story instead of adding new cards.
+    if new_events:
+        linked = link_duplicates_with_gemini(new_events, existing_events, api_key)
+        if linked:
+            print(f"Dedup pass linked {linked} duplicate event(s)")
 
     final_events = [sanitize_event(e) for e in merge_events(existing_events, new_events)]
 
