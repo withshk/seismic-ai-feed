@@ -1,10 +1,154 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T17:51:18Z",
-  "sourceCount": 21,
+  "updatedAt": "2026-12-20T18:01:30Z",
+  "sourceCount": 20,
   "model": "gemini-flash-lite-latest",
   "warning": null,
   "events": [
+    {
+      "id": "경쟁-네이버까지-뮤즈-불붙었다-에이전트-이어",
+      "tier": "B",
+      "magnitude": 6.8,
+      "category": "industry_policy",
+      "koreanTitle": "네이버, AI 에이전트 시장 참전 공식화",
+      "originalTitle": "피클·뮤즈 이어 네이버까지…AI 에이전트 경쟁 불붙었다 - 핀포인트뉴스",
+      "oneLineImpact": "피클·뮤즈에 이어 네이버까지 AI 에이전트 시장 경쟁에 본격 합류",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "추후 공개 예정",
+          "detail": "국내 사용자 맞춤형 서비스 구조 검토 중"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "자체 모델 기반",
+          "detail": "기존 HyperCLOVA X 고도화 적용 예상"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "에이전트 기능 확장",
+          "detail": "단순 질의응답을 넘어선 자율 수행 기능"
+        }
+      ],
+      "comparisonContext": "기존 국내외 AI 챗봇 대비 네이버의 생태계와 결합한 자율 에이전트 기능이 강화될 것으로 보입니다. 피클, 뮤즈 등 스타트업 및 경쟁 서비스들과의 차별화된 한국어 처리 능력이 관건입니다. 아직 구체적인 API 가격이나 세부 성능 지표는 공개되지 않았습니다.",
+      "threeLineSummary": [
+        "피클과 뮤즈에 이어 네이버도 AI 에이전트 경쟁에 참전함",
+        "국내 맞춤형 에이전트 시장을 두고 플랫폼 간 주도권 다툼 심화",
+        "자체 대형언어모델 기반의 고도화된 기능 탑재 예상"
+      ],
+      "whyItMatters": "국내 포털 및 AI 강자인 네이버가 에이전트 시장에 본격 뛰어들며 국내 실사용자 중심의 AI 활용도가 크게 높아질 것으로 기대됩니다.",
+      "verificationNote": "국내 미디어 보도를 통해 확인된 소식이나 구체적 수치는 미공개 상태임",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "국내 AI 속보",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE44SEt4MFpZdE8yZHVRN3ROa09SdUUwck9oSEVJS3hpRGIycU4wMTBFc1BucHQtZk5BcGlRZG9fQW84NmtqQW5iY01aZ0VjSDd0X3FqczRvV0F2Q2oxZnVnSC16X3dnMlJvVE1oaVRjNzJxZHPSAXdBVV95cUxQQjl4VC1ULWMzNUhZdVJWRjh4d0ZGOW42T0FGclp0R214RUVmMHZNMWc3aGU0Sldxc1BxSWRKSlNlN29SRkpTSU1UM1NNcTl6eXhxdHB3WFhqV3RwalQ5bTZlRmE2US1VWkFyLXZpUFB0Z1J4VDhSOA?oc=5",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-20T15:10:00Z",
+      "discoveredAt": "2026-12-20T18:01:30Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "ces에서-lg이노텍-공개-기술-내민-대거",
+      "tier": "B",
+      "magnitude": 7.0,
+      "category": "hardware_robotics",
+      "koreanTitle": "LG이노텍, CES서 피지컬 AI 및 로봇 혁신 기술 공개",
+      "originalTitle": "피지컬 AI 도전장 내민 LG이노텍… CES에서 로봇 혁신 기술 대거 공개 - 세계일보",
+      "oneLineImpact": "LG이노텍이 피지컬 AI와 로봇 부품 분야의 새로운 혁신 기술을 CES에서 대거 공개",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "B2B 양산 목표",
+          "detail": "글로벌 로봇 제조사 공급 타겟"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "정밀 제어 및 센싱",
+          "detail": "피지컬 AI 구동을 위한 고성능 하드웨어"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "로봇 부품 고도화",
+          "detail": "AI와 물리적 로봇의 실시간 연동 강화"
+        }
+      ],
+      "comparisonContext": "기존 전통적 부품 공급을 넘어 소프트웨어와 결합된 피지컬 AI 구동용 하드웨어 솔루션을 선보였습니다. 로봇의 자율 이동 및 정밀 조작 능력을 대폭 끌어올릴 수 있는 센싱 기술이 핵심입니다. 구체적인 양산 단가나 벤치마크 수치는 향후 CES 현장에서 추가 공개될 예정입니다.",
+      "threeLineSummary": [
+        "LG이노텍이 피지컬 AI 분야 진출을 공식화하고 로봇 기술 공개",
+        "CES를 통해 차세대 로봇용 핵심 부품 및 센싱 솔루션 선보임",
+        "물리적 환경을 인식하고 판단하는 AI 하드웨어 생태계 공략"
+      ],
+      "whyItMatters": "AI가 소프트웨어를 넘어 물리적 로봇과 결합하는 피지컬 AI 트렌드에서 국내 부품 기업의 실질적 역할과 경쟁력을 보여주는 사례입니다.",
+      "verificationNote": "일반 언론 보도를 통해 확인된 CES 출품 예정 및 공개 소식임",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "국내 AI 속보",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9SQzNJdXdESXVyRFdwdGhQZi02NVBVYVlFMzBxeXRkRVhNQzlwTDNpR3h1VVhVZEZRWmhEV0tlVVJGYWpNcnc3QV9FMkpjWEdKc2pYTEhfaFI?oc=5",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-20T14:00:00Z",
+      "discoveredAt": "2026-12-20T18:01:30Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "chalamet-closes-guardrails-plea-snl-timoth",
+      "tier": "B",
+      "magnitude": 6.8,
+      "category": "industry_policy",
+      "koreanTitle": "배우 티모시 샬라메, SNL 방송서 AI 안전 가이드라인 촉구",
+      "originalTitle": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+      "oneLineImpact": "헐리우드 배우 티모시 샬라메가 SNL 방송 말미에 AI 안전 규제 필요성을 공개적으로 언급함",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "해당 없음",
+          "detail": "상업적 제품이나 API 출시 관련 내용이 아님"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "해당 없음",
+          "detail": "기술적 벤치마크 평가 대상이 아님"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "대중 문화계의 AI 경고",
+          "detail": "실리콘밸리 중심의 AI 안전 논의가 대중 문화계로 확산됨"
+        }
+      ],
+      "comparisonContext": "기존의 기술 업계 중심의 AI 규제 논의와 달리, 유명 대중 문화 프로그램인 SNL 생방송 중 비정형 발언으로 AI 안전의 중요성이 대중에게 직접 전달되었다. 앤스로픽 CEO 다리오 아모데이 등에 대한 풍자에 이어 출연 배우가 직접 안전 가이드라인의 필요성을 강조한 상징적 사건이다. 다만 구체적인 기술 스펙이나 성능 변화와는 무관한 문화적 동향이다.",
+      "threeLineSummary": [
+        "배우 티모시 샬라메가 SNL 방송 말미에 AI 안전 가이드라인 마련을 촉구함",
+        "앤스로픽 CEO 등 기술 기업 리더들의 경고 메시지가 대중 문화계로 확산됨",
+        "기술 스펙과 무관한 AI 윤리 및 안전 규제에 대한 사회적 담론을 보여줌"
+      ],
+      "whyItMatters": "AI 안전과 규제 논의가 더 이상 실리콘밸리에 국한되지 않고 대중 문화 전반으로 확산되고 있음을 보여주는 상징적 사례입니다.",
+      "verificationNote": "TechCrunch AI 보도, 공식 발표가 아닌 방송 내 비정형 발언으로 확인됨",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "TechCrunch AI",
+          "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-20T17:26:34Z",
+      "discoveredAt": "2026-12-20T18:01:28Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
     {
       "id": "ai가-가진-것인가가-것인가에-기억용량의-늘릴",
       "tier": "B",
@@ -14551,150 +14695,6 @@
       ],
       "publishedAt": "2026-12-04T18:56:54Z",
       "discoveredAt": "2026-12-18T03:48:07Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "agents-coding-eligible-google-plan-try",
-      "tier": "B",
-      "magnitude": 7.2,
-      "category": "scientific_breakthrough",
-      "koreanTitle": "수학 난제 해결 추적기 'Mathocalypse Tracker' 등장",
-      "originalTitle": "Try your Google AI Ultra plan in eligible coding agents",
-      "oneLineImpact": "현대 수학 상위 100대 난제 중 AI가 해결한 성과를 실시간 집계",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "무료 오픈 플랫폼",
-          "detail": "zbMATH 데이터베이스 기반 실시간 랭킹"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "100대 난제 추적",
-          "detail": "AI 단독 증명 및 Human+AI 협업 구분 기록"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "자동 난제 해결 집계",
-          "detail": "최신 논문 및 Lean 증명 도우미 연동 검증"
-        }
-      ],
-      "comparisonContext": "2026년 초 기준 수학계의 가장 중요한 오픈 문제 100개를 대상으로 AI와 인간이 이뤄낸 증명 성과를 실시간으로 추적하는 Mathocalypse Tracker가 공개됐다. zbMATH 데이터베이스의 논문 인용 및 멘션 빈도를 기반으로 하며, AI 단독 혹은 인간과의 협업으로 해결된 난제들을 정밀 분류한다. 기존 학술 생태계에서 수십 년간 풀리지 않던 문제들에 대한 AI의 기여도를 투명하게 가시화한다.",
-      "threeLineSummary": [
-        "수학 상위 100대 난제의 해결 현황을 실시간으로 추적하는 'Mathocalypse Tracker' 공개",
-        "AI 단독 증명, Human+AI 협업, 순수 인간 증명을 구분하여 투명하게 기록",
-        "zbMATH 데이터베이스의 최근 논문 가중치 반영 랭킹 시스템 적용"
-      ],
-      "whyItMatters": "AI가 단순 텍스트 생성을 넘어 고차원 수학적 난제 해결에 기여하는 속도와 규모를 객관적으로 측정할 수 있는 기준점을 제공한다.",
-      "verificationNote": "Hacker News 개발자 커뮤니티 토론 및 오픈소스 트래커 데이터 기반.",
-      "hasOfficialSource": true,
-      "sources": [
-        {
-          "name": "Google AI",
-          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
-          "authority": "official_lab"
-        }
-      ],
-      "publishedAt": "2026-12-09T22:30:00Z",
-      "discoveredAt": "2026-12-18T03:18:05Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "24-build-gb10-hours-language-lenovo",
-      "tier": "B",
-      "magnitude": 6.8,
-      "category": "industry_policy",
-      "koreanTitle": "AI 기업들의 과도한 인프라 투자와 마케팅 거품 논란",
-      "originalTitle": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
-      "oneLineImpact": "올해 주요 빅테크 capex 725억 달러 전망 속 비즈니스 모델 검증 대두",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "인프라 capex 77% 증가",
-          "detail": "구글·아마존·마이크로소프트·메타 연간 7,250억 달러 투자"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "오픈소스 저가 공세",
-          "detail": "중국계 모델 등의 가격 인하 압박 심화"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "수익성 검증 단계 진입",
-          "detail": "초기 과장 광고에서 실제 비즈니스 해자 입증으로 전환"
-        }
-      ],
-      "comparisonContext": "다보스포럼 등에서 최고경영자들이 언급한 극단적인 AI 발전 속도와 대체 효과에 대해, 실제 비즈니스 모델의 해자와 투자 대비 수익성에 대한 의구심이 제기되고 있다. 올해 빅테크 4사의 설비투자(capex)는 전년 대비 77폭 증가한 7,250억 달러에 이를 것으로 예상되나, 딥시크 등 저가 오픈소스 모델과의 경쟁으로 고객 락인(Lock-in) 효과가 약화되는 추세다.",
-      "threeLineSummary": [
-        "빅테크의 올해 AI 설비투자(capex)가 전년 대비 77% 증가한 7,250억 달러에 달함",
-        "오픈소스의 저가 공세와 낮은 락인 효과로 인해 비즈니스 모델 수익성 우려 제기",
-        "초기 과장된 에이전트 만능론에서 벗어나 현실적 해자와 실행력 검증 요구 증대"
-      ],
-      "whyItMatters": "천문학적인 인프라 비용 투자가 실제 기업 가치와 지속 가능한 비즈니스 모델로 이어질 수 있는지 업계 전반의 자성 섞인 시각을 보여준다.",
-      "verificationNote": "Financial Times 분석 및 Hacker News 전문가 토론 기반 교차 검증.",
-      "hasOfficialSource": true,
-      "sources": [
-        {
-          "name": "Hugging Face",
-          "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
-          "authority": "official_lab"
-        }
-      ],
-      "publishedAt": "2026-12-09T19:14:53Z",
-      "discoveredAt": "2026-12-18T03:18:05Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "alignment-assessments-august-report-risk-updating",
-      "tier": "A",
-      "magnitude": 8.0,
-      "category": "scientific_breakthrough",
-      "koreanTitle": "앤스로픽, 생물학 가설 대거 발견 및 1억 달러 연구 기금 투입",
-      "originalTitle": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
-      "oneLineImpact": "Claude가 발굴한 수백 건의 생물학적 가설 검증을 위해 1억 달러 규모의 연구 기금 조성",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "1억 달러 연구 지원금",
-          "detail": "Claude가 생성한 가설의 실험적 검증을 위해 대규모 자금 투입"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "수백 건의 생물학적 난제 가설 제시",
-          "detail": "DNA 염기서열(AGCT) 및 코돈 규칙의 새로운 예외 가능성 발굴"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "AI 기반 과학적 가설 자동 생성",
-          "detail": "기존 학계가 간과한 생물학적 변칙을 날것의 데이터와 문헌 분석으로 도출"
-        }
-      ],
-      "comparisonContext": "기존의 단순 요약 및 챗봇 기능을 넘어, AI가 방대한 생물학 데이터와 문헌을 분석해 인간 연구자들이 놓쳤던 새로운 과학적 가설을 직접 도출해낸다는 점에서 차별화됩니다. 앤스로픽은 이러한 가설들이 실험을 통해 실제로 입증될 수 있도록 1억 달러의 기금을 조성하여 학계와 협력에 나섰습니다.",
-      "threeLineSummary": [
-        "Anthropic의 AI 모델 Claude가 수백 건에 달하는 새로운 생물학적 가설 및 연구 과제를 도출함",
-        "DNA가 4가지 문자(AGCT)로 구성되고 3글자씩 읽히는 기존 규칙의 예외적 바이러스 가능성 등을 제기",
-        "AI가 발견한 가설들을 실험실에서 직접 검증할 수 있도록 1억 달러 규모의 연구 기금을 투입 발표"
-      ],
-      "whyItMatters": "AI가 단순 보조 도구를 넘어 실질적인 과학적 발견의 주체로 진입하고 있음을 보여주며, 바이오 및 생명공학 연구의 속도를 극적으로 가속화할 전망입니다.",
-      "verificationNote": "Anthropic 공식 발표 및 글로벌 미디어 보도 교차 검증",
-      "hasOfficialSource": true,
-      "sources": [
-        {
-          "name": "Anthropic",
-          "url": "https://www.anthropic.com/news/risk-report-updates",
-          "authority": "official_lab"
-        }
-      ],
-      "publishedAt": "2026-12-10T00:00:00Z",
-      "discoveredAt": "2026-12-18T03:03:58Z",
       "isRead": false,
       "isHidden": false,
       "isSimulated": false,
