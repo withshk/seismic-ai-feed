@@ -1,10 +1,58 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T22:11:15Z",
-  "sourceCount": 21,
+  "updatedAt": "2026-12-20T22:21:19Z",
+  "sourceCount": 20,
   "model": "gemini-flash-lite-latest",
   "warning": null,
   "events": [
+    {
+      "id": "3fs-고성능-분산-시스템-파일",
+      "tier": "B",
+      "magnitude": 7.0,
+      "category": "dev_open_source",
+      "koreanTitle": "DeepSeek, AI 학습·추론용 고성능 분산 파일 시스템 '3FS' 공개",
+      "originalTitle": "3FS: 고성능 분산 파일 시스템",
+      "oneLineImpact": "240개 노드 클러스터에서 읽기 대역폭 4.67 TiB/s 달성",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "오픈소스 무료 공개",
+          "detail": "GitHub을 통해 소스코드 및 관련 유틸리티 무상 제공"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "읽기 4.67 TiB/s, 쓰기 3.23 TiB/s",
+          "detail": "240개 프로덕션 노드 기준 일일 측정 최대 대역폭"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "KVCache 전용 클라이언트 SDK 추가",
+          "detail": "청크 API로 스토리지 직접 접근 및 무상태 메타데이터 구현"
+        }
+      ],
+      "comparisonContext": "기존 분산 파일 시스템과 달리 컴퓨팅과 스토리지를 분리하여 수천 개의 SSD와 RDMA 네트워크 대역폭을 결합했습니다. 학습 샘플에 무작위로 접근할 수 있어 대규모 데이터셋을 미리 읽거나 섞을 필요가 없으며, DRAM 기반 캐싱 대비 훨씬 큰 저장 용량과 비용 효율적인 KVCache 대안을 제공합니다. vnext 브랜치에서는 소거 코딩과 KVCache 전용 클라이언트 SDK가 추가되어 효율성이 더욱 향상되었습니다.",
+      "threeLineSummary": [
+        "DeepSeek이 AI 학습 및 추론을 위한 고성능 분산 파일 시스템 '3FS'를 공개함",
+        "240개 노드 클러스터에서 최대 읽기 4.67 TiB/s, 쓰기 3.23 TiB/s 대역폭 기록",
+        "CRAQ 체인 복제로 강한 일관성을 보장하며 KVCache 전용 클라이언트 SDK 지원"
+      ],
+      "whyItMatters": "대규모 LLM 학습과 추론 과정에서 병목 현상이 발생하기 쉬운 스토리지와 데이터 로딩 문제를 해결하여, 개발자들이 더욱 효율적으로 고성능 AI 인프라를 구축할 수 있게 됩니다.",
+      "verificationNote": "GeekNews 및 GitHub 공식 저장소에 등록된 오픈소스 기술 정보로 교차 검증됨",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "GeekNews",
+          "url": "https://news.hada.io/topic?id=39372&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "authority": "community_spike"
+        }
+      ],
+      "publishedAt": "2026-12-20T20:45:11Z",
+      "discoveredAt": "2026-12-20T22:21:19Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
     {
       "id": "1.-ai에-ceo-ceo의-강화-강화됐다고",
       "tier": "B",
@@ -14631,54 +14679,6 @@
         }
       ],
       "publishedAt": "2026-12-18T14:54:41Z",
-      "discoveredAt": "2026-12-18T15:19:06Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "hn-show-기록한-나빠진-날짜와-빅테크",
-      "tier": "B",
-      "magnitude": 6.8,
-      "category": "industry_policy",
-      "koreanTitle": "'이젠 다 쓰레기다'… 빅테크 서비스 악화 기록 사이트 등장",
-      "originalTitle": "Show HN: 이젠 다 쓰레기다 - 빅테크 서비스가 나빠진 사례를 날짜와 출처와 함께 기록한 사이트",
-      "oneLineImpact": "2005년부터 빅테크 서비스의 유료화·광고·기능 삭제 사례 478건 수집",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "Disney+ 요금 207% 폭등",
-          "detail": "주요 빅테크 서비스들의 지속적인 가격 인상 및 요금제 개편"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "157개 서비스 대상 추적",
-          "detail": "총 2,469건의 근거 자료 기반 엔시티피케이션 현상 분석"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "AI 강제 도입 및 API 폐쇄",
-          "detail": "ChatGPT/Codex 이용 한도 공유, Reddit RSS 종료 등 포함"
-        }
-      ],
-      "comparisonContext": "The Enshittification Index 플랫폼은 빅테크 기업들이 초기 무료 또는 저렴한 서비스를 제공한 뒤 사용자 기반을 확보한 후 가격 인상, 광고 도입, AI 기능 강제 통합, API 폐쇄 등으로 서비스를 악화시키는 현상을 기록하고 있습니다. 최근 ChatGPT와 Codex의 유료 요금제 이용 한도 공유, Gemini의 Pro 모델 요금제 제외, Reddit RSS 피드 종료 등 실질적인 소비자 권익 저하 사례가 집중 조명되었습니다.",
-      "threeLineSummary": [
-        "빅테크 서비스의 품질 저하와 유료화 과정을 추적하는 아카이브 사이트 공개",
-        "ChatGPT 이용 한도 통합, Gemini 요금제 개편 등 최신 악화 사례 포함",
-        "가격 인상, 광고 도입, API 폐쇄 등 세부 유형별 심각도 분류 제공"
-      ],
-      "whyItMatters": "최근 AI 기능의 강제 통합 및 구독 모델 다변화 속에서 소비자들이 겪는 실질적인 효용 감소 트렌드를 객관적으로 보여줍니다.",
-      "verificationNote": "GeekNews 등록 오픈소스 프로젝트 및 헌터 리뷰 기반 검증",
-      "hasOfficialSource": false,
-      "sources": [
-        {
-          "name": "GeekNews",
-          "url": "https://news.hada.io/topic?id=39229&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "authority": "community_spike"
-        }
-      ],
-      "publishedAt": "2026-12-18T14:48:41Z",
       "discoveredAt": "2026-12-18T15:19:06Z",
       "isRead": false,
       "isHidden": false,
