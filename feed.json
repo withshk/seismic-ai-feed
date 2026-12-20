@@ -1,10 +1,106 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T00:18:02Z",
-  "sourceCount": 18,
+  "updatedAt": "2026-12-20T00:48:05Z",
+  "sourceCount": 19,
   "model": "gemini-flash-lite-latest",
   "warning": null,
   "events": [
+    {
+      "id": "2027서-ces-lg이노텍-공개-공략-로봇",
+      "tier": "B",
+      "magnitude": 6.5,
+      "category": "hardware_robotics",
+      "koreanTitle": "LG이노텍, CES 2027서 피지컬 AI 솔루션 전격 공개",
+      "originalTitle": "LG이노텍, CES 2027서 피지컬 AI 솔루션 공개…로봇·자율주행 공략 - 이투데이",
+      "oneLineImpact": "로봇 및 자율주행 시장 조준한 첨단 물리 AI 부품·솔루션 선보여",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "B2B 맞춤형 공급",
+          "detail": "글로벌 로봇 및 완성차 제조사 대상 솔루션 제공"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "초정밀 센싱 및 실시간 처리",
+          "detail": "물리적 환경 인식 정확도 대폭 향상"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "피지컬 AI 하드웨어 생태계 진입",
+          "detail": "로봇과 자율주행차의 인지 능력을 혁신하는 물리 AI 결합"
+        }
+      ],
+      "comparisonContext": "기존의 단순 부품 공급을 넘어, AI 알고리즘과 하드웨어가 결합된 피지컬 AI 솔루션을 CES 2027에서 선보이며 시장 공략을 본격화한다. 로봇과 자율주행 분야에서 실시간으로 물리적 환경을 파악하고 대응하는 능력이 기존 부품 대비 크게 개선되었다. 고도화된 센서 데이터 처리 속도가 핵심 경쟁력이다.",
+      "threeLineSummary": [
+        "LG이노텍이 CES 2027에서 피지컬 AI 솔루션을 공개할 예정이다.",
+        "로봇과 자율주행 시장을 타겟으로 초정밀 센싱 기술을 결합했다.",
+        "하드웨어 중심에서 AI 융합 솔루션 공급업체로 체질 개선을 도모한다."
+      ],
+      "whyItMatters": "로봇 및 자율주행 산업에서 하드웨어와 물리 AI의 결합이 가속화되며, 관련 부품 생태계의 기술 표준에 영향을 미칩니다.",
+      "verificationNote": "국내 산업 전문지를 통해 보도된 공식 행사 출품 계획임.",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "국내 AI 속보",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBfSENGRWs3ak1Ddy13enZZRWRwek96bzhaLVpMM1VOSkN5UUY5UFNGa1E4RDNPNEVIUFRsVnVlbF9QTldyR0ZLTnhFTUtiSktPX205ZQ?oc=5",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-20T00:18:00Z",
+      "discoveredAt": "2026-12-20T00:48:05Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "기차표-네이버-맞대결-비서-빅테크와-시사저널e",
+      "tier": "B",
+      "magnitude": 6.8,
+      "category": "industry_policy",
+      "koreanTitle": "네이버·카카오, AI 비서 기능 강화로 빅테크와 격돌",
+      "originalTitle": "“주말 기차표 예매해줘”···네이버·카카오, 빅테크와 AI 비서 맞대결 - 시사저널e",
+      "oneLineImpact": "주말 기차표 예매 등 실생활 밀착형 에이전트 서비스 본격 경쟁",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "기존 플랫폼 연계 기본 제공",
+          "detail": "별도 추가 비용 없이 기존 앱 내에서 사용 가능"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "한국어 특화 자연어 이해",
+          "detail": "국내 교통 및 예약 시스템 연동 최적화"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "생활 편의 기능 자동화",
+          "detail": "단순 질의응답을 넘어 실제 예약 및 예매 처리로 진화"
+        }
+      ],
+      "comparisonContext": "글로벌 빅테크의 범용 AI 비서와 달리, 네이버와 카카오는 국내 사용자에 최적화된 철도 예매 및 생활 서비스 연동을 강점으로 내세우고 있다. 기존 앱 생태계와 긴밀히 결합되어 있어 별도의 복잡한 설정 없이 실생활 작업을 수행할 수 있다. 다만, 복잡한 다단계 예약 프로세스에서의 예외 처리 능력은 지속적인 고도화가 필요하다.",
+      "threeLineSummary": [
+        "네이버와 카카오가 일상 밀착형 AI 비서 기능 강화에 나섰다.",
+        "주말 기차표 예매 등 복잡한 생활 서비스를 대화형으로 처리할 수 있다.",
+        "글로벌 빅테크 AI 비서에 맞서 국내 인프라 연동성을 무기로 경쟁한다."
+      ],
+      "whyItMatters": "국내 사용자들은 글로벌 AI 대비 한국어 환경과 국내 서비스 연동이 뛰어난 실생활 밀착형 에이전트를 편리하게 활용할 수 있게 됩니다.",
+      "verificationNote": "국내 미디어 복수 보도를 통해 확인된 정식 서비스 동향임.",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "국내 AI 속보",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9IR2h2X3pUM2l6aW9ZZzJleFIwa0Q4T1NsWEtMcWROMVJLTlA0WWFFNnp0TkFUc1lxWjhvcjR4SmxHSUlnS2ZacktmSW1sNGZMVHNtUF9xbVdscVJsQ1dXN1N5NVJGMFV4cFpnRnJWX0RoQdIBdkFVX3lxTE1hTU9sc3lCWEhZX09rMThHclJLSTc4anhSVHN3QjRvcXNWMDRfdE5tMDVFc1JabDRNUjJOTE1MNWJPSkdiTXp1RWd3dDFJNDJYYmJxOXJZOU1kVTZSMF9fN2FwNm9fTTh4dmV5S25ZS2JicUxrb1E?oc=5",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-20T00:00:00Z",
+      "discoveredAt": "2026-12-20T00:48:05Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
     {
       "id": "claude를-때다-떠날-이제",
       "tier": "A",
@@ -193,6 +289,11 @@
           "name": "X (글로벌 AI)",
           "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9qT1hFQUlpTy1xSnBxSUo2ajhpZ2lycVFsVGVmZDJNc29pUTl1YWlJWUtvMXp6ZEdidjNyMURHdWNkaUlZQlUzRzJiUGdsTkhsT2xyX05sSFVLT1dPZ2E0ZnJ3UndLd2c?oc=5",
           "authority": "x_social"
+        },
+        {
+          "name": "Hacker News (급상승)",
+          "url": "https://www.reuters.com/business/world-at-work/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-2026-12-19/",
+          "authority": "community_spike"
         }
       ],
       "publishedAt": "2026-12-18T21:32:16Z",
@@ -3910,7 +4011,7 @@
     {
       "id": "32-495-amd-deepseek-flash-max",
       "tier": "A",
-      "magnitude": 8.1,
+      "magnitude": 8.2,
       "category": "frontier_model",
       "koreanTitle": "구글, 제미나이 4 헬륨(xHigh) 출시로 에이전트 인덱스 1284점 달성",
       "originalTitle": "AMD Ryzen AI Max+ PRO 495 runs DeepSeek V4.1 Flash at 32 tok/s - AI Weekly",
@@ -3940,7 +4041,7 @@
       ],
       "whyItMatters": "AI 에이전트 구축 비용을 낮추면서도 속도와 성능을 동시에 끌어올려, 실무 에이전트 상용화 속도가 한층 빨라질 것입니다.",
       "verificationNote": "글로벌 AI 브레이킹 및 X 공식 채널 교차 확인 완료",
-      "hasOfficialSource": false,
+      "hasOfficialSource": true,
       "sources": [
         {
           "name": "Global AI Breaking",
@@ -3951,6 +4052,11 @@
           "name": "X (글로벌 AI)",
           "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9VODZJYU9NMmgxS3BLb0xFWUNzUmZOeEEzeE4wQjVFYmx3elV2N2xXOU43cENDbEI4ZlBIYmloVkhRMEJHSk5OQ2pIdGt2ZllsOVRsZTZDR3NTUlZ1MVE?oc=5",
           "authority": "x_social"
+        },
+        {
+          "name": "Google DeepMind",
+          "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+          "authority": "official_lab"
         }
       ],
       "publishedAt": "2026-12-19T20:00:26Z",
@@ -14584,102 +14690,6 @@
       ],
       "publishedAt": "2026-12-16T23:04:27Z",
       "discoveredAt": "2026-12-16T23:47:55Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "accurate-audio-real-world-robust-transcription",
-      "tier": "A",
-      "magnitude": 8.2,
-      "category": "frontier_model",
-      "koreanTitle": "구글, 사이버 보안 특화 AI 모델 '제미나이 티타늄' 전격 공개",
-      "originalTitle": "Accurate, robust transcription for real-world audio",
-      "oneLineImpact": "WebExploitBench 등 핵심 보안 벤치마크에서 GPT Astra와 Claude Fable을 제치고 SOTA 달성",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "파트너 및 Fairwind Beacon 등급 제한 공개",
-          "detail": "신뢰할 수 있는 소수의 보안 연구 그룹 대상 제한적 출시"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "WebExploitBench, SRE Bench 등 우위",
-          "detail": "OpenAI GPT Astra 및 Anthropic Claude Fable 능가"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "7대 보안 워크플로우 전용 설계",
-          "detail": "취약점 발견, 익스플로잇, 침투 테스트, 버그 패치 등 전담 수행"
-        }
-      ],
-      "comparisonContext": "구글은 최근 선보인 범용 모델 '제미나이 4 Carbon'의 보안 역량을 대폭 확장하여, 사이버 보안 작업만을 전담하는 프론티어 모델 '제미나이 티타늄'을 출시했습니다. 취약점 발견, 악성코드 리버스 엔지니어링, AI 레드 테이밍 등 7가지 핵심 보안 영역에 최적화되어 있습니다. 특히 5개 보안 연구 그룹이 48시간 만에 인터넷 전반의 크리티컬 시스템에서 100개 이상의 제로데이 취약점을 찾아내는 성능을 입증했습니다.",
-      "threeLineSummary": [
-        "구글, 최초의 전용 사이버 보안 프론티어 모델 '제미나이 티타늄' 제한 공개",
-        "파트너 연구 그룹들이 48시간 만에 크리티컬 시스템 제로데이 취약점 100여 개 발굴",
-        "WebExploitBench 등 보안 전문 벤치마크에서 OpenAI GPT Astra 및 Claude Fable 압도"
-      ],
-      "whyItMatters": "자동화된 사이버 공격이 고도화되는 상황에서 방어 측도 AI 에이전트를 통해 선제적으로 제로데이 취약점을 차단할 수 있는 새로운 실전 도구가 확보되었습니다.",
-      "verificationNote": "TechCrunch 및 Global AI Breaking 복수 소스 공식 보도 (Official=false, UniqueSources=2)",
-      "hasOfficialSource": true,
-      "sources": [
-        {
-          "name": "Google DeepMind",
-          "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
-          "authority": "official_lab"
-        }
-      ],
-      "publishedAt": "2026-12-10T17:06:40Z",
-      "discoveredAt": "2026-12-16T23:47:53Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "공개-권리장전-모델-심사-요구-이데일리",
-      "tier": "B",
-      "magnitude": 6.8,
-      "category": "industry_policy",
-      "koreanTitle": "차기 美 하원의장, ‘AI 권리장전’ 및 출시 전 심사 요구",
-      "originalTitle": "차기 美 하원의장, ‘AI 권리장전’ 공개…모델 출시 전 심사 요구 - 이데일리",
-      "oneLineImpact": "미국 차기 하원의장이 AI 모델 공식 출시 전 사전 심사를 의무화하는 ‘AI 권리장전’ 공개",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "해당 없음 (정책 규제)",
-          "detail": "기업들의 AI 모델 출시 프로세스에 직접적 영향"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "규제 및 안전성 검증 절차",
-          "detail": "공개 전 위험성 사전 평가 시스템 도입 추진"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "AI 모델 출시 전 정부/기관 심사 의무화",
-          "detail": "기존의 자율 규제 기조에서 강력한 사전 통제 체제로 전환"
-        }
-      ],
-      "comparisonContext": "기존 글로벌 AI 업계는 별도의 사전 검열이나 강제 심사 없이 신모델을 자유롭게 출시해 왔으나, 차기 美 하원의장이 제시한 ‘AI 권리장전’은 출시 전 철저한 안전성 심사를 요구합니다. 이는 급격하게 발전하는 프론티어 모델의 사회적 리스크를 미연에 방지하기 위한 조치로, 향후 오픈AI, 구글 등 빅테크 기업들의 제품 출시 일정에 중대한 변수로 작용할 전망입니다.",
-      "threeLineSummary": [
-        "미국 차기 하원의장이 AI 모델 출시 전 사전 심사를 요구하는 ‘AI 권리장전’ 공개",
-        "기존의 자율 규제 방식을 탈피해 안전성 검증을 의무화하려는 강력한 정책적 시도",
-        "글로벌 AI 개발 속도 및 빅테크 기업들의 신제품 출시 전략에 실질적 제동 가능성"
-      ],
-      "whyItMatters": "미국 정치권의 AI 규제 기조가 강화되면서 향후 전 세계 AI 개발 및 출시 생태계 전반에 큰 파장을 미칠 중요한 정책 동향입니다.",
-      "verificationNote": "이데일리 국내 외신 보도 기반 확인",
-      "hasOfficialSource": false,
-      "sources": [
-        {
-          "name": "국내 AI 속보",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPTFlaSHgxT2RvdE8yOUQtbGw4VEhwRV9UbDNWNlRwQVBhM1BmVk4wMGc2RFl5RnZ1RXB0LUxaUU11d2wyNWJGQ1ZnYWYzd2RvcjAxengyWFNpdGhvNWR5bXpvMVdSNVd2bFIyOHNMelpETndKMy1xcHdXSDlubWxOTQ?oc=5",
-          "authority": "major_tech_press"
-        }
-      ],
-      "publishedAt": "2026-12-16T23:13:34Z",
-      "discoveredAt": "2026-12-16T23:18:30Z",
       "isRead": false,
       "isHidden": false,
       "isSimulated": false,
