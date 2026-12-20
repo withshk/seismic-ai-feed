@@ -1,10 +1,154 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T19:21:16Z",
-  "sourceCount": 20,
+  "updatedAt": "2026-12-20T19:31:28Z",
+  "sourceCount": 19,
   "model": "gemini-flash-lite-latest",
   "warning": null,
   "events": [
+    {
+      "id": "5달러짜리-dect-esp-dect-esp32-s3로-hn-show",
+      "tier": "B",
+      "magnitude": 7.0,
+      "category": "dev_open_source",
+      "koreanTitle": "5달러 ESP32-S3로 구현한 소프트웨어 DECT 기지국",
+      "originalTitle": "Show HN: ESP-DECT, 별도 DECT 칩 없이 5달러짜리 ESP32-S3로 구현한 DECT 기지국",
+      "oneLineImpact": "5달러짜리 칩과 Claude Code를 활용해 별도 DECT 칩 없이 무선전화 통신 구현",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "하드웨어 비용 약 5달러",
+          "detail": "별도 DECT 하드웨어 칩 없이 ESP32-S3 활용"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "G.726 32kbit/s 음성 통화",
+          "detail": "장애물 환경에 따라 통신 거리 5~10m 확인"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "SDR 기반 무선전화 기지국 구현",
+          "detail": "Claude Code와 OpenAI Codex로 코드 작성 및 하드웨어 테스트"
+        }
+      ],
+      "comparisonContext": "기존에는 전용 DECT 무선 칩이 필수적이었으나, 본 프로젝트는 소프트웨어 정의 무선(SDR) 방식을 통해 5달러짜리 범용 ESP32-S3 마이크로컨트롤러만으로 DECT 기지국 기능을 구현했습니다. 개발 과정에서 사람이 직접 지시하고 Claude Code와 OpenAI Codex가 코드를 작성하여 실물 하드웨어에서 검증을 마쳤습니다. 다만 단말기 1대만 지원하며 규제 인증을 받지 않은 실험용 장비라는 한계가 있습니다.",
+      "threeLineSummary": [
+        "5달러짜리 ESP32-S3 칩을 소프트웨어 정의 무선(SDR)으로 구동해 DECT 기지국 구축",
+        "Claude Code와 OpenAI Codex가 코드를 작성하고 Gigaset A415 단말기로 양방향 통화 확인",
+        "G.726 32kbit/s 음성 통화와 발신 번호 표시를 지원하나 규제 및 단일 기기 제한 존재"
+      ],
+      "whyItMatters": "AI 코딩 도구를 활용해 저렴한 범용 하드웨어만으로 복잡한 무선 통신 프로토콜을 구현할 수 있음을 보여주는 실전 개발 사례입니다.",
+      "verificationNote": "GeekNews 및 GitHub 오픈소스 프로젝트 기반 교차 검증 완료",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "GeekNews",
+          "url": "https://news.hada.io/topic?id=39366&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "authority": "community_spike"
+        }
+      ],
+      "publishedAt": "2026-12-20T19:06:11Z",
+      "discoveredAt": "2026-12-20T19:31:28Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "40c3-일정표-행사",
+      "tier": "B",
+      "magnitude": 6.5,
+      "category": "industry_policy",
+      "koreanTitle": "제40회 Chaos Communication Congress(40C3) 일정 공개",
+      "originalTitle": "40C3 행사 일정표",
+      "oneLineImpact": "12월 27일부터 나흘간 5개 발표장에서 보안·해킹·AI 주제 등 204개 프로그램 진행",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "행사 정보 공개",
+          "detail": "공식 일정표 및 프로그램 안내"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "총 204개 프로그램 구성",
+          "detail": "1일 차 60개, 2일 차 64개, 3일 차 61개, 4일 차 19개"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "AI 보안 및 오픈 칩 세션 집중",
+          "detail": "LLM 활용 보안, AI 에이전트 보안 및 하드웨어 해킹 다룸"
+        }
+      ],
+      "comparisonContext": "세계적인 해킹 및 보안 컨퍼런스인 40C3가 2026년 12월 27일부터 나흘간 개최되며, AI 에이전트 보안과 LLM 기반 Firefox 보안 개선 등 최신 AI 보안 이슈를 심도 있게 다룹니다. Signal과 WhatsApp 보안, AMD Zen 5 마이크로코드 분석 등 하드웨어 및 소프트웨어 전반의 핵심 취약점 세션이 포함되어 있습니다.",
+      "threeLineSummary": [
+        "2026년 12월 27일부터 30일까지 나흘간 40C3 해킹 컨퍼런스 개최",
+        "LLM을 활용한 Firefox 보안 및 AI 에이전트 보안 세션 집중 조명",
+        "신호 보안, 모바일 Linux, 오픈 칩 제조 등 총 204개 프로그램 진행"
+      ],
+      "whyItMatters": "보안 연구자들과 개발자들이 최신 AI 모델의 보안 취약점과 에이전트 시스템의 리스크를 검토하는 연말 핵심 기술 행사입니다.",
+      "verificationNote": "공식 행사 일정표(fahrplan.events.ccc.de) 기반 검증 완료",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "GeekNews",
+          "url": "https://news.hada.io/topic?id=39365&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "authority": "community_spike"
+        }
+      ],
+      "publishedAt": "2026-12-20T19:03:12Z",
+      "discoveredAt": "2026-12-20T19:31:28Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "200만명-국민-머니투데이-손안의-접속-하루평균",
+      "tier": "B",
+      "magnitude": 6.5,
+      "category": "industry_policy",
+      "koreanTitle": "국내 주요 AI 서비스 하루 평균 접속자 200만 명 기록",
+      "originalTitle": "국민 손안의 AI, 하루평균 200만명 접속 - 머니투데이",
+      "oneLineImpact": "국민 손안의 AI 서비스에 하루평균 200만 명이 접속하며 실사용 지표 상승",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "무료/유료 혼합 제공",
+          "detail": "일반 대중 접근성 강화 플랜 유지"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "일일 접속자 200만 명",
+          "detail": "국내 사용자 기반 트래픽 집중 현상"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "일상적 AI 활용 대중화",
+          "detail": "모바일 및 웹 기반 플랫폼 이용률 증가"
+        }
+      ],
+      "comparisonContext": "단순 서비스 호기심을 넘어 일상 생활 속에서 국내 AI 서비스의 접점이 넓어지고 있음을 보여줍니다. 해외 빅테크 중심의 사용 패턴에서 벗어나 국내 플랫폼의 트래픽 점유율이 안정화되는 추세입니다. 다만 구체적인 모델별 성능 비교 수치는 제공되지 않았습니다.",
+      "threeLineSummary": [
+        "국내 AI 서비스 하루평균 접속자 200만 명 돌파",
+        "대중적 이용자 기반의 지속적인 트래픽 유입 확인",
+        "모바일 중심의 실생활 AI 침투 가속화"
+      ],
+      "whyItMatters": "국내 사용자들의 AI 서비스 실사용 빈도와 대중화 수준을 가늠할 수 있는 지표입니다.",
+      "verificationNote": "머니투데이 보도 기반, 공식 수치 상세 검증 필요",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "국내 AI 속보",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB0QXFtS1RHTUZqUno2eUVhTGRiRVhVOGo4Z0twa3ctT0sxVVhTaEx6QUNrNE5Ec0dYTmFjcEdRV1F2LVloYm9wb05QQnZ4UnV1YU1wMWN5SFZTYkpUelI0eEE3UG9VbFnSAWxBVV95cUxQdjBqQ2dQUW8wQVRCUVFNZmVYR3g0RndiWURwdEY4ZTdjS01jSzM2X0xjVjN3Nms5YzhlWms0UG1Ockw1eUFWX3FBRktLdU1nR095VmJpVERDRWlTOUptaEhFMVpuZ3VuSEd1dzk?oc=5",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-20T19:00:00Z",
+      "discoveredAt": "2026-12-20T19:31:26Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
     {
       "id": "broader-business-company-customers.-delayed-device",
       "tier": "B",
@@ -14541,150 +14685,6 @@
       ],
       "publishedAt": "2026-12-18T14:55:41Z",
       "discoveredAt": "2026-12-18T06:48:08Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "맞선다-방패-상시-예방-전환-정부",
-      "tier": "B",
-      "magnitude": 6.5,
-      "category": "industry_policy",
-      "koreanTitle": "정부, AI 해킹 방어용 'AI 방패' 상시 예방 체계 구축",
-      "originalTitle": "정부, AI 해킹에 'AI 방패'로 맞선다…'상시 예방' 체계로 전환",
-      "oneLineImpact": "지능화되는 AI 해킹 위협에 대응해 'AI 방패' 기반 상시 예방 체계로 전환",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "국가 예산 투입 보안 체계",
-          "detail": "공공 및 핵심 인프라 무상 적용 검토"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "실시간 위협 탐지 및 대응",
-          "detail": "기존 수동 보안 관제 대비 대응 속도 극대화"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "상시 자동 예방 체계 도입",
-          "detail": "사후 대응에서 AI 기반 사전 예측·차단으로 전환"
-        }
-      ],
-      "comparisonContext": "기존의 사후 대응형 보안 방식에서 벗어나, 인공지능 취약점을 AI로 방어하는 'AI 방패' 개념의 상시 예방 체계가 도입된다. 고도화되는 AI 대상 사이버 위협에 선제적으로 대응하기 위한 국가 차원의 인프라 방어망 구축 조치다.",
-      "threeLineSummary": [
-        "정부, AI 대상 해킹 위협에 맞설 'AI 방패' 상시 예방 체계 가동",
-        "수동적 사후 대응에서 AI 기반 실시간 예측 및 자동 방어로 전환",
-        "국가 핵심 인프라 및 공공 부문 보안 안정성 제고 기대"
-      ],
-      "whyItMatters": "급증하는 AI 보안 위협 속에서 공공 및 산업 전반의 AI 인프라를 보호하는 필수적인 국가적 방어 기준이 마련된다.",
-      "verificationNote": "AI타임스 보도 기반, 정부 보안 정책 방향성 확인",
-      "hasOfficialSource": false,
-      "sources": [
-        {
-          "name": "AI타임스",
-          "url": "https://www.aitimes.com/news/articleView.html?idxno=218601",
-          "authority": "major_tech_press"
-        }
-      ],
-      "publishedAt": "2026-12-18T14:49:35Z",
-      "discoveredAt": "2026-12-18T06:48:08Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "5년-개편-구독료도-국가데이터처-만에-반영",
-      "tier": "B",
-      "magnitude": 6.2,
-      "category": "industry_policy",
-      "koreanTitle": "국가데이터처, AI 구독료 소비자물가지수 반영",
-      "originalTitle": "AI 구독료도 '소비자물가지수'에 반영…국가데이터처, 5년 만에 개편",
-      "oneLineImpact": "AI 구독료를 소비자물가지수에 5년 만에 전격 반영… 체감 물가 현실화",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "주요 AI 서비스 구독료 포함",
-          "detail": "ChatGPT, Claude 등 유료 플랜 반영"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "물가 지수 산정 방식 개편",
-          "detail": "디지털 서비스 소비 가중치 상향 조정"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "AI 서비스 필수 소비재 인정",
-          "detail": "일상화된 AI 구독 비용이 공식 물가 통계에 편입"
-        }
-      ],
-      "comparisonContext": "국가데이터처가 5년 만에 소비자물가지수(CPI) 개편을 단행하며, 생성형 AI 서비스 구독료를 공식 물가 지표에 포함하기로 했다. 이는 AI 서비스가 소수의 전유물이 아닌 대다수 국민의 필수 지출 항목으로 자리 잡았음을 보여주는 지표다.",
-      "threeLineSummary": [
-        "국가데이터처, 5년 만의 소비자물가지수 개편에 AI 구독료 반영",
-        "ChatGPT 및 클로드 등 유료 AI 서비스 비용이 공식 물가에 산정",
-        "디지털 전환에 따라 AI가 필수 소비재 경제 지표로 공식 편입"
-      ],
-      "whyItMatters": "일반 가구의 월 고정 지출에서 AI 구독료가 차지하는 비중이 커짐에 따라, 정부 경제 통계에도 구조적 변화가 반영되었다.",
-      "verificationNote": "AI타임스 보도 기반, 국가데이터처 통계 개편안 확인",
-      "hasOfficialSource": false,
-      "sources": [
-        {
-          "name": "AI타임스",
-          "url": "https://www.aitimes.com/news/articleView.html?idxno=218612",
-          "authority": "major_tech_press"
-        }
-      ],
-      "publishedAt": "2026-12-18T14:47:30Z",
-      "discoveredAt": "2026-12-18T06:48:08Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "ai-generated-anthropic-biologists-hundreds-hypotheses-invited",
-      "tier": "A",
-      "magnitude": 8.2,
-      "category": "scientific_breakthrough",
-      "koreanTitle": "클로드, 생물학자들과 손잡고 AI 생성 바이러스 가설 수백 건 실험 검증",
-      "originalTitle": "Anthropic invited biologists to test hundreds of AI-generated hypotheses - qz.com",
-      "oneLineImpact": "DNA 염기서열 파격 가설 제시, 기존 4글자·3글자 규칙 예외 가능성 대두",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "연구 협력 플랜",
-          "detail": "전문 생물학자 대상 제한적 오픈"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "수백 건 가설 도출",
-          "detail": "기존 생물학 교리 뒤엎는 신규 패턴 탐지"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "DNA 암호 체계 확장",
-          "detail": "4글자(AGCT) 및 3글자 읽기 규칙의 예외 바이러스 탐색"
-        }
-      ],
-      "comparisonContext": "Anthropic이 생물학자들을 초청해 Claude가 AI로 생성한 수백 건의 생물학적 가설을 실험 검증하고 있습니다. 특히 기존 DNA 규칙(4글자 AGCT, 3글자씩 읽기)을 깨고 4, 8, 16글자 단위로 읽히는 신종 바이러스 코드 가설을 제시해 과학계의 주목을 받고 있습니다.",
-      "threeLineSummary": [
-        "Anthropic, 생물학자와 협력해 Claude가 도출한 수백 건의 가설 검증",
-        "기존 DNA 규칙(AGCT 및 3글자 체계)을 벗어난 신종 바이러스 암호 탐지",
-        "실험적 입증 단계이나 생물학 연구의 패러다임을 바꿀 잠재력 보유"
-      ],
-      "whyItMatters": "AI가 단순 문헌 요약을 넘어 인간이 발견하지 못한 기초 과학의 예외 규칙과 생물학적 난제를 직접 가설로 제안하고 검증 단계에 진입했음을 보여줍니다.",
-      "verificationNote": "Quartz 보도 및 공식 X 채널 교차 확인",
-      "hasOfficialSource": false,
-      "sources": [
-        {
-          "name": "Global AI Breaking",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPRHVvY0RjWWsyZnhHeVBWaERMTEo2RTI4MG5xNzVQaEpxUVFaeTg4R0tTcnpBY1g2SGFWVVFSa2NXSFZjRHdhX2VKTWpFZXd3bzRabFVjWXZhVEoxOGJOckxVQTlVbHFjNUxfWXdseVFuTVlXcmhKNjVJOThsdnloRXhKRm01dGhGbGlZWVpucjJMV2JBeTQtSFdMa3VIZGEyemFpVnYybkxIWHNWNmVkdk5lVThVNTdPSjQ0Mmt6WnRnY2lueHlid3l4Zm5NcGNZVHc?oc=5",
-          "authority": "major_tech_press"
-        }
-      ],
-      "publishedAt": "2026-12-18T06:08:29Z",
-      "discoveredAt": "2026-12-18T06:18:06Z",
       "isRead": false,
       "isHidden": false,
       "isSimulated": false,
