@@ -1,10 +1,58 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T12:11:28Z",
-  "sourceCount": 22,
+  "updatedAt": "2026-12-20T12:21:18Z",
+  "sourceCount": 19,
   "model": "gemini-flash-lite-latest",
   "warning": null,
   "events": [
+    {
+      "id": "acts-base-both-code.-data-deepseek",
+      "tier": "B",
+      "magnitude": 7.0,
+      "category": "dev_open_source",
+      "koreanTitle": "프라임 인텔렉트, 네이티브 재귀 모델 INTELLECT-4 오픈라우터 출시",
+      "originalTitle": "Prime Intellect’s INTELLECT-4 is live on OpenRouter! Post trained from DeepSeek V4 Flash Base as a native recursive language model that acts by writing python code. Use it now on OpenRouter with both a paid ZDR option and a free option with data retaine - X",
+      "oneLineImpact": "DeepSeek V4 Flash 기반으로 파이썬 코드를 작성해 작동하는 재귀 언어모델 공개",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "유료 ZDR 및 무료 옵션 제공",
+          "detail": "무료 옵션의 경우 데이터가 보유(retain)되는 조건으로 제공됨"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "파이썬 코드 작성 기반 재귀 처리",
+          "detail": "DeepSeek V4 Flash Base 모델을 포스트 트레이닝하여 구현"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "네이티브 재귀 언어모델 구현 방식 도입",
+          "detail": "직접 파이썬 코드를 작성해가며 문제를 해결하는 독특한 에이전트 구조"
+        }
+      ],
+      "comparisonContext": "DeepSeek V4 Flash Base를 기반으로 사후 학습(Post Training)을 거쳐 파이썬 코드를 작성하는 방식으로 동작하는 네이티브 재귀 언어모델이다. 오픈라우터를 통해 즉시 이용 가능하며, 유료 ZDR 옵션과 데이터 보유 조건의 무료 옵션을 선택할 수 있다. 기존의 단순 프롬프트 응답 모델과 달리 코드 작성 루프를 도는 차별화된 아키텍처를 보여준다.",
+      "threeLineSummary": [
+        "DeepSeek V4 Flash Base 기반의 네이티브 재귀 언어모델 INTELLECT-4 공개",
+        "파이썬 코드를 직접 작성하는 방식으로 동작하며 오픈라우터에서 서비스 개시",
+        "유료 ZDR 옵션과 데이터가 보유되는 무료 옵션 중 선택하여 사용 가능"
+      ],
+      "whyItMatters": "개발자가 코드를 직접 작성하며 스스로 문제를 해결하는 재귀적 아키텍처 모델을 오픈라우터에서 바로 테스트해볼 수 있습니다.",
+      "verificationNote": "X 공식 채널 포착, 단일 소스이나 플랫폼 라이브 확인",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "X (AI 속보·유출)",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5jUThuSkUyZUVVNGZ5cGdXSk9LQ2RvUl9xQ0lzUjlSd2Via2pic0xwR2l0dzUxQVdCZmc4OGZNMXIxOEtvTE1FMEhxdXg1OXhiMUZEanZzS2xwY3R5anlydA?oc=5",
+          "authority": "x_social"
+        }
+      ],
+      "publishedAt": "2026-12-19T04:40:17Z",
+      "discoveredAt": "2026-12-20T12:21:15Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
     {
       "id": "across-analysis-artificial-automationbench-aa-average-frontierphysics",
       "tier": "B",
@@ -14692,59 +14740,6 @@
       ],
       "publishedAt": "2026-12-17T00:00:00Z",
       "discoveredAt": "2026-12-17T18:18:04Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "claude-conjectures",
-      "tier": "S",
-      "magnitude": 9.2,
-      "category": "scientific_breakthrough",
-      "koreanTitle": "앤트로픽, 클로드와 생물학 난제 1만 건 발굴 및 1억 불 지원",
-      "originalTitle": "Introducing Claude Conjectures",
-      "oneLineImpact": "클로드가 공개 유전체 데이터를 분석해 분자생물학 후보 발견 수만 건 도출 및 1억 달러 연구 기금 조성",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "최대 1억 달러 연구 보조금",
-          "detail": "과학자들이 발견을 검증할 수 있도록 대규모 자금 지원 제공"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "수만 건의 후보 발견",
-          "detail": "분자생물학 팀과 클로드 에이전트가 협력하여 공개 유전체 데이터를 분석"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "오픈 카탈로그 공개 및 연구 지원",
-          "detail": "인간 뇌 유전자, 새로운 RNA 스플라이싱 등 검증 가능한 가설 목록 제공"
-        }
-      ],
-      "comparisonContext": "기존의 단순 가설 생성을 넘어, 클로드 에이전트들이 공공 과학 데이터를 직접 대규모로 스캔하여 강력한 증거를 갖춘 수백 개의 구체적 생물학적 가설(Claude Conjectures)을 도출했다는 점에서 차별화됩니다. 8개 염기 유전 코드, 뇌 활성 미발견 유전자 등 실험적 검증만 남은 고품질 연구 대상을 제공합니다. 앤트로픽은 단순 모델 제공자를 넘어 바이오 과학 연구의 핵심 파트너로 진화하고 있습니다.",
-      "threeLineSummary": [
-        "앤트로픽이 클로드와 함께 수만 건의 분자생물학 후보 발견을 도출하고 오픈 카탈로그로 공개함",
-        "8개 염기 유전 코드, 신규 뇌 활성 유전자 등 생물학 패러다임을 바꿀 가설 수백 개 수록",
-        "과학자들이 이를 직접 검증하고 연구할 수 있도록 최대 1억 달러 규모의 그랜트 프로그램을 시작함"
-      ],
-      "whyItMatters": "AI가 단순한 텍스트 생성을 넘어 실제 생명과학 분야의 근본적인 미스터리와 새로운 발견을 가속화하는 실질적인 도구로 자리 잡았음을 보여줍니다.",
-      "verificationNote": "Anthropic 공식 발표 및 글로벌 AI 브레이킹 채널 교차 확인 완료 (Official: True)",
-      "hasOfficialSource": true,
-      "sources": [
-        {
-          "name": "Anthropic",
-          "url": "https://www.anthropic.com/conjectures",
-          "authority": "official_lab"
-        },
-        {
-          "name": "Global AI Breaking",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBDQUtFWjJRTmh1ZGNLdDNvRVN3Rnc5dHhsTENUZUV4dFBOYWJkbTlTbGZmdVo1RWxfT3RqbnhMR0d1ZEd0LXIzYXdRcEdJQQ?oc=5",
-          "authority": "major_tech_press"
-        }
-      ],
-      "publishedAt": "2026-12-17T00:00:00Z",
-      "discoveredAt": "2026-12-17T17:48:05Z",
       "isRead": false,
       "isHidden": false,
       "isSimulated": false,
