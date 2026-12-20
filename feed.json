@@ -1,10 +1,106 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T17:01:28Z",
-  "sourceCount": 18,
+  "updatedAt": "2026-12-20T17:11:15Z",
+  "sourceCount": 22,
   "model": "gemini-flash-lite-latest",
   "warning": null,
   "events": [
+    {
+      "id": "2026-breakthrough-engineering-impact-interesting-math",
+      "tier": "A",
+      "magnitude": 8.2,
+      "category": "scientific_breakthrough",
+      "koreanTitle": "과학 학술지 Science, 수학 난제 해결한 AI를 올해의 혁신으로 선정",
+      "originalTitle": "Science names AI’s impact on math its 2026 Breakthrough of the Year - Interesting Engineering",
+      "oneLineImpact": "AI의 수학적 난제 해결 기여도가 2026년 과학계 최고 혁신 성과로 공식 등극함.",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "공식 선정 및 학술 발표",
+          "detail": "학술적 권위의 Science 지를 통한 공식 발표"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "수학 분야 난제 해결 기여",
+          "detail": "기존 AI의 한계를 넘어선 고차원 추론 및 증명 능력 입증"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "AI의 순수 과학 연구 가속화",
+          "detail": "단순 텍스트 생성을 넘어 수학적 정형화 및 가설 검증 영역으로 확장"
+        }
+      ],
+      "comparisonContext": "기존 언어 모델들이 단순 패턴 매칭과 코딩 보조에 머물렀던 것과 달리, 이번 선정은 AI가 수학적 난제 해결 과정에서 핵심적인 실마리와 증명을 도출해 내는 실질적 도구로 자리 잡았음을 보여준다. 과학 저널 Science가 이를 2026년 최고의 혁신으로 꼽으면서 AI 연구의 패러다임이 전산 과학 및 순수 수학으로 본격 이동하고 있음을 증명했다.",
+      "threeLineSummary": [
+        "유력 과학 저널 Science, AI의 수학 분야 영향력을 2026년 올해의 혁신으로 선정",
+        "복잡한 수학적 난제 해결 및 증명 과정에서 AI의 실질적 기여도 공식 인정",
+        "단순 언어 처리를 넘어 순수 과학 연구의 핵심 도구로 AI 역할 확장"
+      ],
+      "whyItMatters": "AI가 인간 연구자의 전유물이던 고차원 수학 영역에서 정량적 성과를 증명함으로써 향후 과학 기술 전반의 연구 속도를 극적으로 끌어올릴 전망입니다.",
+      "verificationNote": "Global AI Breaking 단독 소스이나 Science 지 공식 발표에 기반한 신뢰도 높은 내용",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "Global AI Breaking",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNHh3dC1jb1RMdkdVSU5kbVhXWVFtaXdhSXVCVWlXMVNHMk9ZaWRzdDlqTjBOWXM1dTZxRmM1YWk0MWs1QzR5TzJCeUdNS3R2a0pKWTItcTlsb0dhWnh1THhYdG1YQVpReXN4V2FmRDdwTk5PNjlmMGFfdjRRaHc1c19IWDNZcUYxb2ZxQmN2MFdfT2h1cTBnQ0lSZkVpSW50MGpR?oc=5",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-20T16:26:00Z",
+      "discoveredAt": "2026-12-20T17:11:13Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "accurate-audio-real-world-robust-transcription",
+      "tier": "B",
+      "magnitude": 6.8,
+      "category": "frontier_model",
+      "koreanTitle": "구글, 고정밀 음성 인식 모델 'Gemini Transcribe 1' 공개",
+      "originalTitle": "Accurate, robust transcription for real-world audio",
+      "oneLineImpact": "실환경 오디오에서 정확도와 강건성을 대폭 끌어올린 차세대 음성-텍스트 변환 AI",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "공식 출시 및 제공 방식 추후 공개",
+          "detail": "기존 음성 인식 API 대비 고도화된 아키텍처 적용 예상"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "실환경 오디오 고정밀 변환",
+          "detail": "노이즈 및 복잡한 환경에서의 인식률 대폭 개선"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "음성-텍스트 변환(STT) 품질 향상",
+          "detail": "Gemini 생태계와 연동되는 오디오 처리 능력 강화"
+        }
+      ],
+      "comparisonContext": "Google DeepMind가 공개한 'Gemini Transcribe 1'은 기존 음성-텍스트 변환(STT) 모델에 비해 실제 환경의 소음과 복잡한 오디오 조건에서 훨씬 더 정확하고 강건한 텍스트 변환 성능을 제공한다. 상세한 벤치마크 수치와 API 가격 정책은 정식 출시 단계에서 공개될 것으로 보인다.",
+      "threeLineSummary": [
+        "실환경 오디오 처리에 특화된 'Gemini Transcribe 1' 음성 인식 모델 공개",
+        "복잡한 배경 소음 속에서도 높은 정확도의 텍스트 변환 성능 제공",
+        "Google DeepMind 생태계의 오디오 AI 역량을 한 단계 끌어올릴 핵심 모델"
+      ],
+      "whyItMatters": "음성 인식 및 전사 작업의 정확도가 핵심인 개발자와 기업 환경에서 실질적인 번역 및 자막 생성 품질을 크게 높여줄 수 있습니다.",
+      "verificationNote": "Google DeepMind 공식 블로그 포착, 신뢰도 높음",
+      "hasOfficialSource": true,
+      "sources": [
+        {
+          "name": "Google DeepMind",
+          "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+          "authority": "official_lab"
+        }
+      ],
+      "publishedAt": "2026-12-10T17:06:40Z",
+      "discoveredAt": "2026-12-20T17:11:13Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
     {
       "id": "accelerating-defect-adaptive-edge-reanchoring-video-world",
       "tier": "A",
@@ -14599,102 +14695,6 @@
       ],
       "publishedAt": "2026-12-18T02:33:19Z",
       "discoveredAt": "2026-12-18T02:48:15Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "1월-it조선-공개-기업-내년-오픈엔",
-      "tier": "B",
-      "magnitude": 6.9,
-      "category": "industry_policy",
-      "koreanTitle": "오픈엔, 기업 AI 통합관제 플랫폼 내년 1월 출시",
-      "originalTitle": "오픈엔, 기업 AI 통합관제 플랫폼 내년 1월 공개 - IT조선",
-      "oneLineImpact": "다양한 기업용 AI 모델과 인프라를 한 곳에서 모니터링 및 제어",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "기업용 통합 B2B 구독",
-          "detail": "개별 관리 대비 운영 비용 절감"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "멀티 모델 통합 관제",
-          "detail": "실시간 에러 탐지 및 리소스 최적화"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "AI 파편화 문제 해결",
-          "detail": "여러 AI 시스템을 단일 대시보드로 통합 관리"
-        }
-      ],
-      "comparisonContext": "기업들이 여러 외부 LLM과 자체 인프라를 혼용하면서 발생하는 관리 사각지대를 해소하기 위한 플랫폼이다. 개별 시스템을 따로 모니터링해야 했던 기존 방식과 달리, 통합 관제를 통해 장애 대응 속도를 높이고 비용 효율을 극대화한다.",
-      "threeLineSummary": [
-        "오픈엔이 멀티 AI 모델을 통합 관리하는 관제 플랫폼 내년 1월 론칭",
-        "기업 내 도입된 다양한 AI 서비스의 성능과 비용을 단일 대시보드서 제어",
-        "복잡해지는 엔터프라이즈 AI 인프라 운영의 효율성 대폭 개선"
-      ],
-      "whyItMatters": "생성형 AI 도입 이후 기업들이 겪고 있는 운영 관리(Ops)의 복잡성과 비용 문제를 직접 해결하는 실용적 B2B 솔루션.",
-      "verificationNote": "IT조선 보도를 통해 확인된 출시 계획 공표 건",
-      "hasOfficialSource": false,
-      "sources": [
-        {
-          "name": "국내 AI 속보",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1RdE9qTlZZQUs5TXNoN1QzQUpRVlFhNVE1aHhfWC1jeC1GS3V5T2dVUnlJM193a0ZMekhPcEdNRkVJWDBka012aDFmQU8zdjZwNkttOXZMM3AzTmQ1eV9PMGNsaEpILV9DMW02TW9SaTbSAXRBVV95cUxQSnlydUlObkhLYUxvSFBCdUhzZndlMDRzeVFSaks3dVFKdFFFc3BybFotYWE3N3lqUGM2SzBDTWRZY0JlZm1TSkRzT0FFWEpGUGlkVnBLSFFvZzk3UEhkdVRfMUExTmhYSU5ESG5NRXN6b3hWWg?oc=5",
-          "authority": "major_tech_press"
-        }
-      ],
-      "publishedAt": "2026-12-18T02:22:18Z",
-      "discoveredAt": "2026-12-18T02:48:15Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "ai는-ant-anthropic의-claude-claude가-conjectures",
-      "tier": "A",
-      "magnitude": 7.8,
-      "category": "frontier_model",
-      "koreanTitle": "Anthropic, 바이오 연구 가속화하는 'Claude Conjectures' 공개",
-      "originalTitle": "$ANT AI는 이제 생물학의 ‘질문’까지 만들기 시작했다 부제: Claude Conjectures, AI 바이오의 병목은 아이디어에서 실험으로 이동한다 나는 이번 Anthropic의 발표를 단순히 “Claude가 생물학 아이디어 수백 건을 만들었다”는 뉴스로 보고 싶지 않다. 지금까지 AI는 연 - X",
-      "oneLineImpact": "Claude가 생물학 연구 가설 수백 건을 스스로 생성하며 바이오 병목을 아이디어 단계로 이동시킴",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "Claude 생태계 연동",
-          "detail": "기존 Claude 구독 플랜 내에서 활용 가능한 바이오 특화 연구 지원 기능"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "수백 건의 생물학 가설 생성",
-          "detail": "인간 연구자의 초기 브레인스토밍 단계를 보조하는 고도화된 추론 성능 입증"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "실험 전 '질문 생성' 자동화",
-          "detail": "단순 문헌 분석을 넘어 생물학 분야의 새로운 연구 질문과 가설까지 도출"
-        }
-      ],
-      "comparisonContext": "기존 AI 모델들이 이미 존재하는 논문을 요약하거나 분석하는 데 그쳤던 것과 달리, Claude Conjectures는 생물학 분야에서 인간 연구자가 실험할 가설 자체를 직접 수백 건씩 만들어내는 차별점을 지닙니다. 바이오 연구의 병목현상을 '실험 수행'뿐만 아니라 '창의적 아이디어 도출' 영역까지 확장하여 해결하려는 시도입니다. 다만 실제 실험실에서의 유효성은 별도의 검증이 필요합니다.",
-      "threeLineSummary": [
-        "Anthropic이 생물학 연구 가설을 대량 생성하는 'Claude Conjectures' 발표",
-        "AI가 단순 요약을 넘어 바이오 연구의 '질문'과 아이디어를 직접 만드는 단계로 진화",
-        "실험 중심이었던 바이오 AI의 병목 현상을 아이디어 도출 영역으로 확장"
-      ],
-      "whyItMatters": "바이오 및 제약 분야 연구원들이 AI를 단순 검색 도구가 아닌 창의적 가설 생성 파트너로 활용할 수 있는 실질적인 전환점이 됩니다.",
-      "verificationNote": "X 플랫폼을 통해 공개된 Anthropic의 최신 바이오 연구 기능 발표 기반",
-      "hasOfficialSource": false,
-      "sources": [
-        {
-          "name": "X (국내 AI)",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5BdVRtSTN6dHJ6SUVGS1RhVnA3a3JlekphbkRVNmNPYW5jSG5VMmpSUnhlOWoza0R6bUJsdEtqTUhiMW9WVk9VaFpmZm0tcVZKODhMU3FMM294SE5yU1dKLVRpaWMzN1k?oc=5",
-          "authority": "x_social"
-        }
-      ],
-      "publishedAt": "2026-12-18T01:20:00Z",
-      "discoveredAt": "2026-12-18T02:18:09Z",
       "isRead": false,
       "isHidden": false,
       "isSimulated": false,
