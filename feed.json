@@ -1,10 +1,202 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T12:51:19Z",
-  "sourceCount": 22,
+  "updatedAt": "2026-12-20T13:01:48Z",
+  "sourceCount": 15,
   "model": "gemini-flash-lite-latest",
   "warning": null,
   "events": [
+    {
+      "id": "anthropic-block-traffic-websites",
+      "tier": "B",
+      "magnitude": 6.5,
+      "category": "industry_policy",
+      "koreanTitle": "[도구] 웹사이트에서 앤스로픽(Claude) 크롤러 트래픽을 차단하는 오픈소스 설정 가이드",
+      "originalTitle": "Block Anthropic traffic from your websites",
+      "oneLineImpact": "nftables와 Cloudflare를 활용해 앤스로픽의 공식 크롤러 및 소스 네트워크 트래픽을 손쉽게 차단하는 방법이 공개되었습니다.",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "오픈소스 무료",
+          "detail": "nftables 및 Cloudflare 커스텀 룰 활용"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "실시간 IP/ASN 기반 차단",
+          "detail": "등록된 앤스로픽 소스 네트워크 일괄 필터링"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "AI 크롤러 선택적 거부",
+          "detail": "웹사이트 운영자가 AI 학습용 데이터 수집을 직접 통제"
+        }
+      ],
+      "comparisonContext": "일부 웹사이트 운영자들 사이에서 AI 기업들의 무단 데이터 수집을 막기 위한 방안으로 앤스로픽 공식 ASN 및 크롤러 주소를 차단하는 nftables 설정 파일과 Cloudflare WAF 커스텀 룰 적용법이 공유되었다. 로봇스틱스를 존중하는 Claude의 특성과는 별개로, 콘텐츠 소유자의 주권 강화를 위한 실용적 도구다.",
+      "threeLineSummary": [
+        "nftables와 Cloudflare WAF를 활용해 앤스로픽의 공식 크롤러 및 서비스 주소를 일괄 차단하는 가이드 등장",
+        "등록된 ASN과 IP 리스트를 기반으로 웹사이트 호스트 인입 트래픽을 정밀하게 필터링",
+        "콘텐츠 소유자들이 AI 학습용 데이터 수집을 자발적으로 통제할 수 있는 오픈소스 대안 제시"
+      ],
+      "whyItMatters": "웹 퍼블리셔와 개발자들이 AI 모델의 무분별한 크롤링에 대응하여 실질적인 네트워크 레벨의 방어 수단을 구축할 수 있게 됩니다.",
+      "verificationNote": "Hacker News 급상승 토론 및 저자 공개 소스 기반",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "Hacker News (급상승)",
+          "url": "https://github.com/LEXUGE/robotic",
+          "authority": "community_spike"
+        }
+      ],
+      "publishedAt": "2026-12-20T12:37:23Z",
+      "discoveredAt": "2026-12-20T13:01:48Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "another-claims-mathematics-millennium-openai-prestigious",
+      "tier": "A",
+      "magnitude": 8.2,
+      "category": "scientific_breakthrough",
+      "koreanTitle": "OpenAI, 60년 난제 '버치 및 스위너톤다이어 추측' 해결 주장",
+      "originalTitle": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+      "oneLineImpact": "OpenAI가 수학의 7대 난제 중 하나인 버치 및 스위너톤다이어 추측을 해결했다고 발표했습니다.",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "미공개 (내부 모델 활용)",
+          "detail": "연구 목적으로 내부 계산 모델 사용"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "900페이지 분량의 증명서",
+          "detail": "Lean 프로그래밍 언어로 작성된 기계 검증 가능 증명"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "60년 미해결 난제 접근",
+          "detail": "타원곡선 방정식 관련 수학적 난제 해결 시도"
+        }
+      ],
+      "comparisonContext": "최근 앤스로픽의 리만 가설 해결 주장에 이어, OpenAI가 수학의 또 다른 난제인 '버치 및 스위너톤다이어 추측'을 900페이지 분량의 논문과 Lean 언어 증명 코드로 공개했다. 다만 아직 독립적인 학계의 공식 검증은 거치지 않은 상태로, AI가 수학 연구의 지형을 근본적으로 바꾸고 있음을 보여준다.",
+      "threeLineSummary": [
+        "OpenAI, 60년간 미해결 상태였던 수학 7대 난제 중 하나인 버치 및 스위너톤다이어 추측 해결 주장",
+        "900페이지 규모의 방대한 연구 매뉴얼과 Lean 프로그래밍 언어로 작성된 연산 증명 코드 포함",
+        "앤스로픽의 리만 가설 주장 이후 몇 주 만에 제기된 성과이나, 독립적인 학계의 검증은 아직 필요"
+      ],
+      "whyItMatters": "AI가 단순한 텍스트 생성을 넘어 수학계의 수십 년 된 난제들을 연달두고 정밀 해결해 나아가며, 과학적 발견의 주체로서 자리 잡고 있음을 증명합니다.",
+      "verificationNote": "The Verge AI 단독 보도 및 OpenAI 연구원의 X 포착, 독립적 학계 검증 대기 중",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-20T11:59:15Z",
+      "discoveredAt": "2026-12-20T13:01:48Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "4.1.2-augmenting-frontier-granite-switch",
+      "tier": "B",
+      "magnitude": 6.8,
+      "category": "dev_open_source",
+      "koreanTitle": "IBM, 33B 규모의 오픈소스 텍스트 생성 모델 'Granite Switch 4.1.2' 공개",
+      "originalTitle": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+      "oneLineImpact": "IBM이 프론티어 모델 성능을 보완하는 33B 파라미터의 오픈소스 텍스트 생성 모델을 허깅페이스에 업데이트했습니다.",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "오픈소스 무료 제공",
+          "detail": "허깅페이스를 통한 다운로드 및 활용 가능"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "33B 파라미터 규모",
+          "detail": "텍스트 생성 및 프론티어 모델 보완 특화"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "Granite Switch 아키텍처",
+          "detail": "대형 프론티어 모델의 성능 확장 및 연동 지원"
+        }
+      ],
+      "comparisonContext": "IBM은 기존 Granite 시리즈를 확장하여 33B 파라미터 크기의 Granite Switch 4.1.2를 허깅페이스에 등록했다. 대형 프론티어 모델들과 연동하여 특정 작업의 효율과 정확도를 높이도록 설계된 오픈소스 모델이다.",
+      "threeLineSummary": [
+        "IBM, 33B 파라미터 규모의 'granite-switch-4.1-30b' 오픈소스 텍스트 생성 모델 공개",
+        "허깅페이스를 통해 개발자들이 자유롭게 다운로드하고 프론티어 모델 보완용으로 활용 가능",
+        "기존 모델 대비 아키텍처 개선을 통해 다양한 텍스트 생성 작업에서의 유연성 확보"
+      ],
+      "whyItMatters": "오픈소스 생태계에서 대형 프론티어 모델의 능력을 보완하거나 커스텀할 수 있는 새로운 중형급 선택지가 추가되었습니다.",
+      "verificationNote": "Hugging Face 공식 업데이트 확인 (Official: True)",
+      "hasOfficialSource": true,
+      "sources": [
+        {
+          "name": "Hugging Face",
+          "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+          "authority": "official_lab"
+        }
+      ],
+      "publishedAt": "2026-12-17T17:52:43Z",
+      "discoveredAt": "2026-12-20T13:01:48Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "course-gta-make-vi",
+      "tier": "B",
+      "magnitude": 6.8,
+      "category": "industry_policy",
+      "koreanTitle": "AI가 GTA 6를 만들 수 없는 이유: 인간 창의성의 한계",
+      "originalTitle": "Of course AI can’t make GTA VI",
+      "oneLineImpact": "에픽게임즈 COO의 AI 게임 제작 가능성 발언에 대한 업계 비판 제기",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "해당 없음",
+          "detail": "상업적 제품이나 가격 플랜 변화 없음"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "역대 최대 규모 게임 출시",
+          "detail": "GTA VI 미국 출시 기준 사상 최대 기록 달성"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "AI 게임 개발 한계 논란",
+          "detail": "세밀한 인간의 창의성과 디테일 대체 불가 강조"
+        }
+      ],
+      "comparisonContext": "에픽게임즈 COO 다니엘 보겔은 현재의 AI 발전 속도라면 GTA 수준의 복잡한 게임 시스템과 월드 스케일도 AI로 구현 가능할 것이라 주장했습니다. 그러나 더버지 등 미디어는 GTA VI가 보여준 세심한 인간 디자이너의 의도와 예술적 성취는 단순 AI 생성 기술로 대체할 수 없다고 반박하고 있습니다. 인공지능이 게임 콘텐츠 생성 속도를 높일 수는 있으나, 깊이 있는 예술적 울림을 주기는 여전히 한계가 지적됩니다.",
+      "threeLineSummary": [
+        "에픽게임즈 COO, AI가 향후 GTA 같은 대형 게임의 기계적 요소를 쉽게 구현할 것이라 주장",
+        "더버지 등 평론가들은 게임의 성공이 인간의 정교한 장인정신과 창의성에 기반한다고 반박",
+        "AI 에이전트와 생성 기술이 발전하더라도 예술적 서사와 디테일 대체에는 회의적 시각 존재"
+      ],
+      "whyItMatters": "AI가 게임 개발 생태계와 창작 영역에 미치는 영향에 대한 실질적인 한계와 철학적 논쟁을 보여주는 대표적 사례입니다.",
+      "verificationNote": "The Verge AI 단독 기고 칼럼 기반 (Official: False, UniqueSources: 1)",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-19T00:45:16Z",
+      "discoveredAt": "2026-12-20T13:01:46Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
     {
       "id": "30-50-720p-analysis-artificial-audio",
       "tier": "A",
@@ -96,59 +288,6 @@
       ],
       "publishedAt": "2026-12-15T21:53:04Z",
       "discoveredAt": "2026-12-20T12:51:19Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "another-claims-mathematics-millennium-openai-prestigious",
-      "tier": "S",
-      "magnitude": 9.2,
-      "category": "scientific_breakthrough",
-      "koreanTitle": "OpenAI, 수학 7대 난제 '버치와 스윈너턴다이어 추측' 해결 주장",
-      "originalTitle": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics - The Verge",
-      "oneLineImpact": "60년 난제 해결을 위한 900페이지 원고 및 Lean 프로그래밍 언어 기반 검증용 계산 증명 공개",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "비공개 (연구용 프리뷰 단계)",
-          "detail": "공식 출시 전 내부 모델 및 논문 저장소 공개 형태"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "900페이지 분량의 상세 증명 원고",
-          "detail": "수십 년간 수학계가 풀지 못한 타원곡선 방정식 관련 난제 도전"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "AI 기반 수학 난제 자동 증명 가속화",
-          "detail": "Lean 언어를 활용한 기계 검증 가능한 증명 제시"
-        }
-      ],
-      "comparisonContext": "불과 몇 주 전 앤스로픽이 리만 가설 해결을 주장한 데 이어, OpenAI가 60년간 미해결 상태였던 밀레니엄 7대 난제 중 하나인 '버치와 스윈너턴다이어 추측'을 해결했다고 발표했다. 내부 비공개 모델이 작성한 900페이지 분량의 원고와 Lean 프로그래밍 언어로 작성된 계산 증명을 포함하고 있다. 다만 전 세계 수학계의 독립적인 교차 검증과 공식 검증 절차가 아직 남아 있어 최종 학술적 승인 여부가 주목된다.",
-      "threeLineSummary": [
-        "OpenAI가 60년 동안 미해결로 남았던 '버치와 스윈너턴다이어 추측' 해결을 공식 주장함",
-        "내부 AI 모델이 도출한 900페이지 분량의 연구 원고와 Lean 기반 계산 증명을 온라인 저장소에 공개함",
-        "최근 앤스로픽의 리만 가설 해결 주장에 이어 AI가 수학 난제 영역까지 빠르게 영토를 확장하고 있음"
-      ],
-      "whyItMatters": "인공지능이 단순한 텍스트 생성을 넘어 인류의 수십 년묵은 수학적 난제를 실질적으로 해결할 수 있는 도구로 진화하고 있음을 증명하는 역사적 분기점이다.",
-      "verificationNote": "The Verge 보도 및 OpenAI 연구원의 X 포착 기반 (독립적 학술 검증 진행 중)",
-      "hasOfficialSource": false,
-      "sources": [
-        {
-          "name": "Global AI Breaking",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTmw2azVnU3VLV0xLbURjaE9VUUJTZDEwN1UwaHNFNktENW5NazBGb3k2VXJ1bWtONlJXdktpc1dFeXF0S3VURE1GYVljdzB3Q0l6XzN6VWtCQk9MTUlNN1ZyMFRaLTdsQ2pfbzBSeUZKcldTNGp3a0RwaEk4UFN6X3E0ZEFfYjREdU00Zjk1ZV9rS2pHT3ppTEVlVlViY1RORjU3ZnhJLXhneXhjbWZwVmEzeXQ3RU44TXc?oc=5",
-          "authority": "major_tech_press"
-        },
-        {
-          "name": "The Verge AI",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
-          "authority": "major_tech_press"
-        }
-      ],
-      "publishedAt": "2026-12-20T11:59:15Z",
-      "discoveredAt": "2026-12-20T12:51:18Z",
       "isRead": false,
       "isHidden": false,
       "isSimulated": false,
@@ -14576,155 +14715,6 @@
       ],
       "publishedAt": "2026-12-17T18:09:35Z",
       "discoveredAt": "2026-12-17T19:20:30Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "600k-agent-automation-devices-pocket-preps",
-      "tier": "B",
-      "magnitude": 6.5,
-      "category": "hardware_robotics",
-      "koreanTitle": "AI 음성 메모 하드웨어 '포켓', 누적 판매량 60만 대 돌파 및 ARR 2억 달러 달성",
-      "originalTitle": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
-      "oneLineImpact": "카드형 폼팩터로 25개국 이상 판매, 연환산 매출 2억 달러 기록",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "하드웨어 및 팀 플랜 운영",
-          "detail": "소프트웨어가 전체 매출의 30~40% 차지, 내년 엔터프라이즈 출시 예정"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "60만 대 판매 (6월 대비 5배 성장)",
-          "detail": "1,000개 이상의 팀이 소프트웨어 활용 중"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "업무 자동화 에이전트 출시 예고",
-          "detail": "오프라인 대화 맥락을 캡처해 워크플로우를 자동화하는 기능 강화"
-        }
-      ],
-      "comparisonContext": "와이콤비네이터 지원 하드웨어 스타트업 포켓은 핀, 이어폰 등 다양한 형태를 시도하는 경쟁사들과 달리 신용카드 크기의 단일 폼팩터에 집중해왔다. 6월 대비 판매량이 5배 늘어난 60만 대를 기록했으며, 연환산 매출(ARR)은 2억 달러로 급증했다. 내년에는 업무 자동화를 위한 기업용 에이전트 출시를 앞두고 있다.",
-      "threeLineSummary": [
-        "YC 지원 하드웨어 스타트업 '포켓', 카드형 AI 메모 기기 누적 60만 대 판매 달성",
-        "연환산 매출(ARR) 2억 달러 기록하며 소프트웨어가 전체 매출의 30~40% 차지",
-        "오프라인 대화 맥락을 기반으로 한 내년 기업용 업무 자동화 에이전트 출시 준비 중"
-      ],
-      "whyItMatters": "일반 대중을 넘어 기업 팀 단위에서 오프라인 회의 맥락을 AI 워크플로우와 연결하려는 하드웨어 수요가 급증하고 있음을 보여줍니다.",
-      "verificationNote": "TechCrunch 보도 기반, 공식 실적 팩트 검증",
-      "hasOfficialSource": false,
-      "sources": [
-        {
-          "name": "TechCrunch AI",
-          "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
-          "authority": "major_tech_press"
-        }
-      ],
-      "publishedAt": "2026-12-17T17:00:00Z",
-      "discoveredAt": "2026-12-17T19:20:30Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "대화-도입...개발자와-말로-실시간-앤트로픽-음성",
-      "tier": "B",
-      "magnitude": 6.8,
-      "category": "dev_open_source",
-      "koreanTitle": "앤트로픽, '클로드 코드'에 실시간 음성 대화 기능 도입",
-      "originalTitle": "앤트로픽, 클로드 코드에 실시간 음성 대화 도입...개발자와 말로 협업",
-      "oneLineImpact": "개발자가 코딩 도중 말로 클로드와 협업할 수 있는 실시간 음성 인터페이스 지원",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "클로드 코드 이용자 대상",
-          "detail": "기존 개발자 플랜 및 API 구독 체계 연동"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "실시간 음성 상호작용",
-          "detail": "텍스트 타이핑 없이 음성으로 코드 디버깅 및 설계 논의 가능"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "개발 환경 내 음성 협업",
-          "detail": "키보드 입력 중심의 워크플로우를 음성으로 확장"
-        }
-      ],
-      "comparisonContext": "기존의 텍스트 기반 터미널 및 IDE 인터페이스에 머물렀던 AI 코딩 도구와 달리, 실시간 음성을 통해 개발자와 에이전트가 구두로 코드를 리뷰하고 수정 방향을 논의할 수 있게 되었습니다. 타이핑 제약을 줄여 복잡한 아키텍처 설계나 디버깅 과정에서의 피로도를 낮춘 것이 특징입니다.",
-      "threeLineSummary": [
-        "개발용 인터페이스인 클로드 코드에 실시간 음성 대화 기능 추가",
-        "키보드 타이핑 없이 말로 코드를 설명하고 피드백을 주고받는 협업 가능",
-        "복잡한 디버깅 및 설계 단계에서 개발 생산성 향상 기대"
-      ],
-      "whyItMatters": "개발자들이 코딩 작업을 수행할 때 핸즈프리로 AI와 소통하며 업무 효율을 극대화할 수 있습니다.",
-      "verificationNote": "AI타임스 단독 보도 기반",
-      "hasOfficialSource": false,
-      "sources": [
-        {
-          "name": "AI타임스",
-          "url": "https://www.aitimes.com/news/articleView.html?idxno=218555",
-          "authority": "major_tech_press"
-        }
-      ],
-      "publishedAt": "2026-12-17T18:23:59Z",
-      "discoveredAt": "2026-12-17T19:18:16Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "공개...대화-구글-동시에-듣고-말하기-맞장구도",
-      "tier": "A",
-      "magnitude": 8.0,
-      "category": "frontier_model",
-      "koreanTitle": "구글, 보고 듣고 말하기 동시에 하는 실시간 멀티모달 AI 공개",
-      "originalTitle": "구글, 보고 듣고 말하기 동시에 하는 AI 공개...대화 중 맞장구도",
-      "oneLineImpact": "텍스트·음성·시각 입력을 동시에 처리하며 대화 중 실시간 맞장구 기능 탑재",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "공개 직후 순차 적용",
-          "detail": "기존 제미나이 플랜 내 통합 제공 예정"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "동시 멀티모달 처리",
-          "detail": "지연 시간 대폭 단축 및 실시간 상호작용 강화"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "보고 듣고 말하기 동시 수행",
-          "detail": "대화 도중 자연스러운 맞장구 및 끼어들기 지원"
-        }
-      ],
-      "comparisonContext": "기존 음성 모드나 순차적 멀티모달 AI 모델들과 달리, 보고 듣고 말하는 과정을 동시 처리하여 대화의 자연스러움이 극대화되었습니다. 사용자의 발화 중간에도 맞장구를 치거나 즉각 반응할 수 있어 인간 대 인간의 대화에 훨씬 가까워졌습니다. 다만 실시간 고부하 연산에 따른 서버 부하 및 레이턴시 제어는 지속적인 개선 과제로 남습니다.",
-      "threeLineSummary": [
-        "보고 듣고 말하기를 동시에 처리하는 실시간 멀티모달 AI 전격 공개",
-        "대화 도중 자연스럽게 맞장구를 치는 등 상호작용 능력이 대폭 향상",
-        "기존 순차 처리 방식 대비 지연 시간을 줄이고 몰입감을 높임"
-      ],
-      "whyItMatters": "단순 질의응답을 넘어 인간과 실시간으로 음성과 시각 정보를 공유하며 교감하는 에이전트 경험을 제공합니다.",
-      "verificationNote": "AI타임스 복수 보도 기반, 신뢰도 높음",
-      "hasOfficialSource": false,
-      "sources": [
-        {
-          "name": "AI타임스",
-          "url": "https://www.aitimes.com/news/articleView.html?idxno=218569",
-          "authority": "major_tech_press"
-        },
-        {
-          "name": "국내 AI 속보",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE53VXFJaDNmSFNPQU1Nb3hONzVIZU9NZWkyNTN2UDlVdm9TMHROZElEeGhlMUVya1B1akI4clZ3UDVDYnBFclRQUHBFNDc0MEFyanJOQ0g4TkRXa0pHQ3ljc3MxbnA4S1Z2WEE?oc=5",
-          "authority": "major_tech_press"
-        }
-      ],
-      "publishedAt": "2026-12-17T17:58:03Z",
-      "discoveredAt": "2026-12-17T19:18:16Z",
       "isRead": false,
       "isHidden": false,
       "isSimulated": false,
