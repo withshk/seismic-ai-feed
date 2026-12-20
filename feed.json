@@ -1,10 +1,106 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T17:31:39Z",
-  "sourceCount": 18,
+  "updatedAt": "2026-12-20T17:41:24Z",
+  "sourceCount": 21,
   "model": "gemini-flash-lite-latest",
   "warning": null,
   "events": [
+    {
+      "id": "ai가-가진-것인가가-것인가에-기억용량의-늘릴",
+      "tier": "B",
+      "magnitude": 6.5,
+      "category": "dev_open_source",
+      "koreanTitle": "수원대, 정보 압축 방식 적용 스토리텔링 AI '오디스' 공개",
+      "originalTitle": "수원대학교 창업지원단 모두의 창업 스토리텔링 AI 오디스Odys 어떻게 용량을 늘릴 것인가가 아니라 어떻게 정보를 압축할 것인가에 초점을 맞춰 범용 AI가 가진 장기 기억용량의 한계를 해결하고 있습니다 - 한경매거진",
+      "oneLineImpact": "용량 증대 대신 정보 압축 방식을 택해 장기 기억 한계를 극복",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "공개되지 않음",
+          "detail": "창업지원단 지원 프로젝트 형태"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "정보 압축 효율 극대화",
+          "detail": "기존 범용 AI 대비 장기 기억용량 한계 보완"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "스토리텔링 특화 압축 기술",
+          "detail": "컨텍스트 유지력 향상 시도"
+        }
+      ],
+      "comparisonContext": "기존 범용 AI 모델들이 무식하게 컨텍스트 윈도우 용량을 늘리는 방식과 달리, '오디스(Odys)'는 정보를 효율적으로 압축하는 방식을 채택했다. 이를 통해 장기 기억용량의 물리적 한계를 극복하려 시도하고 있으나 구체적인 벤치마크 수치는 아직 공개되지 않았다.",
+      "threeLineSummary": [
+        "정보 압축 중심의 접근으로 장기 기억 한계 돌파 시도",
+        "수원대학교 창업지원단을 통해 스토리텔링 AI로 소개됨",
+        "구체적인 성능 수치나 API 가격은 아직 베일에 싸여 있음"
+      ],
+      "whyItMatters": "LLM의 고질적인 문제인 토큰 비용과 컨텍스트 한계를 압축 기술로 해결하려는 국내 초기 연구 시도로서 의의가 있다.",
+      "verificationNote": "국내 매거진 보도 1건으로 확인된 초기 스타트업/지원사업 프로젝트 소식",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "국내 AI 속보",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE41QVd3Umd4TklBM1ZOUGpYd0FzTVpTMk15a081QzlYc3NoeDUxamFvei1ENEgxV1BwbC01blp5MTlzNFdCVE9nVzZEX2lxaFNNQk5xaC02VlBhaDhuckhqVGFRanhjRm9tdVFn?oc=5",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-20T15:16:00Z",
+      "discoveredAt": "2026-12-20T17:41:24Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "android-anthropic-backlash-claude-declaude-headlines",
+      "tier": "B",
+      "magnitude": 6.8,
+      "category": "industry_policy",
+      "koreanTitle": "앤스로픽, 차세대 Claude Opus 모델 연구 제한 조치",
+      "originalTitle": "Anthropic Restricts AI Research on Next Claude Opus Model and Sparks #DeClaude Backlash - Android Headlines",
+      "oneLineImpact": "차세대 클로드 오푸스 연구 제한으로 개발자 커뮤니티 반발 확산",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "변동 없음",
+          "detail": "기존 가격 정책 유지 중"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "미공개",
+          "detail": "공식 벤치마크 데이터 공개 전"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "연구 접근성 제한",
+          "detail": "차세대 모델 관련 내부 연구 범위 축소"
+        }
+      ],
+      "comparisonContext": "앤스로픽이 차세대 Claude Opus 모델의 AI 연구에 대한 접근을 제한하면서 개발자들 사이에서 #DeClaude 해시태그와 함께 거센 반발이 일어나고 있습니다. 오픈소스 및 개방형 연구를 지향하는 타사 모델들의 기조와 대조되는 행보로, 향후 생태계에 미칠 영향이 주목됩니다. 구체적인 성능 벤치마크나 가격 변동은 아직 확인되지 않았습니다.",
+      "threeLineSummary": [
+        "앤스로픽, 차세대 Claude Opus 모델 관련 AI 연구 범위 제한",
+        "개발자 커뮤니티를 중심으로 #DeClaude 반발 해시태그 운동 확산",
+        "구체적인 성능 지표나 API 가격 정책 변화는 아직 발표되지 않음"
+      ],
+      "whyItMatters": "AI 모델의 연구 자율성과 개방성을 중시하는 개발자 생태계에 큰 파장을 일으키고 있으며, 향후 프론티어 모델 접근성에 대한 논의를 촉발하고 있습니다.",
+      "verificationNote": "Android Headlines 보도를 통해 포착되었으나 공식 세부 스펙은 추후 확인 필요",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "Global AI Breaking",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPaFJlekVHa2ZySTZ5TEctV1o0VDBGRzhfV0p5SV9RMGZ6c05RcWdSUlVQdVFCYTRWNjZ4ZEV0M3RaempuLTVkS1B4eUVyWDBPWXR3anh3SnVvNXFTQ3czM2RkRWtORTVBY1RWRFRWcDBSNHltLWxlczlfeWJyUkZJUjNnN1I1WFVqY0pkSElTREVCTFlLdmR3c2pKTQ?oc=5",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-20T17:38:52Z",
+      "discoveredAt": "2026-12-20T17:41:20Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
     {
       "id": "2026-breakthrough-engineering-impact-interesting-math",
       "tier": "A",
@@ -14599,102 +14695,6 @@
       ],
       "publishedAt": "2026-12-10T00:00:00Z",
       "discoveredAt": "2026-12-18T03:03:58Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "ai로-돕는다-맞손-머니투데이-명지병원-액티메디",
-      "tier": "B",
-      "magnitude": 6.8,
-      "category": "industry_policy",
-      "koreanTitle": "액티메디·명지병원, 의료 AI 솔루션 협력",
-      "originalTitle": "AI로 의사 업무 줄이고 환자 회복 돕는다…액티메디·명지병원 맞손 - 머니투데이",
-      "oneLineImpact": "AI 기반 의료 업무 경감 및 환자 회복 지원 체계 공동 구축",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "병원 현장 적용 B2B",
-          "detail": "의료진 업무 효율화 중심 비용 구조"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "의사 업무 부담 경감",
-          "detail": "임상 현장 실증 및 환자 회복 지원"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "의료 AI 실전 도입",
-          "detail": "행정 및 진료 보조 영역 자동화 확대"
-        }
-      ],
-      "comparisonContext": "기존의 단순 연구용 의료 AI에서 벗어나 실제 종합병원 현장(명지병원)에 도입되어 의료진의 반복 업무를 줄이고 환자 회복을 직접 돕는 실전형 협력 모델이다. 액티메디의 솔루션을 통해 수작업 위주의 의료 행정이 대폭 간소화될 것으로 기대된다.",
-      "threeLineSummary": [
-        "액티메디와 명지병원이 의료 AI 솔루션 도입을 위한 업무협약 체결",
-        "의사들의 반복적인 업무 부담을 줄이고 환자 중심의 회복 지원에 집중",
-        "국내 의료 현장에서 AI 실증 사례를 넓히는 B2B 협력 모델"
-      ],
-      "whyItMatters": "의료 현장의 인력 부족 문제를 실질적으로 해결하고, AI가 임상 및 병원 운영 효율성을 높이는 구체적 국내 레퍼런스가 된다.",
-      "verificationNote": "머니투데이 단독/종합 보도를 통해 확인된 공식 협력 건",
-      "hasOfficialSource": false,
-      "sources": [
-        {
-          "name": "국내 AI 실전·화제",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9zb1d5aTdqREYzVTRXUHVxcDA5aUhkT0lLRkdTN2prNzVvMkUtYVJwMHpNZUd3LVUxX0NNcjEzRlVjSGlUR0JpQVN4cWp1Z2ZUR19zc1p3cVJjbmsyUjlUNy10WDlpaU02UUHSAW9BVV95cUxQblIwWHJPaWtmdUlVVHdISjJpVk9QWXJaV2JtN2pydlBDTENxRlNCZllZZWYwY2pYN2hRSF93OG9hMFd0WmxTdml0dWM5UWUwd2RDNktGaWt4Y1NMZXdrU0NTNlR1NVFzX2Z2MUQwcVk?oc=5",
-          "authority": "major_tech_press"
-        }
-      ],
-      "publishedAt": "2026-12-18T02:46:00Z",
-      "discoveredAt": "2026-12-18T02:48:15Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "경량-공개-뉴립스서-라이브-로컬립-모델",
-      "tier": "B",
-      "magnitude": 7.0,
-      "category": "dev_open_source",
-      "koreanTitle": "이스트소프트, 경량 AI '로컬립 라이브' 공개",
-      "originalTitle": "이스트소프트, 뉴립스서 경량 AI 모델 '로컬립 라이브' 공개 - 전자신문",
-      "oneLineImpact": "뉴립스서 온디바이스 환경에 최적화된 경량 AI 모델 첫 선보여",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "온디바이스 최적화",
-          "detail": "로컬 구동 기반 비용 절감형 설계"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "경량화 모델 실시간성",
-          "detail": "저사양 환경에서도 구동 가능한 속도 확보"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "로컬 중심 AI 구동",
-          "detail": "클라우드 의존도를 낮추고 보안성 강화"
-        }
-      ],
-      "comparisonContext": "대형 클라우드 기반 LLM과 달리 인터넷 연결 없이 로컬 기기에서 가볍고 빠르게 구동되는 것이 특징이다. 뉴립스(NeurIPS) 컨퍼런스를 통해 글로벌 무대에 공개되면서 국산 경량 AI 모델의 기술력을 입증했다.",
-      "threeLineSummary": [
-        "이스트소프트가 뉴립스에서 경량 AI 모델 '로컬립 라이브' 공개",
-        "클라우드 통신 비용과 지연 시간을 줄인 온디바이스 특화 모델",
-        "보안이 중요한 기업 및 로컬 환경에서의 활용도 극대화"
-      ],
-      "whyItMatters": "고비용의 클라우드 LLM 대안으로 온디바이스·로컬 AI 도입을 검토하는 기업들에게 실질적인 선택지가 넓어짐.",
-      "verificationNote": "전자신문 보도를 통해 공식 확인된 국내 AI 모델 공개 건",
-      "hasOfficialSource": false,
-      "sources": [
-        {
-          "name": "국내 AI 속보",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1KN3dxV0JQUmZmbHBsX19XcFlqRDNheG50N1dUVk12M0JtbEZpSC1BaklNWTd3MVk5dkhYcHg3VzQ4dGNuVkhRNFY4M0hhdw?oc=5",
-          "authority": "major_tech_press"
-        }
-      ],
-      "publishedAt": "2026-12-18T02:33:19Z",
-      "discoveredAt": "2026-12-18T02:48:15Z",
       "isRead": false,
       "isHidden": false,
       "isSimulated": false,
