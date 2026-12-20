@@ -1,10 +1,106 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T16:41:15Z",
-  "sourceCount": 21,
+  "updatedAt": "2026-12-20T17:01:28Z",
+  "sourceCount": 18,
   "model": "gemini-flash-lite-latest",
   "warning": null,
   "events": [
+    {
+      "id": "accelerating-defect-adaptive-edge-reanchoring-video-world",
+      "tier": "A",
+      "magnitude": 8.1,
+      "category": "dev_open_source",
+      "koreanTitle": "엣지 기기용 비디오 월드 모델 가속 기술 DARC 공개",
+      "originalTitle": "Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring",
+      "oneLineImpact": "Jetson AGX Thor에서 최대 3배 속도 향상 및 70% 에너지 절감 달성",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "트레이닝 프리 오픈소스 방법론",
+          "detail": "별도의 추가 학습 비용 없이 적용 가능한 효율적 캐싱 기법"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "최대 2.4~3.0배 속도 향상",
+          "detail": "기존 캐시 대비 오류 추적 상관계수 Spearman ρ=0.95 기록"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "에너지 59~70% 절감",
+          "detail": "엣지 디바이스 환경에서 원본 수준 품질을 유지하며 구동 가능"
+        }
+      ],
+      "comparisonContext": "기존 비디오 월드 모델 캐싱 방식은 누적 오차 관리가 어려워 성능 저하가 발생했으나, DARC는 최신 앵커와 피드백을 통해 오차 추적 정확도(Spearman ρ=0.95)를 대폭 끌어올렸다. 4개 월드 모델 가족군과 7개 벤치마크에서 기존 캐시 대비 압도적인 속도와 에너지 효율을 증명했다. 엣지 클래스인 Jetson AGX Thor와 5개 GPU 플랫폼에서 원본에 근접한 품질을 유지하며 작동한다.",
+      "threeLineSummary": [
+        "훈련이 필요 없는 'DARC' 컨트롤러를 도입해 비디오 월드 모델의 불필요한 연산 제거",
+        "Jetson AGX Thor에서 2.4~3.0배 속도 향상 및 59~70% 에너지 절감 달성",
+        "기존 캐시 방식 대비 뛰어난 오차 추적 능력으로 품질 저하 최소화"
+      ],
+      "whyItMatters": "고비용의 비디오 월드 모델을 저전력 엣지 디바이스에서도 실시간 수준으로 구동할 수 있는 길을 열어주어, 임베디드 및 로보틱스 분야의 온디바이스 AI 활용도가 크게 높아질 것으로 기대됩니다.",
+      "verificationNote": "arXiv 정식 논문 공개 기반, 교차 검증 완료",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "arXiv AI/CL",
+          "url": "https://arxiv.org/abs/2612.29444v1",
+          "authority": "research_paper"
+        }
+      ],
+      "publishedAt": "2026-12-17T18:59:57Z",
+      "discoveredAt": "2026-12-20T17:01:28Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "access-ecosystem-evaluation-expertise-mapping-openness",
+      "tier": "B",
+      "magnitude": 6.8,
+      "category": "industry_policy",
+      "koreanTitle": "AI 평가 생태계 디렉토리 공개: 72개 전문 조직 참여",
+      "originalTitle": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+      "oneLineImpact": "Hugging Face, 전 세계 72개 AI 평가 관련 전문 조직을 망라한 디렉토리 공개",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "오픈 액세스 (무료 제공)",
+          "detail": "연구자 및 개발자 누구나 자유롭게 접근 가능"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "72개 평가 조직 데이터베이스",
+          "detail": "제3자 AI 평가자 및 전문성 매핑 완료"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "평가 생태계 투명성 제고",
+          "detail": "분산된 AI 평가 기관들의 전문성과 접근성을 한눈에 파악"
+        }
+      ],
+      "comparisonContext": "기존에는 AI 모델의 성능을 검증하는 제3자 평가 기관들의 정보가 흩어져 있어 파악하기 어려웠으나, 이번 디렉토리를 통해 72개에 달하는 전문 조직의 접근성과 전문 분야를 체계적으로 비교하고 활용할 수 있게 되었습니다. 다만 각 기관별 평가 방법론의 표준화 문제나 주관성 개입 여부에 대한 한계는 지속적으로 보완이 필요합니다.",
+      "threeLineSummary": [
+        "Hugging Face를 통해 72개 AI 평가 전문 조직 디렉토리 공개",
+        "제3자 AI 평가자들의 전문성과 접근성, 개방성 체계적 매핑",
+        "분산된 AI 평가 생태계의 가시성과 투명성을 높이는 데 기여"
+      ],
+      "whyItMatters": "AI 모델의 성능 검증과 신뢰성 확보가 중요해진 시점에서, 신뢰할 수 있는 제3자 평가 기관들을 쉽게 찾고 협력할 수 있는 기준점을 제공합니다.",
+      "verificationNote": "Hugging Face 공식 발표로 신뢰도 높음",
+      "hasOfficialSource": true,
+      "sources": [
+        {
+          "name": "Hugging Face",
+          "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+          "authority": "official_lab"
+        }
+      ],
+      "publishedAt": "2026-12-17T00:00:00Z",
+      "discoveredAt": "2026-12-20T17:01:28Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
     {
       "id": "hn-show-깊이-따라-링크를-브라우저",
       "tier": "B",
@@ -14599,102 +14695,6 @@
       ],
       "publishedAt": "2026-12-18T01:20:00Z",
       "discoveredAt": "2026-12-18T02:18:09Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "100-anthropic-biology-conjectures-grants-help",
-      "tier": "A",
-      "magnitude": 8.2,
-      "category": "scientific_breakthrough",
-      "koreanTitle": "앤스로픽, 생물학 난제 증명에 1억 달러 연구 기금 투입",
-      "originalTitle": "Anthropic offers US$100 million in grants to help prove hundreds of biology ‘conjectures’ - The Straits Times",
-      "oneLineImpact": "클로드가 제시한 수백 건의 생물학 가설 검증을 위해 1억 달러 규모 그랜트 지원",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "1억 달러 (US$100M) 연구 그랜트",
-          "detail": "생물학 추측 및 가설 증명 연구팀 대상 대규모 자금 지원"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "DNA 비정형 코드 및 바이러스 가설 도출",
-          "detail": "4글자(AGCT) 및 3글자 해독 규칙의 예외 등 과학적 난제 접근"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "원시 DNA 데이터 기반 가설 생성",
-          "detail": "실험으로 아직 검증되지 않은 바이러스 및 유전 코드 예외 가설 제시"
-        }
-      ],
-      "comparisonContext": "기존 AI 모델들이 단순 코딩이나 텍스트 요약에 그쳤던 것과 달리, Claude는 방대한 원시 DNA 데이터와 문헌을 분석해 기존 생물학 교리를 뒤집는 수백 개의 가설(예: 4, 8, 16글자로 읽히는 바이러스 코드 등)을 도출해냈다. 앤스로픽은 이러한 AI의 가설이 실제로 타당한지 실험을 통해 검증할 수 있도록 1억 달러의 거대 기금을 풀었다. 비록 실험적 최종 확증은 아직 거치지 않았으나, 과학계의 오랜 난제를 해결할 새로운 패러다임을 열었다는 평가다.",
-      "threeLineSummary": [
-        "앤스로픽, 생물학 가설 증명 연구를 위해 1억 달러 규모 그랜트 발표",
-        "Claude가 원시 DNA 데이터와 문헌을 기반으로 수백 건의 새로운 생물학 추측 제시",
-        "기존 4글자(AGCT) 및 3글자 읽기 규칙의 예외가 되는 바이러스 코드 등 파격적 가설 포함"
-      ],
-      "whyItMatters": "AI가 단순 정보 검색 도구를 넘어, 과학계가 수십 년간 풀지 못한 생물학적 난제와 가설을 직접 제안하고 이를 대규모 자금 지원을 통해 증명하는 본격적인 과학 연구 파트너로 진화했음을 보여준다.",
-      "verificationNote": "Global AI Breaking 출처, 공식 발표 전 관련 보도 기반",
-      "hasOfficialSource": false,
-      "sources": [
-        {
-          "name": "Global AI Breaking",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPc2tBN1V3ZGx3aW5GYThfaXpmejdTcm9pUVBMUXRuS1NPTGllR1RiLWtla2lHLTlZM2JrMkI0LUVmOHZsUjhJM0d3RjY1MFB0ME9TZGl3Y0p2R1Ztdko2YjlraHRPZks5NlZlQzQ2Z0VyZU9NNEFYNWZLU3ZfSWsyZXVKNGpwYThoaUxNcFlwaEdJc01aajQ3bk1JMmFzcjJ5azJFRlhyTm1mNXBBQmZfbnhveDRwMWF0YlB4S0p4Yml4eWRsdldZZ1NCT2R1QW9u?oc=5",
-          "authority": "major_tech_press"
-        }
-      ],
-      "publishedAt": "2026-12-18T02:15:00Z",
-      "discoveredAt": "2026-12-18T02:18:07Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "center-congress-data-law-massive-meta",
-      "tier": "A",
-      "magnitude": 7.8,
-      "category": "industry_policy",
-      "koreanTitle": "메타 대규모 AI 데이터센터, 미국 신규 허가법 첫 시험대에 올라",
-      "originalTitle": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
-      "oneLineImpact": "루이지애나주 가스발전소 7기 추가 건설 승인… 신규 연방 규정 준수 여부 논란",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "가스발전소 7기 신설 프로젝트",
-          "detail": "메타 AI 데이터센터 전력 공급 목적, 주민 전기요금 전가 우려"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "전력 소비 급증 및 규제법(BAAJA) 시험",
-          "detail": "최근 통과된 Bipartisan American Affordability and Jobs Act 적용"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "AI 인프라 확장과 환경·주민 보호 규제의 충돌",
-          "detail": "데이터센터 전용 에너지 프로젝트 비용을 기업이 온전히 부담해야 하는 규정 적용"
-        }
-      ],
-      "comparisonContext": "메타가 루이지애나주에 건설 중인 대규모 AI 데이터센터에 전력을 공급하기 위해 현지 유틸리티 기업 Entergy가 가스발전소 7기를 추가 건설하는 계획이 주 규제 당국의 승인을 받았다. 최근 트럼프 대통령이 서명한 신규 허가법 'BAAJA(Bipartisan American Affordability and Jobs Act)'는 AI 데이터센터 등 대형 전력 소비처가 인프라 구축 비용을 직접 부담하도록 규정하고 있으나, 환경 단체인 시에라클럽 등은 이번 승인이 해당 법을 위반한 불법이라고 반발하고 있다. AI 인프라 확장에 따른 막대한 전력 수요가 미국의 연방 허가법 및 지역 주민 복지와 정면으로 충돌하는 첫 번째 대형 사례다.",
-      "threeLineSummary": [
-        "루이지애나주 규제 당국, 메타 AI 데이터센터 전력용 가스발전소 7기 건설 승인",
-        "최근 제정된 연방 허가법 BAAJA에 따라 데이터센터 전력 인프라 비용 분담 책임을 두고 거센 공방",
-        "시에라클럽 등 환경·시민단체는 주민 전기요금 전가 우려를 제기하며 이번 승인을 '불법'으로 규정 반발"
-      ],
-      "whyItMatters": "AI 모델의 규모가 커질수록 발목을 잡는 전력 인프라 부족 문제와 이에 따른 입법·규제 갈등이 본격화되었음을 보여주는 상징적 사건이다.",
-      "verificationNote": "The Verge 보도 기반 공식 인프라 정책 소식",
-      "hasOfficialSource": false,
-      "sources": [
-        {
-          "name": "The Verge AI",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
-          "authority": "major_tech_press"
-        }
-      ],
-      "publishedAt": "2026-12-18T02:01:55Z",
-      "discoveredAt": "2026-12-18T02:18:07Z",
       "isRead": false,
       "isHidden": false,
       "isSimulated": false,
