@@ -1,53 +1,53 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T22:01:29Z",
+  "updatedAt": "2026-12-20T22:11:15Z",
   "sourceCount": 21,
   "model": "gemini-flash-lite-latest",
   "warning": null,
   "events": [
     {
-      "id": "3fs-고성능-분산-시스템-파일",
-      "tier": "A",
-      "magnitude": 8.0,
-      "category": "dev_open_source",
-      "koreanTitle": "DeepSeek, AI 학습·추론용 고성능 분산 파일 시스템 3FS 공개",
-      "originalTitle": "3FS: 고성능 분산 파일 시스템",
-      "oneLineImpact": "240개 노드 클러스터에서 최대 읽기 4.67 TiB/s, 쓰기 3.23 TiB/s 대역폭 기록",
+      "id": "1.-ai에-ceo-ceo의-강화-강화됐다고",
+      "tier": "B",
+      "magnitude": 6.8,
+      "category": "industry_policy",
+      "koreanTitle": "허깅페이스 CEO \"폐쇄형 AI 기업들의 오픈소스 견제 로비 강화\"",
+      "originalTitle": "[허깅페이스 CEO의 작심 발언…앤트로픽의 오픈소스 견제 강화, 엔비디아는 AI 모델 독점에 맞선다] 1. 허깅페이스 CEO 클렘 들랑그는 최근 인터뷰에서 폐쇄형 AI 기업들의 오픈소스 AI에 대한 정치적 로비가 최근 수개월간 더욱 강화됐다고 주장했다. 특히 앤트로픽 C - X",
+      "oneLineImpact": "폐쇄형 AI 기업들이 오픈소스 AI를 향한 정치적 로비를 강화하고 있다고 허깅페이스 CEO가 폭로했습니다.",
       "keyMetrics": [
         {
           "label": "가격 · 플랜",
-          "value": "오픈소스 (GitHub 무료 공개)",
-          "detail": "DRAM 기반 캐싱 대비 비용 효율적인 대안 제공"
+          "value": "공개된 가격 변동 없음",
+          "detail": "업계 생태계 및 정치적 로비 동향 관련 이슈"
         },
         {
           "label": "성능 · 벤치마크",
-          "value": "읽기 4.67 TiB/s, 쓰기 3.23 TiB/s",
-          "detail": "240개 프로덕션 노드 클러스터 기준 하루 동안 측정된 최대 대역폭"
+          "value": "해당 없음",
+          "detail": "모델 벤치마크와는 무관한 산업 정책 및 규제 관련 발언"
         },
         {
           "label": "핵심 변화",
-          "value": "무작위 접근 및 병렬 체크포인팅 지원",
-          "detail": "학습 샘플 사전 로딩 없이 무작위 접근 가능, KVCache 전용 클라이언트 제공"
+          "value": "오픈소스 생태계 견제 심화",
+          "detail": "앤트로픽 등 폐쇄형 AI 기업의 정치적 압박 증대"
         }
       ],
-      "comparisonContext": "DeepSeek이 공개한 3FS(Fire-Flyer File System)는 수천 개의 SSD와 수백 개 스토리지 노드의 RDMA 대역폭을 결합해 AI 학습 및 추론 성능을 극대화한 분산 파일 시스템입니다. 기존 방식과 달리 학습 데이터셋을 미리 읽거나 섞을 필요 없이 무작위 접근이 가능하며, 대규모 학습 시 고속 병렬 체크포인팅을 지원합니다. 또한 DRAM 캐싱의 한계를 넘어 KVCache 전용 청크 API를 통해 LLM 추론 중 중복 연산을 효율적으로 방지합니다.",
+      "comparisonContext": "허깅페이스 CEO 클렘 들랑그의 인터뷰에 따르면, 최근 수개월간 폐쇄형 AI 기업들이 오픈소스 AI 모델의 확산을 막기 위해 정치적 로비를 한층 더 강화하고 있습니다. 이는 엔비디아의 모델 독점 구조와 맞물려 오픈소스 진영과의 갈등을 보여주는 대목입니다. 구체적인 수치나 기술적 벤치마크는 포함되지 않았으나 AI 산업 주도권을 둘러싼 정책적 변화를 시사합니다.",
       "threeLineSummary": [
-        "수천 개 SSD와 스토리지 노드의 네트워크 대역폭을 결합한 분산 파일 시스템 3FS 공개",
-        "240개 노드 클러스터 테스트에서 최대 읽기 대역폭 4.67 TiB/s, 쓰기 대역폭 3.23 TiB/s 기록",
-        "학습 샘플 사전 준비 불필요, 고속 병렬 체크포인팅 및 KVCache 전용 클라이언트 SDK 지원"
+        "허깅페이스 CEO 클렘 들랑그, 폐쇄형 AI 기업의 오픈소스 견제 로비 강화 주장",
+        "앤트로픽 등 주요 폐쇄형 모델 제공사들의 정치적 압박이 최근 수개월간 거세짐",
+        "엔비디아의 AI 모델 독점 구도 속에서 오픈소스 진영과의 이해관계 충돌 부각"
       ],
-      "whyItMatters": "대규모 AI 모델 학습과 추론 과정에서 병목현상이 자주 발생하는 스토리지 계층의 성능을 획기적으로 개선하여, 개발자들이 더 낮은 비용으로 고성능 클러스터를 구축할 수 있게 됩니다.",
-      "verificationNote": "GitHub 공식 저장소 및 GeekNews 기술 커뮤니티 출처 확인",
+      "whyItMatters": "AI 생태계 전반의 오픈소스 개방성과 규제 방향성에 직접적인 영향을 미치는 주요 업계 동향입니다.",
+      "verificationNote": "X 플랫폼을 통해 전해진 허깅페이스 CEO의 인터뷰 발언 요약으로, 교차 검증이 필요합니다.",
       "hasOfficialSource": false,
       "sources": [
         {
-          "name": "GeekNews",
-          "url": "https://news.hada.io/topic?id=39372&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "authority": "community_spike"
+          "name": "X (국내 AI)",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE42X3pIYnRZLXJZWkwzdnU1cF9FZ0tqaTMyOHQ0N2NqZzVNTXBlN2dqSTl6UV9VdkljbGJTTHA1MkNMMmNxbEk4dUE5TXlQRFNxMnNxcldFTm1rU3ZVLWQwME1vNA?oc=5",
+          "authority": "x_social"
         }
       ],
-      "publishedAt": "2026-12-20T20:45:11Z",
-      "discoveredAt": "2026-12-20T22:01:27Z",
+      "publishedAt": "2026-12-20T20:57:11Z",
+      "discoveredAt": "2026-12-20T22:11:15Z",
       "isRead": false,
       "isHidden": false,
       "isSimulated": false,
