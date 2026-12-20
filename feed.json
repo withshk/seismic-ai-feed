@@ -1,10 +1,154 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T13:31:20Z",
-  "sourceCount": 20,
+  "updatedAt": "2026-12-20T13:41:17Z",
+  "sourceCount": 21,
   "model": "gemini-flash-lite-latest",
   "warning": null,
   "events": [
+    {
+      "id": "across-analysis-aren-artificial-default-effort",
+      "tier": "B",
+      "magnitude": 6.8,
+      "category": "dev_open_source",
+      "koreanTitle": "모델별 '연산 노력(Effort)' 라벨의 성능 격차 분석",
+      "originalTitle": "Effort labels aren’t equivalent across models: a model that leads at max effort can trail the same rival at lower efforts on the Artificial Analysis Intelligence Index Key takeaways: ➤ Max effort is rarely the model default: most models default to either medium or hig - X",
+      "oneLineImpact": "인공 지능 모델의 최대 연산 강도와 기본 설정 간 성능 차이 분석 결과 공개",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "공개된 가격 변동 없음",
+          "detail": "Artificial Analysis 데이터 기반 분석"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "최대 vs 기본 연산력 차이 발생",
+          "detail": "최대 연산 시 우세한 모델이 저연산 시 경쟁사에 뒤처질 수 있음"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "연산 수준별 성능 비교 지표 제공",
+          "detail": "대다수 모델이 최고 혹은 중간 수준을 기본값으로 설정"
+        }
+      ],
+      "comparisonContext": "Artificial Analysis 인텔리전스 인덱스에 따르면, 각 모델이 제공하는 '연산 노력(Effort)' 라벨은 모델마다 동일하게 적용되지 않는 것으로 나타났습니다. 특히 최고 연산 모드에서 선두를 달리던 모델도 더 낮은 연산 강도 설정에서는 경쟁 모델에 뒤처질 수 있습니다. 대부분의 모델은 최고 성능 대신 중간 또는 높은 수준을 기본값으로 채택하고 있어 사용자들의 주의가 요구됩니다.",
+      "threeLineSummary": [
+        "모델별 '연산 노력' 라벨은 서로 동등하게 비교되지 않음",
+        "최대 연산 모드에서 선두인 모델도 저연산 시 경쟁사 대비 열세 가능",
+        "대다수 모델이 최고 수준 대신 중간·고급 설정을 기본값으로 사용"
+      ],
+      "whyItMatters": "AI 모델을 활용할 때 단순히 기본 설정만 믿지 않고 작업 난이도에 맞춰 수동으로 연산 강도를 조절해야 하는 이유를 명확히 보여줍니다.",
+      "verificationNote": "Artificial Analysis 인덱스 기반 분석, X 플랫폼 유력 소식",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "X (AI 속보·유출)",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5qMHZ0cFc0UXYwbUZCVy1iOGZybXhtVjFfb3lxbExSanBtYUhrbWhWbjQ3M1ZyWHRycm9Eb3Y4ZDNUWjh5TWluRV8tUE84X1RXcm5nTXJVS2lGYkRUMXNpcHpoYi10S1k?oc=5",
+          "authority": "x_social"
+        }
+      ],
+      "publishedAt": "2026-12-18T01:14:21Z",
+      "discoveredAt": "2026-12-20T13:41:17Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "advantage-everyone-making-perfectted",
+      "tier": "B",
+      "magnitude": 7.0,
+      "category": "industry_policy",
+      "koreanTitle": "음료 브랜드 퍼펙트테드, OpenAI 도입으로 업무 시간 600시간 단축",
+      "originalTitle": "PerfectTed is making AI everyone’s advantage",
+      "oneLineImpact": "마차 음료 브랜드 퍼펙트테드가 ChatGPT를 활용해 마케팅 캠페인 기획 기간을 월 단위에서 주 단위로 단축",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "기업용 API 및 ChatGPT 활용",
+          "detail": "직원 90명 규모의 중소기업(SMB) 도입 사례"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "이벤트 팀 업무 600시간 절감",
+          "detail": "캠페인 기획 및 실행 소요 기간 월 단위에서 주 단위로 단축"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "음성 메모 기반 3D 프린팅 시제품 제작",
+          "detail": "아이디어를 즉시 3D 파일 및 실물로 구현하여 비용과 시간 절감"
+        }
+      ],
+      "comparisonContext": "유럽과 영국의 마차(Matcha) 음료 브랜드 PerfectTed는 90명의 직원 규모로 2026년 말 기준 1억 달러 ARR을 목표로 하며 OpenAI 도입 효과를 입증했습니다. 창업자가 음성 메모로 아이디어를 설명하고 ChatGPT를 통해 3D 프린터용 파일을 생성하여 맞춤형 매장 전시대를 직접 제작했습니다. 이를 통해 이벤트 팀의 수작업을 자동화하여 약 600시간을 절약하고, 마케팅 캠페인 준비 기간을 몇 달에서 몇 주로 단축했습니다.",
+      "threeLineSummary": [
+        "직원 90명 규모의 브랜드 PerfectTed가 ChatGPT 도입으로 마케팅 효율 극대화",
+        "음성 메모와 AI를 결합해 시제품 디자인부터 3D 프린팅 파일까지 자체 제작",
+        "이벤트 팀 업무 600시간 절감 및 캠페인 준비 기간 수개월에서 수주로 단축"
+      ],
+      "whyItMatters": "스타트업과 중소기업이 거대 자본 없이도 OpenAI를 활용해 제품 기획부터 대규모 유통 전개까지 전 과정을 혁신할 수 있음을 보여주는 실전 사례입니다.",
+      "verificationNote": "OpenAI 공식 고객 성공 사례 발표 (Official: True)",
+      "hasOfficialSource": true,
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/business/customer-stories/perfectted",
+          "authority": "official_lab"
+        }
+      ],
+      "publishedAt": "2026-12-17T00:00:00Z",
+      "discoveredAt": "2026-12-20T13:41:17Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "anthropic-ban-claude-ditch-external-internal",
+      "tier": "A",
+      "magnitude": 7.8,
+      "category": "industry_policy",
+      "koreanTitle": "앤스로픽, 외부용 사전학습 금지 정책 시행… 개발자 반발",
+      "originalTitle": "\"Time to Ditch Claude!\" Anthropic's \"Ban on Pre-training for External Use, Internal Use Only\" Sparks Outrage - Longbridge",
+      "oneLineImpact": "Claude 외부 사전학습 전면 금지로 개발자 커뮤니티 반발 확산",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "변동 없음",
+          "detail": "기존 API 및 플랜 유지이나 이용 약관 제한 강화"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "해당 없음",
+          "detail": "성능 변화보다 정책적 제약이 핵심인 이슈"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "외부 사전학습 제한",
+          "detail": "AI를 활용한 LLM 자체 연구 및 사전학습 전면 차단"
+        }
+      ],
+      "comparisonContext": "타사 오픈웨이트 모델이나 개방형 생태계와 달리, 앤스로픽은 외부 연구 목적의 사전학습을 엄격히 제한하는 방향으로 정책을 선회했다. 이로 인해 AI를 이용해 더 나은 AI를 구축하려던 연구자와 개발자들의 이탈 움직임이 가속화되고 있다. 개발 생태계 내에서 폐쇄적 정책에 대한 불만이 커지는 추세다.",
+      "threeLineSummary": [
+        "앤스로픽, 외부 사용자 대상 사전학습 및 LLM 연구 제한 정책 도입",
+        "개발자 커뮤니티에서 '클로드를 떠나자'는 반발과 비판 여론 확산",
+        "자체 AI 연구 생태계 구축을 제한하는 조치로 개발자들 불만 고조"
+      ],
+      "whyItMatters": "개발자들과 연구자들이 자체 모델 구축을 위해 Claude를 활용하던 연구 경로가 막히면서 오픈소스나 타사 모델로 이동하는 계기가 될 수 있습니다.",
+      "verificationNote": "Global AI Breaking 출처, 다수 외신 보도를 통해 개발자 커뮤니티 반발 사실 확인",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "Global AI Breaking",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5pUHdUNVMwR1RRcTVJZTd6bUE3alA4S0paVVphNHRqNWxDN2NLNWxieVBPZjVrRGRNdUt3bXAxYlhDZzh0NHpMM2RuOHBUYWlkRkE?oc=5",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-20T12:46:52Z",
+      "discoveredAt": "2026-12-20T13:41:16Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
     {
       "id": "a16z-apocalypse-casado-fear-martin-security",
       "tier": "B",
@@ -14576,150 +14720,6 @@
       ],
       "publishedAt": "2026-12-17T19:38:25Z",
       "discoveredAt": "2026-12-17T20:48:31Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "biomedicine-embeddinggemma-google-open-pasquale-pillitteri",
-      "tier": "B",
-      "magnitude": 7.2,
-      "category": "industry_policy",
-      "koreanTitle": "미 상무부, 불법 유입 중국산 AI 칩 '벽돌화' 추진",
-      "originalTitle": "Google launches EmbeddingGemma for Biomedicine, an open model - Pasquale Pillitteri",
-      "oneLineImpact": "수출 통제 위반 시 원격으로 GPU 작동 중단하는 소프트웨어 규칙 예고",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "칩 제조사 대상 추가 소프트웨어 탑재 의무화",
-          "detail": "엔비디아 등 하드웨어 기업에 GPS 유사 추적 및 차단 기능 요구"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "밀수 방지 원격 차단 시스템 도입",
-          "detail": "한 달 내 관련 규정 발표 예정"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "물리적 수출 통제를 소프트웨어적 강제 차단으로 전환",
-          "detail": "중국으로 유입된 AI 칩의 원격 비활성화 추진"
-        }
-      ],
-      "comparisonContext": "하워드 루트닉 미 상무부 장관이 상원 청문회에서 엔비디아 등 AI 칩 제조사들에게 수출 통제 칩이 중국으로 밀수될 경우 원격으로 기능을 정지시키는 '벽돌화(brick)' 소프트웨어 탑재를 의무화하는 규칙을 한 달 내에 추진하겠다고 밝혔다. 이는 기존의 클라우드 사업자 감시 방식에서 나아가 칩 자체에 물리적·소프트웨어적 위치 추적 및 자폭 기능을 내장하려는 강력한 조치다.",
-      "threeLineSummary": [
-        "미 상무부, 중국으로 밀수되는 AI 칩을 원격으로 차단하는 규정 추진",
-        "엔비디아 등 칩 제조사에 소프트웨어 기반 위치 추적 및 비활성화 요구",
-        "향후 한 달 내 구체적인 법안 및 규칙 발표 예고"
-      ],
-      "whyItMatters": "AI 하드웨어 공급망 통제가 물리적 국경을 넘어 소프트웨어 레벨의 원격 강제 제어 단계로 진입하고 있음을 보여줍니다.",
-      "verificationNote": "TechCrunch AI 보도 기반 교차 확인",
-      "hasOfficialSource": false,
-      "sources": [
-        {
-          "name": "Global AI Breaking",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZFNzZ3dzSUtzT29zQWxZOFJ4WlRabzFCbDYwcTBHV0dQbVljbzRwajQ0WTJjLUZhUVQ4cXEwRVJ2Z0ZjZG4tX09vb3YtWDVtUDBSU0xJUnAtdEV0bF94SlBuUFM0WnpMOEZ2TzhRV3pXRHdHbHBwOHpJeV9QT19HY3YxS2s2bTZ5ZlZFMWFkZUdNX3JxVFB2OU94Z3BxcDFvYUw0R3lMYw?oc=5",
-          "authority": "major_tech_press"
-        }
-      ],
-      "publishedAt": "2026-12-17T20:42:41Z",
-      "discoveredAt": "2026-12-17T20:48:21Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "1시간에-500달러-뉴스n연합-대거-도입-복제본",
-      "tier": "B",
-      "magnitude": 6.8,
-      "category": "industry_policy",
-      "koreanTitle": "제약사, 시간당 500달러 'AI 의사 복제본' 도입",
-      "originalTitle": "의사 지식 1시간에 500달러…제약사들, AI '의사 복제본' 대거 도입 - 뉴스N연합",
-      "oneLineImpact": "제약업계가 의사 지식을 반영한 AI 복제본을 시간당 500달러에 대거 도입",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "시간당 500달러",
-          "detail": "실제 의료 전문가 자문 비용 대비 경제성 확보"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "의사 전문 지식 실시간 모사",
-          "detail": "임상 및 제약 시장 조사 효율성 극대화"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "AI 의사 복제본 상용화",
-          "detail": "제약사의 고비용 의료 자문 프로세스 혁신"
-        }
-      ],
-      "comparisonContext": "기존에 인간 의사를 직접 섭외해 지식을 얻던 방식은 시간과 비용 측면에서 제약이 컸으나, 시간당 500달러의 AI '의사 복제본' 도입으로 제약사들은 임상 데이터 및 시장 조사를 훨씬 빠르고 저렴하게 수행할 수 있게 되었습니다. 다만 실제 인간 전문의의 예외적 임상 판단이나 윤리적 검증 측면에서의 한계는 보완이 필요합니다.",
-      "threeLineSummary": [
-        "제약사들이 시간당 500달러의 비용으로 AI '의사 복제본'을 도입하기 시작함",
-        "실제 의사의 전문 지식을 모사하여 제약 시장 조사 및 임상 준비 과정에 활용",
-        "고비용의 인간 전문가 자문 구조를 대체하며 데이터 수집 속도를 대폭 가속화"
-      ],
-      "whyItMatters": "의료 및 제약 산업에서 AI가 단순 텍스트 생성을 넘어 고비용의 전문직 지식 자문 영역까지 실질적으로 침투하고 있음을 보여주는 사례입니다.",
-      "verificationNote": "단일 국내 뉴스 보도 기반이나 제약업계 실무 트렌드를 반영함",
-      "hasOfficialSource": false,
-      "sources": [
-        {
-          "name": "국내 AI 실전·화제",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9DNm5uaGtkcHhKNlhsV3VySHhnSHdjNUR5RDVQWVZIa2Q1Y2thVG9aSHA5QVdtN0lCLTNuRDgyNGVlRGhCUmVjX2l0b0ZsUE0?oc=5",
-          "authority": "major_tech_press"
-        }
-      ],
-      "publishedAt": "2026-12-17T19:49:25Z",
-      "discoveredAt": "2026-12-17T20:18:20Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "100배-40mb-electron에서-opencode-ram-rust",
-      "tier": "B",
-      "magnitude": 7.0,
-      "category": "dev_open_source",
-      "koreanTitle": "OpenCode, Electron에서 Rust로 전환해 속도 100배 향상",
-      "originalTitle": "OpenCode, Electron에서 Rust 네이티브 앱으로 전환해 최대 100배 빨라지고 RAM 사용량은 최저 40MB",
-      "oneLineImpact": "Electron 제거하고 Rust 기반 Rune으로 전환해 최대 100배 속도 및 40MB 최저 RAM 달성",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "오픈소스 / 무료",
-          "detail": "기존 대비 리소스 소모 대폭 절감"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "최대 100배 빨라짐",
-          "detail": "RAM 사용량 CPU 측 최저 40MB, GPU 측 최저 90MB"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "Chromium 실행 제거",
-          "detail": "설치 파일 최대 40% 축소 및 네이티브 성능 확보"
-        }
-      ],
-      "comparisonContext": "기존 Electron 기반 데스크톱 앱들은 과도한 메모리 사용(RAM 뼛속까지 소모)과 느린 구동 속도가 고질적인 문제였으나, OpenCode v2.6.0은 런타임을 Rust 기반 Rune으로 전면 교체하여 속도를 최대 100배 높이고 RAM 사용량을 최저 40MB 수준으로 극적으로 낮췄습니다. 설치 파일 크기도 40% 줄어들어 가벼운 네이티브 앱 환경을 제공합니다.",
-      "threeLineSummary": [
-        "OpenCode v2.6.0이 데스크톱 및 웹 UI 런타임을 Electron에서 Rust 기반 Rune으로 전환",
-        "속도가 최대 100배 향상되었으며 Windows 작업 관리자 기준 CPU 측 최저 40MB 메모리 사용",
-        "앱 시작 시 Chromium을 실행하지 않아 설치 파일 크기가 최대 40% 감소"
-      ],
-      "whyItMatters": "무거워진 웹 기술 기반 데스크톱 애플리케이션(Electron) 생태계에 반기를 들며, Rust를 통한 네이티브 최적화가 개발자용 도구의 성능을 얼마나 극적으로 끌어올릴 수 있는지 보여줍니다.",
-      "verificationNote": "GeekNews 및 공식 릴리스 노트를 통해 크로스 체크됨",
-      "hasOfficialSource": false,
-      "sources": [
-        {
-          "name": "GeekNews",
-          "url": "https://news.hada.io/topic?id=39184&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "authority": "community_spike"
-        }
-      ],
-      "publishedAt": "2026-12-17T16:40:13Z",
-      "discoveredAt": "2026-12-17T20:18:20Z",
       "isRead": false,
       "isHidden": false,
       "isSimulated": false,
