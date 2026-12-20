@@ -1,10 +1,106 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T04:48:10Z",
-  "sourceCount": 17,
+  "updatedAt": "2026-12-20T05:18:03Z",
+  "sourceCount": 18,
   "model": "gemini-flash-lite-latest",
   "warning": null,
   "events": [
+    {
+      "id": "biggest-blog.google-gemini-live-upgrade-yet",
+      "tier": "A",
+      "magnitude": 8.0,
+      "category": "frontier_model",
+      "koreanTitle": "구글, 제미나이 라이브 역대 최대 규모 업데이트 단행",
+      "originalTitle": "The biggest upgrade to Gemini Live yet - blog.google",
+      "oneLineImpact": "실시간 음성 상호작용 기능 대폭 강화 및 새로운 사용자 경험 제공",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "기존 정책 유지",
+          "detail": "추가 비용 없이 제미나이 라이브 기능 고도화 제공"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "응답 지연 시간 단축",
+          "detail": "자연스러운 실시간 대화 속도 및 음성 인식 정확도 개선"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "인터페이스 및 대화 흐름 개선",
+          "detail": "사용자 편의성을 높인 레이아웃과 멀티태스킹 기능 추가"
+        }
+      ],
+      "comparisonContext": "구글은 이번 제미나이 라이브 업데이트를 통해 기존 실시간 음성 비서 기능의 한계를 극복하고 대화의 자연스러움을 대폭 끌어올렸습니다. 경쟁사인 OpenAI의 고급 음성 기능과 비교해 사용자 접근성을 높인 것이 특징입니다. 다만 복잡한 심층 추론 작업보다는 일상적인 대화와 빠른 정보 탐색에 초점이 맞춰져 있습니다.",
+      "threeLineSummary": [
+        "제미나이 라이브 출시 이후 가장 큰 규모의 기능 개편 진행",
+        "실시간 음성 상호작용의 응답 속도와 자연스러움 대폭 향상",
+        "사용자 편의 중심의 인터페이스 개선으로 체감 성능 극대화"
+      ],
+      "whyItMatters": "AI와의 음성 대화가 더욱 자연스러워지면서 일상적인 업무 보조와 정보 검색 수단으로서의 활용도가 한층 높아졌습니다.",
+      "verificationNote": "구글 공식 블로그 발표 내용을 바탕으로 확인됨",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "Global AI Breaking",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdnJOX19rVERHYnlsWW4zNFQzRWxyN3RMOENnVDdyZTF6d2hNUTJ6UDY5NWIyUzI3dVhFTkN3cktiS2hWVGhFMmlMY1RkeXhVZEpXTUpadGhDWWVkMlJPRkoyM3Y3ZURPRlJSZVNKOUZNNEVkbl9QNWl1c09nWlNqU3RkY3VtRk0?oc=5",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-20T03:07:56Z",
+      "discoveredAt": "2026-12-20T05:18:02Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "detector-synthid",
+      "tier": "B",
+      "magnitude": 7.0,
+      "category": "dev_open_source",
+      "koreanTitle": "구글 SynthID 디텍터, C2PA 콘텐츠 인증 추가",
+      "originalTitle": "New updates to SynthID Detector",
+      "oneLineImpact": "AI 생성 콘텐츠 탐지 도구에 표준 메타데이터 인증 기능 통합",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "무료 제공",
+          "detail": "개발자 및 크리에이터 대상 표준 탐지 기능 지원 확대"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "C2PA 표준 호환",
+          "detail": "이미지 및 미디어 파일의 출처 추적 신뢰도 강화"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "콘텐츠 자격 증명 결합",
+          "detail": "워터마킹 기술과 업계 표준 C2PA 메타데이터 동시 지원"
+        }
+      ],
+      "comparisonContext": "기존 SynthID의 디지털 워터마크 탐지 기능에 오픈 표준인 C2PA 콘텐츠 크레덴셜이 추가되어, AI 생성물 식별의 상호운용성과 신뢰성이 크게 향상되었습니다. 단일 기업의 기술에 의존하지 않고 업계 표준과 연동된다는 점에서 차별화됩니다.",
+      "threeLineSummary": [
+        "SynthID 디텍터에 C2PA 콘텐츠 자격 증명 기능 신규 통합",
+        "AI 생성 이미지 및 미디어의 출처와 진위 여부 파악 용이",
+        "업계 표준 규격과의 연동으로 디지털 콘텐츠 보안 생태계 기여"
+      ],
+      "whyItMatters": "AI 생성물로 인한 가짜뉴스 및 저작권 문제를 해결하기 위한 글로벌 표준 인증 방식을 실무에 바로 적용할 수 있게 되었습니다.",
+      "verificationNote": "구글 AI 공식 업데이트 공지 기반",
+      "hasOfficialSource": true,
+      "sources": [
+        {
+          "name": "Google AI",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+          "authority": "official_lab"
+        }
+      ],
+      "publishedAt": "2026-12-10T17:00:00Z",
+      "discoveredAt": "2026-12-20T05:18:02Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
     {
       "id": "1500km-검증-광주-무인차-바꾸려면-실증",
       "tier": "B",
@@ -14624,102 +14720,6 @@
       ],
       "publishedAt": "2026-12-17T02:07:39Z",
       "discoveredAt": "2026-12-17T02:18:00Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "개발-돌봄-보급-복지-윤리-최초",
-      "tier": "B",
-      "magnitude": 6.2,
-      "category": "industry_policy",
-      "koreanTitle": "한국보건복지인재원, 국내 최초 '복지·돌봄 AI 윤리 표준교재' 보급",
-      "originalTitle": "한국보건복지인재원, '복지·돌봄 AI 윤리 표준교재' 최초 개발·보급 - 톱뉴스",
-      "oneLineImpact": "복지 및 돌봄 현장의 AI 도입을 위한 최초의 윤리 표준 지침 마련",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "공공 무료 보급",
-          "detail": "전국 복지·돌봄 현장 교육용 표준 교재"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "최초 제정",
-          "detail": "취약계층 대상 AI 서비스 윤리 기준 확립"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "실무형 윤리 가이드",
-          "detail": "돌봄 로봇 및 AI 상담 적용 시 준수사항 규정"
-        }
-      ],
-      "comparisonContext": "기존 범용 AI 윤리 가이드라인의 추상적 한계를 넘어, 복지 및 돌봄이라는 특수 현장에서 발생할 수 있는 프라이버시 침해, 차별, 알고리즘 편향 등을 구체적으로 다룬 최초의 표준 교재다. 현업 종사자들의 AI 리터러시 제고에 기여할 것으로 기대된다.",
-      "threeLineSummary": [
-        "한국보건복지인재원, 복지·돌봄 분야 AI 윤리 표준교재 최초 개발",
-        "취약계층 대상 AI 서비스 활용 시 지켜야 할 윤리적 기준 제시",
-        "전국 복지 시설 및 교육 기관에 배포하여 실무 적용 유도"
-      ],
-      "whyItMatters": "AI가 공공 복지 및 돌봄 현장에 빠르게 파고드는 시점에서 인간 중심의 안전망과 윤리 기준을 다지는 제도적 기반이 됩니다.",
-      "verificationNote": "톱뉴스 보도 기준 한국보건복지인재원의 공식 교재 개발 및 보급 사실 확인.",
-      "hasOfficialSource": false,
-      "sources": [
-        {
-          "name": "국내 AI 실전·화제",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1QalRRTmRkZ2hwaFZaaFpicklBb25NVDZrTWN0S0duM2V1WXplbFZnOEV5MHZxQnQtbTlrYlpLR1F0blFTS0tyckE2NGhVdkhyWE1xUzF1a3J4d1E5MV8yV1Y4T0tMREgxVmJxRGpYdw?oc=5",
-          "authority": "major_tech_press"
-        }
-      ],
-      "publishedAt": "2026-12-17T02:03:36Z",
-      "discoveredAt": "2026-12-17T02:18:00Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "80-built-hn-playground-show-wisdom",
-      "tier": "B",
-      "magnitude": 6.8,
-      "category": "dev_open_source",
-      "koreanTitle": "80세 개발자가 AI로 구축한 역사적 석학 대화 플랫폼",
-      "originalTitle": "Show HN: I'm 80 and built a wisdom playground with AI",
-      "oneLineImpact": "역사 속 위대한 사상가들과 실시간 대화하는 'The Wisdom Table' 커뮤니티 호응",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "무료 웹 서비스",
-          "detail": "개인 개발 오픈 플레이그라운드 형태"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "인물별 맞춤 응답",
-          "detail": "철학자 및 사상가 페르소나 구현 정확도 호평"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "다중 사상가 토론",
-          "detail": "철학, 삶의 질문을 인류 역사상 지혜로운 멘토들과 논의"
-        }
-      ],
-      "comparisonContext": "80세의 고령 개발자가 직접 구축한 AI 플레이그라운드 프로젝트로, 알란 왓츠, 붓다, 노자 등 역사적 인물들의 페르소나를 활용해 삶의 고민을 상담할 수 있는 웹 서비스입니다. 단순한 챗봇을 넘어 각 인물의 고유한 사상적 관점을 반영한 답변 구조로 Hacker News에서 110점 이상의 긍정적 반응을 얻었습니다. 상용 프론티어 모델의 API를 활용한 창의적 개인 개발 생태계의 모범 사례를 보여줍니다.",
-      "threeLineSummary": [
-        "80세 개발자가 역사 속 지혜로운 사상가들과 대화하는 AI 플랫폼 공개",
-        "알란 왓츠, 붓다, 노자 등 선택한 인물들의 철학적 관점에 기반한 정교한 응답 제공",
-        "Hacker News 커뮤니티에서 독창적인 아이디어와 높은 사용자 만족도로 주목받음"
-      ],
-      "whyItMatters": "나이에 구애받지 않고 최신 AI 기술을 활용해 실질적인 가치를 지닌 창의적 서비스를 직접 구현해 낸 개발 생태계의 다양성을 보여줍니다.",
-      "verificationNote": "Hacker News 커뮤니티 크라우드 소스 데이터, 110점 획득",
-      "hasOfficialSource": false,
-      "sources": [
-        {
-          "name": "Hacker News",
-          "url": "https://wisdomtable.ai/",
-          "authority": "community_spike"
-        }
-      ],
-      "publishedAt": "2026-12-16T23:02:25Z",
-      "discoveredAt": "2026-12-17T02:17:56Z",
       "isRead": false,
       "isHidden": false,
       "isSimulated": false,
