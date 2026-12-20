@@ -1,10 +1,58 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T06:48:13Z",
-  "sourceCount": 18,
+  "updatedAt": "2026-12-20T07:18:04Z",
+  "sourceCount": 19,
   "model": "gemini-flash-lite-latest",
-  "warning": null,
+  "warning": "글로벌 트랙 오류: 'list' object has no attribute 'get'",
   "events": [
+    {
+      "id": "unist-공개-관리-군수품-문서-브릿지경제",
+      "tier": "B",
+      "magnitude": 6.8,
+      "category": "industry_policy",
+      "koreanTitle": "UNIST-해군·해병대, AI 군수품 관리 및 문서 활용 성과 공개",
+      "originalTitle": "UNIST, 해군·해병대 AI 연구 첫해 성과 공개…군수품 관리·문서 활용 지원 - 브릿지경제",
+      "oneLineImpact": "국방 현장에 AI 도입을 확대해 군수품 관리와 행정 문서 처리 효율성을 대폭 개선",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "국방 특화 연구용",
+          "detail": "공공 및 군사 보안 환경 맞춤형 구축"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "문서 처리 및 재고 관리 자동화",
+          "detail": "기존 수작업 행정 대비 처리 시간 대폭 단축"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "해군·해병대 실전 AI 적용",
+          "detail": "군수품 관리와 대량 문서 검색·활용 지원 첫해 가시적 성과 도출"
+        }
+      ],
+      "comparisonContext": "기존의 수작업 위주 군수 행정 및 문서 관리 방식에서 벗어나, AI를 활용해 정보 검색과 재고 관리의 정확도를 높였다. 국방 부문의 특폐된 보안 기준을 충족하면서 실무 지원 능력을 검증했다는 점에서 의의가 크다. 다만 실제 전방 부대 전면 도입을 위해서는 추가적인 보안 검증과 안정성 테스트가 요구된다.",
+      "threeLineSummary": [
+        "UNIST와 해군·해병대가 AI 연구 협력 첫해 주요 성과를 공개함",
+        "군수품 재고 관리 및 대규모 행정 문서 활용을 AI로 지원함",
+        "국방 부문 실무 효율성을 높이는 실전 AI 도입 사례로 주목받음"
+      ],
+      "whyItMatters": "보안이 엄격한 국방 분야에서 AI가 실제 행정과 군수 관리에 성공적으로 적용될 수 있음을 보여주는 국내 대표적인 실전 사례입니다.",
+      "verificationNote": "국내 AI 속보 및 실전·화제 복수 매체 교차 확인",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "국내 AI 속보",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8wa2NPYXFhRkMxUXRBd2ZUa2ZIS2p0aWVaN3dNQTF4NWl4ZUFYbXdjcHliZHlWYTVJYlpkcXBxbmtGZVV2RHEzZGNaZnk1OVAtVXNpazk2VVc0dw?oc=5",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-20T06:54:00Z",
+      "discoveredAt": "2026-12-20T07:18:04Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
     {
       "id": "30배-개선...처리-기술-모델-바꿔치기-속도",
       "tier": "A",
@@ -14672,54 +14720,6 @@
       ],
       "publishedAt": "2026-12-17T09:40:00Z",
       "discoveredAt": "2026-12-17T02:48:07Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "around-countries-expanding-languages-playground-world.",
-      "tier": "B",
-      "magnitude": 6.8,
-      "category": "frontier_model",
-      "koreanTitle": "구글, 제미나이 플레이그라운드 지원 국가 및 언어 대폭 확장",
-      "originalTitle": "Playground is expanding to more countries and languages around the world.",
-      "oneLineImpact": "제미나이 플레이그라운드가 30개 이상의 신규 국가와 언어로 서비스를 확대 개편함.",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "기본 제공",
-          "detail": "기존 플랫폼 이용자 대상 무료 확대 적용"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "글로벌 접근성 강화",
-          "detail": "30개국 이상 추가 지원으로 지연 시간 및 언어 장벽 완화"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "다국어 지원 대폭 추가",
-          "detail": "비영어권 지역 사용자의 AI 실험 환경 개선"
-        }
-      ],
-      "comparisonContext": "기존에 제한된 지역에서만 테스트할 수 있었던 제미나이 플레이그라운드가 30개국 이상으로 커버리지를 넓혔다. 다양한 언어 환경에서의 AI 테스트가 원활해졌으나, 전용 유료 플랜이나 하드웨어 가속 관련 세부 벤치마크 수치는 공개되지 않았다.",
-      "threeLineSummary": [
-        "제미나이 플레이그라운드 서비스 지역 30개국 이상 추가",
-        "비영어권 국가 사용자를 위한 다국어 지원 대폭 강화",
-        "글로벌 개발자와 연구진의 접근성과 테스트 편의성 향상"
-      ],
-      "whyItMatters": "글로벌 개발자와 연구원들이 더 넓은 지역에서 제미나이 기반의 다양한 실험을 지연 없이 수행할 수 있게 됩니다.",
-      "verificationNote": "Google AI 공식 블로그 발표 기반, Official=True",
-      "hasOfficialSource": true,
-      "sources": [
-        {
-          "name": "Google AI",
-          "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
-          "authority": "official_lab"
-        }
-      ],
-      "publishedAt": "2026-12-10T17:00:00Z",
-      "discoveredAt": "2026-12-17T02:48:00Z",
       "isRead": false,
       "isHidden": false,
       "isSimulated": false,
