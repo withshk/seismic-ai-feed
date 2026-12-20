@@ -1,10 +1,154 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T20:11:24Z",
+  "updatedAt": "2026-12-20T20:21:17Z",
   "sourceCount": 21,
   "model": "gemini-flash-lite-latest",
   "warning": null,
   "events": [
+    {
+      "id": "1.5-40-aot-bun-claude-code",
+      "tier": "B",
+      "magnitude": 7.0,
+      "category": "dev_open_source",
+      "koreanTitle": "Bun 1.5 AOT 컴파일러 탑재 및 Claude Code 성능 최적화",
+      "originalTitle": "Bun 1.5 ships AOT compiler; Claude Code drops 40% memory, CPU - AI Weekly",
+      "oneLineImpact": "Bun 1.5 AOT 컴파일러 도입과 Claude Code 메모리·CPU 40% 절감",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "무료 오픈 생태계",
+          "detail": "오픈소스 및 개발자 도구 업데이트 제공"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "메모리 및 CPU 40% 감소",
+          "detail": "Claude Code 구동 시 자원 소모 대폭 축소"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "Bun 1.5 AOT 컴파일러 탑재",
+          "detail": "런타임 성능 향상 및 에이전트 효율성 개선"
+        }
+      ],
+      "comparisonContext": "Bun 1.5는 새롭게 AOT(Ahead-Of-Time) 컴파일러를 탑재하여 실행 성능을 대폭 끌어올렸으며, 개발 도구인 Claude Code는 자원 사용량을 이전 대비 40% 수준으로 절감했습니다. 이를 통해 대규모 개발 작업 시 시스템 부하를 크게 줄이고 반응 속도를 개선할 수 있게 되었습니다.",
+      "threeLineSummary": [
+        "Bun 1.5 버전 정식 출시 및 AOT 컴파일러 탑재",
+        "Claude Code, 메모리 및 CPU 사용량 40% 절감 달성",
+        "개발자 생태계 내 자원 효율성과 실행 속도 대폭 향상"
+      ],
+      "whyItMatters": "개발 환경에서 리소스 소모가 큰 AI 코딩 도구와 런타임의 성능이 개선되어 실무 작업의 효율성과 쾌적함이 크게 높아집니다.",
+      "verificationNote": "Global AI Breaking 비공식 IT 외신 보도 기반",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "Global AI Breaking",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRlNqN2dad2RDMi1BNGx0N1lTV1poaUZlMVVUTERfeHRmd2lDUW1EeVhQQ3gwOGZaOXNhbWVHT2dYRF9NTkNaLXRjWTZVZXhkZTRRRjB2WlIzcVdaSUZJNnRwcm43THFHUDdpdjVBV2lKOHZYaDNNYjVhdU14UEZpbDJtV1ItcS14ZHVKcA?oc=5",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-20T19:58:31Z",
+      "discoveredAt": "2026-12-20T20:21:17Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "agent-anthropic-claude-emergent-failures-finds",
+      "tier": "B",
+      "magnitude": 6.8,
+      "category": "dev_open_source",
+      "koreanTitle": "Anthropic 연구: Claude 에이전트 팀이 조직의 실패를 반복",
+      "originalTitle": "Anthropic Study Finds Claude Agent Teams Repeat Org Failures - Emergent",
+      "oneLineImpact": "Claude 에이전트 팀 구성 시 인간 조직의 구조적 한계와 오류가 그대로 재현",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "연구 보고서 공개",
+          "detail": "Anthropic 공식 연구 결과 발표"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "조직적 실패 패턴 재현",
+          "detail": "다중 에이전트 협업 시 소통 오류 및 비효율 발생"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "에이전트 협업 구조 분석",
+          "detail": "인간 조직의 단점이 AI 멀티 에이전트 팀에 미치는 영향 규명"
+        }
+      ],
+      "comparisonContext": "Anthropic의 최신 연구에 따르면, 다수의 Claude 에이전트를 팀 단위로 묶어 협업을 지시할 경우 효율성이 극대화되는 대신 인간 조직이 겪는 커뮤니케이션 단절이나 구조적 실패 패턴이 그대로 재현되는 것으로 나타났습니다. 단순 모델 성능 향상 외에도 에이전트 간의 협업 설계와 거버넌스가 중요함을 시사합니다.",
+      "threeLineSummary": [
+        "Anthropic, Claude 에이전트 팀 운영 관련 연구 결과 발표",
+        "다중 AI 협업 시 인간 조직의 구조적 실패 및 오류 반복 확인",
+        "향후 멀티 에이전트 시스템 설계 시 새로운 한계점 제시"
+      ],
+      "whyItMatters": "멀티 에이전트 시스템을 실제 업무에 도입할 때 단순 성능뿐만 아니라 조직적 오류를 방지하는 거버넌스 설계가 필수적임을 보여줍니다.",
+      "verificationNote": "Emergent 및 AI Weekly 보도 기반",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "Global AI Breaking",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9uSTFGSDIwMUphT2xMbnZYOEVvV1dMYV81RGIzSnlYMGFDdWlxa2QtUkJRUDBwRFZPdGZDUFlsdDlsNDNPZHVaSTlFWUZfM2RnbVhyZk1GVG5IclBEMlNRVDdJUzB4SWwwal9jaVpTYUU3eHNieE5TYm9oM3dvdUk?oc=5",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-20T19:45:09Z",
+      "discoveredAt": "2026-12-20T20:21:17Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "456-5m-9.5-b200s-base-creating",
+      "tier": "A",
+      "magnitude": 7.8,
+      "category": "dev_open_source",
+      "koreanTitle": "DeepSeek V4 Flash 기반 INTELLECT-4 오픈소스 모델 공개",
+      "originalTitle": "Starting from the DeepSeek V4 Flash Base model, we post-trained INTELLECT-4 on Model Factory, creating all the data in-house using Data Factory SFT, RL, and evals all ran in Model Factory The RL run took 9.5 days on 456 NVIDIA B200s We ran over 5M r - X",
+      "oneLineImpact": "456개의 NVIDIA B200 GPU로 9.5일간 강화학습 거쳐 학습 완료",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "오픈소스 모델",
+          "detail": "사내 데이터 팩토리 활용 오픈 후속 학습"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "NVIDIA B200 456대 연산",
+          "detail": "강화학습(RL) 수행 기간 9.5일 소요"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "DeepSeek V4 Flash 활용",
+          "detail": "Data Factory SFT 및 RL 전면 적용"
+        }
+      ],
+      "comparisonContext": "본 모델은 DeepSeek V4 Flash Base 모델을 기반으로 하며, Model Factory에서 SFT와 RL, 평가 과정을 거쳐 자체 제작된 데이터로 후속 학습되었습니다. 456대의 고성능 NVIDIA B200 GPU를 동원하여 9.5일 동안 대규모 강화학습을 수행한 것이 특징입니다. 오픈소스 생태계에서 고성능 베이스 모델을 활용한 대규모 후속 학습의 모범 사례를 보여줍니다.",
+      "threeLineSummary": [
+        "DeepSeek V4 Flash Base 모델을 기반으로 INTELLECT-4 후속 학습 진행",
+        "사내 Data Factory를 통해 SFT, RL, 평가 데이터 전량 자체 구축",
+        "456대의 NVIDIA B200 GPU를 활용해 9.5일간의 강화학습 수행"
+      ],
+      "whyItMatters": "최신 고성능 베이스 모델을 오픈소스 환경에서 어떻게 효율적으로 후속 학습하고 커스텀할 수 있는지 보여주는 실전 개발 사례입니다.",
+      "verificationNote": "X 플랫폼 개발자 공식 계정 발표 (UniqueSources: 1, Official: False)",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "X (AI 속보·유출)",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE90YVpxLWdxNDRubUlUcWs0ZXF6RGVseE5PSk10bzgteGtTNzJtNFg1QVZ2cldTOG5mNTU4YTBRQnVZM2g0eXlGVUw5Y3pzTkVGS19oOG82aFU0aUh5SG4wM20ydjhnUQ?oc=5",
+          "authority": "x_social"
+        }
+      ],
+      "publishedAt": "2026-12-19T04:18:48Z",
+      "discoveredAt": "2026-12-20T20:21:15Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
     {
       "id": "accelerating-beta-color-development-open",
       "tier": "B",
@@ -14541,150 +14685,6 @@
       ],
       "publishedAt": "2026-12-18T11:33:52Z",
       "discoveredAt": "2026-12-18T11:48:04Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "learn-learning-machine-should-still-students",
-      "tier": "B",
-      "magnitude": 6.8,
-      "category": "industry_policy",
-      "koreanTitle": "독일 대학 머신러닝 입문 과정 대대적 개편 논의",
-      "originalTitle": "What Should Students of Machine Learning Still Learn?",
-      "oneLineImpact": "AI 에이전트 보편화에 따라 대학 머신러닝 교육의 초점이 '구현'에서 '평가와 목표 설정'으로 이동",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "대학 공공 교육 과정 혁신",
-          "detail": "독일 134개 공공 기관 내 224개 입문 모듈 전수 조사 결과 반영"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "모듈의 59%가 결과 평가 항목 부재",
-          "detail": "코드 구현의 비중이 줄어드는 반면 목표 설정과 결과 검증의 중요성 급증"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "AI 시대에 맞춘 새로운 실습 원칙 5가지 제안",
-          "detail": "모든 학생에게 동일 에이전트 제공 및 에이전트 없는 토론 평가 도입"
-        }
-      ],
-      "comparisonContext": "과거 학생들이 직접 코드를 구현하고 적용하던 방식에서 벗어나, 2025년 이후 AI 에이전트가 코딩을 직접 수행하는 환경에 발맞춘 학계의 자성입니다. 조사에 따르면 기존 강의 계획의 59%가 결과 해석이나 평가 과정을 다루지 않고 있어, 향후 고등 교육 과정의 패러다임 전환이 불가피함을 보여줍니다.",
-      "threeLineSummary": [
-        "독일 내 134개 대학의 224개 머신러닝 입문 모듈을 분석한 결과, 코딩 생산 기능은 줄고 결과 '평가' 역량이 중요해졌습니다.",
-        "과거 교육 과정의 대다수가 결과 해석이나 나이브 베이스라인 비교를 다루지 않았던 한계를 지적했습니다.",
-        "대학이 동일한 AI 에이전트를 제공하고 에이전트 배제 토론을 통해 평가하는 새로운 실습 원칙이 제안되었습니다."
-      ],
-      "whyItMatters": "AI가 코딩과 구현을 대신하는 시대에 발맞춰 컴퓨터 과학 및 머신러닝 교육이 단순 실습 위주에서 아키텍처 판단과 목표 설정 위주로 어떻게 재편되어야 하는지 명확한 방향성을 제시합니다.",
-      "verificationNote": "arXiv 논문(cs.CY) 및 Hacker News 토론 기반 분석",
-      "hasOfficialSource": false,
-      "sources": [
-        {
-          "name": "Hacker News (급상승)",
-          "url": "https://arxiv.org/abs/2612.28743",
-          "authority": "community_spike"
-        }
-      ],
-      "publishedAt": "2026-12-18T07:55:04Z",
-      "discoveredAt": "2026-12-18T11:48:04Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "benchmarks-damned-lies",
-      "tier": "B",
-      "magnitude": 6.5,
-      "category": "industry_policy",
-      "koreanTitle": "수학자 300인, Anthropic AI 수학 증명 방식 반대 청원",
-      "originalTitle": "Lies, Damned Lies, and AI Benchmarks",
-      "oneLineImpact": "AI 생성 수학 증명의 검증 엄밀성 부족 및 동료 평가 절차 무시 비판",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "해당 없음 (수학계 청원)",
-          "detail": "전 세계 수학 연구자 300여 명 참여"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "AI 자동 증명 검증 요구",
-          "detail": "Anthropic 소속 연구원 발표 방식 성토"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "엄밀한 학술 검증 요구",
-          "detail": "무분별한 AI 생성 논증 발표에 제동"
-        }
-      ],
-      "comparisonContext": "Anthropic 소속 연구진의 AI 기반 수학 증명 성과 발표에 대해 300명 이상의 학술 수학자가 서명한 반대 청원이 제출되었습니다. 기존 학학계의 동료 평가(Peer-review) 절차를 정식으로 거치지 않은 AI 생성 증명이 학술 현장에 혼란을 줄 수 있다는 지적으로, AI를 활용한 과학·수학 난제 해결 시 더욱 엄격한 검증 표준이 요구되고 있습니다.",
-      "threeLineSummary": [
-        "Anthropic의 레벤트 알포게 연구원이 주도한 AI 수학 증명 검증 방식에 대해 수학자 300여 명 청원 서명",
-        "AI가 생성한 수학적 논증의 엄밀성과 전통적인 학술 동료 평가 절차 생략에 대한 깊은 우려 표명",
-        "과학 및 수학 난제 연구에 AI를 도입할 때 성과 발표 지침과 검증 기준에 대한 학계 논쟁 확산"
-      ],
-      "whyItMatters": "AI 연구 기관이 발표하는 수학 및 과학 분야 성과에 대한 외부 교차 검증 압박이 커집니다. AI 가설 생성이 보편화됨에 따라 단순 모델 성능 발표를 넘어 실제 학학계 인정 기준이 엄격해질 전망입니다.",
-      "verificationNote": "글로벌 IT 매체 및 청원 서명 보도 확인 완료",
-      "hasOfficialSource": false,
-      "sources": [
-        {
-          "name": "Hacker News (급상승)",
-          "url": "https://hamel.dev/blog/posts/benchmarks/",
-          "authority": "community_spike"
-        }
-      ],
-      "publishedAt": "2026-12-18T08:44:07Z",
-      "discoveredAt": "2026-12-18T10:49:02Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "15곳-18곳-걸리던-구글-만에-발생",
-      "tier": "A",
-      "magnitude": 7.8,
-      "category": "scientific_breakthrough",
-      "koreanTitle": "구글 AI, 에볼라 발생 지역 18곳 중 15곳 예측 성공",
-      "originalTitle": "구글 AI, 에볼라 발생 지역 18곳 중 15곳 예측...수주 걸리던 분석도 수분 만에",
-      "oneLineImpact": "수주 걸리던 에볼라 발생 예측 분석을 수분 만에 완료, 18곳 중 15곳 적중",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "공공 의료 연구용 적용",
-          "detail": "기존 역학 조사 비용 대비 시간 대폭 절감"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "18곳 중 15곳 예측 성공",
-          "detail": "분석 소요 시간 기존 수주에서 수분으로 단축"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "실시간 역학 위험 지역 예측",
-          "detail": "보건 당국의 신속한 초기 대응 지원 가능"
-        }
-      ],
-      "comparisonContext": "구글 AI가 전염병 확산 예측 모델에서 기존 인간 전문가들의 수주 간 역학 조사 과정을 단 몇 분 만에 완수해냈다. 특히 위험 지역 18곳 중 15곳을 정확히 예측해내며 실전 공중보건 위기 대응에서 인간 전문가를 능가하는 속도와 정확도를 입증했다. 향후 전 세계 감염병 확산 방지의 핵심적인 실전 돌파구로 작용할 전망이다.",
-      "threeLineSummary": [
-        "에볼라 발생 위험 지역 18곳 중 15곳 정확히 예측",
-        "기존 수주 이상 걸리던 분석 작업을 수분 만에 완료",
-        "공중보건 위기 대응에서 압도적인 시간 단축 효과 입증"
-      ],
-      "whyItMatters": "의학 및 역학 조사 분야에서 AI가 인간 전문 분석가의 속도와 정확도를 실제 현장에서 압도한 대표적 사례입니다.",
-      "verificationNote": "AI타임스 보도, 교차 검증 권장",
-      "hasOfficialSource": false,
-      "sources": [
-        {
-          "name": "AI타임스",
-          "url": "https://www.aitimes.com/news/articleView.html?idxno=218603",
-          "authority": "major_tech_press"
-        }
-      ],
-      "publishedAt": "2026-12-18T16:38:31Z",
-      "discoveredAt": "2026-12-18T08:18:09Z",
       "isRead": false,
       "isHidden": false,
       "isSimulated": false,
