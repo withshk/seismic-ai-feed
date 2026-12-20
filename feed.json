@@ -1,10 +1,58 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T19:41:19Z",
+  "updatedAt": "2026-12-20T19:51:14Z",
   "sourceCount": 21,
   "model": "gemini-flash-lite-latest",
   "warning": null,
   "events": [
+    {
+      "id": "15-languages-phonon-speaks-tts",
+      "tier": "B",
+      "magnitude": 6.8,
+      "category": "dev_open_source",
+      "koreanTitle": "오픈소스 음성 합성 모델 Phonon TTS, 15개 언어 지원 업데이트",
+      "originalTitle": "Phonon TTS now speaks 15 languages",
+      "oneLineImpact": "gradium/phonon-40m-ar 모델, 15개 언어로 텍스트 음성 변환 지원",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "Hugging Face 무료 오픈소스",
+          "detail": "추가 비용 없이 허깅페이스에서 다운로드 및 활용 가능"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "40M 파라미터 규모",
+          "detail": "가벼운 용량으로 15개 다국어 음성 합성 처리 구현"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "다국어 지원 확대",
+          "detail": "기존 대비 지원 언어가 15개로 늘어나 글로벌 활용성 향상"
+        }
+      ],
+      "comparisonContext": "gradium/phonon-40m-ar 기반의 가벼운 40M 파라미터 텍스트 음성 변환(TTS) 모델로, 기존 모델들 대비 다국어 지원 범위를 15개 언어로 넓혔습니다. 허깅페이스를 통해 공개되어 개발자들이 자원 부담 없이 오픈소스로 접근할 수 있습니다. 대규모 상용 TTS에 비해 경량화된 구조를 지녀 온프레미스 환경 배포에 유리합니다.",
+      "threeLineSummary": [
+        "gradium/phonon-40m-ar 텍스트 음성 변환 모델 업데이트 적용",
+        "지원 언어가 총 15개국 언어로 대폭 확장됨",
+        "허깅페이스를 통해 개발자들이 자유롭게 오픈소스 활용 가능"
+      ],
+      "whyItMatters": "다국어 지원이 필요한 경량 음성 합성 애플리케이션을 개발할 때 비용 부담 없이 빠르게 적용할 수 있는 선택지가 늘어났습니다.",
+      "verificationNote": "Hugging Face 공식 저장소 업데이트 내역으로 검증됨",
+      "hasOfficialSource": true,
+      "sources": [
+        {
+          "name": "Hugging Face",
+          "url": "https://huggingface.co/blog/phonon-15-languages",
+          "authority": "official_lab"
+        }
+      ],
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "discoveredAt": "2026-12-20T19:51:14Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
     {
       "id": "5달러짜리-dect-esp-dect-esp32-s3로-hn-show",
       "tier": "B",
@@ -14637,54 +14685,6 @@
       ],
       "publishedAt": "2026-12-17T13:40:46Z",
       "discoveredAt": "2026-12-18T07:18:10Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "ms와-경쟁-기업용-내년-메타-뮤즈",
-      "tier": "B",
-      "magnitude": 6.8,
-      "category": "frontier_model",
-      "koreanTitle": "메타, 내년 상반기 기업용 AI '뮤즈' 출시",
-      "originalTitle": "메타, 내년 상반기 기업용 '뮤즈' 출시 추진...오픈AI·MS와 경쟁",
-      "oneLineImpact": "메타, OpenAI·MS와 경쟁할 기업용 AI '뮤즈' 내년 상반기 출시 추진",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "추후 공개 예정",
-          "detail": "기업용 B2B 시장 타겟팅 플랜 준비 중"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "오픈AI·MS 모델 대항마",
-          "detail": "기업 환경 최적화 성능 검증 단계"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "기업용 워크플로우 통합",
-          "detail": "오픈소스 중심에서 상용 기업용 솔루션으로 확장"
-        }
-      ],
-      "comparisonContext": "메타가 기존 오픈소스 기반 전략에서 벗어나 본격적으로 OpenAI 및 마이크로소프트가 선점한 기업용(B2B) AI 시장을 정조준한다. 내년 상반기 출시될 '뮤즈'는 기업 고객의 보안과 맞춤형 워크플로우 통합에 초점을 맞출 것으로 예상된다. 기존 빅테크의 독점적 기업용 AI 생태계에 강력한 대항마가 될지 주목된다.",
-      "threeLineSummary": [
-        "메타, 내년 상반기 기업용 AI 에이전트 '뮤즈' 출시 추진",
-        "OpenAI 및 마이크로소프트의 기업용 AI 생태계와 본격 경쟁 예고",
-        "기업 맞춤형 워크플로우 및 보안 강화 기능 탑재 전망"
-      ],
-      "whyItMatters": "오픈소스 진영을 이끌어온 메타가 상용 B2B 시장에 본격 진출하면서 기업용 AI 소프트웨어 가격 및 성능 경쟁이 한층 치열해질 전망이다.",
-      "verificationNote": "AI타임스 단독 보도 기반, 공식 발표 전 준비 단계 확인",
-      "hasOfficialSource": false,
-      "sources": [
-        {
-          "name": "AI타임스",
-          "url": "https://www.aitimes.com/news/articleView.html?idxno=218602",
-          "authority": "major_tech_press"
-        }
-      ],
-      "publishedAt": "2026-12-18T14:55:41Z",
-      "discoveredAt": "2026-12-18T06:48:08Z",
       "isRead": false,
       "isHidden": false,
       "isSimulated": false,
