@@ -1,10 +1,58 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T01:18:02Z",
-  "sourceCount": 19,
+  "updatedAt": "2026-12-20T01:48:03Z",
+  "sourceCount": 18,
   "model": "gemini-flash-lite-latest",
   "warning": null,
   "events": [
+    {
+      "id": "1억-ai넷-anthropic-거대-공개-과학자들과의",
+      "tier": "A",
+      "magnitude": 7.8,
+      "category": "scientific_breakthrough",
+      "koreanTitle": "앤트로픽, '클로드 추측' 공개…생물학 난제 해결에 1억 달러 지원",
+      "originalTitle": "[AI 바이오] 앤트로픽, \"생물학 난제 다 푼다\"… '클로드 추측' 수백 건 공개·최대 1억 달러 지원. 인공지능(AI) 거대 기업 앤트로픽(Anthropic)이 생물학계의 미해결 난제를 정복하기 위해 전 세계 과학자들과의 대규모 협업에 나섰다. - AI넷",
+      "oneLineImpact": "앤트로픽, 생물학계 미해결 난제 정복 위해 수백 건의 '클로드 추측' 공개 및 최대 1억 달러 연구 지원",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "최대 1억 달러 연구 지원",
+          "detail": "전 세계 과학자 대상 대규모 자금 투입"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "수백 건의 생물학 난제 추측",
+          "detail": "AI의 과학적 가설 생성 및 검증 능력 실전 투입"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "생물학 분야 전용 협업 생태계 구축",
+          "detail": "기존 챗봇 형태를 넘어 과학적 발견 직접 유도"
+        }
+      ],
+      "comparisonContext": "기존 AI가 단순 질의응답이나 코드 작 중심이었다면, 이번 프로젝트는 앤트로픽의 Claude를 활용해 생물학계의 복잡한 미해결 난제를 직접 해결하도록 유도하는 전례 없는 대규모 과학 협업 프로그램이다. 수백 건의 구체적인 '클로드 추측'을 전 세계 과학자들에게 개방하고 최대 1억 달러의 막대한 자금을 지원함으로써, AI가 단순 조력자를 넘어 실제 과학적 발견의 주체로 도약할 수 있는 실전 돌파구를 마련했다.",
+      "threeLineSummary": [
+        "앤트로픽, 생물학계 미해결 난제 해결을 위한 '클로드 추측' 수백 건 전격 공개",
+        "전 세계 과학자들과의 대규모 협업을 위해 최대 1억 달러 규모의 연구 지원금 투입",
+        "AI의 가설 생성 능력을 활용해 바이오 및 생명과학 분야의 실질적 난제 정복 추진"
+      ],
+      "whyItMatters": "AI가 단순 텍스트 처리를 넘어 인류의 생물학적·의학적 난제를 해결하는 실질적인 과학적 도구로 진화하고 있음을 보여주는 결정적 사건입니다.",
+      "verificationNote": "국내 AI 속보 및 AI넷 복수 매체 보도이나 공식 발표 세부 검증 필요",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "국내 AI 속보",
+          "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE9SYjBjSnRjR3VWSldMOXE1dll6UmxPNVhxSXUxaGNzTENlMDh6cWZ4ZUZSdUVMZzVPUlJCR3pWUEs?oc=5",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-20T01:12:00Z",
+      "discoveredAt": "2026-12-20T01:48:03Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
     {
       "id": "eu-규정-기계-기반-물리-세계",
       "tier": "B",
@@ -14647,54 +14695,6 @@
       ],
       "publishedAt": "2026-12-17T00:40:09Z",
       "discoveredAt": "2026-12-17T00:55:22Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "건설-넘어-롯데이노베이트-산업별-산업으로-용어",
-      "tier": "B",
-      "magnitude": 6.8,
-      "category": "industry_policy",
-      "koreanTitle": "롯데이노베이트, 산업별 전문 용어 지원 AI 통번역 플랫폼 출시",
-      "originalTitle": "롯데이노베이트, 산업별 전문 용어 이해하는 AI 통번역 플랫폼 출시…건설 넘어 전 산업으로 - 인공지능신문",
-      "oneLineImpact": "건설을 넘어 전 산업 분야의 전문 용어까지 정확히 이해하는 AI 통번역 플랫폼 공개",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "기업용 맞춤형 서비스",
-          "detail": "기존 범용 번역기 대비 B2B 특화 요금 체계 적용"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "산업별 전문 용어 반영",
-          "detail": "건설 등 특수 도메인 용어 번역 정확도 대폭 개선"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "전 산업군으로 확장",
-          "detail": "기존 건설 중심에서 다양한 산업 전문 용어 지원으로 확대"
-        }
-      ],
-      "comparisonContext": "기존 범용 AI 통번역 서비스들이 복잡한 산업별 전문 용어와 은어를 제대로 번역하지 못하던 한계를 극복했다. 건설 분야에서 검증된 번역 역량을 바탕으로 전 산업군으로 적용 범위를 넓혀 B2B 실무 정확도를 높였다. 다만 세부적인 API 호출 비용이나 오픈소스 모델 기반 여부는 공개되지 않았다.",
-      "threeLineSummary": [
-        "롯데이노베이트가 산업별 전문 용어를 지원하는 AI 통번역 플랫폼 출시",
-        "기존 건설 분야 중심에서 전 산업으로 도메인 확장 적용",
-        "까다로운 실무 전문 용어 번역 정확도를 높여 B2B 업무 효율성 강화"
-      ],
-      "whyItMatters": "글로벌 비즈니스 및 해외 현장에서 정확한 용어 소통이 필수적인 기업 실무자들에게 번역 오류 리스크를 줄여주는 실용적 솔루션이 될 것",
-      "verificationNote": "인공지능신문 단독 보도 기반, 공식 출시 확인됨",
-      "hasOfficialSource": false,
-      "sources": [
-        {
-          "name": "국내 AI 속보",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9WQ2ZVbFlMRkdMbVNqTjd5YnBESWpYOW4tcEQ3ZnhvYzBmR1JxTXMtWHNmOVo5Zl85RW9JaXUtd2gxek83dENGRXl6WjVCVEFJSEQ0Q0RXcW5yQWc0M0xNMHJlZlRkWlk?oc=5",
-          "authority": "major_tech_press"
-        }
-      ],
-      "publishedAt": "2026-12-17T00:19:48Z",
-      "discoveredAt": "2026-12-17T00:48:00Z",
       "isRead": false,
       "isHidden": false,
       "isSimulated": false,
