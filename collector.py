@@ -805,10 +805,9 @@ def cluster_already_covered(cluster: dict[str, Any], existing_events: list[dict[
             continue
         for grp in ENTITY_ANCHORS:
             if any(k in c_title for k in grp) and any(k in ev_text for k in grp):
-                # Allow genuinely major follow-ups (e.g. DeepSeek Computer Use Agent / 1/33 pricing) if title tokens differ strongly
-                if jaccard(c_tokens, significant_tokens(ev_text)) >= 0.25 or any(k in c_title for k in ("모두의 ai", "모두아이", "에이닷올")):
-                    return True
-        if jaccard(c_tokens, significant_tokens(ev_text)) >= 0.35:
+                return True
+        ev_orig_tokens = significant_tokens(ev.get("originalTitle", ""))
+        if jaccard(c_tokens, significant_tokens(ev_text)) >= 0.35 or jaccard(c_tokens, ev_orig_tokens) >= 0.38:
             return True
     return False
 
