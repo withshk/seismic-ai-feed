@@ -700,8 +700,6 @@ def parse_verdicts(raw_text: str, clusters: list[dict[str, Any]], enriched: dict
         idx = resolve_candidate_index(v, clusters)
         if idx is None or idx in used_indices:
             continue
-        if v.get("isRumorOrHype") is True:
-            continue
         tier = str(v.get("tier", "")).upper()
         if tier not in ("S", "A", "B"):
             continue
@@ -712,6 +710,10 @@ def parse_verdicts(raw_text: str, clusters: list[dict[str, Any]], enriched: dict
             continue
         used_indices.add(idx)
         mag = min(10.0, max(6.0, float(v.get("magnitude", 7.0))))
+        # Unconfirmed scoops/leaks (isRumorOrHype=true) are capped at B-tier instead of being silently dropped
+        if v.get("isRumorOrHype") is True:
+            tier = "B"
+            mag = min(mag, 7.2)
         corroborated = c["hasOfficial"] or c["uniqueSourceCount"] >= 2 or c["maxPoints"] >= 600
         if tier == "S" and (not corroborated or mag < 8.5):
             tier = "A" if mag >= 7.5 else "B"
