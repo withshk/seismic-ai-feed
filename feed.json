@@ -1,10 +1,106 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T14:51:17Z",
-  "sourceCount": 22,
+  "updatedAt": "2026-12-20T15:01:23Z",
+  "sourceCount": 16,
   "model": "gemini-flash-lite-latest",
   "warning": null,
   "events": [
+    {
+      "id": "already-anthropic-biggo-cofounder-company-declares",
+      "tier": "B",
+      "magnitude": 6.5,
+      "category": "industry_policy",
+      "koreanTitle": "앤스로픽 공동창업자, AI 특이점 이미 진행 중 선언",
+      "originalTitle": "Anthropic Cofounder Declares Singularity Already Underway as Company Tightens AI Safeguards - BigGo Finance",
+      "oneLineImpact": "보안 강화 속에서 AI 특이점 진입을 공식 언급한 앤스로픽 동향",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "공식 가격 변동 없음",
+          "detail": "기존 엔터프라이즈 및 프로 플랜 유지"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "안전성 가이드라인 강화",
+          "detail": "모델 자체의 벤치마크 점수 공개 없음"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "AI 안전 장치 대폭 강화",
+          "detail": "급격한 기술 발전 속도에 맞춘 컴플라이언스"
+        }
+      ],
+      "comparisonContext": "기존 AI 모델들과 비교하여 직접적인 성능 향상 수치는 공개되지 않았으나, 앤스로픽 내부의 안전성 가이드라인이 한층 더 엄격해졌다. 상업적 속도전 중심의 타사 행보와 달리, 기술적 특이점 진단과 동시에 보호 조치를 강화하는 투트랙 전략을 고수하고 있다.",
+      "threeLineSummary": [
+        "앤스로픽 공동창업자가 AI 특이점이 이미 시작되었다고 언급함",
+        "AI 모델의 급격한 발전 속도에 맞춰 보안 및 안전 가이드라인 강화",
+        "구체적인 신규 모델 출시나 벤치마크 수치는 본문에 포함되지 않음"
+      ],
+      "whyItMatters": "주요 AI 프론티어 기업 리더가 기술적 특이점을 직접 언급하며 보안 수위를 높이고 있어, 향후 글로벌 AI 규제 및 모델 출시 속도에 미칠 영향에 주목할 필요가 있습니다.",
+      "verificationNote": "단일 미확인 소스 기반 보도이며, 구체적인 기술 스펙이나 수치는 부재함.",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "Global AI Breaking",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1ucGdRV1A3V1hxMWRkM0FUNG5yTGY2bHAwbDZBWFZ3NVIzeWxuaC1ucElsM2EwX3BOLUc5ckQwY2UwSHZEVVpEdnNmal9xeEltSTdaSVZJUFIzYmR2WS1mTEJFQWNZVFE5VkNuSmJ3cG1YblFFQ1E?oc=5",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-20T14:25:00Z",
+      "discoveredAt": "2026-12-20T15:01:23Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "decision-faster-gemini-google-multimodal-scoring",
+      "tier": "B",
+      "magnitude": 6.8,
+      "category": "frontier_model",
+      "koreanTitle": "[예고·유출] 구글 제미나이 디시전 2, 멀티모달 속도 향상 겨냥",
+      "originalTitle": "Google’s Gemini Decision 2 Targets Faster Multimodal AI Scoring - WeRSM",
+      "oneLineImpact": "더 빠른 멀티모달 AI 스코어링을 목표로 개발 중인 제미나이 후속",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "미정",
+          "detail": "공식 출시 전 가격 정보 공개되지 않음"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "멀티모달 스코어링 속도 개선",
+          "detail": "이전 제미나이 버전 대비 응답 속도 단축 목표"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "멀티모달 처리 효율성 강화",
+          "detail": "텍스트·이미지·오디오 통합 평가 체계 개선"
+        }
+      ],
+      "comparisonContext": "기존 제미나이 모델군과 비교해 멀티모달 데이터 처리 및 스코어링 속도를 극대화하는 데 초점을 맞추고 있다. 아직 정식 출시 전 포착 단계로, 구체적인 벤치마크 점수나 API 단가는 확인되지 않았다.",
+      "threeLineSummary": [
+        "구글의 차세대 제미나이 관련 'Decision 2' 프로젝트 포착",
+        "더 빠른 멀티모달 AI 스코어링과 응답 속도 최적화에 집중",
+        "구체적인 스펙과 출시 일정은 공식 발표되지 않은 상태"
+      ],
+      "whyItMatters": "구글의 멀티모달 AI가 속도 측면에서 어떤 기술적 도약을 이뤄낼지 가늠할 수 있는 사전 유출 정보로, 향후 프론티어 모델 경쟁 구도를 예측하는 데 참고가 됩니다.",
+      "verificationNote": "IT 외신을 통해 포착된 초기 소식으로, 공식 출시 전 유출 단계임.",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "Global AI Breaking",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBvWmJyOXM4STRUYzRGOUp5R1o5cVZmOGJldEEyVV8xdnE2MjJCazliR1FwVzdRdmtmX2RXRzFRam1hbGFTSkY2cjhva1JqekxIWUZvbU1Cd3hfLU0tUHJ6UHRjTDhoelFWREJLRWhfTF94OGxKMktXUQ?oc=5",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-20T13:52:33Z",
+      "discoveredAt": "2026-12-20T15:01:23Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
     {
       "id": "5.2-5.5-astra-away-behaves.-came",
       "tier": "B",
@@ -14619,102 +14715,6 @@
       ],
       "publishedAt": "2026-12-17T22:29:00Z",
       "discoveredAt": "2026-12-17T22:48:00Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "congress-found-guy-huang-jensen-madder",
-      "tier": "B",
-      "magnitude": 7.0,
-      "category": "industry_policy",
-      "koreanTitle": "미 상무장관 루트닉, AI 칩 밀수 단속 부실 질타에 정면 반박",
-      "originalTitle": "Congress found a guy they’re madder at than Jensen Huang",
-      "oneLineImpact": "하워드 루트닉 상무장관, 의회 청문회에서 엔비디아 칩 밀수 방관 의혹 부인하며 격돌",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "해당 없음",
-          "detail": "정책 및 규제 관련 이슈"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "수출 통제 및 밀수 방지 정책 실효성 도마 위",
-          "detail": "메가스피드 등 연루 기업 기소 및 3시간 동안 이어진 의회 공방"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "중국으로의 고급 AI 칩 불법 유입 관련 규제 강화 압박",
-          "detail": "엔비디아 CEO 젠슨 황 연루 스캔들 및 상무부 책임론 확산"
-        }
-      ],
-      "comparisonContext": "하워드 루트닉 미 상무장관은 상원 청문회에 출석해 첨단 엔비디아 AI 칩의 대중국 밀수를 차단하지 못했다는 초당적 의원들의 거센 비판을 받았다. 최근 사법부가 제한된 칩을 중국에 빼돌린 혐의로 3명을 기소한 가운데, 의원들은 상무부의 수출 통제 정책과 집행력 부실을 강하게 추궁했다. 이번 청문회는 AI 반도체 공급망 통제와 국가 안보를 둘러싼 미국 정부의 압박이 한층 거세지고 있음을 보여준다.",
-      "threeLineSummary": [
-        "하워드 루트닉 미 상무장관, 상원 청문회에서 AI 칩 밀수 방지 실패 추궁에 직면",
-        "메가스피드를 통한 엔비디아 칩의 중국 불법 유입 관련 사법부 기소 및 상무부 책임론 제기",
-        "초당파 의원들의 질타 속에서 대중국 AI 반도체 수출 통제 및 보안 감사 대폭 강화 전망"
-      ],
-      "whyItMatters": "글로벌 AI 반도체 공급망과 미국 정부의 수출 통제 정책이 더욱 강력한 규제 국면에 접어들었음을 시사합니다.",
-      "verificationNote": "The Verge 보도를 통해 크로스 체크된 신뢰할 수 있는 정책 뉴스임.",
-      "hasOfficialSource": false,
-      "sources": [
-        {
-          "name": "The Verge AI",
-          "url": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
-          "authority": "major_tech_press"
-        }
-      ],
-      "publishedAt": "2026-12-17T21:56:23Z",
-      "discoveredAt": "2026-12-17T22:48:00Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "3사-500만씩-경쟁-놓고-뉴스1-모두의ai",
-      "tier": "B",
-      "magnitude": 6.8,
-      "category": "industry_policy",
-      "koreanTitle": "정부 '모두의AI' 사업, 3사 간 연내 500만 확보 경쟁 가열",
-      "originalTitle": "연내 500만씩 확보하라…'모두의AI' 3사, 정부지원금 놓고 경쟁 - 뉴스1",
-      "oneLineImpact": "정부지원금을 둘러싼 '모두의AI' 사업 참여 3사의 유저 확보 경쟁 본격화",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "정부지원 기반 보급형",
-          "detail": "국내 사용자 대상 대규모 혜택 제공"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "국내 특화 인프라 적용",
-          "detail": "한국어 처리 최적화 검증"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "연내 500만 유저 확보 목표",
-          "detail": "서비스 초기 이용자 대거 유입 구조"
-        }
-      ],
-      "comparisonContext": "기존 글로벌 AI 서비스들에 비해 국내 인프라와 정책 지원을 등에 업고 빠르게 가입자를 확보하려는 전략이다. 다만 예약이나 결제 등 실생활 연동 서비스에서 발생하는 오류 시 책임 소재에 대한 약관이 제각각이어서 제도적 보완이 요구된다.",
-      "threeLineSummary": [
-        "정부 '모두의AI' 사업에 참여하는 3사가 연내 500만 사용자 확보를 위해 경쟁 중이다.",
-        "예약 및 결제 등의 기능에서 오류 발생 시 책임 소재와 약관이 제각각이라는 지적이 제기되고 있다.",
-        "국내 AI 생태계 확장을 위한 마중물 역할을 하지만 실사용자 보호 장치 마련이 과제로 남았다."
-      ],
-      "whyItMatters": "국내 AI 대중화의 분수령이 되는 사업으로, 실제 서비스 이용 과정에서의 법적·제도적 책임 기준을 세우는 계기가 될 것입니다.",
-      "verificationNote": "국내 AI 속보 복수 보도를 통해 확인된 정책 동향",
-      "hasOfficialSource": false,
-      "sources": [
-        {
-          "name": "국내 AI 속보",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE92NXVRd2NRZU4yOGtOWVpiRk4wSV9Fdk4xcTFXVnlnWU5lOXFra3J6WlJxU2g1aFpxQmV3VU9EZnRVd1FFNnl3ZUo5b18wdG56NGhSeURhdVU0Ukg2MkF2MA?oc=5",
-          "authority": "major_tech_press"
-        }
-      ],
-      "publishedAt": "2026-12-17T20:40:00Z",
-      "discoveredAt": "2026-12-17T22:18:32Z",
       "isRead": false,
       "isHidden": false,
       "isSimulated": false,
