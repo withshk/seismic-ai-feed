@@ -1,43 +1,43 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T22:31:24Z",
-  "sourceCount": 20,
+  "updatedAt": "2026-12-20T22:41:15Z",
+  "sourceCount": 22,
   "model": "gemini-flash-lite-latest",
   "warning": null,
   "events": [
     {
       "id": "3fs-고성능-분산-시스템-파일",
-      "tier": "B",
-      "magnitude": 7.0,
+      "tier": "A",
+      "magnitude": 8.0,
       "category": "dev_open_source",
-      "koreanTitle": "DeepSeek, AI 학습·추론용 고성능 분산 파일 시스템 3FS 공개",
+      "koreanTitle": "DeepSeek, AI 학습·추론용 고성능 분산 파일 시스템 '3FS' 공개",
       "originalTitle": "3FS: 고성능 분산 파일 시스템",
-      "oneLineImpact": "240개 노드 클러스터에서 최대 읽기 4.67 TiB/s, 쓰기 3.23 TiB/s 대역폭 기록",
+      "oneLineImpact": "240노드 클러스터서 최대 읽기 4.67 TiB/s·쓰기 3.23 TiB/s 기록",
       "keyMetrics": [
         {
           "label": "가격 · 플랜",
-          "value": "오픈소스 (GitHub 무료 공개)",
-          "detail": "DRAM 기반 캐싱 대비 비용 효율적인 KVCache 스토리지 대안 제공"
+          "value": "오픈소스 (GitHub 공개)",
+          "detail": "DRAM 기반 캐싱 대비 비용 효율적인 대규모 저장 용량 제공"
         },
         {
           "label": "성능 · 벤치마크",
           "value": "읽기 4.67 TiB/s, 쓰기 3.23 TiB/s",
-          "detail": "240개 스토리지 노드로 구성된 프로덕션 클러스터 기준 성능 측정"
+          "detail": "240개 노드 구성 프로덕션 클러스터 기준 1일 측정 성능"
         },
         {
           "label": "핵심 변화",
-          "value": "수천 개 SSD와 RDMA 네트워크 결합",
-          "detail": "학습 샘플 무작위 접근 지원 및 KVCache 전용 클라이언트 SDK 추가"
+          "value": "데이터셋 사전 셔플 불필요",
+          "detail": "수천 개 SSD와 RDMA 결합으로 데이터 무작위 접근 지원"
         }
       ],
-      "comparisonContext": "기존 분산 파일 시스템과 달리 AI 학습과 추론 워크로드에 특화되어 컴퓨팅과 스토리지를 분리하고 수천 개 SSD의 처리량을 결합했다. 데이터셋을 미리 읽거나 섞을 필요 없이 무작위 접근이 가능하며, 대규모 병렬 체크포인팅과 KVCache 전용 청크 API를 지원하여 LLM 학습 및 추론 효율을 극대화한다. FoundationDB 기반 무상태 메타데이터 서비스와 CRAQ 체인 복제로 강한 일관성을 보장한다.",
+      "comparisonContext": "DeepSeek이 공개한 3FS(Fire-Flyer File System)는 컴퓨팅과 스토리지를 분리해 수천 개의 SSD와 수백 개 노드의 네트워크 대역폭을 결합한 AI 특화 분산 파일 시스템이다. 기존 방식과 달리 학습 샘플에 무작위로 직접 접근할 수 있어 대규모 데이터셋을 미리 읽거나 섞는 전처리 과정을 생략할 수 있다. 또한 vnext 브랜치에는 소거 코딩(EC)과 KVCache 전용 클라이언트 SDK가 추가되어 LLM 추론 시 중복 연산을 방지하는 고속 캐싱을 지원한다.",
       "threeLineSummary": [
-        "DeepSeek이 공개한 3FS는 AI 학습·추론을 위한 고성능 분산 파일 시스템임",
-        "240개 노드 클러스터에서 최대 읽기 4.67 TiB/s, 쓰기 3.23 TiB/s 처리량 달성",
-        "소거 코딩(EC) 및 KVCache 전용 클라이언트 SDK 등 vnext 브랜치 기능 추가"
+        "수천 개 SSD와 RDMA 네트워크 대역폭을 결합한 AI 전용 분산 파일 시스템",
+        "240노드 클러스터에서 최대 읽기 대역폭 4.67 TiB/s 및 쓰기 3.23 TiB/s 달성",
+        "CRAQ 체인 복제로 강한 일관성을 보장하며 KVCache 전용 청크 API 제공"
       ],
-      "whyItMatters": "대규모 LLM 학습과 추론 시 병목현상이 발생하던 스토리지 및 데이터 로딩 문제를 해결하여, 개발자들이 더 적은 비용으로 고속 분산 학습 환경을 구축할 수 있게 됨.",
-      "verificationNote": "GeekNews 및 DeepSeek 공식 GitHub 소스 기반 검증 완료",
+      "whyItMatters": "대규모 LLM 학습과 추론 과정에서 병목현상이 발생하던 스토리지 I/O와 데이터 로딩 문제를 혁신적으로 해결하여 개발 효율성을 극대화합니다.",
+      "verificationNote": "DeepSeek 공식 GitHub 및 기술 문서를 통해 검증된 오픈소스 인프라 공개 뉴스입니다.",
       "hasOfficialSource": false,
       "sources": [
         {
@@ -47,7 +47,7 @@
         }
       ],
       "publishedAt": "2026-12-20T20:45:11Z",
-      "discoveredAt": "2026-12-20T22:31:24Z",
+      "discoveredAt": "2026-12-20T22:41:15Z",
       "isRead": false,
       "isHidden": false,
       "isSimulated": false,
