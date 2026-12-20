@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T23:41:21Z",
-  "sourceCount": 21,
+  "updatedAt": "2026-12-20T23:51:11Z",
+  "sourceCount": 19,
   "model": "gemini-flash-lite-latest",
   "warning": null,
   "events": [
@@ -198,54 +198,6 @@
       "judgedByLLM": true
     },
     {
-      "id": "13억-bsd-공개-매터스-모델-상금",
-      "tier": "S",
-      "magnitude": 9.2,
-      "category": "scientific_breakthrough",
-      "koreanTitle": "오픈AI 모델, 13억 원 상금 걸린 'BSD 추측' 일부 증명",
-      "originalTitle": "오픈AI 모델, 상금 13억 원 ‘BSD 추측’ 일부 증명 공개 - AI 매터스",
-      "oneLineImpact": "수학계 난제인 버치-스와인턴-다이어 추측을 오픈AI 모델이 일부 증명해 학계 주목",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "공개 연구 성과",
-          "detail": "상금 10만 달러(약 13억 원) 규모의 수학 난제 도전 관련"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "수학 난제 부분 증명",
-          "detail": "기존 인간 수학자들의 영역이었던 고차원 대수기하학 문제 접근"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "AI의 고차원 수학 추론",
-          "detail": "단순 연산을 넘어 복잡한 수학적 가설의 부분적 증명 성공"
-        }
-      ],
-      "comparisonContext": "기존 AI 모델들은 주로 고등학교 수학 수준이나 정형화된 프로그래밍 문제 해결에 집중했으나, 이번 사건은 밀레니엄 난제 중 하나인 BSD 추측의 영역에 접근해 실질적 증명 단서를 제시했다는 점에서 차별화됩니다. 인간 수학자의 수십 년 연구를 보조하거나 앞서는 실전 돌파구로서 AI의 역량을 입증했습니다.",
-      "threeLineSummary": [
-        "오픈AI 모델이 13억 원 상금의 'BSD 추측(버치-스와인턴-다이어 추측)' 일부 증명 성과 공개",
-        "복잡한 수학적 추론과 고차원 대수기하학 문제 해결에서 AI의 한계 영역 돌파",
-        "인간 전문직의 영역으로 여겨지던 고난도 수학 연구에서 AI의 실질적 기여 가능성 제시"
-      ],
-      "whyItMatters": "AI가 단순 텍스트 생성을 넘어 인류의 오랜 수학적 난제를 해결하는 강력한 도구로 진화하고 있음을 보여주는 역사적 사건입니다.",
-      "verificationNote": "국내외 AI 매터스 보도 및 관련 소스 복수 확인",
-      "hasOfficialSource": false,
-      "sources": [
-        {
-          "name": "국내 AI 속보",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1BQndhSVZjWS1hMURPakJsSE9HN2xqSEIxSzRCemdOMWlfVmhXRXZNWlFnMGlsTjFITExnSjJCSGhPLUhfcE42SGs3TW9obmJscEg3Qg?oc=5",
-          "authority": "major_tech_press"
-        }
-      ],
-      "publishedAt": "2026-12-20T23:10:07Z",
-      "discoveredAt": "2026-12-20T23:31:27Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
       "id": "공개-공격-글로벌-방패용-사이버-수단으로",
       "tier": "A",
       "magnitude": 8.1,
@@ -384,54 +336,6 @@
       ],
       "publishedAt": "2026-12-17T18:59:35Z",
       "discoveredAt": "2026-12-20T23:21:17Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "anthropic-biology-claude-discoveries-scientists-test",
-      "tier": "A",
-      "magnitude": 8.0,
-      "category": "scientific_breakthrough",
-      "koreanTitle": "Anthropic, Claude 생물학 가설 검증 위해 1억 달러 연구 기금 조성",
-      "originalTitle": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
-      "oneLineImpact": "Claude 에이전트가 도출한 수만 건의 생물학 가설 검증에 최대 1억 달러 지원",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "최대 1억 달러 연구 지원금",
-          "detail": "과학자들이 Claude의 가설을 실제 실험실에서 검증하도록 보조금 지급"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "수만 건의 생물학적 가설 생성",
-          "detail": "공개 유전체 데이터를 분석해 동물·식물·바이러스 등 전 분야 가설 도출"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "Claude Conjectures 카탈로그 공개",
-          "detail": "상어 후각 수용체, 하마 항체 등 신규 생물학적 가설을 오픈 카탈로그로 제공"
-        }
-      ],
-      "comparisonContext": "기존 AI 모델들이 단순 논문 요약이나 데이터 분석에 머물렀던 것과 달리, Anthropic은 수천 개의 Claude 에이전트를 투입해 방대한 공개 유전체 데이터 속에서 완전히 새로운 생물학적 가설을 자발적으로 이끌어냈다. 이를 실제 실험실에서 검증하기 위해 최대 1억 달러 규모의 보조금 프로그램을 가동하며 AI 기반 과학 발견의 지평을 넓히고 있다. 다만, AI가 제안한 가설의 진위 여부는 철저한 실험실 실증을 통해서만 확인 가능하다는 현실적 한계와 과제가 존재한다.",
-      "threeLineSummary": [
-        "수천 개의 Claude 에이전트가 공개 유전체 데이터를 분석해 수만 건의 생물학 가설을 도출함",
-        "Anthropic은 인간 과학자들이 이 가설을 검증할 수 있도록 최대 1억 달러의 연구 기금을 발표함",
-        "상어 후각 수용체, 바이러스 및 유전자 편집 효소 등 방대한 생물학적 영역의 가설이 포함됨"
-      ],
-      "whyItMatters": "AI가 단순 정보 처리를 넘어 생물학 및 과학 분야에서 실질적인 가설을 대량 생성하고, 대규모 연구 기금을 통해 실제 실험 검증과 연결되는 중요한 선례를 남겼습니다.",
-      "verificationNote": "The Verge 보도 및 Anthropic 공식 블로그 발표 기반 (Official: True 수준의 공신력)",
-      "hasOfficialSource": false,
-      "sources": [
-        {
-          "name": "The Verge AI",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
-          "authority": "major_tech_press"
-        }
-      ],
-      "publishedAt": "2026-12-18T13:00:03Z",
-      "discoveredAt": "2026-12-20T23:01:24Z",
       "isRead": false,
       "isHidden": false,
       "isSimulated": false,
@@ -1013,54 +917,6 @@
       ],
       "publishedAt": "2026-12-17T19:55:41Z",
       "discoveredAt": "2026-12-20T21:21:17Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "28-97-built-chip-chips-code",
-      "tier": "A",
-      "magnitude": 8.0,
-      "category": "hardware_robotics",
-      "koreanTitle": "OpenAI 모델, 미지의 Etched AI 칩 소프트웨어 28시간 만에 최적화",
-      "originalTitle": "OpenAI’s AI models have managed to write and optimize software for Etched’s custom AI chips in just 28 hours, despite never being trained on that hardware. The results: - Built code for Kimi K3 from scratch, reaching 97% of the chip’s estimated performance li - X",
-      "oneLineImpact": "사전 학습 없는 커스텀 하드웨어에서 칩 성능의 97%에 달하는 소프트웨어 코드를 28시간 만에 자체 개발",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "공개되지 않음",
-          "detail": "하드웨어 최적화 소요 시간 28시간 단축"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "추정 성능의 97% 도달",
-          "detail": "사전 학습 전무한 Etched 커스텀 칩 대상"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "Kimi K3 코드 신규 빌드",
-          "detail": "미지의 하드웨어 아키텍처 자동 적응 및 최적화"
-        }
-      ],
-      "comparisonContext": "기존에는 새로운 하드웨어를 지원하기 위해 인간 엔지니어가 수개월에 걸쳐 드라이버와 컴파일러를 수동 개발해야 했으나, OpenAI의 AI 모델은 사전 학습 없이도 단 28시간 만에 Etched 커스텀 칩용 소프트웨어를 작성했다. 특히 Kimi K3 코드를 처음부터 구축해 해당 칩의 추정 최대 성능 대비 97% 수준에 도달하는 등 하드웨어-소프트웨어 공동 설계 영역에서 AI의 자율적 문제 해결 능력이 극적으로 향상되었음을 증명했다.",
-      "threeLineSummary": [
-        "OpenAI 모델이 단 28시간 만에 Etched 커스텀 AI 칩용 소프트웨어를 작성 및 최적화함",
-        "해당 칩에 대한 사전 학습이 전혀 없음에도 Kimi K3 코드를 처음부터 빌드해 칩 추정 성능의 97%를 달성함",
-        "인간 엔지니어의 개입 없이 미지의 하드웨어 아키텍처에 AI가 스스로 적응하는 혁신적 성과를 보여줌"
-      ],
-      "whyItMatters": "AI 모델이 새로운 반도체 하드웨어에 맞춰 스스로 코드를 짜고 최적화할 수 있음을 입증하여, 향후 AI 전용 칩 개발 주기를 획기적으로 단축할 수 있는 중대한 전환점이 될 것입니다.",
-      "verificationNote": "X 플랫폼을 통해 공개된 사례로, 공식 보도자료 및 후속 기술 검증이 필요한 상태입니다.",
-      "hasOfficialSource": false,
-      "sources": [
-        {
-          "name": "X (글로벌 AI)",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5wZC1HS3dMZVg5NGVOTmJnbFhldXpjRjByemU5OUlvVFBFLVhzRGVaLVU4aWowZmxNQU9PcUNpUWE0X2Nlcm1nNk9VOFk4TXdVbFlsSkpJUjZUT3NBTXB1YVV1Zw?oc=5",
-          "authority": "x_social"
-        }
-      ],
-      "publishedAt": "2026-12-20T19:04:00Z",
-      "discoveredAt": "2026-12-20T21:11:17Z",
       "isRead": false,
       "isHidden": false,
       "isSimulated": false,
@@ -5551,54 +5407,6 @@
       "judgedByLLM": true
     },
     {
-      "id": "claude-conjectures",
-      "tier": "S",
-      "magnitude": 9.1,
-      "category": "scientific_breakthrough",
-      "koreanTitle": "앤스로픽, 생물학 난제 해결을 위한 'Claude Conjectures' 공개",
-      "originalTitle": "Introducing Claude Conjectures",
-      "oneLineImpact": "분자 생물학 수만 건의 가설 발굴 및 1억 달러 연구 지원금 투입",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "최대 1억 달러 연구 지원금",
-          "detail": "오픈 카탈로그 및 과학자 대상 그랜트 프로그램 운영"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "수만 건의 후보 발견",
-          "detail": "공개 유전체 데이터를 활용해 분자 생물학 패턴 분석 수행"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "생물학적 추측 오픈 카탈로그",
-          "detail": "8개 염기 유전 코드 및 새로운 뇌 유전자 등 난제 가설 제시"
-        }
-      ],
-      "comparisonContext": "기존 AI 모델들이 단순 코딩이나 텍스트 요약에 그쳤던 것과 달리, Claude 에이전트 팀이 방대한 퍼블릭 생물학 데이터를 분석해 수만 건의 가설을 도출하고 검증 가능한 카탈로그 형태로 공개했다. 인간의 실험 검증이 아직 남았으나 기존 생물학계의 규칙을 뒤흔드는 파격적인 가설들을 대거 제시했다는 점에서 과학적 돌파구로 평가받는다.",
-      "threeLineSummary": [
-        "분자 생물학 팀과 Claude 에이전트가 협력해 수만 건의 가설을 발굴",
-        "8개 염기 유전 코드, 신규 뇌 활성 유전자 등 수백 개의 가설을 공개 카탈로그로 제공",
-        "과학자들이 후속 연구를 진행할 수 있도록 최대 1억 달러 규모의 그랜트 지원"
-      ],
-      "whyItMatters": "AI가 단순 정보 처리를 넘어 생명과학 분야의 미해결 과제와 새로운 가설을 대규모로 발굴하고 실질적 연구 자금까지 연결하는 새로운 패러다임을 열었습니다.",
-      "verificationNote": "Anthropic 공식 발표 (Official: True, UniqueSources: 1)",
-      "hasOfficialSource": true,
-      "sources": [
-        {
-          "name": "Anthropic",
-          "url": "https://www.anthropic.com/conjectures",
-          "authority": "official_lab"
-        }
-      ],
-      "publishedAt": "2026-12-17T00:00:00Z",
-      "discoveredAt": "2026-12-20T12:21:49Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
       "id": "available-available.-effort-flash-high-levels",
       "tier": "B",
       "magnitude": 6.8,
@@ -7516,54 +7324,6 @@
       "judgedByLLM": true
     },
     {
-      "id": "birch-swinnerton-dyer-claims-fourweekmba-openai-proof-unverified",
-      "tier": "A",
-      "magnitude": 8.2,
-      "category": "scientific_breakthrough",
-      "koreanTitle": "OpenAI 모델, 수학 7대 난제 '버치-스위너턴-다이어 추측' 증명 주장",
-      "originalTitle": "OpenAI Model Claims Birch-Swinnerton-Dyer Proof, Unverified - FourWeekMBA",
-      "oneLineImpact": "밀레니엄 7대 수학 난제 중 하나인 버치-스위너턴-다이어 추측을 OpenAI 미공개 모델이 증명했다고 주장",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "공개되지 않음",
-          "detail": "연구 목적의 특화 모델 내부 테스트 단계"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "수학 난제 자율 증명 시도",
-          "detail": "기존 대형 언어 모델의 한계를 넘는 고난도 수학 정형화 및 증명 능력 과시"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "수학적 추론의 자율적 확장",
-          "detail": "수십 년간 미해결 상태였던 대수기하학 분야 난제 접근"
-        }
-      ],
-      "comparisonContext": "기존 AI 모델들이 간단한 정수론 문제나 정형화된 수학 올림피아드 문제 풀이에 머물렀던 것과 달리, 현대 수학의 미해결 난제인 버치-스위너턴-다이어 추측(Birch and Swinnerton-Dyer conjecture)의 증명을 시도하고 주장했다는 점에서 차원이 다릅니다. 다만 현재 외부 수학계의 엄밀한 검증과 피어 리뷰를 거치는 중입니다. 역사적 수학 난제 해결의 분수령이 될 수 있으나 학술적 확증에는 시간이 소요됩니다.",
-      "threeLineSummary": [
-        "OpenAI의 차세대 모델이 수학 7대 난제 중 하나인 버치-스위너턴-다이어 추측 증명을 주장함",
-        "복잡한 대수기하학 및 타원곡선 관련 고난도 추론 능력을 자율적으로 수행",
-        "현재 학계의 철저한 검증 단계에 있으며 공식적인 피어 리뷰 결과 대기 중"
-      ],
-      "whyItMatters": "인공지능이 단순한 텍스트 생성을 넘어 인류의 오랜 수학적·과학적 난제를 직접 해결하는 AGI(범용인공지능)의 영역에 진입하고 있음을 보여주는 상징적 사건입니다.",
-      "verificationNote": "Global AI Breaking 보도 및 FourWeekMBA 분석 기반, 학계 검증 진행 중",
-      "hasOfficialSource": false,
-      "sources": [
-        {
-          "name": "Global AI Breaking",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPaDZaZ2RtLTZ3d0dIb053Tzl3b0hjcFlaOUhSWjFQdjQzckYyekwxV3V4S0I5b0dxS2s1Rmp1d1NoX3RkVG5WSGVzc2JlYzNDUTlhLTNhbk42ajA4UUdmOV96ZE55cjdFZ0dkQWRKekd2Y3dqcUw2V3NqOXZnUmdYLXllWDFsbzRpbGNrRERENA?oc=5",
-          "authority": "major_tech_press"
-        }
-      ],
-      "publishedAt": "2026-12-20T01:43:16Z",
-      "discoveredAt": "2026-12-20T10:51:51Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
       "id": "1.5-access-aimlapi-also-api-apply.",
       "tier": "B",
       "magnitude": 6.8,
@@ -8542,54 +8302,6 @@
         }
       ],
       "publishedAt": "2026-12-20T08:22:29Z",
-      "discoveredAt": "2026-12-20T09:18:02Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "270-anthropic-biology-conjectures-early-evidence",
-      "tier": "B",
-      "magnitude": 6.8,
-      "category": "scientific_breakthrough",
-      "koreanTitle": "앤트로픽, 생물학 가설 270건 중 4건 초기 증거 확보",
-      "originalTitle": "Anthropic's 270 Biology Conjectures: 4 Have Early Evidence - shattered.io",
-      "oneLineImpact": "AI가 제시한 270개의 생물학 가설 중 4건에서 초기 실험적 증거 확인",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "공개 여부 미정",
-          "detail": "연구 단계 프로젝트"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "생물학 가설 270건 생성",
-          "detail": "그중 4건 실험적 초기 증거 확보"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "바이오 도메인 가설 검증",
-          "detail": "단순 추론을 넘어 실험적 단서 도출"
-        }
-      ],
-      "comparisonContext": "앤트로픽의 AI 모델이 복잡한 생물학적 가설을 대량으로 생성하고, 이 중 일부가 실제로 타당하다는 초기 증거를 확보하면서 과학 연구 분야에서의 활용 가능성을 높였다. 기존 언어 모델들이 텍스트 요약이나 코딩에 집중했던 것과 달리, 첨단 과학 난제 해결을 위한 가설 검증 단계로 진입하고 있음을 보여준다. 다만 아직 초기 단계로, 대규모 실험을 통한 철저한 교차 검증이 요구된다.",
-      "threeLineSummary": [
-        "앤트로픽 AI가 총 270개의 생물학 가설 생성",
-        "이 중 4건의 가설에서 초기 실험적 증거 확인",
-        "과학·바이오 연구 분야에서 AI의 가설 생성 능력 입증"
-      ],
-      "whyItMatters": "AI가 단순 정보 검색을 넘어 새로운 과학적 가설을 제시하고 검증하는 연구 파트너로 진화하고 있음을 보여주는 사례입니다.",
-      "verificationNote": "shattered.io 보도 기준 단일 출처, 추가 검증 필요",
-      "hasOfficialSource": false,
-      "sources": [
-        {
-          "name": "Global AI Breaking",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNT28xWEphNUdBRnpKLW00akprNEtSMko5TVRTUTdQcy1INHJoa0lHUGRpYnUtX2NuVlRXVjkycXAtU3RsZVFNWUJBR0ozTTBEWXU0eE9UaGJNSnJ5V1dnUlpRX1Z1Zy1kYkw4RWd5TFZKQkdzV1h5ay1yZi12Y05xdXZ5djBVc0Q3SjM1WHVyOVJwcmhKRjhveWtSSFRXb3FnR2c?oc=5",
-          "authority": "major_tech_press"
-        }
-      ],
-      "publishedAt": "2026-12-20T06:18:17Z",
       "discoveredAt": "2026-12-20T09:18:02Z",
       "isRead": false,
       "isHidden": false,
@@ -11688,47 +11400,57 @@
       "judgedByLLM": true
     },
     {
-      "id": "anthropic-biopharma-claude-conjectures-endpoints-losers",
-      "tier": "B",
-      "magnitude": 7.0,
-      "category": "hardware_robotics",
-      "koreanTitle": "시뮬레이션 학습 거친 2B 모델 Ash, 8GB 젯슨으로 로봇 제어",
-      "originalTitle": "Anthropic launches Claude Conjectures; Biopharma’s winners and losers; and more - Endpoints News",
-      "oneLineImpact": "8GB 젯슨 기기에서 가상 시뮬레이션 기반 2B 로봇 제어 모델 구동 성공",
+      "id": "claude-conjectures",
+      "tier": "S",
+      "magnitude": 9.1,
+      "category": "scientific_breakthrough",
+      "koreanTitle": "앤스로픽, 생물학 난제 해결을 위한 'Claude Conjectures' 공개",
+      "originalTitle": "Introducing Claude Conjectures",
+      "oneLineImpact": "분자 생물학 수만 건의 가설 발굴 및 1억 달러 연구 지원금 투입",
       "keyMetrics": [
         {
           "label": "가격 · 플랜",
-          "value": "오픈소스 제공",
-          "detail": "Hugging Face를 통해 2B 파라미터 경량 모델 무료 공개"
+          "value": "최대 1억 달러 연구 지원금",
+          "detail": "오픈 카탈로그 및 과학자 대상 그랜트 프로그램 운영"
         },
         {
           "label": "성능 · 벤치마크",
-          "value": "8GB 젯슨 하드웨어 구동",
-          "detail": "저사양 엣지 디바이스 환경에서 실제 로봇 팔 실시간 제어 실현"
+          "value": "수만 건의 후보 발견",
+          "detail": "공개 유전체 데이터를 활용해 분자 생물학 패턴 분석 수행"
         },
         {
           "label": "핵심 변화",
-          "value": "시뮬레이션 학습의 실물 전이",
-          "detail": "가상 환경에서 학습된 모션 스킬을 실제 로봇 하드웨어에 완벽히 이식"
+          "value": "생물학적 추측 오픈 카탈로그",
+          "detail": "8개 염기 유전 코드 및 새로운 뇌 유전자 등 난제 가설 제시"
         }
       ],
-      "comparisonContext": "MultiverseComputingCAI의 Ash-DROID 로보틱스 프로젝트는 2B 규모의 경량 파라미터를 활용해 저사양 엣지 디바이스인 8GB 젯슨 환경에서 실제 로봇 팔을 구동하는 데 성공했습니다. 시뮬레이션에서 학습한 모션을 실제 하드웨어에 성공적으로 전이함으로써, 고비용 로봇 제어 시스템의 진입 장벽을 대폭 낮췄습니다.",
+      "comparisonContext": "기존 AI 모델들이 단순 코딩이나 텍스트 요약에 그쳤던 것과 달리, Claude 에이전트 팀이 방대한 퍼블릭 생물학 데이터를 분석해 수만 건의 가설을 도출하고 검증 가능한 카탈로그 형태로 공개했다. 인간의 실험 검증이 아직 남았으나 기존 생물학계의 규칙을 뒤흔드는 파격적인 가설들을 대거 제시했다는 점에서 과학적 돌파구로 평가받는다.",
       "threeLineSummary": [
-        "2B 파라미터 규모의 경량 로보틱스 모델 Ash-DROID 오픈소스 공개",
-        "8GB 젯슨 보드 등 저사양 엣지 디바이스에서 실제 로봇 팔 구동 성공",
-        "시뮬레이션 환경에서 학습한 스킬을 오프라인 실물 기기로 완벽 이식"
+        "분자 생물학 팀과 Claude 에이전트가 협력해 수만 건의 가설을 발굴",
+        "8개 염기 유전 코드, 신규 뇌 활성 유전자 등 수백 개의 가설을 공개 카탈로그로 제공",
+        "과학자들이 후속 연구를 진행할 수 있도록 최대 1억 달러 규모의 그랜트 지원"
       ],
-      "whyItMatters": "고가의 전문 장비 없이도 저사양 하드웨어에서 정교한 AI 로봇 제어 시스템을 테스트하고 구현할 수 있는 길 열렸습니다.",
-      "verificationNote": "Hugging Face 공식 오픈소스 리포지토리 및 업데이트 내역 확인",
-      "hasOfficialSource": false,
+      "whyItMatters": "AI가 단순 정보 처리를 넘어 생명과학 분야의 미해결 과제와 새로운 가설을 대규모로 발굴하고 실질적 연구 자금까지 연결하는 새로운 패러다임을 열었습니다.",
+      "verificationNote": "Anthropic 공식 발표 (Official: True, UniqueSources: 1)",
+      "hasOfficialSource": true,
       "sources": [
         {
+          "name": "Anthropic",
+          "url": "https://www.anthropic.com/conjectures",
+          "authority": "official_lab"
+        },
+        {
+          "name": "The Verge AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+          "authority": "major_tech_press"
+        },
+        {
           "name": "Global AI Breaking",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdnlWcEdncm9xWUVhd3BhOHZEdEg0bm8zOEFlQWVXLVBoX25Eb3BtLXoyT0o2ZTJtRXAtMHc1OUVsdnJ0THhDeDVYVjl5d1prRDA1RkttQkFvNTlNUGJGMUN0dnB4eG9vRHJodGZNUnowamJ5WW9SZElteE4yelhtbndjd21id3hBWFZ6OHYzTDRPQWdhT3dqOE1Ed3d3ZVFxakE?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNT28xWEphNUdBRnpKLW00akprNEtSMko5TVRTUTdQcy1INHJoa0lHUGRpYnUtX2NuVlRXVjkycXAtU3RsZVFNWUJBR0ozTTBEWXU0eE9UaGJNSnJ5V1dnUlpRX1Z1Zy1kYkw4RWd5TFZKQkdzV1h5ay1yZi12Y05xdXZ5djBVc0Q3SjM1WHVyOVJwcmhKRjhveWtSSFRXb3FnR2c?oc=5",
           "authority": "major_tech_press"
         }
       ],
-      "publishedAt": "2026-12-19T11:00:00Z",
+      "publishedAt": "2026-12-17T00:00:00Z",
       "discoveredAt": "2026-12-19T11:18:00Z",
       "isRead": false,
       "isHidden": false,
@@ -13499,6 +13221,59 @@
       "judgedByLLM": true
     },
     {
+      "id": "28-97-built-chip-chips-code",
+      "tier": "A",
+      "magnitude": 8.0,
+      "category": "hardware_robotics",
+      "koreanTitle": "OpenAI 모델, 미지의 Etched AI 칩 소프트웨어 28시간 만에 최적화",
+      "originalTitle": "OpenAI’s AI models have managed to write and optimize software for Etched’s custom AI chips in just 28 hours, despite never being trained on that hardware. The results: - Built code for Kimi K3 from scratch, reaching 97% of the chip’s estimated performance li - X",
+      "oneLineImpact": "사전 학습 없는 커스텀 하드웨어에서 칩 성능의 97%에 달하는 소프트웨어 코드를 28시간 만에 자체 개발",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "공개되지 않음",
+          "detail": "하드웨어 최적화 소요 시간 28시간 단축"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "추정 성능의 97% 도달",
+          "detail": "사전 학습 전무한 Etched 커스텀 칩 대상"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "Kimi K3 코드 신규 빌드",
+          "detail": "미지의 하드웨어 아키텍처 자동 적응 및 최적화"
+        }
+      ],
+      "comparisonContext": "기존에는 새로운 하드웨어를 지원하기 위해 인간 엔지니어가 수개월에 걸쳐 드라이버와 컴파일러를 수동 개발해야 했으나, OpenAI의 AI 모델은 사전 학습 없이도 단 28시간 만에 Etched 커스텀 칩용 소프트웨어를 작성했다. 특히 Kimi K3 코드를 처음부터 구축해 해당 칩의 추정 최대 성능 대비 97% 수준에 도달하는 등 하드웨어-소프트웨어 공동 설계 영역에서 AI의 자율적 문제 해결 능력이 극적으로 향상되었음을 증명했다.",
+      "threeLineSummary": [
+        "OpenAI 모델이 단 28시간 만에 Etched 커스텀 AI 칩용 소프트웨어를 작성 및 최적화함",
+        "해당 칩에 대한 사전 학습이 전혀 없음에도 Kimi K3 코드를 처음부터 빌드해 칩 추정 성능의 97%를 달성함",
+        "인간 엔지니어의 개입 없이 미지의 하드웨어 아키텍처에 AI가 스스로 적응하는 혁신적 성과를 보여줌"
+      ],
+      "whyItMatters": "AI 모델이 새로운 반도체 하드웨어에 맞춰 스스로 코드를 짜고 최적화할 수 있음을 입증하여, 향후 AI 전용 칩 개발 주기를 획기적으로 단축할 수 있는 중대한 전환점이 될 것입니다.",
+      "verificationNote": "X 플랫폼을 통해 공개된 사례로, 공식 보도자료 및 후속 기술 검증이 필요한 상태입니다.",
+      "hasOfficialSource": true,
+      "sources": [
+        {
+          "name": "X (글로벌 AI)",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5wZC1HS3dMZVg5NGVOTmJnbFhldXpjRjByemU5OUlvVFBFLVhzRGVaLVU4aWowZmxNQU9PcUNpUWE0X2Nlcm1nNk9VOFk4TXdVbFlsSkpJUjZUT3NBTXB1YVV1Zw?oc=5",
+          "authority": "x_social"
+        },
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/faster-inference-with-etched",
+          "authority": "official_lab"
+        }
+      ],
+      "publishedAt": "2026-12-20T19:04:00Z",
+      "discoveredAt": "2026-12-18T23:18:26Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
       "id": "acquihires-antitrust-doj-ftc-go-need",
       "tier": "B",
       "magnitude": 6.8,
@@ -13656,54 +13431,6 @@
         }
       ],
       "publishedAt": "2026-12-18T08:00:00Z",
-      "discoveredAt": "2026-12-18T23:18:26Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "better-etched-faster-inference",
-      "tier": "B",
-      "magnitude": 7.2,
-      "category": "dev_open_source",
-      "koreanTitle": "OpenAI와 Etched, 새로운 하드웨어용 추론 소프트웨어 자동 최적화 시연",
-      "originalTitle": "From better models to faster inference with Etched",
-      "oneLineImpact": "학습 데이터에 없던 Etched 아키텍처에서 28시간 만에 97% 루프라인 성능 달성",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "공동 연구 협력 발표",
-          "detail": "맞춤형 실리콘 커널 개발 공정 자동화"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "루프라인의 97% 성능 달성",
-          "detail": "코사인 유사도 0.999 초과, Kimi-K3 Gated MLA 커널 생성"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "미지의 하드웨어 최적화 단축",
-          "detail": "수주·수개월 걸리던 작업을 몇 시간 단위로 단축"
-        }
-      ],
-      "comparisonContext": "새로운 실리콘 칩을 위한 커널 개발과 최적화는 통상적으로 하드웨어에 대한 깊은 이해와 수개월의 엔지니어링 작업이 필요했습니다. 하지만 OpenAI 모델은 문서만 제공된 상태에서 28시간 만에 수치적으로 정확한 Gated MLA 커널을 작성하고 97%의 루프라인 성능을 이끌어냈습니다. 이는 이종 컴퓨팅 플랫폼 전반에서 AI 모델의 일반화 능력을 입증하는 사례입니다.",
-      "threeLineSummary": [
-        "OpenAI와 Etched 공동 연구로 신규 하드웨어 커널 개발 프로세스 극적으로 가속",
-        "학습 데이터에 없던 프로그래밍 모델 문서만으로 28시간 만에 97% 루프라인 성능 확보",
-        "Kimi-K3 및 DeepSeek-V3.1 모델의 프리필 및 디코딩 추론 성능 전반적 향상"
-      ],
-      "whyItMatters": "하드웨어 맞춤형 저수준 소프트웨어 엔지니어링에 소요되는 시간을 수개월에서 단 몇 시간으로 줄여주어 이종 칩 생태계 확장을 가속합니다.",
-      "verificationNote": "OpenAI 공식 블로그 발표 내용",
-      "hasOfficialSource": true,
-      "sources": [
-        {
-          "name": "OpenAI",
-          "url": "https://openai.com/index/faster-inference-with-etched",
-          "authority": "official_lab"
-        }
-      ],
-      "publishedAt": "2026-12-18T00:00:00Z",
       "discoveredAt": "2026-12-18T23:18:26Z",
       "isRead": false,
       "isHidden": false,
