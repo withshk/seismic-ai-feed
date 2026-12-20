@@ -1,10 +1,361 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T11:01:35Z",
-  "sourceCount": 19,
+  "updatedAt": "2026-12-20T11:11:25Z",
+  "sourceCount": 20,
   "model": "gemini-flash-lite-latest",
   "warning": null,
   "events": [
+    {
+      "id": "claims-forklog-millennium-openai-part-problem",
+      "tier": "B",
+      "magnitude": 7.0,
+      "category": "scientific_breakthrough",
+      "koreanTitle": "[예고·유출] OpenAI, 수학 밀레니엄 난제 관련 '랭크' 증명 주장 보도",
+      "originalTitle": "OpenAI Claims Proof of Rank Part of Millennium Problem - ForkLog",
+      "oneLineImpact": "ForkLog 보도를 통해 OpenAI 모델의 수학적 난제 관련 증명 주장 제기",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "해당 없음",
+          "detail": "연구 성과 및 보도 단계"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "밀레니엄 문제 관련 수학적 증명",
+          "detail": "수학 7대 난제 중 일부 영역 접근 주장"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "AI 기반 고차원 수학 난제 해결 시도",
+          "detail": "복잡한 수학적 추론 및 증명 역량 확장"
+        }
+      ],
+      "comparisonContext": "외신 ForkLog를 통해 OpenAI 모델이 수학의 밀레니엄 난제 중 '랭크' 관련 부분에 대한 증명을 주장했다는 소식이 전해졌습니다. 최근 AI 업계에서 고차원 수학 및 과학적 난제 해결 능력을 입증하려는 시도가 잇따르는 가운데 나온 보도이나, 아직 학계의 공식적인 검증이나 상세한 백서 전문은 공개되지 않은 상태입니다. 향후 공식 검증 결과에 따라 파급력이 결정될 것으로 보입니다.",
+      "threeLineSummary": [
+        "ForkLog를 통해 OpenAI 모델의 수학 밀레니엄 난제 증명 주장 보도",
+        "수학적 '랭크' 관련 복잡한 증명 프로세스를 AI가 수행했다고 주장",
+        "학계의 교차 검증 및 상세 공식 발표 여부 주목 필요"
+      ],
+      "whyItMatters": "AI가 단순 코딩이나 일상 업무를 넘어 인류의 오랜 수학적 난제를 해결하는 프론티어 단계로 진입하고 있음을 시사합니다.",
+      "verificationNote": "단일 외신 보도 및 미공식 유출 성격의 소식으로 향후 공식 검증이 필요합니다.",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "Global AI 유출·예고",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNMnNXT0trNmlMMTlZOVB4NTVRNkdXMDN0aEtnZUNfM2hsR1Q0bkVyRWJrQ2Y1ZkNBejc5WUs1ZGdkNmRBUXpIM0V2QlRKaTIzVHJYa0tFRUs4SFpJY2tST3N2T2dzQmx1bHYwWVN2OFkybGhtMWZ4QnZYMGdSVFU5dkxZQjU?oc=5",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-20T08:17:09Z",
+      "discoveredAt": "2026-12-20T11:11:25Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "carbon-current-device-gemini-got-hey",
+      "tier": "B",
+      "magnitude": 6.8,
+      "category": "frontier_model",
+      "koreanTitle": "[예고·유출] 구글 차세대 Gemini 4 라인업 및 'Carbon' 모델 존재 포착",
+      "originalTitle": "Hey Carbon, make me a mnemonic device for all of the current Gemini 4 models. Yes, got it, thank you. - X",
+      "oneLineImpact": "Gemini 4 제품군 중 Carbon 모델을 활용한 음성 프롬프트 테스트 포착",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "미공개 프리뷰",
+          "detail": "구글 내부 또는 테스트 환경에서의 음성 명령 호출"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "구체적 수치 미공개",
+          "detail": "암기법 생성 등 실시간 음성 응답 테스트 단계"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "Gemini 4 라인업 세부 명칭 유출",
+          "detail": "'Carbon' 모델명을 활용한 음성 비서 상호작용 확인"
+        }
+      ],
+      "comparisonContext": "X를 통해 구글의 차세대 Gemini 4 모델 라인업 중 'Carbon' 모델을 직접 호출하여 테스트하는 정황이 포착되었습니다. 사용자가 'Carbon'에게 현재 Gemini 4 모델들의 암기법을 만들어달라고 요청하고 모델이 즉답하는 형태의 시연이 공유되었습니다. 앞서 포착된 Helium 및 Silicon 라인업과 함께 구글이 차세대 Gemini 4 생태계를 다각도로 준비하고 있음을 시사하는 단서입니다.",
+      "threeLineSummary": [
+        "구글 차세대 Gemini 4 라인업 중 'Carbon' 모델을 호출하는 테스트 포착",
+        "음성 명령을 통해 모델 관련 정보를 요약 및 생성하는 기능 시연",
+        "Helium, Silicon에 이은 Gemini 4 시리즈의 세부 모델명 추가 확인"
+      ],
+      "whyItMatters": "구글의 차세대 플래그십 아키텍처인 Gemini 4 시리즈의 구체적인 세부 모델 생태계가 점차 윤곽을 드러내고 있습니다.",
+      "verificationNote": "X 소셜 미디어를 통해 확산 중인 미공식 유출 및 테스트 포착 소식입니다.",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "X (AI 속보·유출)",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE54RmJQbWwyYV9jX1dZMjZJS1NtQjdGY3hONFFjeDJILW9hUi1NYUZLaEoxeEF2b21ZTDZXYW5JRDVuMlVlQk0yVUExaklNWFJCYk94eDA5UkNzYVc5SFE?oc=5",
+          "authority": "x_social"
+        }
+      ],
+      "publishedAt": "2026-12-20T06:08:29Z",
+      "discoveredAt": "2026-12-20T11:11:25Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "1.5-agents-coding-glimmer-local-meta",
+      "tier": "A",
+      "magnitude": 8.0,
+      "category": "dev_open_source",
+      "koreanTitle": "메타, 로컬 코딩용 30B 오픈웨이트 모델 Muse Glimmer 1.5 출시",
+      "originalTitle": "Meta releases Muse Glimmer 1.5 for local coding and ai agents - TestingCatalog AI News",
+      "oneLineImpact": "DeepSWE v1.1에서 74.1점 기록, 단일 소비자 GPU에서 오프라인 구동 가능",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "Apache 2.0 라이선스 무료",
+          "detail": "Hugging Face 및 Meta API에서 다운로드 가능"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "DeepSWE v1.1 74.1점",
+          "detail": "전작(4.4점) 및 Qwen4-35B(63.0점) 대비 대폭 향상"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "INT4/NVFP4 양자화 및 DFlash-2 지원",
+          "detail": "텍스트, 이미지, 비디오 동시 입력 및 로컬 에이전트 구동"
+        }
+      ],
+      "comparisonContext": "메타가 공개한 Muse Glimmer 1.5는 30B 파라미터 규모의 덴스 멀티모달 오픈웨이트 모델로, 단일 소비자용 GPU(Mac 또는 PC)에서 인터넷 연결 없이 오프라인 구동이 가능합니다. 전작 Glimmer 1.0의 4.4점에서 DeepSWE v1.1 벤치마크 기준 74.1점으로 비약적인 성능 상승을 이뤄냈으며, 경쟁 모델인 Qwen4-35B-A3B(63.0점) 및 Inkling 2 Mini(48.2점)를 상회합니다. 풀 프리시전 외에도 INT4, NVFP4 양자화 체크포인트와 DFlash-2 추론 가속 드래프터를 함께 제공하여 개발자의 로컬 에이전트 구축 편의성을 높였습니다.",
+      "threeLineSummary": [
+        "Apache 2.0 오픈웨이트로 공개된 30B 파라미터 멀티모달 모델",
+        "DeepSWE v1.1 벤치마크에서 74.1점을 기록하며 전작 대비 성능 대폭 개선",
+        "INT4 및 NVFP4 양자화를 지원하며 단일 소비자 GPU에서 오프라인 구동 가능"
+      ],
+      "whyItMatters": "고비용의 클라우드 API 호출 없이도 로컬 환경에서 최고 수준의 코딩 및 에이전트 워크플로우를 구축할 수 있어 개발 생산성이 크게 향상됩니다.",
+      "verificationNote": "TestingCatalog 및 Meta 공식 채널을 통해 교차 검증된 정식 오픈 소스 출시 뉴스입니다.",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "Global AI 유출·예고",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRjhfb21mSVRuZUtFNU8wWjc0RHJfQTBLWmdqc0ZxeTAxb082ZDB2WERESVJJMmNodGZVMDBLa0NZZG5seTVsM2ZoQS01eG1IWFhtTlc5aXUxVFpDT0lpWWt3RzhldnVSTWpEY2RSb2twTWtQZjZ2Uy1qTnFvQ0NVcjVvclc5SVR0d2R3b3RKLThaaWhZZHR4bA?oc=5",
+          "authority": "major_tech_press"
+        },
+        {
+          "name": "TestingCatalog",
+          "url": "https://www.testingcatalog.com/meta-releases-muse-glimmer-1-5-for-local-coding-and-ai-agents/",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-18T21:39:35Z",
+      "discoveredAt": "2026-12-20T11:11:25Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "anthropic-claude-live-news-quick-testingcatalog",
+      "tier": "A",
+      "magnitude": 7.8,
+      "category": "frontier_model",
+      "koreanTitle": "앤스로픽, 데스크톱 앱 내 'Quick Write' 및 모바일 실시간 번역 베타 출시",
+      "originalTitle": "Anthropic launches Claude Quick Write and live translation - TestingCatalog AI News",
+      "oneLineImpact": "단축키 하나로 맥·윈도우 앱 내 커서 위치에 바로 텍스트 받아쓰기 및 작성 가능",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "Free, Pro, Max, Ultra 전체 플랜 베타 제공",
+          "detail": "추가 비용 없이 Claude 데스크톱 및 모바일 앱에서 이용 가능"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "실시간 구어체 오류 자동 보정",
+          "detail": "말실수나 자체 교정을 즉시 정돈된 문장으로 변환"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "Quick Write 및 모바일 실시간 번역",
+          "detail": "이메일이나 메신저 등 타 앱에서 복사·붙여넣기 없이 직접 작동"
+        }
+      ],
+      "comparisonContext": "앤스로픽은 Claude 데스크톱 앱에 'Quick Write' 기능을 베타로 도입하여 사용자가 맥, 윈도우, 리눅스의 거의 모든 앱이나 웹사이트에서 단축키를 이용해 직접 받아쓰거나 글 작성을 요청할 수 있게 했습니다. 기존처럼 텍스트를 복사해 오갈 필요 없이 이메일이나 메신저 커서 위치에서 바로 음성 입력이 가능하며, \"3시로 하자, 아니 4시로 해줘\" 같은 말실수를 자연스러운 문장으로 자동 정돈해 줍니다. 또한 아이폰과 안드로이드 기기에서는 실시간 번역 기능과 음성 모드 백그라운드 태스크가 베타로 추가되었습니다.",
+      "threeLineSummary": [
+        "Claude 데스크톱 앱에 타사 앱과 연동되는 Quick Write 기능 베타 도입",
+        "단축키를 이용해 커서 위치에서 바로 받아쓰기 및 텍스트 편집 요청 가능",
+        "아이폰 및 안드로이드 앱에 실시간 번역 및 음성 모드 백그라운드 작업 추가"
+      ],
+      "whyItMatters": "별도의 복사·붙여넣기 과정 없이 일상적인 앱 환경에서 클로드의 텍스트 생성과 편집 기능을 곧바로 활용할 수 있어 작업 속도가 빨라집니다.",
+      "verificationNote": "TestingCatalog 및 앤스로픽 도움말 문서를 통해 공식 확인된 업데이트입니다.",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "Global AI 유출·예고",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQeXFqRTBfS2QtSXhaVl9uaW5SbDlrQUNWS3pXNE1BR2ZSSVU3VGdNWUViNUlBMHlSNDBCb210QWNVdXBnSFFMZEFiWHZrWWhqRDRKSUI5ZndUYWZoX3pQbmZTOTBwTEluVnlKd1VLQ3NIUnk4R2ZNc2g4ZTJ6cGhNWHp3SHBVd1hZRUgxa3dXWXlCTExa?oc=5",
+          "authority": "major_tech_press"
+        },
+        {
+          "name": "TestingCatalog",
+          "url": "https://www.testingcatalog.com/anthropic-launches-claude-quick-write-and-live-translation/",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-18T17:49:35Z",
+      "discoveredAt": "2026-12-20T11:11:25Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "inkling-interaction-machines-news-opens-playground",
+      "tier": "A",
+      "magnitude": 7.6,
+      "category": "frontier_model",
+      "koreanTitle": "Thinking Machines, 실시간 오디오·비디오 모델 'Inkling Interaction' 플레이그라운드 공개",
+      "originalTitle": "Thinking Machines opens Inkling Interaction playground - TestingCatalog AI News",
+      "oneLineImpact": "미국 내 무료 사용자 대상 실시간 음성·영상 멀티모달 상호작용 제공",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "미국 내 18세 이상 Tinker 계정 무료",
+          "detail": "결제 수단 인증 후 하루 최대 15세션(회당 6분 제한) 이용 가능"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "410B 총 파라미터 백엔드 연동",
+          "detail": "Inkling 2 Small(594B) 기반 저추론 모드 백엔드 활용"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "실시간 음성, 비디오, 툴 호출 동시 처리",
+          "detail": "다이어그램, 스프레드시트, 3D 모델 실시간 생성 지원"
+        }
+      ],
+      "comparisonContext": "Thinking Machines Lab은 실시간 오디오 및 비디오 멀티모달 모델인 'Inkling Interaction'의 미국 내 무료 퍼블릭 플레이그라운드를 오픈했습니다. 이 모델은 사용자와 대화하는 동시에 세상을 지속적으로 지각하고, 비디오를 보며, 도구를 호출할 수 있습니다. 플레이그라운드에서는 410B 총 파라미터 규모의 모델이 Inkling 2 Small 백엔드와 결합하여 대화 중에 다이어그램, 슬라이드, 스프레드시트, 단일 파일 HTML 등을 실시간으로 생성해 줍니다. 현재 상호작용 API는 디자인 파트너를 대상으로 프리뷰가 진행 중입니다.",
+      "threeLineSummary": [
+        "Inkling Interaction 실시간 멀티모달 모델의 미국 내 무료 플레이그라운드 오픈",
+        "음성, 비디오, 툴 호출을 동시에 수행하며 대화 중 아티팩트 실시간 생성",
+        "총 410B 파라미터 규모로 구축되었으며 API 프리뷰 웨이트리스트 운영 중"
+      ],
+      "whyItMatters": "실시간으로 시청각 정보를 동시에 처리하고 즉각적인 결과물을 만들어내는 차세대 멀티모달 에이전트 경험을 미리 체험할 수 있습니다.",
+      "verificationNote": "TestingMachines 공식 발표 및 TestingCatalog를 통해 검증된 소식입니다.",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "Global AI 유출·예고",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNDlzTThXelhxbDJXVDN3R05iTG9MVEF5XzIwMXgwcVVCNWJpOGJ3ZzZ6OE9YZmlpQ3FqYm0ydnB5MlNHY1lRNS1vTmsyc3JBRFB5dm1lbHh5cHlWZXo2YkZqSjZiSkE4aGU3ZVVYY1o2enJqcHNFdFJoTEpGWFVWSDVsakN4TnU5Vjl4Tm9kZw?oc=5",
+          "authority": "major_tech_press"
+        },
+        {
+          "name": "TestingCatalog",
+          "url": "https://www.testingcatalog.com/thinking-machines-opens-inkling-interaction-playground/",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-17T22:04:35Z",
+      "discoveredAt": "2026-12-20T11:11:25Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "5.5-60-agent-analysis-artificial-carbon",
+      "tier": "B",
+      "magnitude": 7.2,
+      "category": "dev_open_source",
+      "koreanTitle": "[예고·유출] Perplexity CLI, Gemini 4 Carbon과 Claude Opus 5.5 조합으로 코딩 벤치마크 1위",
+      "originalTitle": "Perplexity CLI ties GitHub Copilot Fusion to lead the Artificial Analysis Coding Agent Index at 60, by pairing Gemini 4 Carbon with a Claude Opus 5.5 \"critic\" Perplexity CLI runs Gemini 4 Carbon (high) with Claude Opus 5.5 (max) as a critic. It gains 5 points ove - X",
+      "oneLineImpact": "Artificial Analysis 코딩 에이전트 인덱스에서 60점을 기록하며 공동 1위 달성",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "비공식 CLI 연동 조합",
+          "detail": "Gemini 4 Carbon (High) + Claude Opus 5.5 (Max) 크리틱 구성"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "코딩 에이전트 인덱스 60점",
+          "detail": "기존 대비 5점 상승하며 GitHub Copilot Fusion과 동률"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "복수 프론티어 모델 역할 분담",
+          "detail": "메인 모델과 크리틱 모델의 하이브리드 구성을 통한 성능 극대화"
+        }
+      ],
+      "comparisonContext": "Perplexity CLI가 Gemini 4 Carbon 모델에 Claude Opus 5.5를 '크리틱(비평가)'으로 조합하는 방식으로 Artificial Analysis 코딩 에이전트 인덱스에서 60점을 기록하며 공동 1위에 올랐습니다. 이는 기존 단일 모델 활용 대비 5점이 상승한 수치로, 서로 다른 프론티어 모델의 강점을 결합하는 하이브리드 에이전트 구조의 실효성을 보여줍니다. 다만 공식 플랫폼의 정식 통합 패키지가 아닌 개발자 툴 조합 유출 소식으로 분류됩니다.",
+      "threeLineSummary": [
+        "Perplexity CLI가 Gemini 4 Carbon과 Claude Opus 5.5를 조합한 코딩 구성 공개",
+        "Artificial Analysis 코딩 에이전트 인덱스에서 60점으로 공동 1위 기록",
+        "서로 다른 벤더의 모델을 메인과 크리틱으로 나누어 성능 5점 향상 달성"
+      ],
+      "whyItMatters": "단일 프론티어 모델의 한계를 보완하기 위해 서로 다른 회사의 최신 모델을 조합하는 하이브리드 에이전트 방식의 잠재력을 입증합니다.",
+      "verificationNote": "X 기반 개발자 속보 및 유출 데이터로, 공식 서비스 출시 전의 조합 테스트 단계입니다.",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "X (AI 속보·유출)",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9SQm5sUnNkMF9qTFJCemg4WGRnY2VpckRPMVJzZTFIdDliRTBKNm9wclliMjI4cmxpQ1piNGp5RTBaRGNlNGpXSUxPOEFPaVQ0bFFnSTFMNmVtUHhCRGZENkEyY3oxejQ?oc=5",
+          "authority": "x_social"
+        }
+      ],
+      "publishedAt": "2026-12-17T17:56:03Z",
+      "discoveredAt": "2026-12-20T11:11:25Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "5개월-갈등-검증-기밀-놓고-만에",
+      "tier": "B",
+      "magnitude": 6.8,
+      "category": "industry_policy",
+      "koreanTitle": "OpenAI, 연구·안전 조직 통합 5개월 만에 전격 철회",
+      "originalTitle": "오픈AI, 연구·안전 조직 통합 5개월 만에 철회...기술 기밀·안전 검증 놓고 갈등",
+      "oneLineImpact": "기술 기밀 유출 우려와 안전 검증을 둘러싼 내부 갈등으로 조직 재조정",
+      "keyMetrics": [
+        {
+          "label": "조직 개편",
+          "value": "통합 후 5개월 만에 철회",
+          "detail": "연구 조직과 안전 검증 조직 간 독립성 재확보"
+        },
+        {
+          "label": "핵심 이슈",
+          "value": "기술 기밀 vs 안전 검증",
+          "detail": "보안 유지와 철저한 리스크 평가 사이의 구조적 마찰"
+        },
+        {
+          "label": "영향 범위",
+          "value": "전사 연구 개발 프로세스",
+          "detail": "차세대 모델 개발 시 안전 프로토콜 재적용 불가피"
+        }
+      ],
+      "comparisonContext": "OpenAI가 최근 단행했던 연구와 안전 조직의 통합 구조를 불과 5개월 만에 다시 분리하는 조치입니다. 급격한 상용화 속도 속에서 기술 기밀 보호와 AI 안전성 검증 사이의 균형을 잡는 데 어려움을 겪고 있음을 보여줍니다. 기존의 통합 체제 대비 안전 검증의 독립성은 높아지겠지만, 모델 출시 일전에는 일부 조율 과정의 지연이 발생할 수 있습니다.",
+      "threeLineSummary": [
+        "OpenAI, 연구 조직과 안전 조직 통합 체제 5개월 만에 철회",
+        "기술 기밀 보호 문제와 엄격한 안전 검증 절차 간의 내부 갈등 노출",
+        "향후 차세대 모델 개발 및 안전성 검토 프로세스에 직접적 영향 예상"
+      ],
+      "whyItMatters": "AI 선두 기업의 거버넌스 변화는 업계 전반의 안전 표준과 개발 속도에 큰 영향을 미치므로 개발자와 연구자들이 주시해야 할 사건입니다.",
+      "verificationNote": "AI타임스 단독 보도 기반, 공식 발표 대기 중",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "AI타임스",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218663",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-20T18:40:38Z",
+      "discoveredAt": "2026-12-20T11:11:18Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
     {
       "id": "appear-available-calling-calls-countries.-didn",
       "tier": "B",
@@ -4759,13 +5110,13 @@
       "judgedByLLM": true
     },
     {
-      "id": "big-biology-claude-conjectures-do-nothing",
-      "tier": "B",
-      "magnitude": 7.0,
+      "id": "claude-deceptive-disrupting-operation-recruitment-russia",
+      "tier": "A",
+      "magnitude": 8.0,
       "category": "industry_policy",
-      "koreanTitle": "앤트로픽·OpenAI·메타, 러시아의 우크라이나 전쟁 용병 모집 악용 차단",
-      "originalTitle": "Claude conjectures have nothing to do with the big problems in biology - New Scientist",
-      "oneLineImpact": "취약계층 타깃 기만적 용병 모집에 악용된 Claude 계정 12개 이상 적발 및 차단",
+      "koreanTitle": "앤트로픽·OpenAI·메타, 러시아의 외국인 용병 모집 악용 AI 계정 일괄 차단",
+      "originalTitle": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
+      "oneLineImpact": "글로벌 빅테크가 협력해 저소득층 대상 러시아 군인 기만 모집에 악용된 클로드 및 타사 계정들을 동시 적발·차단함.",
       "keyMetrics": [
         {
           "label": "가격 · 플랜",
@@ -4774,32 +5125,37 @@
         },
         {
           "label": "성능 · 벤치마크",
-          "value": "12개 이상 계정 적발",
-          "detail": "모스크바 소재 위장 소프트웨어 업체의 52명 규모 조직망 타격"
+          "value": "자동화 시스템 탐지",
+          "detail": "활성 상태였던 최소 12개 이상 악성 계정 적발"
         },
         {
           "label": "핵심 변화",
-          "value": "다국적 빅테크 공조 대응",
-          "detail": "앤트로픽, OpenAI, 메타가 합동으로 악용 시도 탐지 및 차단"
+          "value": "공동 대응 체계 강화",
+          "detail": "앤트로픽, OpenAI, 메타 간 교차 플랫폼 위협 공유"
         }
       ],
-      "comparisonContext": "앤트로픽은 자동화 시스템을 통해 짐바브웨, 콩고민주공화국, 에콰도르 등 저소득 국가의 경제적 취약 청년을 러시아군 비전투 요원으로 기만 모집하려던 조직의 계정을 적발했다. 약 3개월 반 동안 운영되던 12개 이상의 악성 계정을 차단했으며, OpenAI와 메타 역시 유사한 연계 활동을 동시 포착해 대응 보고서를 발간했다. AI 모델이 지정학적 분쟁 속 사기 및 불법 모집 작전에 악용되는 것을 막기 위한 빅테크 간 첫 대규모 공조 사례다.",
+      "comparisonContext": "단일 기업의 자체 모니터링을 넘어 앤트로픽, OpenAI, 메타가 공조하여 가짜 구인 광고와 기만적 전술에 AI가 악용되는 정황을 추적 및 공개했다. 모스크바 소재 프론트 기업이 짐바브웨, 콩고민주공화국, 에콰도르 등의 경제적 취약 계층을 타깃으로 삼은 수법을 포착했다. 향후 유사 범죄에 대응하는 글로벌 플랫폼 간 공조의 표준을 제시했다.",
       "threeLineSummary": [
-        "앤트로픽, OpenAI, 메타가 연대하여 러시아의 우크라이나 전쟁 용병 기만 모집 작전 저지",
-        "저소득 국가 구직자를 타깃으로 삼은 모스크바 위장 업체의 Claude 악용 계정 12개 이상 차단",
-        "AI 모델의 악용을 막기 위한 플랫폼 간 위협 인텔리전스 공조 및 보고서 공동 공개"
+        "앤트로픽 자동화 시스템이 정책 위반 계정을 탐지해 활동 개시 3개월 반 만에 차단함.",
+        "모스크바 소재 소프트웨어 기업이 위장 법인을 세워 저소득 국가 구직자를 러시아군 비전투직으로 기만 모집.",
+        "앤트로픽, OpenAI, 메타가 합동 조사를 통해 위협 정보를 투명하게 공개하고 공동 대응함."
       ],
-      "whyItMatters": "AI 모델이 글로벌 범죄 및 안보 위협에 악용되는 것을 방지하기 위해 주요 AI 기업들이 실시간 공조 체계를 구축하고 있음을 보여줍니다.",
-      "verificationNote": "앤트로픽 공식 보안 보고서(Published Dec 15, 2026) 기반",
-      "hasOfficialSource": false,
+      "whyItMatters": "글로벌 프론티어 모델이 지정학적 분쟁과 연계된 대규모 기만 작전에 악용되는 것을 막기 위해 주요 AI 기업들이 실질적 공조 체계를 가동했음을 보여주는 중대한 보안 성과입니다.",
+      "verificationNote": "Anthropic 공식 발표 및 타사 교차 검증 완료 (Official: True)",
+      "hasOfficialSource": true,
       "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+          "authority": "official_lab"
+        },
         {
           "name": "Global AI Breaking",
           "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQW82b0t3TElDVFBnYWtTNzBDOXBkWFhucEhQSWhuQVo2ZXlGY2g4Ry03SXB2VzYwZVhMbjFsczJRZWs4TWVIaVBueDVZRDI0TlIyMml4a0dmaUVteDZyWjhGak5xdHRZUzVTWVpYalZxb1FnNWV1Y3RLOUstSjhWaFEwMDgzWm5xVk9nT3hYUG1uN3dnTW1TOTI3LU01YmtjQnFyT04zQUVoRzdYbVE4UW4tSHRsNjg?oc=5",
           "authority": "major_tech_press"
         }
       ],
-      "publishedAt": "2026-12-18T20:25:45Z",
+      "publishedAt": "2026-12-15T00:00:00Z",
       "discoveredAt": "2026-12-19T09:18:10Z",
       "isRead": false,
       "isHidden": false,
