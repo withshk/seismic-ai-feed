@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T17:11:15Z",
-  "sourceCount": 22,
+  "updatedAt": "2026-12-20T17:30:08Z",
+  "sourceCount": 21,
   "model": "gemini-flash-lite-latest",
   "warning": null,
   "events": [
