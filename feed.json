@@ -1,10 +1,58 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T23:51:11Z",
-  "sourceCount": 19,
+  "updatedAt": "2026-12-20T23:52:33Z",
+  "sourceCount": 22,
   "model": "gemini-flash-lite-latest",
   "warning": null,
   "events": [
+    {
+      "id": "17년간-macos에-버그-숨어-있던",
+      "tier": "B",
+      "magnitude": 7.0,
+      "category": "dev_open_source",
+      "koreanTitle": "[개발자 동향] macOS의 17년묵은 압축 파일 버그 및 신뢰 저장소 이슈",
+      "originalTitle": "macOS에 17년간 숨어 있던 버그",
+      "oneLineImpact": "install -C 명령의 UF_COMPRESSED 플래그 누락으로 압축 파일 오류 발생",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "오픈소스 및 개발 도구 영향",
+          "detail": "추가 비용 없음"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "17년간 미발견 결함",
+          "detail": "2001년부터 존재한 플래그 복사 코드가 2009년 파일시스템 압축 도입 후 충돌"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "인증서 및 압축 버그 노출",
+          "detail": "macOS 내장 CA 번들 업데이트 지연과 install 명령 버그 우회 필요"
+        }
+      ],
+      "comparisonContext": "macOS의 install -C 명령이 기존 HFS 압축 파일의 UF_COMPRESSED 플래그를 누락시키면서 파일을 0바이트로 보이게 만드는 17년묵은 버그가 발견됐다. 또한 eMudhra 중간 인증기관 침해 사고와 맞물려 macOS의 /etc/ssl/cert.pem 인증서 번들이 한 달 넘게 취약한 상태로 방치되어 개발 환경에 혼선을 주었다.",
+      "threeLineSummary": [
+        "macOS의 install -C 명령 수행 시 파일 플래그 오작동으로 압축 데이터를 읽지 못하는 버그 확인",
+        "2001년 도입된 코드와 2009년 파일시스템 압축 기능 간의 충돌로 밝혀짐",
+        "eMudhra 인증기관 침해 사태 속에서 macOS의 명령줄용 인증서 번들 업데이트 지연 문제 지적"
+      ],
+      "whyItMatters": "macOS 기반 CI/CD 환경에서 Git 및 HTTPS 연결 실패를 유발할 수 있어 개발 도구 운영 시 주의가 요구된다.",
+      "verificationNote": "GeekNews 및 개발자 블로그 분석을 통해 검증됨",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "GeekNews",
+          "url": "https://news.hada.io/topic?id=39379&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "authority": "community_spike"
+        }
+      ],
+      "publishedAt": "2026-12-20T23:39:04Z",
+      "discoveredAt": "2026-12-20T23:52:33Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
     {
       "id": "ad-campaign-land-openai-ppc-sell",
       "tier": "B",
@@ -5781,6 +5829,11 @@
           "name": "TestingCatalog",
           "url": "https://www.testingcatalog.com/meta-releases-muse-image-2-and-muse-video-2-on-muse-and-apis/",
           "authority": "major_tech_press"
+        },
+        {
+          "name": "GeekNews",
+          "url": "https://news.hada.io/topic?id=39380&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "authority": "community_spike"
         }
       ],
       "publishedAt": "2026-12-16T22:43:33Z",
