@@ -117,7 +117,6 @@ ENTITY_ANCHORS = [
     ["gemini helium", "gemini 4 helium", "제미나이 헬륨", "제미나이 4 헬륨"],
     ["gemini silicon", "gemini 4 silicon", "제미나이 실리콘", "제미나이 4 실리콘"],
     ["gemini titanium", "제미나이 티타늄"],
-    ["gemini 4", "제미나이 4"],
 ]
 
 TRACKING_QUERY_KEYS = {
@@ -644,6 +643,8 @@ STRICT_ENTITY_CHECKS = [
     (["mistral", "미스트랄"], ["mistral", "미스트랄"]),
     (["skydive", "스카이다이브"], ["skydive", "스카이다이브"]),
     (["nemochonk"], ["nemochonk"]),
+    (["bsd", "버치", "스위너턴"], ["bsd", "birch", "swinnerton", "버치"]),
+    (["마틴 카사도", "a16z"], ["casado", "a16z", "카사도"]),
 ]
 
 
@@ -751,6 +752,17 @@ def parse_verdicts(raw_text: str, clusters: list[dict[str, Any]], enriched: dict
     return out
 
 
+def _distinct_named_models(a_text: str, b_text: str) -> bool:
+    """Prevent merging two different models when one story merely mentions the previous model in passing."""
+    model_tags = [("silicon", "실리콘"), ("titanium", "티타늄"), ("neon", "네온"), ("carbon", "카본"), ("hydrogen", "하이드로젠")]
+    for en, ko in model_tags:
+        in_a = (en in a_text or ko in a_text)
+        in_b = (en in b_text or ko in b_text)
+        if in_a != in_b:
+            return True
+    return False
+
+
 def are_same_story(a: dict[str, Any], b: dict[str, Any]) -> bool:
     if a["id"] == b["id"]:
         return True
@@ -764,6 +776,8 @@ def are_same_story(a: dict[str, Any], b: dict[str, Any]) -> bool:
         return True
     at = normalize_text(f"{a.get('koreanTitle', '')} {a.get('originalTitle', '')}").lower()
     bt = normalize_text(f"{b.get('koreanTitle', '')} {b.get('originalTitle', '')}").lower()
+    if _distinct_named_models(at, bt):
+        return False
     for grp in ENTITY_ANCHORS:
         if any(k in at for k in grp) and any(k in bt for k in grp):
             return True
@@ -787,6 +801,8 @@ def cluster_already_covered(cluster: dict[str, Any], existing_events: list[dict[
         if c_urls & ev_urls:
             return True
         ev_text = normalize_text(f"{ev.get('koreanTitle', '')} {ev.get('originalTitle', '')}").lower()
+        if _distinct_named_models(c_title, ev_text):
+            continue
         for grp in ENTITY_ANCHORS:
             if any(k in c_title for k in grp) and any(k in ev_text for k in grp):
                 # Allow genuinely major follow-ups (e.g. DeepSeek Computer Use Agent / 1/33 pricing) if title tokens differ strongly
