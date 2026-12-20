@@ -1,10 +1,106 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T18:41:18Z",
-  "sourceCount": 20,
+  "updatedAt": "2026-12-20T18:51:41Z",
+  "sourceCount": 22,
   "model": "gemini-flash-lite-latest",
   "warning": null,
   "events": [
+    {
+      "id": "anthropic-block-claude-cnbc-pretrain-used",
+      "tier": "B",
+      "magnitude": 6.8,
+      "category": "industry_policy",
+      "koreanTitle": "앤스로픽, 신규 AI 모델 사전 학습에 Claude 사용 차단",
+      "originalTitle": "Anthropic to block Claude from being used to pretrain new AI models - CNBC",
+      "oneLineImpact": "앤스로픽이 자사 모델 Claude의 타사 AI 사전 학습 활용을 제한하는 정책 도입",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "기존 Claude API 정책 변경",
+          "detail": "타사 AI 모델 사전 학습 목적의 활용을 명시적으로 제한"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "해당 없음",
+          "detail": "성능 벤치마크 변경 사항 없음"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "AI 사전 학습 목적 이용 통제 강화",
+          "detail": "경쟁 AI 모델 개발을 위한 데이터 생성 및 학습 차단 목적"
+        }
+      ],
+      "comparisonContext": "앤스로픽은 최근 차세대 Claude Opus 모델의 연구 제한 조치와 맞물려 AI 모델의 무분별한 자가 학습 및 파생 모델 생성을 막기 위한 규제 강화 기조를 보이고 있다. 일각에서는 이를 두고 자사 기술의 우위 유지와 경쟁 견제를 위한 조치라는 비판이 제기되고 있다.",
+      "threeLineSummary": [
+        "앤스로픽이 Claude를 활용한 신규 AI 모델 사전 학습을 원천 차단하는 정책을 시행합니다.",
+        "이는 경쟁 AI 개발을 위한 자사 모델 데이터의 무단 활용을 막기 위한 조치입니다.",
+        "일각에서는 차세대 AI 주도권을 독점하려는 의도라는 비판과 논란이 이어지고 있습니다."
+      ],
+      "whyItMatters": "AI 모델 간 상호 학습 및 파생 모델 개발 생태계에 직접적인 제동을 거는 조치로, 향후 프론티어 AI 기업들의 이용 약관 정책에 큰 영향을 미칠 전망입니다.",
+      "verificationNote": "CNBC 보도를 통해 확인된 단일 출처 소식이며 공식 성명 세부 내용은 추가 확인 필요",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "Global AI Breaking",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5FLWxFX1paa0gxRnU5RGNtT1hvMUJhc29sdnItU3k0OUNuZFNVUElZVWNZV0lobWhQQW0yY1Rwc2h2Z2JKV212d21ac2lrTHE0c0ZiUk1rQXVXTVhRNmlvdEhZaFphWGPSAWxBVV95cUxNOEJIWXg3RkR5TkVQREkxc3BQWFliTzEwVFpUZ1lMZkEzdlBVWks1UkkyY1R5TUJGcUFKejJIUlBMUlpwRXhNRTR4QVBTTmJTSWdVa2JMdTc3d01SbHI0Wk8xM1BfMnVlcUowRXM?oc=5",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-20T18:14:56Z",
+      "discoveredAt": "2026-12-20T18:51:15Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "anthropic-axios-breakthrough-critics-itself-keep",
+      "tier": "B",
+      "magnitude": 6.5,
+      "category": "industry_policy",
+      "koreanTitle": "앤스로픽의 학습 제한 조치에 '기술 독점' 비판 제기",
+      "originalTitle": "Anthropic's critics say it's trying to keep the next AI breakthrough for itself - Axios",
+      "oneLineImpact": "차세대 AI 돌파구를 독점하려 한다는 외부 비판과 논란 확산",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "변동 없음",
+          "detail": "가격 및 요금제 변경 사항 없음"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "해당 없음",
+          "detail": "기술적 벤치마크 해당 없음"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "업계 내 독점 논란 가중",
+          "detail": "앤스로픽의 폐쇄적 정책 기조에 대한 비판적 여론 형성"
+        }
+      ],
+      "comparisonContext": "앤스로픽이 Claude를 이용한 신규 AI 사전 학습을 막은 것을 두고, 업계 비평가들은 회사가 다음 세대의 핵심 AI 돌파구를 외부와 공유하지 않고 스스로 독점하려 든다고 지적하고 있다. 이는 최근 강화된 연구 제한 조치들과 맞물려 오픈소스 생태계와의 마찰을 심화시키고 있다.",
+      "threeLineSummary": [
+        "앤스로픽의 잇단 AI 연구 및 학습 제한 조치에 대해 업계의 비판이 거세지고 있습니다.",
+        "비평가들은 회사가 다음 AI 돌파구를 독점하여 시장 지배력을 유지하려 한다고 분석합니다.",
+        "개방형 생태계와 안전 중심의 폐쇄적 정책 사이의 갈등이 고조되고 있습니다."
+      ],
+      "whyItMatters": "프론티어 AI 기업들의 안전성 통제와 기술 독점 논란이 맞물려 향후 AI 생태계 전반의 개방성에 대한 갑론을박이 이어질 것으로 보입니다.",
+      "verificationNote": "Axios 보도를 통해 포착된 업계 반응 및 비판 여론 전달",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "Global AI Breaking",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5IS2E3LWp5aDJzMFJMOUhlZm9FMHJVRGpmS3NmYTNtQUcybDB2QVZ2LURabnJSMlVrT1RlczFJODVFQ3Y0WDJhTnBTZ0R0Z2p5OUxVczBSRUw4eENCMnhYR0lhNEFPM2NjV29XRjRPaTdUalQ2OW9pMko3Mk1PZw?oc=5",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-20T15:39:22Z",
+      "discoveredAt": "2026-12-20T18:51:15Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
     {
       "id": "30-agent-booked-free-gemini-google",
       "tier": "B",
@@ -14589,102 +14685,6 @@
       ],
       "publishedAt": "2026-12-18T05:03:45Z",
       "discoveredAt": "2026-12-18T05:18:23Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "mathocalypse-tracker",
-      "tier": "B",
-      "magnitude": 7.2,
-      "category": "industry_policy",
-      "koreanTitle": "메타, 광고 추천 정확도 높이는 '장기 메모리 검색 모델링' 공개",
-      "originalTitle": "Mathocalypse Tracker",
-      "oneLineImpact": "메타, RAG 기법 응용한 광고 추천 모델링으로 CTR 1% 및 전환율 1.2% 향상 달성",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "연산 효율성 5~10배 개선",
-          "detail": "선형 역사 스케일링 대비 연산 비용 대폭 절감"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "CTR 1% 및 전환율 1.2% 향상",
-          "detail": "페이스북 피드 및 릴스 적용 결과"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "장기 유저 참여 이력의 인덱싱 적용",
-          "detail": "계절성 쇼핑 습관 등 장기 패턴을 반영하는 RAG 기반 추천"
-        }
-      ],
-      "comparisonContext": "메타는 기존의 단기 이력 중심 추천 방식(LastN)의 한계를 극복하기 위해 대형 언어 모델의 RAG 기술을 광고 추천에 도입한 'Long Memory Search Modeling'을 공개했습니다. 유저의 장기 참여 이력을 문서 세트로 색인화하여 관련 맥락을 정밀하게 추출하며, 페이스북 피드와 릴스에서 클릭률(CTR) 1%, 전환율 1.2% 향상을 기록했습니다. 동시에 연산 효율성도 기존 대비 5~10배 향상되었습니다.",
-      "threeLineSummary": [
-        "메타, LLM의 RAG 기술을 응용한 광고 추천 '장기 메모리 검색 모델링' 발표",
-        "페이스북 피드 및 릴스에서 클릭률 1%, 전환율 1.2% 향상 성과 기록",
-        "선형 역사 스케일링 방식 대비 연산 효율성을 5~10배 개선하여 자원 절감"
-      ],
-      "whyItMatters": "대규모 상용 광고 추천 시스템에 LLM식 장기 컨텍스트 검색 기법을 성공적으로 이식해 효율과 성능을 동시에 잡은 모범 사례입니다.",
-      "verificationNote": "Meta AI 공식 블로그 및 프로덕션 엔지니어링 발표 원문 검증",
-      "hasOfficialSource": false,
-      "sources": [
-        {
-          "name": "Hacker News",
-          "url": "https://defensesindepth.bio/mathocalypse-tracker/",
-          "authority": "community_spike"
-        }
-      ],
-      "publishedAt": "2026-12-18T00:33:39Z",
-      "discoveredAt": "2026-12-18T05:18:19Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "2026-2027-advisor-analytics.-ask-before",
-      "tier": "A",
-      "magnitude": 7.9,
-      "category": "frontier_model",
-      "koreanTitle": "Anthropic·OpenAI, 인터넷 암호화 체계 취약점 공동 경고",
-      "originalTitle": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
-      "oneLineImpact": "",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "해당 없음",
-          "detail": "보안 인프라 전면 업그레이드"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "수학적 기저 취약점 발견",
-          "detail": "미공개 프론티어 모델 테스트 과정에서 식별"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "2027년 상반기까지 마이그레이션 완료 촉구",
-          "detail": "NIST 포스트 퀀텀 표준과는 무관하나 즉각적 대응 요구"
-        }
-      ],
-      "comparisonContext": "Anthropic과 OpenAI의 연구진들이 미공개 모델을 테스트하는 과정에서 인터넷 보안을 지탱하는 기존 암호화 체계의 수학적 기저 취약점을 독자적으로 발견했습니다. 이는 즉각적인 퍼블릭 위협은 아니나, AI의 발전 속도에 맞춰 방어 체계를 선제적으로 구축해야 한다는 경종을 울렸습니다. 양사는 시스템 마이그레이션 시점을 수년 뒤에서 2027년 상반기로 대폭 앞당기기로 결정했습니다.",
-      "threeLineSummary": [
-        "Anthropic과 OpenAI가 미공개 모델 테스트 중 인터넷 암호화의 수학적 취약점을 공동 발견함.",
-        "미국 정부에 즉각 보고되었으며 NIST 포스트 퀀텀 표준과는 별개의 수학적 원리에 기인함.",
-        "양사는 자사 시스템의 암호화 마이그레이션 목표 시점을 2027년 상반기로 대폭 앞당김."
-      ],
-      "whyItMatters": "AI 모델의 능력이 향상되면서 기존 디지털 보안 인프라의 근본적인 취약점을 선제적으로 찾아내고 방어 체계를 서둘러 구축해야 하는 전환점이 되었습니다.",
-      "verificationNote": "Anthropic 및 OpenAI 공식 발표문 교차 확인 완료",
-      "hasOfficialSource": true,
-      "sources": [
-        {
-          "name": "Google AI",
-          "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
-          "authority": "official_lab"
-        }
-      ],
-      "publishedAt": "2026-12-08T17:00:00Z",
-      "discoveredAt": "2026-12-18T04:48:01Z",
       "isRead": false,
       "isHidden": false,
       "isSimulated": false,
