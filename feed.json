@@ -1,10 +1,58 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T14:11:24Z",
+  "updatedAt": "2026-12-20T14:21:19Z",
   "sourceCount": 22,
   "model": "gemini-flash-lite-latest",
   "warning": null,
   "events": [
+    {
+      "id": "amodei-dario-국가별-먹어라-보여주는-사이트",
+      "tier": "B",
+      "magnitude": 6.8,
+      "category": "industry_policy",
+      "koreanTitle": "앤스로픽 CEO 비판 풍자 사이트 등장",
+      "originalTitle": "Dario Amodei, 엿 먹어라 - 국가별 실시간 접속자 수를 보여주는 사이트",
+      "oneLineImpact": "앤스로픽 정책 반발로 CEO 비판 및 국가별 실시간 접속자 표시 웹사이트 등장",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "무료 웹사이트",
+          "detail": "별도의 유료 플랜이나 상업적 서비스 아님"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "실시간 트래픽 집계",
+          "detail": "국가별 접속자 수를 실시간으로 카운트하여 표시"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "앤스로픽 정책 항의",
+          "detail": "다리오 아모데이를 향한 이용자들의 불만 표출 공간"
+        }
+      ],
+      "comparisonContext": "최근 앤스로픽의 외부 AI 연구 제한 및 사전학습 금지 정책에 반발하여 개발된 풍자 사이트다. 페이지 상단에는 가운뎃손가락 이모지와 함께 CEO를 향한 문구가 포함되어 있으며, 루마니아, 미국, 인도 등 전 세계 개발자와 사용자들이 접속해 불만을 나타내고 있다. 공식적인 제휴 관계는 없으며 일종의 인터넷 항의 성격의 해프닝으로 평가된다.",
+      "threeLineSummary": [
+        "앤스로픽의 엄격한 AI 연구 제한 정책에 반발하는 풍자 사이트 개설",
+        "페이지 접속 시 국가별 실시간 접속자 수와 CEO를 향한 비판 문구 표시",
+        "루마니아, 미국, 한국 등 글로벌 개발자들이 접속하며 업계 논란 반영"
+      ],
+      "whyItMatters": "개발자 생태계에서 AI 기업들의 폐쇄적 정책과 규제 강화 움직임에 대한 업계의 실질적인 반발 정서를 보여주는 상징적 사건이다.",
+      "verificationNote": "GeekNews 및 Hacker News 커뮤니티 토론을 통해 교차 검증됨.",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "GeekNews",
+          "url": "https://news.hada.io/topic?id=39355&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "authority": "community_spike"
+        }
+      ],
+      "publishedAt": "2026-12-20T13:36:17Z",
+      "discoveredAt": "2026-12-20T14:21:19Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
     {
       "id": "anthropic-웹사이트에서-차단하기-트래픽",
       "tier": "B",
@@ -14667,54 +14715,6 @@
       ],
       "publishedAt": "2026-12-17T19:39:14Z",
       "discoveredAt": "2026-12-17T21:48:02Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "100m-biology.-candidate-claude-conjectures-and-discoveries",
-      "tier": "A",
-      "magnitude": 8.1,
-      "category": "scientific_breakthrough",
-      "koreanTitle": "앤트로픽, Claude가 발굴한 생물학 가설 공개 및 1억 달러 연구비 지원",
-      "originalTitle": "We’ve worked with Claude to produce tens of thousands of candidate discoveries in molecular biology. We’re now sharing the first several hundred of these Claude Conjectures—and providing up to $100m in grant funding for scientists to test them. https://t.co/ - X",
-      "oneLineImpact": "Claude로 도출한 분자생물학 가설 수백 건 공개 및 1억 달러 그랜트 지원",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "1억 달러 규모 연구 지원금",
-          "detail": "과학자들이 가설을 검증할 수 있도록 대규모 그랜트 펀딩 제공"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "수만 건의 후보 생물학적 발견",
-          "detail": "전문 과학자들이 1년 동안 내기 힘든 수준의 우수한 가설 다수 포함"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "AI 기반 미검증 생물학 가설 카탈로그화",
-          "detail": "단순 텍스트 생성을 넘어 실제 과학계 난제 해결을 위한 구체적 아이디어 제시"
-        }
-      ],
-      "comparisonContext": "기존 AI가 논문 요약이나 단순 데이터 분석에 머물렀던 것과 달리, 앤트로픽의 Claude는 분자생물학 분야에서 수만 건의 후보 가설을 직접 도출해냈다. 이번에 공개된 수백 건의 'Claude Conjectures'는 전 세계 과학자들이 직접 검증할 수 있도록 1억 달러 규모의 연구 지원금과 함께 제공된다. 전문가들은 AI가 단순 도구를 넘어 실질적인 과학적 가설 생성의 파트너로 진화했음을 보여주는 중요한 전환점으로 평가하고 있다.",
-      "threeLineSummary": [
-        "Claude를 활용해 분자생물학 분야의 후보 발견 수만 건 생성",
-        "검증되지 않은 핵심 가설 수백 건을 'Claude Conjectures'로 공식 공개",
-        "전 세계 과학자들의 가설 검증을 위해 최대 1억 달러의 연구 지원금 투입"
-      ],
-      "whyItMatters": "AI가 단순한 답변 생성기를 넘어, 생물학·의학 등 실제 과학계의 난제 해결을 위한 가설을 직접 제시하고 검증 자금까지 연계되는 새로운 연구 패러다임을 열었습니다.",
-      "verificationNote": "앤트로픽 공식 발표 및 X 플랫폼 교차 확인",
-      "hasOfficialSource": false,
-      "sources": [
-        {
-          "name": "X (글로벌 AI)",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5qOWNDNHpLbzdfN1RlbmtISDdkSkFXWXZROHFrME1LQTc0VWVJUk5qY0YxMXdxVUEtMFhEdkVwWmZXYjROcm8wX3ljNzNXWll5aEdtMVhSYXl6Q3JtdW1LSlBn?oc=5",
-          "authority": "x_social"
-        }
-      ],
-      "publishedAt": "2026-12-17T17:21:04Z",
-      "discoveredAt": "2026-12-17T21:47:58Z",
       "isRead": false,
       "isHidden": false,
       "isSimulated": false,
