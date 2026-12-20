@@ -1,10 +1,106 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T18:51:41Z",
-  "sourceCount": 22,
+  "updatedAt": "2026-12-20T19:01:18Z",
+  "sourceCount": 21,
   "model": "gemini-flash-lite-latest",
   "warning": null,
   "events": [
+    {
+      "id": "app-data-finance-google-insights.-instant",
+      "tier": "B",
+      "magnitude": 6.8,
+      "category": "frontier_model",
+      "koreanTitle": "구글 파이낸스 iOS 앱 글로벌 정식 출시",
+      "originalTitle": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+      "oneLineImpact": "실시간 시장 데이터와 즉각적인 인사이트 제공하는 구글 파이낸스 iOS 앱 공개",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "무료",
+          "detail": "iOS 사용자 대상 글로벌 무료 다운로드 제공"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "실시간 데이터",
+          "detail": "지연 없는 실시간 시장 데이터 및 투자 인사이트 제공"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "앱 인터페이스 개편",
+          "detail": "모바일 환경에 최적화된 금융 정보 탐색 기능 강화"
+        }
+      ],
+      "comparisonContext": "기존 웹 기반이나 제한적이었던 모바일 접근성을 개선하여, iOS 환경에서 실시간 시장 데이터와 AI 기반 인사이트를 빠르게 확인할 수 있게 되었다. 모바일 금융 정보 탐색 속도와 편의성이 향상된 것이 특징이다.",
+      "threeLineSummary": [
+        "구글 파이낸스 iOS 앱이 글로벌 시장에 정식 출시됨",
+        "실시간 시장 데이터와 즉각적인 투자 인사이트 확인 가능",
+        "모바일 환경에 맞춘 직관적인 UI와 빠른 검색 기능 제공"
+      ],
+      "whyItMatters": "아이폰 사용자들도 구글의 강력한 금융 데이터와 실시간 분석 도구를 모바일 앱으로 간편하게 이용할 수 있게 되었습니다.",
+      "verificationNote": "Google AI 공식 출처를 통해 확인된 정식 서비스 출시 소식입니다.",
+      "hasOfficialSource": true,
+      "sources": [
+        {
+          "name": "Google AI",
+          "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+          "authority": "official_lab"
+        }
+      ],
+      "publishedAt": "2026-12-17T17:00:00Z",
+      "discoveredAt": "2026-12-20T19:01:16Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
+    {
+      "id": "adds-conversations.-live-responses-search-visual",
+      "tier": "B",
+      "magnitude": 7.0,
+      "category": "frontier_model",
+      "koreanTitle": "구글 서치 라이브, 음성 대화 중 시각적 응답 기능 추가",
+      "originalTitle": "Search Live adds new visual responses for your voice conversations.",
+      "oneLineImpact": "음성으로 소통하면서 실시간으로 시각적 자료를 함께 제공하는 기능 도입",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "기본 포함",
+          "detail": "Search Live 사용자 대상 무료 제공"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "실시간 동기화",
+          "detail": "음성 대화 속도에 맞춰 즉각적인 시각 정보 출력"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "멀티모달 시각 응답",
+          "detail": "텍스트·음성 위주 대화에서 시각적 직관성 대폭 강화"
+        }
+      ],
+      "comparisonContext": "기존의 음성 중심 대화 방식에서 한 걸음 더 나아가, 사용자의 음성 질의에 맞춰 화면에 실시간 시각적 응답을 띄워주는 방식으로 업그레이드되었다. 정보 전달의 직관성과 몰입감이 크게 높아졌다.",
+      "threeLineSummary": [
+        "Search Live에 새로운 시각적 응답 기능이 공식 추가됨",
+        "음성 대화를 나누는 도중 관련 시각 자료를 실시간으로 확인 가능",
+        "멀티모달 상호작용을 강화하여 사용자 경험 대폭 개선"
+      ],
+      "whyItMatters": "음성으로만 이루어지던 AI 대화가 시각 정보와 결합되면서 훨씬 더 직관적이고 풍부한 정보 탐색이 가능해집니다.",
+      "verificationNote": "Google AI 공식 발표를 통해 검증된 기능 업데이트입니다.",
+      "hasOfficialSource": true,
+      "sources": [
+        {
+          "name": "Google AI",
+          "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+          "authority": "official_lab"
+        }
+      ],
+      "publishedAt": "2026-12-10T17:00:00Z",
+      "discoveredAt": "2026-12-20T19:01:16Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
     {
       "id": "anthropic-block-claude-cnbc-pretrain-used",
       "tier": "B",
@@ -14583,107 +14679,6 @@
         }
       ],
       "publishedAt": "2026-12-18T12:37:45Z",
-      "discoveredAt": "2026-12-18T05:18:23Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "네이버-버드-상위권-시장서-앱마켓-양대",
-      "tier": "A",
-      "magnitude": 8.0,
-      "category": "frontier_model",
-      "koreanTitle": "네이버 AI 에이전트 '버드', 출시 직후 양대 앱마켓 상위권 진입",
-      "originalTitle": "출시하자마자 양대 앱마켓 상위권…네이버 '버드', AI 에이전트 시장서 존재감 - 테크M",
-      "oneLineImpact": "네이버의 신규 AI 에이전트 '버드'가 출시와 동시에 양대 앱마켓 상위권을 기록하며 시장 안착",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "공개 및 앱마켓 다운로드 제공",
-          "detail": "기존 HyperCLOVA X 기반 서비스 생태계 확장"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "사용자 접근성 대폭 강화",
-          "detail": "초기 반응 속도 및 실사용 편의성 우수 평가"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "독자 AI 에이전트 인터페이스",
-          "detail": "모바일 환경에서 일상 업무 및 검색 지원 통합"
-        }
-      ],
-      "comparisonContext": "기존 웹 기반 HyperCLOVA X 및 챗봇 형태에서 벗어나 모바일 앱마켓 상위권에 안착하며 범용 에이전트로서의 경쟁력을 입증했다. 국내 사용자 맞춤형 데이터와 네이버 서비스 연동성이 강점이다.",
-      "threeLineSummary": [
-        "네이버 신규 AI 에이전트 '버드' 양대 앱마켓 상위권 진입",
-        "모바일 환경 최적화된 에이전트 경험 제공",
-        "국내 AI 생태계 내 강력한 사용자 접점 확보"
-      ],
-      "whyItMatters": "국내 사용자 중심의 모바일 AI 에이전트 경쟁이 본격화되었음을 보여주는 상징적인 출시 사례다.",
-      "verificationNote": "테크M 보도 기사 기반 교차 확인",
-      "hasOfficialSource": false,
-      "sources": [
-        {
-          "name": "국내 AI 속보",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA3Wmt1MHZYdEhvNnU0RFlnQ0pPOFRmLXNOMl9Xd05BOWZ4dW1TZGpMbDlXWlY0Uzh4XzF1eUJMX0hYcGtaTnVWdlRXUWpwaVdCcnRKc0U0Q3VOMVY3RkFCVWxDTURTQdIBakFVX3lxTE1FMFc2bG53ZXl1YTJ2X3hFRVJvQXVNNEc1MUEwNC14YXk4cFlrWFh4bFZNN0gzeU5FODRuem94ZHJEdU15cGVqRnp1VERQaUxiNkp6WnhobjJxcF9nczJaVExhUWpBYzhNMGc?oc=5",
-          "authority": "major_tech_press"
-        }
-      ],
-      "publishedAt": "2026-12-18T05:11:07Z",
-      "discoveredAt": "2026-12-18T05:18:23Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "chosunbiz-개선안-고지-공개-과기정통부-기본법",
-      "tier": "A",
-      "magnitude": 7.8,
-      "category": "industry_policy",
-      "koreanTitle": "진료·대출·채용에 AI 도입 시 고지 의무화… 과기정통부 'AI 기본법' 개선안",
-      "originalTitle": "진료·대출·채용에 AI 쓰면 고지 의무… 과기정통부, ‘AI 기본법’ 개선안 공개 - Chosunbiz",
-      "oneLineImpact": "진료, 대출, 채용 등 민감 분야 AI 활용 시 고지 의무화를 골자로 한 AI 기본법 개선안 공개",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "규제 대상 기업 컴플라이언스 비용 발생",
-          "detail": "사전 고지 및 시스템 투명성 확보 요구"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "AI 투명성 및 신뢰성 법적 구속력 강화",
-          "detail": "블랙박스 모델 운영에 대한 제동"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "고위험 영역 AI 사용 고지 의무",
-          "detail": "소비자 및 국민의 알 권리 및 선택권 보장"
-        }
-      ],
-      "comparisonContext": "기존 자율 규제 중심에서 벗어나 국민 생활과 직결된 진료, 대출, 채용 영역에서 AI 활용 사실을 명확히 알리도록 법적 장치를 마련했다. 글로벌 AI 규제 기조와 발맞추어 투명성을 강조한다.",
-      "threeLineSummary": [
-        "과기정통부, 'AI 기본법' 개선안 통해 고위험 영역 규정 구체화",
-        "진료·대출·채용 등 핵심 분야 AI 사용 시 사전 고지 의무 부과",
-        "소비자 보호와 책임감 있는 AI 생태계 조성 유도"
-      ],
-      "whyItMatters": "국내 기업들이 AI 서비스를 고위험 분야에 적용할 때 법적 리스크를 관리하고 투명성을 높여야 하는 기준점이 된다.",
-      "verificationNote": "조선비즈 보도 기사 기반 교차 확인",
-      "hasOfficialSource": false,
-      "sources": [
-        {
-          "name": "국내 AI 속보",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOSG11ZXh3eVVMTDhCWGlEREJ2Z0tFMXlVNVRLQXlrSGV2ZGpqMVByVG1qYm00aHlrN3dZQW5CdE50TG8xX2VhbjZLTHN1UE5wdzlJbmNSSE5uOU1SYlBiWHFCRzRHRGRIbFdUeUpRc3RBUGpzdzJDaWVXX3BkbjEzLWtR0gGWAUFVX3lxTE9hTGNuaWxhdGRKdnZsQ1ZVZE03TGZNbmVoaHo2MWhZLUpiSjJOb3lsLTZ6OThsWFB6VjZUQUdnenhGSmwzWVFTcjFUdFRtNTRqUVFYbkpxQVZMa0VLUWNPajI2eXdMU2NXamNVRFBndlZZRXFBeGpmdzFRZ195azNReWFRMDMydWotY1FSR3M0TGFVcEZKQQ?oc=5",
-          "authority": "major_tech_press"
-        },
-        {
-          "name": "AI타임스",
-          "url": "https://www.aitimes.com/news/articleView.html?idxno=218615",
-          "authority": "major_tech_press"
-        }
-      ],
-      "publishedAt": "2026-12-18T05:03:45Z",
       "discoveredAt": "2026-12-18T05:18:23Z",
       "isRead": false,
       "isHidden": false,
