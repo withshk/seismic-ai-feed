@@ -1,10 +1,58 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T00:01:26Z",
-  "sourceCount": 17,
+  "updatedAt": "2026-12-21T00:11:17Z",
+  "sourceCount": 21,
   "model": "gemini-flash-lite-latest",
   "warning": null,
   "events": [
+    {
+      "id": "800-adopted-against-anthropic-back-claude",
+      "tier": "B",
+      "magnitude": 6.8,
+      "category": "dev_open_source",
+      "koreanTitle": "오픈소스 진영, 앤트로픽에 반발하며 'No Claude' 라이선스 확산",
+      "originalTitle": "Open-Source Community Fights Back Against Anthropic: Viral \"MIT + No Claude\" License Adopted by Over 800 Repositories - eu.36kr.com",
+      "oneLineImpact": "800개 이상의 저장소가 클로드 학습 데이터 활용을 금지하는 MIT+No Claude 라이선스 채택",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "무료 오픈소스 라이선스",
+          "detail": "기존 MIT 라이선스에 앤트로픽 AI 모델 학습 금지 조항 추가"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "적용 저장소 800개 돌파",
+          "detail": "개발자 커뮤니티 전반으로 빠르게 확산 중"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "AI 모델의 무단 코드 학습 차단",
+          "detail": "오픈소스 저작권 보호를 위한 새로운 대응 방안 제시"
+        }
+      ],
+      "comparisonContext": "기존의 표준 MIT 오픈소스 라이선스는 상업적 이용과 무단 학습을 허용하는 경우가 많았으나, 최근 AI 기업들의 데이터 수집에 반발하여 이를 원천 차단하려는 움직임이 커졌다. 이번에 확산 중인 'MIT + No Claude' 라이선스는 특히 앤트로픽의 클로드 모델 군이 소스 코드를 무단으로 크롤링해 학습하는 것을 명시적으로 금지한다. 개발자들은 이를 통해 지적 재산권을 보호하고 오픈소스 생태계의 주도권을 지키고자 한다.",
+      "threeLineSummary": [
+        "오픈소스 커뮤니티가 앤트로픽의 데이터 수집 관행에 반발하며 대응에 나섬",
+        "800개 이상의 깃허브 저장소가 'MIT + No Claude' 라이선스를 채택함",
+        "AI 모델의 무단 코드 학습을 막기 위한 새로운 개발자 생태계 규범으로 부상함"
+      ],
+      "whyItMatters": "개발자들과 오픈소스 프로젝트 소유자들이 AI 기업들의 무단 데이터 학습에 법적·기술적으로 제동을 걸기 시작했음을 보여주는 상징적 사건입니다.",
+      "verificationNote": "eu.36kr.com 보도 및 글로벌 개발자 커뮤니티 반응 기반",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "Global AI Breaking",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1fSFZHajNoSHZKNGdRLUU3Tk5adDBXRjl2NjJKcjI2amtpaVJVQkdBSWJwSER1V25pUkJpa1kzbUoyMmtEVWp1T3A3T0lwSkdTNjVN?oc=5",
+          "authority": "major_tech_press"
+        }
+      ],
+      "publishedAt": "2026-12-21T00:03:09Z",
+      "discoveredAt": "2026-12-21T00:11:17Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
     {
       "id": "17년간-macos에-버그-숨어-있던",
       "tier": "B",
