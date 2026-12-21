@@ -1,10 +1,58 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T01:21:15Z",
-  "sourceCount": 20,
+  "updatedAt": "2026-12-21T01:31:23Z",
+  "sourceCount": 21,
   "model": "gemini-flash-lite-latest",
   "warning": null,
   "events": [
+    {
+      "id": "5가지와-살펴본-실전-에이전트-연구로-오케스트레이션",
+      "tier": "A",
+      "magnitude": 8.0,
+      "category": "dev_open_source",
+      "koreanTitle": "코딩 에이전트 오케스트레이션 패턴 5가지 및 성능 비교 연구 공개",
+      "originalTitle": "연구로 살펴본 코딩 에이전트 오케스트레이션 패턴 5가지와 실전 프롬프트",
+      "oneLineImpact": "멀티 에이전트 병렬 실행 시 자동 검증 환경에서 GitHub 이슈 해결률 최대 56% 기록",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "연구 기반 실전 프롬프트 무료 제공",
+          "detail": "Antigravity, Claude Code 등 적용 가능"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "시도 250회 시 해결률 56% (1회 시 15.9%)",
+          "detail": "금융 과제에서 독립적 멀티 에이전트가 단일 에이전트 대비 점수 최대 80.8% 향상"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "구현자와 읽기 전용 검증자 분리 패턴 도입",
+          "detail": "작업 영역이 겹치면 성공률이 약 30% 하락하므로 명확한 경계 설정 필수"
+        }
+      ],
+      "comparisonContext": "단일 에이전트가 스스로 추론을 고치거나 이전 출력에 갇히던 한계를 극복하기 위해, 구현과 검증 역할을 분리하고 독립된 대화에서 검증자를 실행하는 아키텍처를 제시했습니다. 특히 자동 검증이 가능한 환경에서는 시도 횟수를 1회에서 250회로 늘렸을 때 해결률이 15.9%에서 56%로 대폭 상승했습니다. 단, 앞 단계 결과에 의존하는 계획 수립 과제에서는 다중 에이전트 팀의 성과가 39~70% 낮아져 작업 성격에 따른 패턴 선택이 중요합니다.",
+      "threeLineSummary": [
+        "구현자와 읽기 전용 검증자를 분리하는 에이전트 오케스트레이션 패턴 5가지 및 프롬프트 공개",
+        "자동 검증 환경에서 시도 횟수를 250회로 늘리면 GitHub 이슈 해결률이 56%까지 상승",
+        "독립적 하위 과제는 멀티 에이전트가 유리하나 순차 계획 과제는 단일 에이전트가 더 우수"
+      ],
+      "whyItMatters": "개발자들이 실제 코딩 에이전트를 운영할 때 작업 영역 분리와 다중 시도(Best of N)를 활용해 에이전트의 실전 문제 해결 성공률을 극대화할 수 있는 구체적인 가이드를 제공합니다.",
+      "verificationNote": "Google 및 MIT 연구와 GeekNews 분석을 통해 교차 검증됨",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "GeekNews",
+          "url": "https://news.hada.io/topic?id=39396&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "authority": "community_spike"
+        }
+      ],
+      "publishedAt": "2026-12-21T01:20:02Z",
+      "discoveredAt": "2026-12-21T01:31:23Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
     {
       "id": "800-adopted-against-anthropic-back-claude",
       "tier": "B",
