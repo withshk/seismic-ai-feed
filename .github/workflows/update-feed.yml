@@ -4,7 +4,8 @@ on:
   schedule:
     # Off-peak minutes (:17, :47) every 30 min for reliable GitHub Actions scheduling
     - cron: "17,47 * * * *"
-  workflow_dispatch:
+  # workflow_dispatch removed on purpose: outside API calls were starting extra runs every
+  # 10 minutes, which overlapped with scheduled runs and used up the Gemini quota.
 
 permissions:
   contents: write
