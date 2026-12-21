@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T05:01:41Z",
-  "sourceCount": 19,
+  "updatedAt": "2026-12-21T05:12:12Z",
+  "sourceCount": 20,
   "model": "gemini-flash-lite-latest",
-  "warning": null,
+  "warning": "글로벌 트랙 오류: HTTP Error 429: Too Many Requests / 글로벌 트랙 오류: HTTP Error 429: Too Many Requests / 글로벌 트랙 오류: HTTP Error 429: Too Many Requests / 국내 트랙 오류: HTTP Error 429: Too Many Requests / 국내 트랙 오류: HTTP Error 429: Too Many Requests",
   "events": [
     {
       "id": "71bjo1waiu-abandoned-agents-assigned-creative-down",
