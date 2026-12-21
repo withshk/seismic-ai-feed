@@ -4,20 +4,32 @@ on:
   schedule:
     # Off-peak minutes (:17, :47) every 30 min for reliable GitHub Actions scheduling
     - cron: "17,47 * * * *"
-  # workflow_dispatch removed on purpose: outside API calls were starting extra runs every
-  # 10 minutes, which overlapped with scheduled runs and used up the Gemini quota.
+  # The Seismic AI Mac app starts this workflow by hand (workflow_dispatch) every 10 minutes
+  # and appears to wait for that run to finish. Removing the trigger made those requests fail and the
+  # app hang on "스캔 중...". The trigger stays, but a manual run only does a quick no-op
+  # (see manual-scan below), so it no longer calls Gemini or overlaps the scheduled runs.
+  workflow_dispatch:
 
 permissions:
   contents: write
 
-concurrency:
-  group: seismic-ai-feed-update
-  cancel-in-progress: false
-
 jobs:
+  manual-scan:
+    # Answers the Mac app's manual scan right away; the feed itself only updates on schedule.
+    if: github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    timeout-minutes: 1
+    steps:
+      - name: Skip collection for manual runs
+        run: echo "Manual run - feed.json is updated by the 30-minute schedule only."
+
   update-feed:
+    if: github.event_name != 'workflow_dispatch'
     runs-on: ubuntu-latest
     timeout-minutes: 5
+    concurrency:
+      group: seismic-ai-feed-update
+      cancel-in-progress: false
     steps:
       - name: Checkout feed repository
         uses: actions/checkout@v4
