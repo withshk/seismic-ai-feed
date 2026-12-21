@@ -1,10 +1,58 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T03:01:59Z",
-  "sourceCount": 19,
+  "updatedAt": "2026-12-21T03:13:04Z",
+  "sourceCount": 22,
   "model": "gemini-flash-lite-latest",
-  "warning": "글로벌 트랙 오류: HTTP Error 429: Too Many Requests",
+  "warning": "글로벌 트랙 오류: HTTP Error 429: Too Many Requests / 국내 트랙 오류: HTTP Error 429: Too Many Requests",
   "events": [
+    {
+      "id": "across-biz-businesses-changes-chatgpt-check",
+      "tier": "B",
+      "magnitude": 6.8,
+      "category": "frontier_model",
+      "koreanTitle": "[예고·유출] ChatGPT, 비즈니스 전용 에이전트 'Biz' 도입 예정",
+      "originalTitle": "OPENAI 🔥: A new dedicated \"Biz\" dot for businesses is coming soon to ChatGPT! > \"Biz can check insights, suggest improvements, and prepare profile edits. You choose which changes to submit. You can use Biz across businesses you manage in this worksp - X",
+      "oneLineImpact": "기업 프로필 편집 및 인사이트 분석을 자동화하는 전용 기능 포착",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "기업용 플랜 내 도입 추정",
+          "detail": "워크스페이스 내 개별 비즈니스 관리용"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "비즈니스 인사이트 분석",
+          "detail": "개선 사항 자동 제안 및 프로필 수정안 준비"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "Biz 도트 인터페이스",
+          "detail": "사용자 승인 기반 변경 적용 구조"
+        }
+      ],
+      "comparisonContext": "기존 ChatGPT 기업용 워크스페이스가 단순 데이터 분석 및 텍스트 대화 중심이었다면, 새롭게 포착된 'Biz' 전용 기능은 비즈니스 프로필 관리와 개선점을 능동적으로 분석해 제안합니다. AI가 제안한 수정안을 관리자가 선택적으로 승인해 적용할 수 있어 안전성을 확보했습니다. 다만 미공개 포착 기능으로 정식 출시 시점과 세부 기능범위는 아직 확인되지 않았습니다.",
+      "threeLineSummary": [
+        "ChatGPT 워크스페이스 내 기업 관리를 돕는 전용 'Biz' 도트 기능 포착",
+        "인사이트 확인, 프로필 수정안 준비, 개선사항 제안 등 전용 툴 세트 구성",
+        "사용자가 선택한 변경 사항만 최종 반영되는 승인 기반 제어 방식 채택"
+      ],
+      "whyItMatters": "기업 관리자는 단순 대화형 AI를 넘어 브랜드 및 프로필 운영을 자동으로 보조하는 관리 전용 에이전트를 활용할 수 있게 됩니다.",
+      "verificationNote": "X 기반 유출 정보로 OpenAI 공식 발표 전 미확정 단계",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "X (글로벌 AI)",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1WOE1QRE1PS0ozWW9LVnpkRFNQTzNrOGZWZENNWkw1V2JabmU0bG5iX3I2TGpwQzZEYkh0VF9FakxzVUdDR3FRY2Y5OW5yWS0xYkxJRG42T3RTZVExenMxd0ZpVUMxQQ?oc=5",
+          "authority": "x_social"
+        }
+      ],
+      "publishedAt": "2026-12-20T21:26:13Z",
+      "discoveredAt": "2026-12-21T03:11:54Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
     {
       "id": "anthropic-cryptography-endgame-enforced-guardrails-law",
       "tier": "B",
@@ -14656,54 +14704,6 @@
         }
       ],
       "publishedAt": "2026-12-18T18:44:43Z",
-      "discoveredAt": "2026-12-18T19:19:06Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "aot-bun의-javascript를-jit-어떻게-없이",
-      "tier": "B",
-      "magnitude": 7.0,
-      "category": "dev_open_source",
-      "koreanTitle": "Bun, JIT 없이 AOT 컴파일러로 자바스크립트 최적화 구현",
-      "originalTitle": "Bun의 AOT 컴파일러는 JIT 없이 어떻게 JavaScript를 최적화하나?",
-      "oneLineImpact": "실행 기록 없이 전체 프로그램을 기계어로 미리 컴파일하는 실험적 기능",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "Bun 오픈소스 런타임 내장",
-          "detail": "실험적 bun compile 명령으로 제공"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "시작 속도 단축 및 메모리 절약",
-          "detail": "JIT 컴파일러 오버헤드 제거로 대규모 프로그램 효율화"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "빌드 시점 타입 분석 및 AOT 적용",
-          "detail": "JavaScriptCore의 JIT 역할을 빌드 단계 정적 분석으로 대체"
-        }
-      ],
-      "comparisonContext": "기존 자바스크립트 런타임이 실행 중에 프로파일을 수집해 JIT 최적화를 하던 방식과 달리, Bun은 컴파일 시점에 전체 코드를 분석해 최적화를 완료합니다. TypeScript 선언을 최적화 단서로 활용하고 타입이 확정된 객체 필드를 메모리에서 직접 읽습니다. 다만 빌드 시간이 길어지고 런타임 동적 코드 생성 성능은 다소 떨어질 수 있습니다.",
-      "threeLineSummary": [
-        "bun compile 명령을 통해 JS/TS 프로그램 전체를 JIT 없이 미리 기계어로 변환",
-        "빌드 시점의 정적 분석으로 타입과 객체 구조를 파악해 런타임 오버헤드 제거",
-        "시작 속도가 빠르고 대규모 프로그램에서 메모리를 크게 절약할 수 있는 구조"
-      ],
-      "whyItMatters": "자바스크립트 실행 환경에서 JIT 의존성을 탈피하고 정적 컴파일을 통해 고성능 단일 실행파일을 만드는 새로운 접근법을 보여줍니다.",
-      "verificationNote": "Bun 공식 기술 블로그 및 GeekNews 크로스 체크 완료",
-      "hasOfficialSource": false,
-      "sources": [
-        {
-          "name": "GeekNews",
-          "url": "https://news.hada.io/topic?id=39240&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "authority": "community_spike"
-        }
-      ],
-      "publishedAt": "2026-12-18T18:23:27Z",
       "discoveredAt": "2026-12-18T19:19:06Z",
       "isRead": false,
       "isHidden": false,
