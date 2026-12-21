@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T00:51:12Z",
-  "sourceCount": 21,
+  "updatedAt": "2026-12-21T01:01:33Z",
+  "sourceCount": 20,
   "model": "gemini-flash-lite-latest",
   "warning": null,
   "events": [
@@ -10511,47 +10511,52 @@
       "judgedByLLM": true
     },
     {
-      "id": "agent-coding-google-open-source-reduces-token",
-      "tier": "B",
-      "magnitude": 6.8,
+      "id": "google-공개-도구-사용량을-에이전트의-오픈소스",
+      "tier": "A",
+      "magnitude": 8.1,
       "category": "dev_open_source",
-      "koreanTitle": "구글, 코딩 에이전트 토큰 비용 50% 절감하는 SpannerCG 공개",
-      "originalTitle": "Google releases an open-source tool that reduces coding agent token usage",
-      "oneLineImpact": "대형 레포지토리 대상 토큰 50% 절감, 툴 호출 65% 감소",
+      "koreanTitle": "Google, AI 코딩 에이전트 토큰 최대 50% 절감하는 SpannerCG 공개",
+      "originalTitle": "Google, 코딩 에이전트의 토큰 사용량을 줄이는 오픈소스 도구 공개",
+      "oneLineImpact": "Spanner 기반 코드 그래프로 대규모 저장소 탐색 토큰 50% 절감 및 도구 호출 65% 감소",
       "keyMetrics": [
         {
           "label": "가격 · 플랜",
-          "value": "오픈소스 무료 제공",
-          "detail": "Spanner 백엔드 연동으로 기업 개발 비용 절감"
+          "value": "오픈소스 무료 공개",
+          "detail": "MCP 연동 지원으로 추가 비용 없이 토큰 절감 가능"
         },
         {
           "label": "성능 · 벤치마크",
-          "value": "토큰 50% 절감 / 툴 호출 65% 감소",
-          "detail": "대형 멀티파일 레포지토리 기준 효율성 대폭 향상"
+          "value": "토큰 최대 50% 절감",
+          "detail": "기존 파일 탐색 대비 도구 호출 횟수 최대 65% 감소"
         },
         {
           "label": "핵심 변화",
-          "value": "코드 그래프 인덱서 및 MCP 툴 제공",
-          "detail": "Claude Code, OpenAI Codex 등과 네이티브 연동"
+          "value": "코드 그래프 인덱서",
+          "detail": "grep 및 파일 전체 읽기 대체하여 쿼리 기반 탐색 수행"
         }
       ],
-      "comparisonContext": "기존 코딩 에이전트들이 방대한 코드베이스를 파악하기 위해 반복적인 파일 스캔으로 불필요한 토큰을 낭비하던 문제를 해결합니다. 구글은 Spanner 기반의 코드 그래프 인덱서(SpannerCG)와 Model Context Protocol(MCP)을 통해 정밀한 코드 네비게이션을 지원하며, 소스 파일은 내부 환경에 유지하면서 메타데이터만 안전하게 관리할 수 있습니다.",
+      "comparisonContext": "기존 코딩 에이전트는 대규모 마이크로서비스 환경에서 관련 파일을 찾기 위해 grep이나 전체 파일 읽기를 반복하여 대화 턴과 토큰 예산의 40~60%를 소모했습니다. Google이 공개한 SpannerCG는 저장소 구조를 Spanner에 그래프로 인덱싱하여 에이전트가 결정적 쿼리로 필요한 코드만 조회하도록 지원합니다. 내부 A/B 테스트 결과 기존 방식 대비 토큰 사용량이 최대 50%, 도구 호출이 최대 65% 줄어들어 대규모 프로덕션 환경에서의 효율성을 극대화했습니다.",
       "threeLineSummary": [
-        "대형 프로덕션 코드베이스 탐색 시 발생하는 토큰 낭비 문제를 해결하기 위한 오픈소스 코드 그래프 인덱서 공개",
-        "멀티파일 레포지토리 벤치마크 결과 AI 코딩 에이전트의 토큰 사용량을 최대 50%, 툴 호출을 최대 65% 절감",
-        "Claude Code, Google Antigravity, OpenAI Codex 등 주요 에이전트와 MCP를 통해 네이티브 연동 지원"
+        "Google, 코드 구조와 의존성을 그래프로 저장하는 오픈소스 SpannerCG 공개",
+        "내부 테스트 결과 기존 파일 검색 대비 토큰 사용량 최대 50%, 도구 호출 최대 65% 감소",
+        "Claude Code, Google Antigravity, OpenAI Codex 등과 MCP로 연동 지원"
       ],
-      "whyItMatters": "엔터프라이즈 환경에서 AI 코딩 에이전트를 도입할 때 가장 큰 벽이었던 할당량(Quota) 제한과 토큰 비용 문제를 실질적으로 완화해 줍니다.",
-      "verificationNote": "Hacker News 급상승 및 구글 공식 발표 기반 확인",
+      "whyItMatters": "대규모 코드베이스에서 AI 코딩 에이전트를 사용할 때 빈번히 발생하는 토큰 한도 초과와 비용 급증 문제를 근본적으로 해결합니다.",
+      "verificationNote": "Google 공식 클라우드 블로그 및 GeekNews 보도를 통해 검증됨",
       "hasOfficialSource": false,
       "sources": [
+        {
+          "name": "GeekNews",
+          "url": "https://news.hada.io/topic?id=39385&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "authority": "community_spike"
+        },
         {
           "name": "Hacker News (급상승)",
           "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
           "authority": "community_spike"
         }
       ],
-      "publishedAt": "2026-12-19T16:58:16Z",
+      "publishedAt": "2026-12-21T00:37:03Z",
       "discoveredAt": "2026-12-19T18:49:55Z",
       "isRead": false,
       "isHidden": false,
