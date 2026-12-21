@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T03:32:15Z",
+  "updatedAt": "2026-12-21T03:52:10Z",
   "sourceCount": 22,
   "model": "gemini-flash-lite-latest",
-  "warning": "글로벌 트랙 오류: HTTP Error 429: Too Many Requests / 글로벌 트랙 오류: HTTP Error 429: Too Many Requests / 국내 트랙 오류: HTTP Error 429: Too Many Requests / 국내 트랙 오류: HTTP Error 429: Too Many Requests",
+  "warning": null,
   "events": [
     {
       "id": "across-biz-businesses-changes-chatgpt-check",
