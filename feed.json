@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T06:02:20Z",
-  "sourceCount": 17,
+  "updatedAt": "2026-12-21T06:13:03Z",
+  "sourceCount": 21,
   "model": "gemini-flash-lite-latest",
-  "warning": "글로벌 트랙 오류: HTTP Error 429: Too Many Requests / 글로벌 트랙 오류: HTTP Error 429: Too Many Requests / 국내 트랙 오류: HTTP Error 429: Too Many Requests",
+  "warning": "글로벌 트랙 오류: HTTP Error 429: Too Many Requests / 글로벌 트랙 오류: HTTP Error 429: Too Many Requests / 글로벌 트랙 오류: HTTP Error 429: Too Many Requests",
   "events": [
     {
       "id": "58-agents-checking-effort-employees-ey",
