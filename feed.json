@@ -1,10 +1,58 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T02:32:27Z",
+  "updatedAt": "2026-12-21T02:43:19Z",
   "sourceCount": 21,
   "model": "gemini-flash-lite-latest",
   "warning": null,
   "events": [
+    {
+      "id": "also-announced-bette-camera-gpt-live-1.2-hear",
+      "tier": "B",
+      "magnitude": 6.8,
+      "category": "frontier_model",
+      "koreanTitle": "[예고·유출] OpenAI 실시간 음성·영상 모델 'GPT-Live-1.2' 포착",
+      "originalTitle": "OPENAI 🔥: GPT-Live-1.2 has been announced! It is a voice model that can hear, talk and watch at the same time! > Users can turn on live video and talk about what the camera sees, or share a phone screen and talk through what is on it. > It also reasons bette - X",
+      "oneLineImpact": "실시간 음성대화 및 동영상·화면 인식 동시 처리 멀티모달 포착",
+      "keyMetrics": [
+        {
+          "label": "가격 · 플랜",
+          "value": "공식 미정 (유출 단계)",
+          "detail": "세부 API 가격 및 이용 플랜 미공개"
+        },
+        {
+          "label": "성능 · 벤치마크",
+          "value": "실시간 추론 능력 강화",
+          "detail": "라이브 비디오 및 화면 추론 정확도 개선"
+        },
+        {
+          "label": "핵심 변화",
+          "value": "음성·비전 통합 처리",
+          "detail": "실시간 동영상 및 화면 공유 연동 대화 지원"
+        }
+      ],
+      "comparisonContext": "기존 GPT-4o의 고급 음성 모드(Advanced Voice Mode)가 단발성 이미지 분석이나 음성 대화 위주였던 것과 달리, GPT-Live-1.2는 라이브 카메라 영상 및 스마트폰 화면 공유 스트리밍을 실시간으로 감지하면서 대화와 추론을 동시에 수행하도록 개선되었습니다. 다만 단일 X 소스에서 포착된 비공식 정보로 지연 시간 및 상세 스펙은 공식 발표 이후 확인이 필요합니다.",
+      "threeLineSummary": [
+        "OpenAI의 실시간 음성·시각 동시 처리 차세대 모델 'GPT-Live-1.2' 유출 소식 포착",
+        "카메라 라이브 영상 및 스마트폰 화면 공유 내용을 보면서 실시간 대화 및 추론 가능",
+        "공식 발표 전 단계의 미확인 유출 정보로 상세 벤치마크 미공개"
+      ],
+      "whyItMatters": "모바일 화면 및 실시간 카메라 화면을 매개로 AI와 동시 소통하는 완전한 실시간 멀티모달 대화 환경의 가능성을 보여줍니다.",
+      "verificationNote": "단일 소스 기반 비공식 유출 정보로 추가 교차 검증 필요",
+      "hasOfficialSource": false,
+      "sources": [
+        {
+          "name": "X (AI 속보·유출)",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBMcmtxM2tKYTBqbkh2Q2xEWmN1S2RzcmhvTURQNzNOaGwzRmIzRlJUeVROekRyRmVRcVp1TngxSzlBMkZJYzBQNVZWcEdPVnc1QlE5UmZsX1lDNTRuOFlrNlNzenhiUQ?oc=5",
+          "authority": "x_social"
+        }
+      ],
+      "publishedAt": "2026-12-18T17:24:39Z",
+      "discoveredAt": "2026-12-21T02:43:19Z",
+      "isRead": false,
+      "isHidden": false,
+      "isSimulated": false,
+      "judgedByLLM": true
+    },
     {
       "id": "daughter-experimental-openai-poetry-says-trained",
       "tier": "A",
@@ -14657,54 +14705,6 @@
       ],
       "publishedAt": "2026-12-18T00:00:00Z",
       "discoveredAt": "2026-12-18T19:18:59Z",
-      "isRead": false,
-      "isHidden": false,
-      "isSimulated": false,
-      "judgedByLLM": true
-    },
-    {
-      "id": "사라지지-않는다-채팅은",
-      "tier": "B",
-      "magnitude": 6.7,
-      "category": "dev_open_source",
-      "koreanTitle": "GitHub Next 공개: 18개월간 AI 에이전트 추론 비용 725분의 1로 급감",
-      "originalTitle": "채팅은 사라지지 않는다",
-      "oneLineImpact": "GPQA Diamond 기준 1달러당 정답 수가 3개에서 2,427개로 폭증하며 에이전트 경제성 확보",
-      "keyMetrics": [
-        {
-          "label": "가격 · 플랜",
-          "value": "처리 비용 1/725 수준 절감",
-          "detail": "18개월 전 동일 토큰 처리 대비 비용 99.86% 감소"
-        },
-        {
-          "label": "성능 · 벤치마크",
-          "value": "작업 수행 시간 40시간 확장",
-          "detail": "GPT-4 시절 4분 단위 작업에서 박사급 40시간 분량 연속 작업 수행"
-        },
-        {
-          "label": "핵심 변화",
-          "value": "자율 에이전트 워크플로우",
-          "detail": "단순 채팅창을 넘어 GitHub Actions 기반 소프트웨어 공장 구축 지원"
-        }
-      ],
-      "comparisonContext": "과거 GPT-4 시절 4분 내외의 단기 텍스트 생성에 머물렀던 AI 상호작용이 40시간 이상의 장기 자율 작업으로 발전했습니다. 동일 예산(1달러) 대비 문제 해결 능력이 800배 이상 증가하고 속도가 5.5배 이상 빨라짐에 따라 단순 대화형 인터페이스(채팅)를 넘어선 작업 전용 에이전트 환경 구축이 가속화되고 있습니다.",
-      "threeLineSummary": [
-        "GitHub Next 연구 결과, AI 에이전트의 단독 작업 가능 시간이 3년 반 만에 4분에서 40시간 이상으로 대폭 확장",
-        "GPQA Diamond 벤치마크 기준 1달러당 처리 문제 수가 3개에서 2,427개로 급증하며 토큰 비용 725분의 1 감소",
-        "단순 챗봇 인터페이스를 탈피하여 에이전트가 자율적으로 개발 환경 확장 기능을 만들고 관리하는 개발 패러다임 제시"
-      ],
-      "whyItMatters": "지능 활용 비용이 비약적으로 저렴해짐에 따라 기존에는 비용 문제로 불가능했던 대규모 코드베이스 자동 리팩토링 및 24시간 자율 무인 개발 공장 구축이 현실화되고 있습니다.",
-      "verificationNote": "GitHub Next 연구 보고서 발표 자료 기반 확인 완료",
-      "hasOfficialSource": false,
-      "sources": [
-        {
-          "name": "GeekNews",
-          "url": "https://news.hada.io/topic?id=39242&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-          "authority": "community_spike"
-        }
-      ],
-      "publishedAt": "2026-12-18T18:13:54Z",
-      "discoveredAt": "2026-12-18T18:48:58Z",
       "isRead": false,
       "isHidden": false,
       "isSimulated": false,
